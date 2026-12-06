@@ -1,0 +1,58 @@
+# Complete-certificate isolation and bucket-opening preflight
+
+2026-12-05. Research-only unsuccessful construction attempt; no qualifying missing advance.
+
+## Selection and provenance
+
+Actual PVUGC PR #1 head f6424e2df58ca6812f9d1a67cb7eae07d4d4f2ea, open/draft/unmerged, syscoin/PVUGC branch research/pq-wkem-validation-20260918. Read PR metadata, recent substantive discussion, exact head commit metadata and OR_TRANSCRIPT_SWITCH_PREFLIGHT_20261205_e562aae.md (blob 38d2c6d7281d5b782759eede120e2606d9722722). Scoped commit searches for "isolation", "singleton bucket", "weighted model count" returned no matches; not a proof of novelty. Refreshed head and checked this new note path absent (404). No Core reread, new source claim, external web/literature, or change to the R316 correction or R225 endpoint scope.
+
+Missing operation: classical-PPT serialized Build_inc(x_W,S) and Open_inc(C,w)=S for EVERY qualifying ORIGINAL certificate, with the same frozen safe cancellation capability S and joint security of all public bytes, checking keys, messages and auxiliary source information. Let R_x be the unmodified complete original verifier, not a predicate over unconstrained tag bits: the independently sufficient three grounds remain relevant strictly greater exact BTC work, finite authenticated invalid/missing burn authorization, or qualified relevant SYS history inconsistency/tag fault at actual LC depth. Use a fixed padded, length-delimited injective serialization of original witnesses w in {0,1}^n for the analysis. No new source secrets, canonical witness assumption, or weaker challenge branch.
+
+Mathematical change from R289/R303 and R327: use **isolation of a complete original certificate**, not independently transferable local labels, affine evaluations, or secret coefficient queries. A fresh whole-certificate hash pad is never formed by XORing local evidence labels. The closest splice attack cannot simply recombine partial label components into this pad. The hope is that an isolation hash and a succinct aggregate over accepted certificates supply an actual setup-side mask even when setup does not know any qualifying future witness. The following derives the candidate, tries its polynomial serialization repairs, and rejects before fixture implementation when the setup aggregate and coverage requirements fail. This is distinct from the latest OR-challenge switch (no fixed proof commitment or challenge-response transfer).
+
+## 1. Exact bucket compiler and its required aggregate
+
+For setup context ctx containing all statement/native/claim identifiers, choose independent K uniformly in {0,1}^lambda, and D=DEM.Enc(K,S;ctx) (hypothetical appropriate authenticated symmetric DEM). Fix an independent domain-separated hash F(ctx,i,w) to lambda bits; i identifies the row. Let A={w:R_x(w)=1} and N=|A|. In row i choose a pairwise-independent affine universal hash h_i:{0,1}^n -> {0,1}^b; write B=2^b, A_ij={w in A:h_i(w)=j}. Define
+
+    c_ij = |A_ij|,
+    a_ij = XOR_{w in A_ij} F(ctx,i,w).
+
+A direct candidate with a private setup aggregate evaluator would serialize, for every row i and bucket j,
+
+    T_ij = K XOR a_ij,               if c_ij = 1;
+    T_ij = independent uniform U_ij, otherwise.
+
+Publish the hash seeds, all T_ij and D. Do NOT publish the counts or singleton flags. Open on w computes j=h_i(w), K_i=T_ij XOR F(ctx,i,w) and attempts authenticated decryption of D with full context (plus exact native capability validation); repeat across rows. The ordinary decryption check is only a correctness filter; it is not a source-authentication gate. If a bucket really has exactly one accepted certificate w, K_i=K. A nonqualifying w cannot derive a singleton's pad merely by matching its public bucket index: its full hash input must match or its hash output must collide. This is a genuine global coupling at the level of the enumerated table, not an argument that arbitrary adversaries must evaluate the honest opener. Never publish K XOR a_ij for empty buckets: a_ij=0, giving K directly on false statements. This is why the singleton test and independent dummy entries are essential, including when R_x is false.
+
+Correctness of this conditional table requires no unique *common* witness. For any fixed w in A and one independent h_i, the union bound over w' != w gives Pr[w not isolated] <= (N-1)/B. If B>=2N then each row isolates w with probability at least 1/2; for r independent rows, failure for that w <= 2^-r. A union bound over ALL N witnesses gives probability <= N 2^-r <= 2^(n-r) that even one accepted witness has no successful row. Thus r=n+lambda would suffice for overwhelming-probability simultaneous completeness IF the full bucket table and an appropriate B were available. This is not deterministic every-setup completeness; it needs the separately enforceable malicious-setup correctness requirement before funding. It is a quantified theoretical coverage calculation, not a claim about actual source witness multiplicities or the deployed bridge.
+
+## 2. Attempted polynomial serialization via a targeted isolation family
+
+A standard isolation trial publishes only a single target bucket t_i rather than the entire row. Try fixing that target before the future challenge and retaining the same key K across all trials. This is not an every-witness construction. For any fixed w and random uniform target independent of h_i, Pr[h_i(w)=t_i]=1/B, and the probability w has ANY eligible row is at most r/B, even before requiring singleton status. More generally, a targeted bucket that is singleton covers at most one distinct accepted witness, so any fixed targeted list of L singleton buckets covers at most L accepted witnesses, regardless of the hash choices or the distribution of A. Picking the targets adaptively with private setup computation cannot remove this bound. Trying all b from 0 to n does not fix it: if the table keeps L total singleton entries, at most L witnesses have the designed exact opening path.
+
+This prevents the direct use of a polynomial number of isolation trials as a coverage proof when the verifier has not been shown to have polynomially many accepted encodings. The original policy must accommodate different relevant histories, carriers and original evidence, not choose one winner. No polynomial witness-count bound is justified, and even a hypothetical sparse accepted set is not automatically enumerable by Build. A polynomial-length bit seed that lets all buckets be evaluated locally is therefore the relevant repair, rather than increasing fixture size or changing isolation parameters.
+
+## 3. Try a PRF-backed full row with singleton overrides
+
+Let g_i be a hash-only PRF seed and define dummy table U_ij=PRF(g_i,j). Represent an implicit full row by publishing the seed g_i plus corrections
+
+    delta_ij = U_ij XOR K XOR a_ij    if c_ij=1;
+    delta_ij = 0                     otherwise.
+
+Then a valid w isolated in row i would use U_ij XOR delta_ij XOR F(ctx,i,w)=K. This gives an explicit serialization for a sparse list of overrides, but the singleton coverage argument still bounds its every-witness opening paths by the number of serialized overrides across rows. Also it exposes which buckets were overridden unless padded to the full domain, so it does not inherit the all-random full-table view. Hiding the overrides by encrypting each under F(ctx,i,w) still requires Build to compute the pad of the unknown singleton and does not reduce their count.
+
+Try replacing the list by a public circuit Delta_i(j). The required equation is now a *setup-side original-witness aggregate*, not a private-coefficient oracle:
+
+    if |{v:R_x(v)=1 and h_i(v)=j}|=1,
+        Delta_i(j)=PRF(g_i,j) XOR K XOR XOR_{v:R_x(v)=1,h_i(v)=j} F(ctx,i,v);
+    otherwise Delta_i(j)=0.
+
+The evident implementation enumerates all v, or invokes exact weighted model counting and a singleton test. Neither gives a classical-PPT Build/Open for the original source. Even with the hash seeds fixed, R_x is an efficient verifier of a candidate, not an evaluator for those aggregates over all candidates. A public circuit taking K as a hard-coded literal would expose K by inspection; hiding that literal in an unevaluated private circuit is not serialized public Build. A sum-check transcript for an aggregate is not a way to produce its value at setup without a prover possessing it; using an off-chain proof of a count merely checks a claimed value. It cannot compute the correction correlated with K.
+
+A tempting repair is to give Delta_i both j and the opening witness w, replacing a_ij by F(ctx,i,w) and removing the singleton test. Now the desired corrected entry is PRF(g_i,j) XOR K XOR F(ctx,i,w). If the public function is unconditional, XORing the two public terms recovers K on an arbitrary input. If it is conditional via an ordinary honest-code R_x check, its secret-bearing implementation is not protected by the check. If it cryptographically enforces R_x over the exact original witness, it is the missing original release operation in different notation. Publishing a hash commitment to that function or a proof of its correctness does not instantiate it. There is no mathematical repair here that makes the aggregate or the correction function public, compact and safe using only the agreed primitives. Do not implement the enumerated table as an alleged advancement or use a toy source with few witnesses.
+
+## 4. Security accounting and handoff
+
+For orientation only: in an ideal random-oracle model with an explicit full table, independent hash domains and setup able to enumerate A, the singleton pads at distinct (ctx,i,w) inputs are independent uniform, so the table's marginal distribution is uniform even conditional on K. In the false case all entries are independent dummy values. One might try a joint QROM hybrid replacing each singleton-pad correlation by independently random T and programming the oracle at the original singleton input (the intended extraction event is a query at an actual accepted certificate). This observation does not give a security theorem for an implicitly represented table, arbitrary auxiliary inputs correlated with the source or oracle, related capsules, malicious source-coin retention, or accepted same-message alternate native signatures. It also requires a careful polynomial-query bound for changing a potentially enormous set of points, not classical rewinding. The public correction representation above introduces a new view that this marginal argument cannot simulate. For real SHA, there is no oracle programming operation. Do not claim that the collision-resistance fact about a single hash pad proves arbitrary recovery-to-original-witness extraction.
+
+No classical-PPT aggregate implementation, compact jointly simulatable correction, native endpoint integration or QPT theorem was obtained. The direct mask from an entire certificate would remove the *particular* local-label splice route at the level of an explicit dictionary; it is not a repair of the original practical foundation. The targeted-isolation compression also sacrifices universal completeness. Reject the family before any fixture implementation, no further bucket-size sweep. Future useful work must implement a genuinely different polynomial public correlation that does not require enumerating the accepted witness set, computing its private hash aggregates, or giving a public extractor a secret-bearing evaluator. No generic impossibility claim. This was a static algebraic construction/repair preflight; no code execution, native signature test, source verification or QPT experiment. No graph or deployment change. No ordinary PR comment.
