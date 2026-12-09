@@ -2,9 +2,18 @@
   "status": "active",
   "source_head": "3946df7d1827cb4ae081a0b8831128f130643f05",
   "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
-  "candidate": "hierarchical seed openings for outer antichain",
-  "partition": "nested binary seed derivation, not disjoint groups or joint carry gate",
-  "plan": "Derive exact cut/word enumerator with canonical maximal seed subtrees. Compare relaxed antichain upper bound and exact uniform-cap balanced forest counts against existing outer capacity and budget. Preserve distinct active joint-gate and multi-guard partitions.",
-  "next": "Construct deterministic small-instance enumerator and coefficient DP; evaluate rank/field tradeoff.",
-  "randomness": "none"
+  "phase": "executed hierarchical cut bound and forest screen",
+  "completed": {
+    "tree_checks": 591,
+    "rank_bound_checks": 44973,
+    "mask_checks": 180,
+    "profiles": 10704,
+    "rank_evaluations": 4604160
+  },
+  "next": "Verify blob hashes, publish paper proof and scope, update shared checkpoint against live head.",
+  "randomness": "none",
+  "local_git_blobs": {
+    "seed_cut.py": "554e1910659c5377b1fea49c483e283bb07fac13",
+    "results.txt": "17352d4988c61a56d7c5d594595b379f0a90ced5"
+  }
 }
