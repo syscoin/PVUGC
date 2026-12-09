@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-09T07:08:00Z",
-  "run_id": "20261209-r2-entropy-topology",
+  "run_id": "20261209-r3-topology-c4e1",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "fcc7929e04a913eca73ae176279d0021f0d88fad",
-  "phase": "balanced_recode_obstruction_route_topology_required",
+  "phase": "local_route_merge_obstruction_and_split_code_screen",
   "active_research_run": null,
   "target": {
     "maximum_signature_bytes": 2499,
@@ -35,7 +35,7 @@
     "prior_test_outputs": "imported_not_rerun",
     "new_research_experiments_run": true,
     "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin",
-    "new_research_scope": "abstract integer entropy DP and 98-sum exact coverage recurrence; no Lean or actual signature tests"
+    "new_research_scope": "Exact integer local coverage and split group DP, tiny exhaustive checks, no Lean or signer"
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -44,7 +44,8 @@
     "Recovered and inspected the newer 2490 structural preflight",
     "Made the security-shortfall repair the first research target while keeping the original target",
     "Reproduced balanced central count and six tiny exhaustive crosschecks; screened 98 uniform fixed sums and 0..11 hypothetical independent labels",
-    "Derived distribution-independent average cover lower bound for balanced sum=97 conditional iid model"
+    "Derived distribution-independent average cover lower bound for balanced sum=97 conditional iid model",
+    "Exact local bottom-substitution counts for all sums 0..97, four tiny exhaustive families; two fixed-sum group screen and local middle-substitution rejection of nine-bit top-only repair."
   ],
   "unresolved": [
     "Two-disclosure coverage in the 2490 construction; authenticated route diversity and its full accounting",
@@ -55,8 +56,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "authenticated_route_topology",
-    "action": "Read runs/20261209-r2-entropy-topology/RESEARCH.md. Explore real authenticated 9-bit route extension or alternative topology around sum 86, 118.289 raw code bits and modeled 2025 verify compressions. Check exact wire and signer build costs and no WOTS reuse. Do not treat independent label assumption as achieved.",
+    "kind": "authenticated_position_partition_or_sparse_owner_topology",
+    "action": "Read runs/20261209-r3-topology-c4e1/RESEARCH.md. Explore position partitioning or sparse authenticated owner transitions preserving route diversity without multiplying eager build; run exact local substitution screen at all rounds. Do not reuse one WOTS leaf for distinct lower roots.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -73,18 +74,32 @@
     ]
   },
   "current_search": {
-    "partition": "balanced fixed-route model",
+    "partition": "local route substitution, two fixed-work groups",
     "completed_ranges": [
       {
         "sum": [
           0,
           97
         ],
-        "labels": [
+        "label": [
+          8,
+          30
+        ]
+      },
+      {
+        "groupA": [
+          0,
+          97
+        ],
+        "groupB": [
+          0,
+          38
+        ],
+        "totalMax": 97,
+        "label": [
           0,
           11
-        ],
-        "entropy_grid": 2048
+        ]
       }
     ],
     "next_cursor": null,
@@ -102,7 +117,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "6b35ea1d520d80510bd7915f4d32ec21a3fecb4d",
+  "previous_verified_checkpoint": "63d8d5c66c8fff91e78b99e607e86030d55d993e",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -129,6 +144,6 @@
     "term_scope": "one idealized conditional fixed-target contribution, not overall security",
     "lead": "Approximately ten independently authenticated route-diversity bits without ten extra siblings, or another two-disclosure-resistant topology.",
     "lead_status": "hypothesis_only_single_term_comparison_not_a_scheme",
-    "latest_result": "Any common iid law on sum-97 balanced depth words fails the old conditional two-cover screen by entropy lower bound; lower uniform sums require at least 8 hypothetical extra bits. No full SUF reduction or new topology."
+    "latest_result": "Previous sum86 b9 fails local route substitution even with persistent labels in the conditional model. Top-only labels require >=17 for unsplit local-bottom and repeat screens; two fixed sums plus b10 pass four limited screens, but no real routing mechanism."
   }
 }
