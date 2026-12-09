@@ -1,0 +1,9 @@
+{
+  "status": "active",
+  "source_head": "965d425d8ed06c0e4a6b95601e9a9084d6467469",
+  "contract_head": "d977b3075b7cfb47711e1afb7175c8bd8d54de95",
+  "candidate": "2490 outer authentication repair via higher-arity matched nodes",
+  "partition": "General lossless matched-child relation and ternary/mixed arity path packing. Distinct from active correlated-depth and joint-gate partitions.",
+  "next": "Derive adaptive oracle tuple selection bound using total fresh calls and injective child reconstruction; screen optimistic ternary/higher arity path cost including per-tree compression moments, compare to reference matched binary path. Record scope and exact arithmetic, no claims about unimplemented candidate.",
+  "seed": null
+}
