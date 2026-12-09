@@ -1,38 +1,46 @@
 # Current research status
 
-Updated: 2026-12-09T05:50:15Z  
-Run: `setup-20261209T055015Z`  
-Phase: baseline preservation and recovery setup.
+Updated: 2026-12-09T05:54:53Z  
+Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
+Phase: recover the newer 2,490-byte model and prioritize its security repair.
 
-## Best known starting point
+## Latest user direction
+
+The dot found a layout below 2,500 bytes but below the required security. Repair that construction if possible while preserving the original security and resource requirements; otherwise develop another construction. Do not lower the target to count a small insecure layout as success.
+
+## Leading repair target
 
 | Item | Current evidence |
 |---|---|
 | Strict goal | At most 2,499 complete signature bytes |
-| Leading local idea | 2,761-byte format/search model |
-| Original implementation | No complete cryptographic signer, verifier, or compatible codec in the recovered packet |
-| Lean work | Arithmetic/counting/encoding lemmas; prior output imported, not rerun here |
-| Round trips | 6,012 abstract integer-format cases reported in the packet; not end-to-end signature tests |
-| Cycle headroom | 8,347,224 modeled cycles below the universal 2^36-cycle limit, approximately 0.012%; per-operation allowances remain unproved |
-| Signing compression bound | Required exponential-moment bound is not established for the new matched-tree search |
-| Pair availability | Poisson-based planning approximation; actual matched-tree distribution remains unresolved |
-| Official qualification | Not established |
-| New cryptographic advance in setup | None |
+| Primary layout | 2,490-byte asymmetric few-time-signature format/cost model |
+| Alternate screened layout | 2,474 bytes; no security pass |
+| Structural saving | 46 few-time edge values reduced to 29; four outer layers and 36 Merkle values retained |
+| Modeled verifier | 2,042 compressions; the recorded allowance at 2,490 bytes is also 2,042 |
+| Modeled FTS build plus top search | 997,532 against the allocated 1,002,680 |
+| First repair gate | Security against two prior disclosures supplying complementary coordinates |
+| Cryptographic implementation | Not complete |
+| Full security/resource certificate | Not established |
+| Original code/output import | Thirteen files and the original ZIP preserved unchanged; experiments not rerun during import |
 
-The original headline's “signing headroom” must not be read as a proved signing compression budget. The recovered README explicitly identifies the 0.012% figure as a planning margin against the universal cycle limit.
+The original antichain lemma handles one earlier disclosure on a fixed route. It does not establish security against two disclosures. The balanced 29-route-bit variant's reported exact count gives about 2^-20.55 conditional coverage, and about 2^-107.63 for one modeled contribution after its route/filter factors.
 
-## Starting comparisons
+**Scope:** that number conditions on a shared bottom key and independent uniform depth words. It is not an overall security level, a whole-game advantage estimate, or a complete adaptive reduction.
 
-The preflight cites [PR #698](https://github.com/Layr-Labs/shrincs.golf/pull/698), pinned at `ff48d4aa0c615a2b764e5d5953c978b2abf8312e`, as a 2,762-byte proposed entry, and [PR #674](https://github.com/Layr-Labs/shrincs.golf/pull/674) as a 2,802-byte promoted entry. These are historical observations in the recovered packet. Recheck current status and the official contract before comparing results.
+The original repair lead is roughly ten additional independently authenticated route-diversity bits without ten extra sibling values, or a genuinely two-disclosure-resistant topology. Ten bits addresses only the displayed comparison for one term; authenticating those bits, all other coverage terms, the full signing lifetime and adaptive security remain unresolved.
 
-Strictly reaching 2,499 requires saving 262 bytes from the 2,761-byte model, or 263 from the 2,762-byte comparison. Under the rule constants recorded at setup, 2,499 bytes allow at most 2,049 verification compressions and 499,800 verification cycles; reconfirm the live contract.
+## Next concrete action
 
-## Next concrete steps
+1. Read the preserved 2,490 preflight and [repair plan](candidates/2490-repair/PLAN.md); pin the current official Yukon contract and compare with the historical PR #698 revision.
+2. Reproduce the exact joint/subset counters and documented Lean arithmetic when the toolchain is available. Record commands and outcomes in a new run directory.
+3. Express a repair's authenticated route entropy and two-disclosure bound precisely. Charge every new bit, node, hash and instruction. Reject unbound labels or correlated choices counted as independent entropy.
+4. Evaluate the full security bound, completeness, exponential moments and actual machine obligations before treating any repair as a candidate.
+5. Preserve a concrete obstruction and move to another topology if this architecture cannot meet the unchanged target.
 
-1. Resolve and record the current upstream contract commit and exact PR #698 revision; read the relevant contract and source instructions.
-2. Reproduce the recovered arithmetic and Python outputs using the documented toolchain when available. Record each command and actual outcome in a new run directory. A missing Lean installation is a recorded environment gap, not a failed proof.
-3. Build a joint byte/compression/cycle frontier from the recovered work. Select a structurally different few-time-signature/outer-tree candidate that could recover roughly 17 hash values of wire budget.
-4. For the 2,761 model, retain the precise unresolved equations: actual pair-availability/completeness distribution, refusal/selection behavior, signing exponential moment, full-path machine cycles, and strong-unforgeability of the joint pair/counter transcript.
-5. Save the selected candidate and exact next experiment before starting a costly search or proof.
+## Earlier reference retained
 
-See [checkpoint.json](checkpoint.json) for machine-readable continuation state and [RUNBOOK.md](RUNBOOK.md) for publication rules.
+The [2,761-byte preflight](baselines/2761-preflight/README.md) remains useful comparative work. Its 6,012 round trips cover abstract format fields. Its 0.012% margin means 8,347,224 modeled cycles below the universal 2^36-cycle limit, using unproved allowances; it is not a proved signing compression margin. Its pair-availability model is Poisson-based.
+
+Both packets cite comparison commit `ff48d4aa0c615a2b764e5d5953c978b2abf8312e` in [Yukon PR #698](https://github.com/Layr-Labs/shrincs.golf/pull/698). Current upstream status must be rechecked.
+
+The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b5e1a`. Read the current remote head rather than treating that receipt as permanently current. No new cryptographic advance is claimed by this setup.

@@ -24,3 +24,7 @@ The original archive is a format/search preflight. The 0.012% figure is a modele
 ## Next step
 
 Resolve the current upstream contract and compare it with the historical PR #698 revision. Resume using checkpoint.json and RUNBOOK.md. Record each actual execution in a fresh run directory.
+
+## User steering and second preserved packet (2026-12-09T05:54:53Z)
+
+The user reported that the dot had reached below 2,500 bytes with insufficient security and directed repair or another construction. Recovered the exact 15,418-byte Yukon-2490-structural-preflight.zip (SHA-256 786bbc14e898a8dd260b2546e1b15043af0f5af0cdfcd964ae5076fa1ab1918b) and inspected its README, Lean source and stored results. Thirteen original files are preserved unchanged. Added this as the leading repair target and kept the original 2,761 packet as a reference. No new cryptographic experiments or Lean builds were run during this import.

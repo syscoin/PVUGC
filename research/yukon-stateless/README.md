@@ -4,7 +4,7 @@
 
 Find a genuinely stateless, hash-based SLH/SHRINCS-style signature with a complete fixed size of **2,499 bytes or fewer** under the current [Yukon shrincs.golf contract](https://github.com/Layr-Labs/shrincs.golf). A modified scheme is not automatically standardized SLH-DSA.
 
-This branch is the durable checkpoint for Jagdeep Sidhu's recurring research task. It contains research in progress, including unsuccessful directions and incomplete proofs. The original 2,761-byte packet is a format/search model, not a working signature implementation or an accepted entry.
+This branch is the durable checkpoint for Jagdeep Sidhu's recurring research task. It contains research in progress, including unsuccessful directions and incomplete proofs. The current lead repair target is the dot's 2,490-byte structural preflight, which fails its recorded security screen. The 2,761-byte packet remains a separate reference. Both are models, not complete cryptographic implementations or accepted entries.
 
 ## Resume here
 
@@ -19,7 +19,15 @@ Write scope: `research/yukon-stateless/`
 
 The user authorized a dedicated research PR and ongoing checkpoint commits during and between runs. Save new work on this branch without needing another confirmation. External Yukon submission is a separate action.
 
-## Preserved starting material
+## Leading repair target
+
+The user directed research to repair the newer sub-2,500-byte candidate without lowering the required security, or find another construction. Start with the [2,490-byte structural preflight](baselines/2490-structural-preflight/README.md) and [repair plan](candidates/2490-repair/PLAN.md). Its two-disclosure coverage is the first gate; the remaining challenge obligations still apply.
+
+- [Original 2,490-byte preflight ZIP](baselines/Yukon-2490-structural-preflight.zip).
+- [Thirteen extracted original files](baselines/2490-structural-preflight/).
+- [Provenance and SHA-256 manifest](provenance/2490-structural-preflight.json).
+
+## Preserved 2,761-byte starting material
 
 - [Original ZIP](baselines/Yukon-2761-preflight.zip), preserved byte-for-byte.
 - [Nine extracted original files](baselines/2761-preflight/), including Lean arithmetic, three Python programs, and recorded outputs.

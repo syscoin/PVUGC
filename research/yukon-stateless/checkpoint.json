@@ -1,24 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:50:15Z",
+  "updated_at": "2026-12-09T05:54:53Z",
   "run_id": "setup-20261209T055015Z",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "fcc7929e04a913eca73ae176279d0021f0d88fad",
-  "phase": "baseline_imported_awaiting_revalidation",
+  "phase": "2490_security_repair_priority",
   "active_research_run": null,
   "target": {
     "maximum_signature_bytes": 2499,
     "genuinely_stateless": true
-  },
-  "best_candidate": {
-    "id": "2761-counter-bundle-model",
-    "signature_bytes": 2761,
-    "status": "format_and_search_model_only",
-    "full_signer_implemented": false,
-    "security_proved": false,
-    "officially_accepted": false
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
@@ -31,7 +23,12 @@
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
     "archive_sha256": "45024107c25adc00ed4bc9b3f8df463df0c458bfe659c79094bf33cf848f9822",
     "baseline_directory": "research/yukon-stateless/baselines/2761-preflight",
-    "manifest": "research/yukon-stateless/provenance/2761-preflight.json"
+    "manifest": "research/yukon-stateless/provenance/2761-preflight.json",
+    "newer_archive": "research/yukon-stateless/baselines/Yukon-2490-structural-preflight.zip",
+    "newer_archive_sha256": "786bbc14e898a8dd260b2546e1b15043af0f5af0cdfcd964ae5076fa1ab1918b",
+    "newer_baseline_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
+    "newer_manifest": "research/yukon-stateless/provenance/2490-structural-preflight.json",
+    "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
     "archive_integrity": "locally hashed; original ZIP and nine extracted files preserved",
@@ -42,9 +39,12 @@
   "completed": [
     "Recovered the original preflight archive",
     "Inspected the original README, Lean arithmetic, Python source and recorded output",
-    "Established interruption-aware checkpoint layout and resumption protocol"
+    "Established interruption-aware checkpoint layout and resumption protocol",
+    "Recovered and inspected the newer 2490 structural preflight",
+    "Made the security-shortfall repair the first research target while keeping the original target"
   ],
   "unresolved": [
+    "Two-disclosure coverage in the 2490 construction; authenticated route diversity and its full accounting",
     "Actual bounded pair-bundle implementation and universal cycle proof",
     "Matched-tree pair-availability and completeness proof",
     "Refusal/selection analysis and signing exponential moment",
@@ -52,20 +52,22 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "resolve_and_pin_upstream",
-    "action": "Read current upstream metadata and contract; pin exact contract commit; reconcile historical PR 698 head before reproduction or comparison.",
-    "afterwards": "Replay documented preflight commands when the required toolchain is available; then select a structurally distinct few-time/outer-tree experiment.",
+    "kind": "revalidate_and_formulate_repair",
+    "action": "Pin the current Yukon contract and PR 698 source; read baselines/2490-structural-preflight/README.md and candidates/2490-repair/PLAN.md. Reproduce the exact counters before developing an authenticated route/topology repair.",
+    "afterwards": "Quantify each repair's security bound and complete byte/compression/cycle costs; keep all original requirements.",
     "restartable": true,
     "requires_live_process": false
   },
   "reproduction": {
-    "toolchain_reported": "Lean 4.33.1 and Python 3",
-    "working_directory": "research/yukon-stateless/baselines/2761-preflight",
+    "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
+    "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
     "commands": [
-      "lean Envelope.lean",
-      "python3 codec_preflight.py",
+      "lean Asym.lean",
       "python3 screen.py",
-      "python3 bundled_screen.py"
+      "python3 hybrid.py",
+      "python3 certify.py",
+      "python3 tiny_check.py",
+      "c++ -O3 -std=c++20 joint.cpp -o joint && ./joint"
     ]
   },
   "current_search": {
@@ -85,5 +87,33 @@
     "publish_after_each_milestone": true,
     "force_push": false,
     "require_expected_head": true
+  },
+  "previous_verified_checkpoint": "4fa00e8542b9f37649b9db0da3e4171a2f4b5e1a",
+  "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
+  "reference_candidate": {
+    "id": "2761-counter-bundle-model",
+    "signature_bytes": 2761,
+    "status": "format_and_search_model_only",
+    "full_signer_implemented": false,
+    "security_proved": false,
+    "officially_accepted": false
+  },
+  "leading_repair_candidate": {
+    "id": "2490-asymmetric-fts-model",
+    "signature_bytes": 2490,
+    "status": "rejected_model_security_repair_required",
+    "alternative_signature_bytes": 2474,
+    "modeled_verifier_compressions": 2042,
+    "allowed_verifier_compressions_at_reported_contract": 2042,
+    "full_signer_implemented": false,
+    "security_proved": false,
+    "officially_accepted": false
+  },
+  "security_repair": {
+    "gap": "A single-disclosure fixed-route antichain does not address complementary coverage by two disclosures.",
+    "balanced_term_log2_reported": -107.63,
+    "term_scope": "one idealized conditional fixed-target contribution, not overall security",
+    "lead": "Approximately ten independently authenticated route-diversity bits without ten extra siblings, or another two-disclosure-resistant topology.",
+    "lead_status": "hypothesis_only_single_term_comparison_not_a_scheme"
   }
 }
