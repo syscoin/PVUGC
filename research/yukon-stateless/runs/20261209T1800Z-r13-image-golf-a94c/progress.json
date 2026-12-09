@@ -1,0 +1,13 @@
+{
+  "run": "20261209T1800Z-r13-image-golf-a94c",
+  "observed_head": "1caf442d885ef403dcbd381c10c22e369b596596",
+  "upstream": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+  "contract": "5be167ae2c3057c6dca055f72eaab0b6c244ae14",
+  "phase": "active",
+  "baseline": {
+    "S": 2761,
+    "A": 26510,
+    "C": 552200
+  },
+  "plan": "Inspect current certified images and pending 2760-byte claim; target smaller exact image or signature while retaining certificate. Check toolchain availability, identify mechanically provable reduction; record proof obligations and next step. Preserve independent topology research."
+}
