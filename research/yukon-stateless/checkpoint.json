@@ -361,5 +361,22 @@
     "current_worker_fast_path_budget_replenished_by_rotation": false,
     "original_yukon_contract_unchanged": true,
     "next": "Benchmark warm sign, successor generation, cold restore and verify on the same wallet/prover platform. Review upstream 36-byte key/message binding and full formal port. Preserve existing reservation/fallback policy; keep low-q candidates as research."
+  },
+  "independent_matched_arity": {
+    "run": "runs/20261209-r11-arity-6f42",
+    "contract": "d977b3075b7cfb47711e1afb7175c8bd8d54de95",
+    "status": "completed_scoped_obstruction",
+    "source_output_commit": "13186677e1d03552e5247404aeb1c69bb638cfa0",
+    "fixed_leaves": 416,
+    "group_expected_budget": 9944,
+    "exact_dual": [
+      6850944028,
+      6815744
+    ],
+    "integer_average_lower_bits": 1005.1645173292893,
+    "fractional_max_uniform_saving_upper_bits": 101.8354826707107,
+    "small_checks": 281,
+    "qualified": false,
+    "next": "Actual binary matched-list allocation with fixed nonce ranges and failure tails; test <102 raw bits possible plus nine bytes of wire room, without claiming feasibility. Preserve correlated-depth and joint-gate partitions."
   }
 }

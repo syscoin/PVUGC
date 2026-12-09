@@ -66,7 +66,7 @@ def solve(u,nmax=L,rmax=RMAX):
     def shape(n):
         if n==1:return (0,0,{},0)
         r,b=pick[n]; ch=[shape(i) for i in sizes(r,n)]
-        ar={r:1}
+        ar={r:1};
         for _,_,a,_ in ch:
             for k,v in a.items(): ar[k]=ar.get(k,0)+v
         w=(r-1)*M-b
