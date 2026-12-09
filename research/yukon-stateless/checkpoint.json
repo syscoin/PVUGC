@@ -225,5 +225,23 @@
     "scope": "fixed width or gate poset cover W chains, reference alphabet and eager leaf budget; not general impossibility",
     "qualified": false,
     "next": "variable-frontier cross-connected butterfly with width > W, enumerate canonical cuts and coverage under field and rank constraints; do not duplicate joint acceptance partition"
+  },
+  "bounded_stateless_deployment": {
+    "reviewed_at": "2026-12-09T14:20:02Z",
+    "note": "notes/bounded-use-stateless-rotation-20261209.md",
+    "status": "source_backed_feasibility_only",
+    "proposed_primary_signing_budget": 1024,
+    "comparison_budgets": [
+      32,
+      64,
+      256,
+      1024
+    ],
+    "normal_accepted_spends_per_key": 1,
+    "signing_budget_scope": "all relevant exposed signing transcripts across restores, devices, abandoned transactions and reorgs",
+    "measured_here": false,
+    "security_certificate_established": false,
+    "unchanged_yukon_contract": true,
+    "next": "Reproduce published low-query profiles; compare full spend keygen/sign/verify costs and cold restore. Do not claim under-2500 and faster-current jointly established."
   }
 }
