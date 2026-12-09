@@ -1,0 +1,13 @@
+{
+  "status": "active",
+  "sourceHead": "e7a2b36b6893f624291b041c9eeb3f67ed57b0c1",
+  "upstream": "1b6c90573c0fda51a42dffee5ba0a0d5ab5b58c9",
+  "contract": "d641281a97a484d51165d9c95ba10fcf92d6ca85",
+  "baseline": {
+    "S": 2761,
+    "A": 25080,
+    "C": 552200
+  },
+  "plan": "Transfer exact R16 keygen padding reduction if unaffected by #715, inspect additional safe embedded-data suffix/prefix slack, test actual decoder and adapt proof; check supported verification environment.",
+  "next": "Read pinned image/proofs and compare R16 patch."
+}
