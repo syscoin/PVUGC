@@ -1,8 +1,9 @@
 {
-  "status": "active",
+  "status": "complete",
   "source_head": "3946df7d1827cb4ae081a0b8831128f130643f05",
   "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
-  "phase": "executed hierarchical cut bound and forest screen",
+  "source_output_commit": "b746279dc32535b8874543e9157886485b3610ab",
+  "scope": "laminar full-start seed compression with unchanged reference alphabet / scoped carry gate",
   "completed": {
     "tree_checks": 591,
     "rank_bound_checks": 44973,
@@ -10,10 +11,7 @@
     "profiles": 10704,
     "rank_evaluations": 4604160
   },
-  "next": "Verify blob hashes, publish paper proof and scope, update shared checkpoint against live head.",
-  "randomness": "none",
-  "local_git_blobs": {
-    "seed_cut.py": "554e1910659c5377b1fea49c483e283bb07fac13",
-    "results.txt": "17352d4988c61a56d7c5d594595b379f0a90ced5"
-  }
+  "qualified": false,
+  "next": "Consider partial-chain authenticated opening topology or valid changed carry charging; do not repeat laminar full-start groups. Preserve active joint-gate and multi-guard partitions.",
+  "randomness": "none"
 }

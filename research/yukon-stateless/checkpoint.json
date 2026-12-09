@@ -178,5 +178,22 @@
     "five_layer_min_suffix_with_86": 3070,
     "qualified": false,
     "next": "new authenticated topology or actual carry judge security charging; preserve concurrent multi-guard partition"
+  },
+  "independent_hierarchical_seed_cut": {
+    "run": "runs/20261209-r7-hierarchical-seeds-63ac",
+    "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+    "status": "completed_scoped_obstruction",
+    "source_output_commit": "b746279dc32535b8874543e9157886485b3610ab",
+    "tree_checks": 591,
+    "rank_bound_checks": 44973,
+    "mask_checks": 180,
+    "profiles": 10704,
+    "rank_evaluations": 4604160,
+    "top_one_field_alphabet_log2_upper": 108.9159081811509,
+    "lower_one_field_alphabet_log2_upper": 111.18754556249169,
+    "five_layer_min_suffix_with_86": 3070,
+    "five_layer_min_fields_lower_bound": 96,
+    "qualified": false,
+    "next": "Consider partial-chain authenticated opening topology or valid changed carry charging; do not repeat laminar full-start groups. Preserve active joint-gate and multi-guard partitions."
   }
 }
