@@ -327,5 +327,39 @@
     "new_lean_evm_gas_established": false,
     "new_lean_native_rate_extrapolation": 15198,
     "next": "Retune and qualify a matched143-bit/18-byte low-use EVM/prover profile; do not reuse128-bitresults as equal-strength. PreserveYukon2^40research."
+  },
+  "zksys_signature_choice": {
+    "reviewed_at": "2026-12-09T15:45:05Z",
+    "note": "notes/zksys-signature-choice-20261209.md",
+    "status": "source_and_exact_arithmetic_review_no_runtime_benchmark",
+    "wallet_commit": "7729da0e20db1a70fe9a11f2881d6376b4d1e990",
+    "server_commit": "706592b1027aaa3fd2d05746b0f66f3de130ecb7",
+    "rust_commit": "0ba917d9f0a9989d033d9fc2a31b97de9e1de35f",
+    "lean_commit": "751354deb12091a1e27628498f81e16cba4af4f7",
+    "recommendation": "Preserve Ethereum frame semantics; retain current SHRINCS hybrid and its custody/fallback policy; add canonical upstream leanSPHINCS when qualified and useful to real wallet interoperability.",
+    "stateful_signature_bytes": [
+      548,
+      564,
+      580
+    ],
+    "stateless_signature_bytes": 5777,
+    "new_lean_signature_bytes": 9930,
+    "full_hybrid_keygen_sha_model": 297048,
+    "first_short_sign_plus_successor_sha_model": 301568,
+    "stateless_sign_plus_successor_sha_model": 2004277,
+    "full_prefix_source_accounting": {
+      "keygen": 589416,
+      "first_short_sign_mean_rounded": 8970,
+      "first_short_verify": 498,
+      "stateless_sign_mean_rounded": 3391420,
+      "stateless_verify_mean_rounded": 3104,
+      "stateless_verify_max": 5533
+    },
+    "actual_runtime_benchmarked": false,
+    "metamask_native_lean_support_established": false,
+    "rotating_hidden_commitment_is_not_256_bit_signature_security": true,
+    "current_worker_fast_path_budget_replenished_by_rotation": false,
+    "original_yukon_contract_unchanged": true,
+    "next": "Benchmark warm sign, successor generation, cold restore and verify on the same wallet/prover platform. Review upstream 36-byte key/message binding and full formal port. Preserve existing reservation/fallback policy; keep low-q candidates as research."
   }
 }

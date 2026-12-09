@@ -1,0 +1,695 @@
+{
+  "description": "Pinned-source arithmetic; no executed signing or runtime benchmark.",
+  "unit": "one SHA-256 compression of a 64-byte block",
+  "SHA_padding_rule": "C(L) = ceil((L+9)/64) for L entire input bytes",
+  "sources": {
+    "wallet_worker": "https://github.com/syscoin/pali-wallet/blob/7729da0e20db1a70fe9a11f2881d6376b4d1e990/source/wallet/privateFreshWorker.ts",
+    "wallet_wrapper": "https://github.com/syscoin/pali-wallet/blob/7729da0e20db1a70fe9a11f2881d6376b4d1e990/scripts/shrincs-dev/signer.rs",
+    "wallet_grind_patch": "https://github.com/syscoin/pali-wallet/blob/7729da0e20db1a70fe9a11f2881d6376b4d1e990/scripts/shrincs-dev/grind-padding.patch",
+    "rust_hash": "https://github.com/AppliedPQC/shrincs-rs/blob/0ba917d9f0a9989d033d9fc2a31b97de9e1de35f/src/hash.rs",
+    "rust_lib": "https://github.com/AppliedPQC/shrincs-rs/blob/0ba917d9f0a9989d033d9fc2a31b97de9e1de35f/src/lib.rs",
+    "rust_wots": "https://github.com/AppliedPQC/shrincs-rs/blob/0ba917d9f0a9989d033d9fc2a31b97de9e1de35f/src/wots.rs",
+    "rust_fxmss": "https://github.com/AppliedPQC/shrincs-rs/blob/0ba917d9f0a9989d033d9fc2a31b97de9e1de35f/src/fxmss.rs",
+    "rust_stateless": "https://github.com/AppliedPQC/shrincs-rs/blob/0ba917d9f0a9989d033d9fc2a31b97de9e1de35f/src/stateless.rs",
+    "spec": "https://github.com/SHRINCS/shrincs-bip/blob/bb0ed46019c936b6e8cecf79eb11321330a3daac/SHRINCS.md",
+    "stateful_model": "https://github.com/SHRINCS/shrincs-bip/blob/bb0ed46019c936b6e8cecf79eb11321330a3daac/impl/meta/stateful_params.py"
+  },
+  "assumptions_and_limits": [
+    "Current development wallet, not an assertion of production deployment.",
+    "32-byte already-prehashed zkSYS digest, empty context; other component root is cross-bound.",
+    "No optional randomness supplied: opt_rand is the 16-byte PK.seed.",
+    "Stateful UXMSS depth 8 has nine leaves. 548/564/580 are per-key leaf-depth forms.",
+    "privateFreshWorker has a global used>=3 fast-path gate and rotation n>2 portable gate. Three fast reservations are not replenished forever by rotating keys.",
+    "A successor normally starts at the 548-byte per-key form while the worker fast-path budget remains.",
+    "SL h=45,d=5,h_prime=9,k=10,a=13,n=16,w=16; 35 WOTS-TW chains.",
+    "Pinned fxmss_sign has no auth-node cache. Pinned hash.rs has no seed/HMAC midstate cache.",
+    "Optimized counts omit reusable prefix preparation. Full-prefix counts rehash those prefixes on every call.",
+    "Expectations model 16-byte WOTS messages/hash outputs as uniform. Linearity of expectation does not require independent layers.",
+    "Stateful grind uses the uncapped geometric mean. The 16-bit counter cap makes a negligible correction at shown precision and can return failure.",
+    "SL verify maximum is a chain-work upper bound for five layers, not a measured transaction.",
+    "Core counts exclude owner HKDF, commitments, frame processing, WASM startup, allocation and caller verification.",
+    "privateFreshWorker calls verify_digest after sign_digest; sign+local-verify is tabulated separately.",
+    "Successor keygen includes both SHRINCS roots. Cold reconstruction of the current key is not included.",
+    "No conversion from SHA compression counts to Keccak permutations, gas or milliseconds is claimed."
+  ],
+  "bound_message_bytes": {
+    "external_prefix": 2,
+    "context": 0,
+    "other_root": 16,
+    "zkSYS_digest": 32,
+    "total": 50
+  },
+  "hash_calls": {
+    "PRF": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS": 22,
+          "SK.seed": 16
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        102
+      ],
+      "blocks_per_input": [
+        2
+      ],
+      "full_prefix": 2,
+      "optimized": 1,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "F": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS": 22,
+          "chain_value": 16
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        102
+      ],
+      "blocks_per_input": [
+        2
+      ],
+      "full_prefix": 2,
+      "optimized": 1,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "H": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS": 22,
+          "left": 16,
+          "right": 16
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        118
+      ],
+      "blocks_per_input": [
+        2
+      ],
+      "full_prefix": 2,
+      "optimized": 1,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "T_sf": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS": 22,
+          "32_WOTS_C_tips": 512
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        598
+      ],
+      "blocks_per_input": [
+        10
+      ],
+      "full_prefix": 10,
+      "optimized": 9,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "T_sl": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS": 22,
+          "35_WOTS_TW_tips": 560
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        646
+      ],
+      "blocks_per_input": [
+        11
+      ],
+      "full_prefix": 11,
+      "optimized": 10,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "T_k": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS": 22,
+          "10_FORS_roots": 160
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        246
+      ],
+      "blocks_per_input": [
+        4
+      ],
+      "full_prefix": 4,
+      "optimized": 3,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "H_grind": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "PK.seed": 16,
+          "zero_seed_padding": 48,
+          "ADRS_prefix": 10,
+          "digest": 32,
+          "patched_zero_padding": 8,
+          "counter": 2
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        116
+      ],
+      "blocks_per_input": [
+        2
+      ],
+      "full_prefix": 2,
+      "optimized": 1,
+      "reusable_prefix_blocks_omitted": 1
+    },
+    "PRF_msg_sl": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "HMAC_ipad": 64,
+          "opt_rand_PK.seed": 16,
+          "bound_message": 50
+        },
+        {
+          "HMAC_opad": 64,
+          "inner_digest": 32
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        130,
+        96
+      ],
+      "blocks_per_input": [
+        3,
+        2
+      ],
+      "full_prefix": 5,
+      "optimized": 3,
+      "reusable_prefix_blocks_omitted": 2
+    },
+    "PRF_msg_sf": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "HMAC_ipad": 64,
+          "PK.seed": 16,
+          "ADRS_prefix": 9,
+          "bound_message": 50
+        },
+        {
+          "HMAC_opad": 64,
+          "inner_digest": 32
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        139,
+        96
+      ],
+      "blocks_per_input": [
+        3,
+        2
+      ],
+      "full_prefix": 5,
+      "optimized": 3,
+      "reusable_prefix_blocks_omitted": 2
+    },
+    "H_msg_sl": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "R": 16,
+          "PK.seed": 16,
+          "SL_root": 16,
+          "bound_message": 50
+        },
+        {
+          "R": 16,
+          "PK.seed": 16,
+          "inner_digest": 32,
+          "MGF_counter": 4
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        98,
+        68
+      ],
+      "blocks_per_input": [
+        2,
+        2
+      ],
+      "full_prefix": 4,
+      "optimized": 4,
+      "reusable_prefix_blocks_omitted": 0
+    },
+    "H_msg_sf": {
+      "successive_SHA_inputs_bytes": [
+        {
+          "R": 16,
+          "PK.seed": 16,
+          "SF_root": 16,
+          "ADRS_prefix": 9,
+          "bound_message": 50
+        },
+        {
+          "R": 16,
+          "PK.seed": 16,
+          "inner_digest": 32,
+          "ADRS_prefix": 9
+        }
+      ],
+      "input_lengths_before_SHA_padding": [
+        107,
+        73
+      ],
+      "blocks_per_input": [
+        2,
+        2
+      ],
+      "full_prefix": 4,
+      "optimized": 4,
+      "reusable_prefix_blocks_omitted": 0
+    }
+  },
+  "WOTS_arithmetic": {
+    "digit_sum_counts_formula": "[x^s](1+x+...+x^15)^32",
+    "TW_verify_steps_formula": "525 - s - digit_sum_base16(480-s)",
+    "TW_mean_verify_steps": {
+      "rational": "11362151782943281978281306115109883664275/42535295865117307932921825928971026432",
+      "decimal": 267.1229046807042,
+      "rounded_nearest_ties_up": 267
+    },
+    "TW_min_verify_steps": 45,
+    "TW_max_verify_steps": 510,
+    "C_target_sum": 240,
+    "C_accepted_messages": 5181241160064611531897369560287267312,
+    "C_expected_grind_attempts": {
+      "rational": "21267647932558653966460912964485513216/323827572504038220743585597517954207",
+      "decimal": 65.67584028779217,
+      "rounded_nearest_ties_up": 66
+    },
+    "C_log2_counter_exhaustion_probability_model": -1450.6957894199172
+  },
+  "modes": {
+    "optimized": {
+      "hash_costs": {
+        "PRF": 1,
+        "F": 1,
+        "H": 1,
+        "T_sf": 9,
+        "T_sl": 10,
+        "T_k": 3,
+        "H_grind": 1,
+        "PRF_msg_sl": 3,
+        "PRF_msg_sf": 3,
+        "H_msg_sl": 4,
+        "H_msg_sf": 4
+      },
+      "keygen": {
+        "SL_WOTS_leaf": 570,
+        "SL_root": 292351,
+        "SF_WOTS_leaf": 521,
+        "SF_nine_leaf_tree": 4697,
+        "combined_hybrid_key": 297048
+      },
+      "stateful_per_key_first_three_forms": [
+        {
+          "per_key_reservation": 1,
+          "leaf_depth": 1,
+          "signature_bytes": 548,
+          "sign_expected": {
+            "rational": "1463595655865544889158391164309453551194/323827572504038220743585597517954207",
+            "decimal": 4519.675840287792,
+            "rounded_nearest_ties_up": 4520
+          },
+          "sign_parts": {
+            "PRF_msg_sf": 3,
+            "H_msg_sf": 4,
+            "32_WOTS_secrets": 32,
+            "240_chain_steps": 240,
+            "eight_other_WOTS_leaves": 4168,
+            "auth_subtree_internal_nodes": 7,
+            "expected_grinding": {
+              "rational": "21267647932558653966460912964485513216/323827572504038220743585597517954207",
+              "decimal": 65.67584028779217,
+              "rounded_nearest_ties_up": 66
+            }
+          },
+          "verify": 255,
+          "verify_parts": {
+            "H_msg_sf": 4,
+            "H_grind": 1,
+            "240_chain_steps": 240,
+            "T_sf": 9,
+            "auth_nodes": 1
+          },
+          "sign_plus_one_successor_keygen": {
+            "rational": "97655928413045090284599005735822714832130/323827572504038220743585597517954207",
+            "decimal": 301567.6758402878,
+            "rounded_nearest_ties_up": 301568
+          },
+          "sign_plus_wallet_self_verify": {
+            "rational": "1546171686854074635448005491676531873979/323827572504038220743585597517954207",
+            "decimal": 4774.675840287792,
+            "rounded_nearest_ties_up": 4775
+          }
+        },
+        {
+          "per_key_reservation": 2,
+          "leaf_depth": 2,
+          "signature_bytes": 564,
+          "sign_expected": {
+            "rational": "1463271828293040850937647578711935596987/323827572504038220743585597517954207",
+            "decimal": 4518.675840287792,
+            "rounded_nearest_ties_up": 4519
+          },
+          "sign_parts": {
+            "PRF_msg_sf": 3,
+            "H_msg_sf": 4,
+            "32_WOTS_secrets": 32,
+            "240_chain_steps": 240,
+            "eight_other_WOTS_leaves": 4168,
+            "auth_subtree_internal_nodes": 6,
+            "expected_grinding": {
+              "rational": "21267647932558653966460912964485513216/323827572504038220743585597517954207",
+              "decimal": 65.67584028779217,
+              "rounded_nearest_ties_up": 66
+            }
+          },
+          "verify": 256,
+          "verify_parts": {
+            "H_msg_sf": 4,
+            "H_grind": 1,
+            "240_chain_steps": 240,
+            "T_sf": 9,
+            "auth_nodes": 2
+          },
+          "sign_plus_one_successor_keygen": {
+            "rational": "97655604585472586246378262150225196877923/323827572504038220743585597517954207",
+            "decimal": 301566.6758402878,
+            "rounded_nearest_ties_up": 301567
+          },
+          "sign_plus_wallet_self_verify": {
+            "rational": "1546171686854074635448005491676531873979/323827572504038220743585597517954207",
+            "decimal": 4774.675840287792,
+            "rounded_nearest_ties_up": 4775
+          }
+        },
+        {
+          "per_key_reservation": 3,
+          "leaf_depth": 3,
+          "signature_bytes": 580,
+          "sign_expected": {
+            "rational": "1462948000720536812716903993114417642780/323827572504038220743585597517954207",
+            "decimal": 4517.675840287792,
+            "rounded_nearest_ties_up": 4518
+          },
+          "sign_parts": {
+            "PRF_msg_sf": 3,
+            "H_msg_sf": 4,
+            "32_WOTS_secrets": 32,
+            "240_chain_steps": 240,
+            "eight_other_WOTS_leaves": 4168,
+            "auth_subtree_internal_nodes": 5,
+            "expected_grinding": {
+              "rational": "21267647932558653966460912964485513216/323827572504038220743585597517954207",
+              "decimal": 65.67584028779217,
+              "rounded_nearest_ties_up": 66
+            }
+          },
+          "verify": 257,
+          "verify_parts": {
+            "H_msg_sf": 4,
+            "H_grind": 1,
+            "240_chain_steps": 240,
+            "T_sf": 9,
+            "auth_nodes": 3
+          },
+          "sign_plus_one_successor_keygen": {
+            "rational": "97655280757900082208157518564627678923716/323827572504038220743585597517954207",
+            "decimal": 301565.6758402878,
+            "rounded_nearest_ties_up": 301566
+          },
+          "sign_plus_wallet_self_verify": {
+            "rational": "1546171686854074635448005491676531873979/323827572504038220743585597517954207",
+            "decimal": 4774.675840287792,
+            "rounded_nearest_ties_up": 4775
+          }
+        }
+      ],
+      "stateless": {
+        "signature_bytes": 5777,
+        "sign_expected": {
+          "rational": "72617485396721399544254004780299201864869997/42535295865117307932921825928971026432",
+          "decimal": 1707228.8770953193,
+          "rounded_nearest_ties_up": 1707229
+        },
+        "sign_parts": {
+          "PRF_msg_sl": 3,
+          "H_msg_sl": 4,
+          "FORS_PRF": 81920,
+          "FORS_F": 81920,
+          "FORS_H": 81910,
+          "T_k": 3,
+          "five_full_XMSS_trees_before_saving": 1461755,
+          "subtract_top_WOTS_verify_and_auth_path": {
+            "rational": "12170322404380510829006820807760333166483/42535295865117307932921825928971026432",
+            "decimal": 286.1229046807042,
+            "rounded_nearest_ties_up": 286
+          }
+        },
+        "verify_mean": {
+          "rational": "67104300514074798411173612450360406717919/42535295865117307932921825928971026432",
+          "decimal": 1577.614523403521,
+          "rounded_nearest_ties_up": 1578
+        },
+        "verify_min": 467,
+        "verify_max": 2792,
+        "verify_fixed_parts": {
+          "H_msg_sl": 4,
+          "ten_FORS_F": 10,
+          "130_FORS_auth_H": 130,
+          "T_k": 3,
+          "five_T_sl": 50,
+          "45_hypertree_auth_H": 45
+        },
+        "verify_variable_formula": "5 * WOTS_TW_verify_steps * F_cost",
+        "sign_plus_one_successor_keygen": {
+          "rational": "85252509962862765631112567328848187324442733/42535295865117307932921825928971026432",
+          "decimal": 2004276.8770953193,
+          "rounded_nearest_ties_up": 2004277
+        },
+        "sign_plus_wallet_self_verify": {
+          "rational": "18171147424308868585666294598187390567896979/10633823966279326983230456482242756608",
+          "decimal": 1708806.491618723,
+          "rounded_nearest_ties_up": 1708806
+        }
+      }
+    },
+    "full_prefix": {
+      "hash_costs": {
+        "PRF": 2,
+        "F": 2,
+        "H": 2,
+        "T_sf": 10,
+        "T_sl": 11,
+        "T_k": 4,
+        "H_grind": 2,
+        "PRF_msg_sl": 5,
+        "PRF_msg_sf": 5,
+        "H_msg_sl": 4,
+        "H_msg_sf": 4
+      },
+      "keygen": {
+        "SL_WOTS_leaf": 1131,
+        "SL_root": 580094,
+        "SF_WOTS_leaf": 1034,
+        "SF_nine_leaf_tree": 9322,
+        "combined_hybrid_key": 589416
+      },
+      "stateful_per_key_first_three_forms": [
+        {
+          "per_key_reservation": 1,
+          "leaf_depth": 1,
+          "signature_bytes": 548,
+          "sign_expected": {
+            "rational": "2904847209228311141085474922390168262105/323827572504038220743585597517954207",
+            "decimal": 8970.351680575584,
+            "rounded_nearest_ties_up": 8970
+          },
+          "sign_parts": {
+            "PRF_msg_sf": 5,
+            "H_msg_sf": 4,
+            "32_WOTS_secrets": 64,
+            "240_chain_steps": 480,
+            "eight_other_WOTS_leaves": 8272,
+            "auth_subtree_internal_nodes": 14,
+            "expected_grinding": {
+              "rational": "42535295865117307932921825928971026432/323827572504038220743585597517954207",
+              "decimal": 131.35168057558434,
+              "rounded_nearest_ties_up": 131
+            }
+          },
+          "verify": 498,
+          "verify_parts": {
+            "H_msg_sf": 4,
+            "H_grind": 2,
+            "240_chain_steps": 480,
+            "T_sf": 10,
+            "auth_nodes": 2
+          },
+          "sign_plus_one_successor_keygen": {
+            "rational": "193773999684268503058886723469032665135217/323827572504038220743585597517954207",
+            "decimal": 598386.3516805756,
+            "rounded_nearest_ties_up": 598386
+          },
+          "sign_plus_wallet_self_verify": {
+            "rational": "3066113340335322175015780549954109457191/323827572504038220743585597517954207",
+            "decimal": 9468.351680575584,
+            "rounded_nearest_ties_up": 9468
+          }
+        },
+        {
+          "per_key_reservation": 2,
+          "leaf_depth": 2,
+          "signature_bytes": 564,
+          "sign_expected": {
+            "rational": "2904199554083303064643987751195132353691/323827572504038220743585597517954207",
+            "decimal": 8968.351680575584,
+            "rounded_nearest_ties_up": 8968
+          },
+          "sign_parts": {
+            "PRF_msg_sf": 5,
+            "H_msg_sf": 4,
+            "32_WOTS_secrets": 64,
+            "240_chain_steps": 480,
+            "eight_other_WOTS_leaves": 8272,
+            "auth_subtree_internal_nodes": 12,
+            "expected_grinding": {
+              "rational": "42535295865117307932921825928971026432/323827572504038220743585597517954207",
+              "decimal": 131.35168057558434,
+              "rounded_nearest_ties_up": 131
+            }
+          },
+          "verify": 500,
+          "verify_parts": {
+            "H_msg_sf": 4,
+            "H_grind": 2,
+            "240_chain_steps": 480,
+            "T_sf": 10,
+            "auth_nodes": 4
+          },
+          "sign_plus_one_successor_keygen": {
+            "rational": "193773352029123494982445236297837629226803/323827572504038220743585597517954207",
+            "decimal": 598384.3516805756,
+            "rounded_nearest_ties_up": 598384
+          },
+          "sign_plus_wallet_self_verify": {
+            "rational": "3066113340335322175015780549954109457191/323827572504038220743585597517954207",
+            "decimal": 9468.351680575584,
+            "rounded_nearest_ties_up": 9468
+          }
+        },
+        {
+          "per_key_reservation": 3,
+          "leaf_depth": 3,
+          "signature_bytes": 580,
+          "sign_expected": {
+            "rational": "2903551898938294988202500580000096445277/323827572504038220743585597517954207",
+            "decimal": 8966.351680575584,
+            "rounded_nearest_ties_up": 8966
+          },
+          "sign_parts": {
+            "PRF_msg_sf": 5,
+            "H_msg_sf": 4,
+            "32_WOTS_secrets": 64,
+            "240_chain_steps": 480,
+            "eight_other_WOTS_leaves": 8272,
+            "auth_subtree_internal_nodes": 10,
+            "expected_grinding": {
+              "rational": "42535295865117307932921825928971026432/323827572504038220743585597517954207",
+              "decimal": 131.35168057558434,
+              "rounded_nearest_ties_up": 131
+            }
+          },
+          "verify": 502,
+          "verify_parts": {
+            "H_msg_sf": 4,
+            "H_grind": 2,
+            "240_chain_steps": 480,
+            "T_sf": 10,
+            "auth_nodes": 6
+          },
+          "sign_plus_one_successor_keygen": {
+            "rational": "193772704373978486906003749126642593318389/323827572504038220743585597517954207",
+            "decimal": 598382.3516805756,
+            "rounded_nearest_ties_up": 598382
+          },
+          "sign_plus_wallet_self_verify": {
+            "rational": "3066113340335322175015780549954109457191/323827572504038220743585597517954207",
+            "decimal": 9468.351680575584,
+            "rounded_nearest_ties_up": 9468
+          }
+        }
+      ],
+      "stateless": {
+        "signature_bytes": 5777,
+        "sign_expected": {
+          "rational": "72127521323651113274174678267423384611399789/21267647932558653966460912964485513216",
+          "decimal": 3391419.7541906387,
+          "rounded_nearest_ties_up": 3391420
+        },
+        "sign_parts": {
+          "PRF_msg_sl": 5,
+          "H_msg_sl": 4,
+          "FORS_PRF": 163840,
+          "FORS_F": 163840,
+          "FORS_H": 163820,
+          "T_k": 4,
+          "five_full_XMSS_trees_before_saving": 2900470,
+          "subtract_top_WOTS_verify_and_auth_path": {
+            "rational": "11978913572987482943308672591079963547539/21267647932558653966460912964485513216",
+            "decimal": 563.2458093614084,
+            "rounded_nearest_ties_up": 563
+          }
+        },
+        "verify_mean": {
+          "rational": "66019650469514307058884105889171645543903/21267647932558653966460912964485513216",
+          "decimal": 3104.229046807042,
+          "rounded_nearest_ties_up": 3104
+        },
+        "verify_min": 883,
+        "verify_max": 5533,
+        "verify_fixed_parts": {
+          "H_msg_sl": 4,
+          "ten_FORS_F": 20,
+          "130_FORS_auth_H": 260,
+          "T_k": 4,
+          "five_T_sl": 55,
+          "45_hypertree_auth_H": 90
+        },
+        "verify_variable_formula": "5 * WOTS_TW_verify_steps * F_cost",
+        "sign_plus_one_successor_keygen": {
+          "rational": "84663013297468104860470203743298577869121645/21267647932558653966460912964485513216",
+          "decimal": 3980835.7541906387,
+          "rounded_nearest_ties_up": 3980836
+        },
+        "sign_plus_wallet_self_verify": {
+          "rational": "18048385243530156895308390593328139064235923/5316911983139663491615228241121378304",
+          "decimal": 3394523.983237446,
+          "rounded_nearest_ties_up": 3394524
+        }
+      }
+    }
+  }
+}
