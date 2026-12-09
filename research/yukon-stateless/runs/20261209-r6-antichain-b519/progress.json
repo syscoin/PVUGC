@@ -1,8 +1,16 @@
 {
-  "status": "active",
+  "status": "complete",
   "source_head": "eec945ed9f79d5f76b3dc51c559db597deac761b",
   "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
-  "partition": "non-fixed-sum outer antichains using variable verifier cost; explore multiple rank bands with guard, exact counting and necessary bounds; independent of r5 multi-guard work",
-  "next": "derive antichain capacity under bounded suffix budget; compare to fixed sum and evaluate alternative direction",
-  "seed": null
+  "checkpoint": "60bf93d844e59281e95eee2d72fff9abbe54adaf",
+  "candidate": "outer arbitrary antichains and disjoint seed groups",
+  "completed": [
+    "SCD bound extends fixed rank optimality to arbitrary antichains",
+    "716702 uniform and 788741 mixed profiles; 1318 exact small crosschecks",
+    "optimistic seed-group allocation DP: 97 minimum fields for five layers at 2049"
+  ],
+  "qualified": false,
+  "seed": null,
+  "next": "new authenticated topology or actual carry judge security charging; preserve concurrent multi-guard partition",
+  "restartable": true
 }

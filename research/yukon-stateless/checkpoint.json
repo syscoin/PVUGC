@@ -166,5 +166,17 @@
     "scope": "fresh fixed-target per-word cap, fixed-sum WOTS, eager full-tree materialization; not a general impossibility",
     "next": "change outer primitive, full-tree build or actual carry binding proof; preserve parallel correlated multi-guard partition",
     "qualified": false
+  },
+  "independent_antichain_seed_groups": {
+    "run": "runs/20261209-r6-antichain-b519",
+    "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+    "status": "complete_scoped_obstruction",
+    "source_output_commit": "60bf93d844e59281e95eee2d72fff9abbe54adaf",
+    "trials": 1505443,
+    "small_crosschecks": 1318,
+    "five_layer_min_fields": 97,
+    "five_layer_min_suffix_with_86": 3070,
+    "qualified": false,
+    "next": "new authenticated topology or actual carry judge security charging; preserve concurrent multi-guard partition"
   }
 }
