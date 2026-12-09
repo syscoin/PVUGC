@@ -1,0 +1,13 @@
+{
+  "status": "active",
+  "sourceHead": "741e58ccab34f4f25a5c3dcbdb175950163ba6cc",
+  "upstream": "b3956c5fa87ab51439159519848e8a3c5785edff",
+  "contract": "f8171c0e829dcbf09b7afcbf2b674829190d1ced",
+  "baseline": {
+    "S": 2761,
+    "A": 25348,
+    "C": 552200
+  },
+  "plan": "Inspect current keygen/verify table data and proof dependencies; search exact representation changes, preserve code and result; check supported checker availability. PR722 failed; 727/729 pending.",
+  "next": "Fetch ImgKeygen, Img and decoder proofs; screen literal/recurrence codec."
+}
