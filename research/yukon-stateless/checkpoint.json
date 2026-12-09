@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09T05:50:15Z",
+  "run_id": "setup-20261209T055015Z",
+  "repository": "syscoin/PVUGC",
+  "branch": "research/yukon-stateless-20261209",
+  "research_root": "research/yukon-stateless",
+  "source_base_commit": "fcc7929e04a913eca73ae176279d0021f0d88fad",
+  "phase": "baseline_imported_awaiting_revalidation",
+  "active_research_run": null,
+  "target": {
+    "maximum_signature_bytes": 2499,
+    "genuinely_stateless": true
+  },
+  "best_candidate": {
+    "id": "2761-counter-bundle-model",
+    "signature_bytes": 2761,
+    "status": "format_and_search_model_only",
+    "full_signer_implemented": false,
+    "security_proved": false,
+    "officially_accepted": false
+  },
+  "upstream": {
+    "repository": "Layr-Labs/shrincs.golf",
+    "contract_commit": null,
+    "comparison_pr": 698,
+    "comparison_commit": "ff48d4aa0c615a2b764e5d5953c978b2abf8312e",
+    "comparison_revision_status": "historical_pinned_input_recheck_current"
+  },
+  "artifacts": {
+    "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
+    "archive_sha256": "45024107c25adc00ed4bc9b3f8df463df0c458bfe659c79094bf33cf848f9822",
+    "baseline_directory": "research/yukon-stateless/baselines/2761-preflight",
+    "manifest": "research/yukon-stateless/provenance/2761-preflight.json"
+  },
+  "verification": {
+    "archive_integrity": "locally hashed; original ZIP and nine extracted files preserved",
+    "prior_test_outputs": "imported_not_rerun",
+    "new_research_experiments_run": false,
+    "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin"
+  },
+  "completed": [
+    "Recovered the original preflight archive",
+    "Inspected the original README, Lean arithmetic, Python source and recorded output",
+    "Established interruption-aware checkpoint layout and resumption protocol"
+  ],
+  "unresolved": [
+    "Actual bounded pair-bundle implementation and universal cycle proof",
+    "Matched-tree pair-availability and completeness proof",
+    "Refusal/selection analysis and signing exponential moment",
+    "Strong unforgeability of joint pair/counter transcript",
+    "A structurally different composition reaching at most 2499 bytes"
+  ],
+  "next_step": {
+    "kind": "resolve_and_pin_upstream",
+    "action": "Read current upstream metadata and contract; pin exact contract commit; reconcile historical PR 698 head before reproduction or comparison.",
+    "afterwards": "Replay documented preflight commands when the required toolchain is available; then select a structurally distinct few-time/outer-tree experiment.",
+    "restartable": true,
+    "requires_live_process": false
+  },
+  "reproduction": {
+    "toolchain_reported": "Lean 4.33.1 and Python 3",
+    "working_directory": "research/yukon-stateless/baselines/2761-preflight",
+    "commands": [
+      "lean Envelope.lean",
+      "python3 codec_preflight.py",
+      "python3 screen.py",
+      "python3 bundled_screen.py"
+    ]
+  },
+  "current_search": {
+    "partition": null,
+    "completed_ranges": [],
+    "next_cursor": null,
+    "seed": null
+  },
+  "current_proof": {
+    "file": null,
+    "theorem": null,
+    "remaining_goals": []
+  },
+  "checkpoint_policy": {
+    "active_minutes_between_publications": 10,
+    "publish_before_expensive_work": true,
+    "publish_after_each_milestone": true,
+    "force_push": false,
+    "require_expected_head": true
+  }
+}
