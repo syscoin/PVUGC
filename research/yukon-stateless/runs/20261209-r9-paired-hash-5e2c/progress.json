@@ -2,9 +2,15 @@
   "status": "active",
   "source_head": "29d06ff4896920d24bab8d027aa5e359eadaa5f7",
   "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
-  "candidate": "2490 repair / paired-output parallel chain advancement",
-  "phase": "plan",
-  "partition": "Use one oracle call for two separately addressed parallel chains while preserving independent closure; quantify disclosure tradeoff and exact fixed-work alphabet; do not change joint-gate or correlated-lane partitions.",
-  "next": "Derive paired-hash dependency and bound; implement exact alphabet count and resource screen; record domain and node-width obstacles.",
-  "seed": null
+  "phase": "exact fixed-width gate bound validated",
+  "completed": {
+    "schedules": 55987,
+    "cuts": 587857,
+    "comparisons": 6857833,
+    "union_checks": 6857833
+  },
+  "next": "publish paper proof and scope, update shared summaries",
+  "seed": null,
+  "command": "node screen.js",
+  "execution": "JavaScript V8 via tool; Node command is reproduction recipe, not executed as a shell command"
 }
