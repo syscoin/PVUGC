@@ -3,8 +3,7 @@ from functools import lru_cache
 import numpy as np
 
 def types(u,v):
-    return [(1,2,4+4*v+2*u,2,0),(2,3,3+2*v+2*u,1,2),
-            (1,4,2+2*u,0,4),(2,3,1+u,1,2),(1,2,0,2,0)]
+    return [(1,2,4+4*v+2*u,2,0),(2,3,3+2*v+2*u,1,2),(1,4,2+2*u,0,4),(2,3,1+u,1,2),(1,2,0,2,0)]
 
 def boxmul(a,c,V):
     out=[0]*min(V+1,len(a)+c);s=0
