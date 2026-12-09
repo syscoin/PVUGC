@@ -1,0 +1,10 @@
+{
+  "status": "active",
+  "source_head": "3946df7d1827cb4ae081a0b8831128f130643f05",
+  "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "candidate": "hierarchical seed openings for outer antichain",
+  "partition": "nested binary seed derivation, not disjoint groups or joint carry gate",
+  "plan": "Derive exact cut/word enumerator with canonical maximal seed subtrees. Compare relaxed antichain upper bound and exact uniform-cap balanced forest counts against existing outer capacity and budget. Preserve distinct active joint-gate and multi-guard partitions.",
+  "next": "Construct deterministic small-instance enumerator and coefficient DP; evaluate rank/field tradeoff.",
+  "randomness": "none"
+}
