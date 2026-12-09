@@ -310,5 +310,22 @@
     "scope": "disjoint butterfly fixed topology, reference alphabet, optimistic gate work, exact upper bound for excluded pairs only",
     "qualified": false,
     "next": "inspect joint-gate status and derive reduced carry-alphabet bound with jointly charged digest; unresolved asymmetric m>=2 pairs recorded separately"
+  },
+  "bounded_stateless_lean_comparison": {
+    "note": "notes/leansphincs-144-evm-comparison-20261209.md",
+    "reviewed_date": "2026-12-09",
+    "source_commit": "2ab72b99e961f42509d3990ac0a1ffc14f746e1d",
+    "source_pr": "https://github.com/leanEthereum/leanVM/pull/1076",
+    "status": "source_and_arithmetic_comparison_no_new_implementation",
+    "new_lean_signature_bytes": 9930,
+    "new_lean_verify_keccak_permutations": 596,
+    "new_lean_node_bits": 144,
+    "new_lean_classical_bound_exponent": 143,
+    "new_lean_quantum_target_only_bits": 72,
+    "new_lean_lifetime": 1073741824,
+    "comparison_security_matched": false,
+    "new_lean_evm_gas_established": false,
+    "new_lean_native_rate_extrapolation": 15198,
+    "next": "Retune and qualify a matched143-bit/18-byte low-use EVM/prover profile; do not reuse128-bitresults as equal-strength. PreserveYukon2^40research."
   }
 }
