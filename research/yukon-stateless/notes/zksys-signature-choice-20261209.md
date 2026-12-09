@@ -1,5 +1,7 @@
 # zkSYS signature choice: frames, rotation, wallets and work
 
+> **Follow-up:** The [Pali #1647 and V33 SHA review](pali1647-and-v33-sha-review-20261209.md) supersedes this note's current-wallet policy and performance discussion for the newer #1646/#1647 branch. The original PR #1637 source pins and arithmetic below remain a historical baseline; current native frame slots are tracked per key, and the WASM now reuses its public-seed SHA prefix.
+
 Reviewed 2026-12-09 (America/Vancouver). This is a source and arithmetic comparison of development revisions, not a production rollout, executed cryptographic benchmark or new security proof.
 
 ## Recommendation

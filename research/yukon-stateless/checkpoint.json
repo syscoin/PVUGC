@@ -360,7 +360,9 @@
     "rotating_hidden_commitment_is_not_256_bit_signature_security": true,
     "current_worker_fast_path_budget_replenished_by_rotation": false,
     "original_yukon_contract_unchanged": true,
-    "next": "Benchmark warm sign, successor generation, cold restore and verify on the same wallet/prover platform. Review upstream 36-byte key/message binding and full formal port. Preserve existing reservation/fallback policy; keep low-q candidates as research."
+    "next": "Benchmark warm sign, successor generation, cold restore and verify on the same wallet/prover platform. Review upstream 36-byte key/message binding and full formal port. Preserve existing reservation/fallback policy; keep low-q candidates as research.",
+    "latest_wallet_review": "notes/pali1647-and-v33-sha-review-20261209.md",
+    "historical_scope": "Original counts and worker budget refer to wallet 7729da0 / PR #1637; #1646 and #1647 supersede the current frame policy and WASM work."
   },
   "independent_matched_arity": {
     "run": "runs/20261209-r11-arity-6f42",
@@ -378,5 +380,32 @@
     "small_checks": 281,
     "qualified": false,
     "next": "Actual binary matched-list allocation with fixed nonce ranges and failure tails; test <102 raw bits possible plus nine bytes of wire room, without claiming feasibility. Preserve correlated-depth and joint-gate partitions."
+  },
+  "pali_wasm_optimization_review": {
+    "reviewed_at": "2026-12-09T16:28:51Z",
+    "report": "notes/pali1647-and-v33-sha-review-20261209.md",
+    "run": "runs/20261209-pali1647-review",
+    "status": "scoped_source_review_and_executed_wasm_differential_benchmark",
+    "pali_head": "ccccfd3cf0464482e83d03ec82afad35b22efa67",
+    "pali_base": "bfae4548d8c9cb21248f4cb12d46e452969dae71",
+    "benchmark_rounds": 15,
+    "exact_shipped_wasm_hashes_verified": true,
+    "byte_identity_checks_passed": true,
+    "benchmark_output": "runs/20261209-pali1647-review/benchmark.json",
+    "new_crypto_bundle_ci_passed": true,
+    "overall_ci_green": false,
+    "current_frame_slots": "Per-key durable journal in #1646; confirmed canonical owner advancement opens next key's budget, not pending submission",
+    "inherited_typecheck_fix": "source/wallet/privateFrameSigning.ts:358 uses 31337n; use BigInt(31337) for the existing TypeScript target.",
+    "v31_v32_portable_history": "https://github.com/syscoin/zksync-os-server/pull/305",
+    "current_default_v33_prefix_cached": true,
+    "current_default_v33_direct_blocks": false,
+    "experimental_direct_blocks_implemented": true,
+    "experimental_os_head": "cd6615929141636ef55d6f9e416f4c4acb49cab6",
+    "experimental_airbender_head": "e167a90907558d0822afeaaee3195d30a110da54",
+    "experimental_sha_registered": false,
+    "experimental_csr_conflict": "SHA candidate 0x7cb overlaps existing KeccakSpecial5.",
+    "experimental_guest_artifact_check_passed": false,
+    "matched_delegation_performance_established": false,
+    "next": "Clear inherited Pali CI failures; qualify #29 portable baseline and guest identity. Resolve the experimental SHA CSR collision and complete coordinated worker/prover/verifier wiring before a matched same-witness CPU/CUDA comparison. Preserve the original Yukon contract."
   }
 }
