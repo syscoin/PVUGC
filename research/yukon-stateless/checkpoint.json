@@ -154,5 +154,17 @@
     "conditional_event_exp": 106.80531768443623,
     "optimistic_family_exp_upper": 107.375,
     "scope": "uniform independent lane fixed sums, not full security"
+  },
+  "independent_outer_allocation": {
+    "run": "runs/20261209-r5-outer-4d91",
+    "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+    "status": "completed_scoped_obstruction",
+    "chain_fields": 86,
+    "position_gain_upper_bits": 3.833184218104577,
+    "five_layer_min_verify": 3070,
+    "five_layer_min_fields": 97,
+    "scope": "fresh fixed-target per-word cap, fixed-sum WOTS, eager full-tree materialization; not a general impossibility",
+    "next": "change outer primitive, full-tree build or actual carry binding proof; preserve parallel correlated multi-guard partition",
+    "qualified": false
   }
 }
