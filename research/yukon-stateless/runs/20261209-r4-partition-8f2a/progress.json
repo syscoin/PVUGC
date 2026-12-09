@@ -1,0 +1,9 @@
+{
+  "status": "active",
+  "source_head": "4cb68787c413364421d88e524268ef1e84a032be",
+  "contract": "b33997e186d905c257f88c27c3fb08a79c5605c3",
+  "candidate": "2490",
+  "partition": "joint outer routing / sparse transition accounting",
+  "plan": "Inspect actual reference outer binding; derive and screen a different owner topology that charges route entropy and build cost. Test independent FTS partition alternative if direct retention fails.",
+  "next": "Read reference Match/SkelScheme and SkelParams; derive build/route constraints. Publish exact screen and rejection reasons."
+}
