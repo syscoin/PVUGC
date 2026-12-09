@@ -1,0 +1,10 @@
+{
+  "status": "active",
+  "source_head": "29d06ff4896920d24bab8d027aa5e359eadaa5f7",
+  "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "candidate": "2490 repair / paired-output parallel chain advancement",
+  "phase": "plan",
+  "partition": "Use one oracle call for two separately addressed parallel chains while preserving independent closure; quantify disclosure tradeoff and exact fixed-work alphabet; do not change joint-gate or correlated-lane partitions.",
+  "next": "Derive paired-hash dependency and bound; implement exact alphabet count and resource screen; record domain and node-width obstacles.",
+  "seed": null
+}
