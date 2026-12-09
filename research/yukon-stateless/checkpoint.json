@@ -212,5 +212,18 @@
     "top_min_rank": 451,
     "qualified": false,
     "next": "Check actual joint-gate progress; explore non-series-parallel overlapping cut dependency with closure or changed carry charging. No free partial opening."
+  },
+  "independent_fixed_width_gate_poset": {
+    "run": "runs/20261209-r9-paired-hash-5e2c",
+    "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+    "status": "complete_scoped_obstruction",
+    "top_min_build_any": 1037,
+    "top_min_build_rank399": 1364,
+    "lower_min_rank": 455,
+    "schedules": 55987,
+    "cuts": 587857,
+    "scope": "fixed width or gate poset cover W chains, reference alphabet and eager leaf budget; not general impossibility",
+    "qualified": false,
+    "next": "variable-frontier cross-connected butterfly with width > W, enumerate canonical cuts and coverage under field and rank constraints; do not duplicate joint acceptance partition"
   }
 }
