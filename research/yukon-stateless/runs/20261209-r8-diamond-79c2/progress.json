@@ -1,7 +1,13 @@
 {
-  "status": "active",
+  "status": "milestone",
   "source_head": "a141fda828f087b713ff975b255605847dddf711",
   "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
-  "partition": "partial interior disclosure via serial split-join hash diamonds, independent of joint gate",
-  "next": "Derive rank/closure and exact fixed-work polynomial with field budget; screen top/lower one-field saving; compare reference alphabet and relaxed carry gate. Check small exhaustive instances. No implied security certificate."
+  "initial_plan_commit": "95f7521b8b53356dab8f31cc530a9bf03584ff0c",
+  "commands": [
+    "g++ -O3 -std=c++17 diamond.cpp -o diamond && ./diamond",
+    "g++ -O3 -std=c++17 focus.cpp -o focus && ./focus",
+    "python nested.py"
+  ],
+  "results": "12384 uniform profiles, 10868 focused profiles; 252 brute DP comparisons, 81 local and 6561 padded nested-cut decodes; no qualified size.",
+  "next": "Write paper proof and scope; update shared summaries without overwriting parallel work."
 }
