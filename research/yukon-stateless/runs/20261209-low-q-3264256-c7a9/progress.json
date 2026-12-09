@@ -1,0 +1,15 @@
+{
+  "run_id": "20261209-low-q-3264256-c7a9",
+  "phase": "planned",
+  "started_at": "2026-12-09T14:28:17Z",
+  "source_head": "2fe979c7b60ffe62d8560355ed827066e2d72ac2",
+  "model_commit": "b84af7a921639217e6f5e3368294bca5facd735a",
+  "budgets": [
+    32,
+    64,
+    256
+  ],
+  "actual_experiments_run": false,
+  "next": "Baseline reproduction; constrained frontier and exact finalist checks",
+  "restartable": true
+}
