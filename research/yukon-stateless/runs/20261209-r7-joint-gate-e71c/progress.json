@@ -1,0 +1,7 @@
+{
+  "status": "active",
+  "source": "fd9a4f1f4cf2b37a7333a1e43c60f8bead84f116",
+  "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "partition": "joint outer carry acceptance and resource charging; derive fresh-query gate tradeoffs, test exact arithmetic",
+  "next": "inspect reference carry judge and consider joint selection of authenticated words; distinguish security charge from acceptance cost"
+}
