@@ -1,0 +1,11 @@
+{
+  "status": "active",
+  "source_head": "c97c58d66cfbba14cc328c8cb2c266c7df72ee9c",
+  "contract_head": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+  "candidate": "2490 outer authentication repair",
+  "phase": "binary matched list allocation and finite nonce tails",
+  "plan": "Read live reference matching code. Derive stronger per-node expected cost using balanced two-list search and finite nonce failure; compute exact or rigorously bounded optimal path saving with fixed leaf nodes, charge codec and nonce costs, and screen possible one-field recovery using nine spare bytes. Preserve correlated-depth and joint-gate partitions.",
+  "seed": null,
+  "next": "Read SkelParams/SkelSearch/SkelCodec and baseline Asym; implement deterministic cost screen and record exact commands.",
+  "restartable": true
+}
