@@ -1,0 +1,14 @@
+{
+  "status": "active",
+  "sourceHead": "31da68cab4299403822d48db598fe8436fdb9bf5",
+  "upstream": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+  "contract": "5be167ae2c3057c6dca055f72eaab0b6c244ae14",
+  "candidate": "R14 variable delta codec",
+  "phase": "extend R13 table encoder search to arbitrary one-word recurrence and exact decoder check; inspect pending contenders and official hosted workflow",
+  "baseline": {
+    "S": 2761,
+    "A": 26510,
+    "C": 552200
+  },
+  "next": "fetch ImgSign/Img and decoder proof; search delta from adjacent word differences, bias 0..127, preserve in-place margin and code immediate constraints; verify exact decoded words; check environment"
+}
