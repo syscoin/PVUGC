@@ -1,9 +1,31 @@
 {
-  "status": "active",
+  "status": "complete",
   "base_head": "b1bd899cd9ae546691439f7e01a4587477192f3b",
   "contract_commit": "b33997e186d905c257f88c27c3fb08a79c5605c3",
   "candidate": "2490-asymmetric-fts-model",
-  "partition": "authenticated topology and exact bounded-code entropy tradeoff, distinct from prior projection and occupancy runs",
-  "next_step": "Inspect matched-tree FTS source and reproduce joint coverage count; develop alternative code with explicit route/verification costs, test necessary entropy and completeness gates.",
-  "seed": null
+  "partition": "balanced fixed-route coordinatewise coverage",
+  "completed_ranges": {
+    "sum": [
+      0,
+      97
+    ],
+    "labels": [
+      0,
+      11
+    ],
+    "entropy_grid": 2048
+  },
+  "seed": null,
+  "best_modeled_size": 2490,
+  "qualified_size": null,
+  "proof_status": "mathematical entropy inequality and exact integer DP; no Lean or cryptographic certificate",
+  "decision": "central fixed-sum recoding excluded within iid conditional screen; lower-work frontier needs 8-10 hypothetical independently authenticated bits",
+  "next_step": "Design a genuinely authenticated route topology with sum=86/9-bit or sum=97/10-bit model as cost target; test outer WOTS reuse and full cost before advancing",
+  "evidence": [
+    "RESEARCH.md",
+    "entropy_bound.py",
+    "all_sums.cpp",
+    "screen_results.py",
+    "results.txt"
+  ]
 }
