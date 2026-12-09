@@ -501,5 +501,32 @@
     },
     "proof_status": "keygen image WIP plus R13 sign patch; neither Lean checked; decoder subblocks only",
     "next": "Check #722/#719 and new receipts. If no stronger verified leader, adapt keygen decoder proof constants (bias 64, stream 253, data base unchanged) and algorithm bytes theorem on supported Linux host. For a newer verified baseline transfer the all-image encoder screen or focus on signature packing. Run setup and full checker before upstream submission."
+  },
+  "record_image_optimization_r16": {
+    "run": "runs/20261209T2058Z-r16-keyverify-73c1",
+    "status": "complete_partial",
+    "sourceHead": "741e58ccab34f4f25a5c3dcbdb175950163ba6cc",
+    "upstream": "b3956c5fa87ab51439159519848e8a3c5785edff",
+    "contract": "f8171c0e829dcbf09b7afcbf2b674829190d1ced",
+    "verified_baseline": {
+      "S": 2761,
+      "A": 25348,
+      "C": 552200,
+      "score": 185287598852
+    },
+    "candidate": {
+      "S": 2761,
+      "A": 25342,
+      "C": 552200,
+      "score": 185287598846,
+      "qualified": false
+    },
+    "source_output_commit": "1b69f54daefc556ea31d7d1b52805baabfb95ec1",
+    "decoder_steps": [
+      1949,
+      1919
+    ],
+    "proof_status": "WIP, partial final-word loading proof proposed, full kernel check absent",
+    "next": "Recheck live receipts. If still competitive, run exact patched source on supported isolated Linux checker and validate bounded concrete loader proof. Continue same-size optimization or shorter signature on latest verified baseline."
   }
 }

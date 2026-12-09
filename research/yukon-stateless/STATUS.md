@@ -121,3 +121,8 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## R14 — all-image codec screen (completed partial)
 
 [Report and exact decoder evidence](runs/20261209T1900Z-r14-codec-d9a7/REPORT.md). One additional keygen embedded-data byte removed (254→253); exact setup/loop emulator recovered all 96 words, 1867→1862 steps, same SP. Sign R13 result unchanged; verify no savings. Combined unverified S=2761 A=26381, 129-byte tiebreak improvement over verified 26510. No Lean/full checker, no upstream submission. Pending #722/#719 still unscored at check. See next step in checkpoint; preserve historical baselines.
+
+
+## R16 — actual keygen alignment slack (partial)
+
+[Source patch, executed RV64 decoder evidence and continuation](runs/20261209T2058Z-r16-keyverify-73c1/REPORT.md). Official PR #714 remains the verified baseline at run start: S=2761, A=25348, C=552200, score=185287598852. Removing six leading zero continuation bytes from the keygen stream leaves the exact decoder instructions and aligned data base unchanged, preserves all 96 dwords and final stack pointer, and reduces startup 1949→1919 cycles. Candidate S=2761, A=25342, score=185287598846; program-size tiebreak only, not signature reduction. Seven or more deleted bytes exit early and are rejected. Reproduced verify startup 160 decoded plus 18 raw words. Candidate Lean source adapted, not kernel checked; partial word loading lemma and full certificate remain open. #722 failed its benchmark; #727/#729 pending at start. No upstream submission. See verified research commit 1b69f54daefc556ea31d7d1b52805baabfb95ec1.
