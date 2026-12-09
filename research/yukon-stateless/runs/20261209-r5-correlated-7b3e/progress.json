@@ -1,0 +1,8 @@
+{
+  "status": "active",
+  "source_head": "1cbc175eccaa1228aad3eb541754e519ef36b5bf",
+  "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "candidate": "2495 independent forest / correlated codes",
+  "plan": "Derive exact correlated frameproof code bounds and screen entropy cost of algebraic cross-lane redundancy; examine conditional coverage versus actual Q-accounting. Publish scoped result and next partition.",
+  "next": "Read pinned reference Cover and Digest, derive projection bound, enumerate budgeted alphabet capacities and toy crosschecks."
+}
