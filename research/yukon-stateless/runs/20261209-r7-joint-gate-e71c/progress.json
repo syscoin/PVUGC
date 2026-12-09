@@ -2,7 +2,27 @@
   "status": "active",
   "source": "fd9a4f1f4cf2b37a7333a1e43c60f8bead84f116",
   "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
-  "phase": "exact finite moment and gate charge screen executed",
-  "Kmin": "453502325768267864648803832590556",
-  "next": "write proof and scope; evaluate alternative direct-child-root topology with a small bottom tree; do not claim gate relaxation justified"
+  "phase": "completed local direct forest and lifetime-load screens",
+  "next": "publish derivations, verify source blobs, append shared checkpoint without changing other runs",
+  "randomness": "none",
+  "ranges": {
+    "h": [
+      4,
+      10
+    ],
+    "c": [
+      2,
+      8
+    ],
+    "g": [
+      8,
+      20
+    ],
+    "s": "1..floor((h*c+g+1)/2)",
+    "d": [
+      1,
+      9
+    ],
+    "rows": 2410
+  }
 }
