@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T05:54:53Z",
-  "run_id": "setup-20261209T055015Z",
+  "updated_at": "2026-12-09T07:08:00Z",
+  "run_id": "20261209-r2-entropy-topology",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "fcc7929e04a913eca73ae176279d0021f0d88fad",
-  "phase": "2490_security_repair_priority",
+  "phase": "balanced_recode_obstruction_route_topology_required",
   "active_research_run": null,
   "target": {
     "maximum_signature_bytes": 2499,
@@ -14,10 +14,10 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": null,
+    "contract_commit": "b33997e186d905c257f88c27c3fb08a79c5605c3",
     "comparison_pr": 698,
     "comparison_commit": "ff48d4aa0c615a2b764e5d5953c978b2abf8312e",
-    "comparison_revision_status": "historical_pinned_input_recheck_current"
+    "comparison_revision_status": "rechecked_open_at_recorded_head"
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
@@ -33,15 +33,18 @@
   "verification": {
     "archive_integrity": "locally hashed; original ZIP and nine extracted files preserved",
     "prior_test_outputs": "imported_not_rerun",
-    "new_research_experiments_run": false,
-    "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin"
+    "new_research_experiments_run": true,
+    "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin",
+    "new_research_scope": "abstract integer entropy DP and 98-sum exact coverage recurrence; no Lean or actual signature tests"
   },
   "completed": [
     "Recovered the original preflight archive",
     "Inspected the original README, Lean arithmetic, Python source and recorded output",
     "Established interruption-aware checkpoint layout and resumption protocol",
     "Recovered and inspected the newer 2490 structural preflight",
-    "Made the security-shortfall repair the first research target while keeping the original target"
+    "Made the security-shortfall repair the first research target while keeping the original target",
+    "Reproduced balanced central count and six tiny exhaustive crosschecks; screened 98 uniform fixed sums and 0..11 hypothetical independent labels",
+    "Derived distribution-independent average cover lower bound for balanced sum=97 conditional iid model"
   ],
   "unresolved": [
     "Two-disclosure coverage in the 2490 construction; authenticated route diversity and its full accounting",
@@ -52,9 +55,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "revalidate_and_formulate_repair",
-    "action": "Pin the current Yukon contract and PR 698 source; read baselines/2490-structural-preflight/README.md and candidates/2490-repair/PLAN.md. Reproduce the exact counters before developing an authenticated route/topology repair.",
-    "afterwards": "Quantify each repair's security bound and complete byte/compression/cycle costs; keep all original requirements.",
+    "kind": "authenticated_route_topology",
+    "action": "Read runs/20261209-r2-entropy-topology/RESEARCH.md. Explore real authenticated 9-bit route extension or alternative topology around sum 86, 118.289 raw code bits and modeled 2025 verify compressions. Check exact wire and signer build costs and no WOTS reuse. Do not treat independent label assumption as achieved.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -71,8 +73,20 @@
     ]
   },
   "current_search": {
-    "partition": null,
-    "completed_ranges": [],
+    "partition": "balanced fixed-route model",
+    "completed_ranges": [
+      {
+        "sum": [
+          0,
+          97
+        ],
+        "labels": [
+          0,
+          11
+        ],
+        "entropy_grid": 2048
+      }
+    ],
     "next_cursor": null,
     "seed": null
   },
@@ -88,7 +102,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "4fa00e8542b9f37649b9db0da3e4171a2f4b5e1a",
+  "previous_verified_checkpoint": "6b35ea1d520d80510bd7915f4d32ec21a3fecb4d",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -114,6 +128,7 @@
     "balanced_term_log2_reported": -107.63,
     "term_scope": "one idealized conditional fixed-target contribution, not overall security",
     "lead": "Approximately ten independently authenticated route-diversity bits without ten extra siblings, or another two-disclosure-resistant topology.",
-    "lead_status": "hypothesis_only_single_term_comparison_not_a_scheme"
+    "lead_status": "hypothesis_only_single_term_comparison_not_a_scheme",
+    "latest_result": "Any common iid law on sum-97 balanced depth words fails the old conditional two-cover screen by entropy lower bound; lower uniform sums require at least 8 hypothetical extra bits. No full SUF reduction or new topology."
   }
 }
