@@ -406,7 +406,8 @@
     "experimental_csr_conflict": "SHA candidate 0x7cb overlaps existing KeccakSpecial5.",
     "experimental_guest_artifact_check_passed": false,
     "matched_delegation_performance_established": false,
-    "next": "Clear inherited Pali CI failures; qualify #29 portable baseline and guest identity. Resolve the experimental SHA CSR collision and complete coordinated worker/prover/verifier wiring before a matched same-witness CPU/CUDA comparison. Preserve the original Yukon contract."
+    "next": "Clear inherited Pali CI failures; qualify #29 portable baseline and guest identity. Resolve the experimental SHA CSR collision and complete coordinated worker/prover/verifier wiring before a matched same-witness CPU/CUDA comparison. Preserve the original Yukon contract.",
+    "current_default_v33_prefix_cached_scope": "Later verifier/guest revision; the actual qualified server host pin 2b7a82e still rehashes the prefix. See the newer verifier lanes review."
   },
   "independent_finite_nonce_tail": {
     "run": "runs/20261209T1700Z-r12-nonce-b8e4",
@@ -423,5 +424,31 @@
     "scope": "Fixed original tree, equality match, fixed radix envelope, uniform nonce caps, original eager leaf work; folded sensitivity not excluded in all tiers.",
     "qualified": false,
     "next": "Couple parent demand to distinct child-pair throughput under finite caps for folded-three-leaf sensitivity; recompute judge, wire and complete resource/security ledger. Preserve joint-gate and correlated-depth work."
+  },
+  "shrincs_verifier_lanes_hash_review": {
+    "reviewed_at": "2026-12-09T17:20:03Z",
+    "report": "notes/sha-wots-verifier-review-20261209.md",
+    "run": "runs/20261209-verifier-lanes-hash-choice",
+    "core_head": "c5d311c65c8be21304c98de826121eb80013c746",
+    "zkos_head": "2cc85272170d957debae73bcb5122ecf19af8ec8",
+    "status": "scoped_source_review_and_executed_core_correctness_checks",
+    "concrete_new_correctness_defect_found": false,
+    "core_wots_differential_cases": 10502,
+    "core_sha_pair_cases_per_backend": 4096,
+    "core_d64_batches_per_backend": 1024,
+    "core_d64_individual_hashes_per_backend": 8688,
+    "core_actual_shani_executed": true,
+    "source_blob_hashes_verified": true,
+    "timings_independently_reproduced": false,
+    "rust_tests_executed_here": false,
+    "hosted_ci_status": "queued_on_reviewed_heads",
+    "full_zksys_admission_replay_qualified": false,
+    "hash_recommendation": "Retain SHA256 for existing SHRINCS and SHAKE256 for scheduled Sentry; evaluate a versioned future profile at matched security and measured native/WASM/prover cost.",
+    "sentry_profile": "SYS-SCHEDULED-WOTS+-SHAKE-N16-W16-H8-V1",
+    "both_chain_value_bytes": 16,
+    "actual_private_host_base": "2b7a82e741f85c31ea46587174d046cddf0b326c",
+    "actual_private_host_base_prefix_cached": false,
+    "later_verifier_prefix_cached": true,
+    "next": "Complete hosted CI, full host admission replay and supported-architecture qualification. Compare any future SHAKE profile with optimized multi-lane implementations and matched parameters. Preserve original Yukon research and release pins."
   }
 }
