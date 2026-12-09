@@ -195,5 +195,22 @@
     "five_layer_min_fields_lower_bound": 96,
     "qualified": false,
     "next": "Consider partial-chain authenticated opening topology or valid changed carry charging; do not repeat laminar full-start groups. Preserve active joint-gate and multi-guard partitions."
+  },
+  "independent_partial_chain_diamonds": {
+    "run": "runs/20261209-r8-diamond-79c2",
+    "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+    "status": "completed_scoped_fixed_rank_obstruction",
+    "source_output_commit": "6133c52a5271aba5f5170a209fd64e97fd7e948f",
+    "uniform_profiles": 12384,
+    "focused_profiles": 10868,
+    "dp_checks": 252,
+    "nested_local_checks": 81,
+    "nested_forest_checks": 6561,
+    "lower_W20_V444_upper_bits": 110.94697033383166,
+    "lower_min_rank": 455,
+    "top_W20_V399_upper_bits": 108.08526945599617,
+    "top_min_rank": 451,
+    "qualified": false,
+    "next": "Check actual joint-gate progress; explore non-series-parallel overlapping cut dependency with closure or changed carry charging. No free partial opening."
   }
 }
