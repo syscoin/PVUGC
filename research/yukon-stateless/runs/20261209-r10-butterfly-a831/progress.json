@@ -1,0 +1,13 @@
+{
+  "status": "active",
+  "source_head": "856cb4d5f1bb614c998ba4a0aeae4b148d69f86f",
+  "contract": "d977b3075b7cfb47711e1afb7175c8bd8d54de95",
+  "candidate": "2490 outer allocation repair",
+  "partition": "variable-width cross-connected butterfly gates, distinct from active joint-gate and correlated FTS work",
+  "next": "derive bivariate cut enumerator (field count, verifier rank), exact brute tests, compare top W21 T950 V399 and lower W20 T1134 V444 with independent chain frontier",
+  "seed": null,
+  "commands": [
+    "python3 butterfly.py"
+  ],
+  "scope": "optimistic one-compression per split/join and unary gate; no cryptographic implementation or proof claim"
+}
