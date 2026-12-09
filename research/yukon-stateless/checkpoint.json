@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:14:00Z",
+  "updated_at": "2026-12-09T14:53:08.031900+00:00",
   "run_id": "20261209-r4-partition-8f2a",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -229,7 +229,7 @@
   "bounded_stateless_deployment": {
     "reviewed_at": "2026-12-09T14:20:02Z",
     "note": "notes/bounded-use-stateless-rotation-20261209.md",
-    "status": "source_backed_feasibility_only",
+    "status": "parameter_arithmetic_completed_not_deployment_qualified",
     "proposed_primary_signing_budget": 1024,
     "comparison_budgets": [
       32,
@@ -242,6 +242,46 @@
     "measured_here": false,
     "security_certificate_established": false,
     "unchanged_yukon_contract": true,
-    "next": "Reproduce published low-query profiles; compare full spend keygen/sign/verify costs and cold restore. Do not claim under-2500 and faster-current jointly established."
+    "next": "Specify authenticated wire format and qualify full security/implementation for q64 fast and q256 fast/size; benchmark warm spend, successor and cold restore; account complete witness. Preserve separate Yukon 2^40 research.",
+    "latest_search": "runs/20261209-low-q-3264256-c7a9/REPORT.md"
+  },
+  "bounded_stateless_search": {
+    "run": "runs/20261209-low-q-3264256-c7a9",
+    "completed_at": "2026-12-09T14:53:08.031900+00:00",
+    "status": "completed_model_search_exact_validation",
+    "report": "runs/20261209-low-q-3264256-c7a9/REPORT.md",
+    "signing_budgets": [
+      32,
+      64,
+      256
+    ],
+    "smaller_signature_bytes_with_profile": [
+      2229,
+      2261,
+      2425
+    ],
+    "faster_signature_bytes_with_profile": [
+      2485,
+      2485,
+      2489
+    ],
+    "fast_rotation_compressions": [
+      347203,
+      540236,
+      1063866
+    ],
+    "security_scope": "finite-query coverage arithmetic at 128-bit classical target; no full security certificate; hidden256 commitment separate",
+    "validation": {
+      "small_exhaustive_cases": 54,
+      "distinct_finalists": 25,
+      "method": "exact integer subset counts on independently recursed complete left-filled trees; exact finite-q coverage; hand cost formulas"
+    },
+    "independent_review_rows": 133,
+    "full_signer_implemented": false,
+    "device_benchmarked": false,
+    "security_certificate_established": false,
+    "yukon_qualified": false,
+    "production_path_changed": false,
+    "next": "Specify authenticated wire format and qualify full security/implementation for q64 fast and q256 fast/size; benchmark warm spend, successor and cold restore; account complete witness. Preserve separate Yukon 2^40 research."
   }
 }

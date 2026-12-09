@@ -14,4 +14,5 @@ Reproduce baseline and published compact profiles, recording version differences
 Crosscheck against reviewed upstream arithmetic and published profiles. Check serialized counters/randomizers, grinding tails and exposure accounting. Results remain model-screened research until implementation/security qualification. No production verifier changes or submissions.
 
 ## State
-Sources fetched and reviewed. Root frontier search not yet run; independent arithmetic checks in progress. Next: baseline reproduction and finite-q constrained optimizer.
+Completed. See REPORT.md, progress.json and the reproducible scripts/results. Exact finalist checks and independent 133-row arithmetic review pass; no implemented signer or full security certificate is claimed.
+
