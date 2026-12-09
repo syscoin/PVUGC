@@ -3,6 +3,7 @@
   "source_head": "1cbc175eccaa1228aad3eb541754e519ef36b5bf",
   "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
   "candidate": "2495 independent forest / correlated codes",
-  "plan": "Derive exact correlated frameproof code bounds and screen entropy cost of algebraic cross-lane redundancy; examine conditional coverage versus actual Q-accounting. Publish scoped result and next partition.",
-  "next": "Read pinned reference Cover and Digest, derive projection bound, enumerate budgeted alphabet capacities and toy crosschecks."
+  "completed": "Proved conditional prefix-label correlation obstruction, ran 255 support and 60 weighted-law checks; old independent-lane bound plus at most k bits rules out prefix-only repair in scanned family.",
+  "next": "Publish general joint-law/frameproof bounds, exact capacity DP, parity construction and check results; assess next direction.",
+  "seed": 2026120905
 }
