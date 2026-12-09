@@ -1,0 +1,8 @@
+{
+  "status": "active",
+  "source_head": "eec945ed9f79d5f76b3dc51c559db597deac761b",
+  "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "partition": "non-fixed-sum outer antichains using variable verifier cost; explore multiple rank bands with guard, exact counting and necessary bounds; independent of r5 multi-guard work",
+  "next": "derive antichain capacity under bounded suffix budget; compare to fixed sum and evaluate alternative direction",
+  "seed": null
+}
