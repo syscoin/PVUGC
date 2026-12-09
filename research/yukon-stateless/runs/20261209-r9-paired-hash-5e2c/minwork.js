@@ -1,0 +1,4 @@
+function coeff(caps){let a=[1n];for(const c of caps){const b=Array(a.length+c).fill(0n);let s=0n;for(let i=0;i<b.length;i++){if(i<a.length)s+=a[i];if(i-c-1>=0&&i-c-1<a.length)s-=a[i-c-1];b[i]=s;}a=b;}return a}
+function caps(w,t){return Array.from({length:w},(_,i)=>Math.floor(t/w)+(i<t%w?1:0))}
+function minT(w,k,v){let lo=0,hi=v===null?5000:w*v;function n(t){let a=coeff(caps(w,t));return a[v===null?Math.floor(t/2):v]??0n}if(n(hi)<k)return null;while(lo<hi){let m=(lo+hi)>>1;if(n(m)>=k)hi=m;else lo=m+1;}return {T:lo,count:String(n(lo)),previous:String(n(lo-1))}}
+const top=3307506442500997944281898101581310n,lower=3930526883419144316374457391066171n; console.log(JSON.stringify({top_rank399:minT(21,top,399),top_any_rank:minT(21,top,null),lower_rank444:minT(20,lower,444),lower_rank455:minT(20,lower,455),lower_any_rank:minT(20,lower,null)},null,2));
