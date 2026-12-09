@@ -1,0 +1,7 @@
+{
+  "status": "active",
+  "source_head": "a141fda828f087b713ff975b255605847dddf711",
+  "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "partition": "partial interior disclosure via serial split-join hash diamonds, independent of joint gate",
+  "next": "Derive rank/closure and exact fixed-work polynomial with field budget; screen top/lower one-field saving; compare reference alphabet and relaxed carry gate. Check small exhaustive instances. No implied security certificate."
+}
