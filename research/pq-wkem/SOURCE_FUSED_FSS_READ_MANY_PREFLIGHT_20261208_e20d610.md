@@ -1,0 +1,66 @@
+# Fused function-sharing for read-many authenticated computation — 2026-12-08
+
+NONQUALIFYING static construction/repair preflight. No original-source WKEM or full-public QPT proof.
+
+## Selection and provenance
+
+Actual syscoin/PVUGC PR #1 is open, draft, unmerged, same head repository, branch research/pq-wkem-validation-20260918. Start and prewrite rechecked head e20d6101f334570a4b64eaedb9a06d9e264a7683. Read actual PR metadata, recent substantive discussion through R225, the exact-head SOURCE_COUNTEREXAMPLE_TREE_PREFLIGHT_20261208_623507d.md (blob f036c0fe5dfd0dee0ad5729407f2e18c8508ded8), SOURCE_MISSING_MPC_VIEW_PREFLIGHT_20261208_b863bca.md and SOURCE_CONFLUENT_FAST_FORWARD_PREFLIGHT_20261208_969d479.md. Narrow commit searches for "function secret sharing", "distributed point function", "read-many", "branching program" and "Barrington" returned no matches; not a claim of branch-wide novelty. New path absent at rechecked head (NOT_FOUND HTTP 404). No entire PR diff, web, external literature, new Core claims, source fixtures, executable mathematical tests or delegated agents. Static derivation only.
+
+Missing original operation: witness-free serialized classical-PPT Build_inc(x,S), public Open_inc(C,w)=S for every qualifying ORIGINAL w, same frozen native capability, full-public FALSE/hard-TRUE recovery and accepted-native-forgery reduction. R_x denotes the full bounded original relation, not a newly implemented source verifier.
+
+Mathematical change from the counterexample-tree preflight: instead of an explicit read-once residual DAG whose reachable terminals yield complete assignments, permit a read-many evaluator on one canonical authenticated assignment, and try to hide its secret output in the DIFFERENCE of two hash-expanded state machines. The read-many representation allows reuse of the same source input coordinate across gates without enumerating all residual functions. Exact syntactic reachability no longer implies there is a consistent complete assignment. Rather than independently selectable local gate labels, attempt to bind both evaluator states to a single input fingerprint, with deliberately divergent decoy states even on rejecting prefixes, and apply only a terminal correction. This avoids relying on a public prefix test or the prior read-once representative search. The unmodified relaxed-path evaluator remains subject to the recorded consistency/splice attack and is rejected before implementation. The repair must show an executable hash-only correlation for unknown source assignments.
+
+## 1. What a fused pair would need
+
+Choose K uniformly in {0,1}^lambda, D=S XOR XOF_wrap(ctx,K,len(S)). Let L,R be two serialized evaluator descriptions generated without an original witness. The target is
+
+    E_L(L,w) XOR E_R(R,w) = R_x(w)*K.
+
+Multiplication by the Boolean bit means either the zero string or K. If obtained with actual PPT evaluation, this is functionally sufficient for every-witness recovery, without requiring equal intermediate states. It also gives a simple reference distribution: for a fresh truly random mask function U on complete inputs, the ideal outputs are (U(w), U(w) XOR R_x(w)*K). That reference is not a sampler of polynomial public descriptions. It does not prove the joint distribution of L,R hides K. Ordinary two-server function secret sharing protects a single evaluator description, not both descriptions and all code in the same adversary's view. Fusing the two into a public program without a proven obfuscation mechanism does not change that view. No assumption of full-public function hiding is introduced as an independent foundation.
+
+Consider first a pair-state expansion where equality of states means both parties thereafter use identical deterministic transitions for any common continuation. This includes the exact same-public-continuation regime of a point-function-style hash tree. If two states are equal at a prefix p, every continuation through that prefix has equal final outputs and hence zero XOR (provided finalization also uses identical public data). For nonzero K and correctness this implies p has no valid completion. If the compiler additionally arranges equality for EVERY prefix having no valid completion, a public observer with both initial states can recover an ORIGINAL witness whenever one exists: at each step compute both child pairs and follow any unequal pair. Induction gives a valid full assignment at depth n. This requires O(n) expansions, not exponential tree enumeration. This is an actual witness-finding consequence of the specified exact prefix invariant, not an unauthorized recovery attack or a proof of hardness of the original source distribution. The relation may even be easy on some instances. However one cannot assume such a compiler exists before the evidence is available. The invariant is not a generic consequence of function sharing.
+
+The proposed change is to allow unequal paired states on prefixes with no valid completion, so no such greedy decision oracle exists. This requires confluence to zero XOR on complete rejecting inputs, not on every rejecting prefix. Try computing corrections per machine state and transition, rather than per full path.
+
+## 2. Read-many machine and an attempted global-input repair
+
+Grant a bounded deterministic verifier computation on a complete source witness and, if useful, its full canonical execution trace. Local circuit equations can be checked on the extended input; the original witness is its projection, and the trace must be exact. This is just a representation choice, not a weaker challenge relation. A read-many binary program has nodes labelled by coordinates i and edges b=0,1. A legal evaluation follows the edge w_i at every occurrence of i. An adversary given the two public state-update routines can instead choose an edge sequence. A path to an accepting terminal in the relaxed graph is not sufficient evidence. For example the predicate z AND NOT z has no valid assignment but permits the relaxed path taking z=1 and then z=0. If the correction returns K merely because this path reaches the accepting terminal, it is a FALSE recovery. This is the existing splice regression; do not implement or scale this version.
+
+Repair proposal: use a single fingerprint of the COMPLETE canonical assignment in every hash expansion. It is not a source secret. With injective encodings and separated domains, let
+
+    t = H_input(ctx,w),
+    F_t(s) = H_expand(ctx,t,s).
+
+For a state q with a pair of lambda-bit seeds a_q,b_q, try to arrange a fixed next-pair XOR difference delta_{q,i,v} when the read of coordinate i has value v. The layer/edge identity is also in the hash domain, omitted in F_t for notation. A candidate serialized correction consists of a word c_{q,i,v} so that the next seed pair is
+
+    a' = F_t(a_q),
+    b' = F_t(b_q) XOR c_{q,i,v}.
+
+The intended difference is a' XOR b'=delta_{q,i,v}. This is a concrete paired hash expansion with public state correction, and the fingerprint changes both states nonlinearly. The fixed difference is a proposed invariant for joining distinct path states and applying one shared terminal correction. The initial pair, per-edge correction words and terminal masks would be serialized by Build; the missing operation is computing the corrections before the actual w is known.
+
+The fingerprint alone does not authenticate each chosen read. An attacker can retain t while changing one edge choice, because it can execute the exact public update equation without the conditional read. A proof that t is a commitment to a complete assignment, checked by honest code, does not prevent this. To give the repair its best chance, suppose the hash correction actually has to satisfy the invariant only for legal full inputs with the specified read, and inconsistent choices should not reach a usable endpoint. The next subsection tests whether the fixed correction is even correct on two different legitimate fingerprints. This is separate from the already known relaxed-path splice.
+
+## 3. Path-independent corrections versus legal full-input dependence
+
+For one edge traversed with the same nonidentical seed pair a_q != b_q on two fixed distinct fingerprints t_0,t_1, the correctness equations require
+
+    c = delta XOR F_{t_0}(a_q) XOR F_{t_0}(b_q)
+      = delta XOR F_{t_1}(a_q) XOR F_{t_1}(b_q).
+
+In the ideal independent hash-domain diagnostic, the four encoded inputs are distinct and their lambda-bit outputs independent uniform, for a pair and tags fixed independently of the fresh expansion domain. The equality holds with probability exactly 2^(-lambda). The same calculation holds for path-dependent seed pairs if both pairs are nonidentical and fixed independently of this fresh domain: distinct t values keep the two pairs disjoint. Thus replacing fixed node seeds with previous-layer seeds does not repair a shared fixed XOR correction under this independence condition. This is a correctness diagnostic for the proposed invariant, not an attack on all FSS constructions or on concrete SHA. It does not cover adaptively correlated seed selection based on the same fresh hash domain; such a correlated sampler would need an actual algorithm and joint analysis.
+
+The special case a_q=b_q makes the difference identically c, independently of the input, so it provides no fingerprint-dependent enforcement at that step. Deliberately using equal inputs on rejecting paths would return to the prefix-equality test if rejection were exactly detectable there; using equal inputs everywhere would give a public route to the specified difference. No claim that equality at one node alone breaks an arbitrary construction.
+
+Try the actual correction as a public function of t:
+
+    c(t)=delta XOR F_t(a_q) XOR F_t(b_q).
+
+If both node seeds and delta are public, the opener computes it, and the adversary also computes it for any t. The difference becomes exactly delta for any t and any selected edge. This restores correctness of the proposed invariant but removes precisely the fingerprint-dependent selection which was supposed to exclude inconsistent paths. The source-independent relaxed-path attack applies again. If delta or one seed is hidden, the displayed formula does not implement public c(t). Publishing just a hash commitment to that hidden input supplies no evaluation. Hiding c(t) inside an evaluator accessible only on a legal read is the missing mechanism, not a solution. Enumerating corrections for complete t values is not PPT in general and does not preserve future-source completeness. A public proof of correct c(t) is not a source-conditioned release of its value.
+
+One conceivable genuinely different continuation would construct two *jointly sampled*, publicly serialized hash evaluators that avoid imposing fixed local XOR differences at all. They would use a correlated nonlinear state law depending on the entire input, with decoy divergent prefixes, and an executable terminal decoder whose correctness holds for every accepting complete original trace. That decoder must not reveal K on any relaxed path or arbitrary states in its published routines. The crucial missing equation is an actual witness-free sampler for the pair descriptions with a full-public simulator/reduction, rather than postulating correlated random functions whose difference is R_x(w)*K. The particular fresh-domain fixed-correction repair above is not that sampler. Do not continue by larger seed fixtures, tag length, more hash placements, a different coefficient basis, or reimplementing the relaxed-path regression.
+
+## 4. Security and endpoint scope
+
+Even functional fused pair evaluation would need arbitrary-QPT security for both descriptions together, native VK/message, D, statement, context, source commitments, arbitrary auxiliary dependence and retained source coins, sibling capsules and selective openings. One-key privacy, an ideal hidden evaluator, an adversary required to supply a path or queries, or a proof based on classical rewinding is insufficient. The ideal-hash equality computation above is not QROM programming or a concrete SHA theorem. No native signature, actual original verifier, malicious setup protocol, or full-public simulator implemented. No generic impossibility claim.
+
+Retain all three independent ORIGINAL sufficient grounds: relevant same-anchor strictly greater exact BTC cumulative work, finite authenticated missing/invalid burn authorization, qualified Syscoin history inconsistency/tag fault at actual required LC depth. No higher SYS work, extra notary, common witness, independent puzzle, source-secret retention, online issuer, lattice/DL foundation, new opcode or on-chain source verifier. R316 coverage-only correction and R225 explicit slot-global veto versus truly activation-bound native message remain. Preserve complete carrier and tag typing, source/claim/ancestry/replay/window/graph binding, one-honest erased N-of-N distinct from initiation and watchers, all frozen contributions opening on one original challenge, malicious setup/abort and pre-funding correctness/DA, network and censorship assumptions, arbitrary recovery and same-message accepted-native forgery. No qualifying notification, ordinary PR comment, production change or deployment claim.
