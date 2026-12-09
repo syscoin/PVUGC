@@ -2,11 +2,11 @@
 
 Updated: 2026-12-09T05:54:53Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
-Phase: recover the newer 2,490-byte model and prioritize its security repair.
+Phase: beat the live officially verified Yukon record; historical structural research retained.
 
-## Latest user direction
+## Latest user direction (2026-12-09)
 
-The dot found a layout below 2,500 bytes but below the required security. Repair that construction if possible while preserving the original security and resource requirements; otherwise develop another construction. Do not lower the target to count a small insecure layout as success.
+Beat the live verified full-track score, even by a one-byte signature saving or a same-size program-byte tiebreak. The original <=2499-byte goal is a stretch goal. The user authorizes normal upstream submission of a qualifying, fully checked result, not merging or promotion. Prioritize proven upstream constructions and maintain all security/resource requirements. Historical notes below retain their original scope and targets.
 
 ## Leading repair target
 
@@ -112,3 +112,8 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## SHRINCS verifier lanes and SHA/SHAKE choice
 
 [Source review, independent checks and recommendation](notes/sha-wots-verifier-review-20261209.md). Core #636 c5d311c and zkOS #30 2cc8527 preserve SHA-256 transcripts; no concrete new defect found in scoped review. Core executed 10,502 exact-source WOTS comparisons, plus 4,096 paired-block and 1,024 double-SHA batches per backend, in scalar and actual SHA-NI modes; all source blobs verified. Rust/full-admission and new timing benchmarks not executed here; hosted CI still queued. Retain SHA-256 SHRINCS and Sentry's existing SHAKE256 scheduled WOTS (already four/eight SIMD lanes); both have 16-byte chain values, and a hash-family swap adds no security bits or size reduction by itself. New Keccak/SHAKE profiles merit matched-strength native/WASM/prover evaluation. Clarified older actual host pin 2b7a82e is uncached, unlike newer cached verifier/guest revisions. Original Yukon research and release pins remain unchanged.
+
+
+## R13 — first record-oriented executable image experiment
+
+[Report and candidate files](runs/20261209T1800Z-r13-image-golf-a94c/REPORT.md). Verified upstream S=2761, A=26510, C=552200 at 4d4e1d005bb823f9916a8b0e4ff76532a072825a; open #722 claims S=2760/A=24677, #719 claims S=2761/A=24612, neither scored at recheck. Changed signer startup table bias 63→33 to enable 80-word backward references. Exact 24-instruction decoder subset emulation reproduces all 738 table words, 720 stores and final SP; signer image loses 128 bytes, decoder costs 255 fewer steps, projected A=26382 at unchanged S. Candidate Lean sources/claim preserved, **not kernel checked or officially verified**. No upstream PR. Local Lean/Yukon/isolated verifier unavailable (GitHub DNS failure from shell); use pinned supported host. Competing pending claims are already substantially smaller, so recheck them and prefer adapting their accepted source before spending time verifying an obsolete tiebreak. Historical structural work remains separate.

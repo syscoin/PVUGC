@@ -1,23 +1,43 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T14:53:08.031900+00:00",
-  "run_id": "20261209-r4-partition-8f2a",
+  "updated_at": "2026-12-09T18:00:58Z",
+  "run_id": "20261209T1800Z-r13-image-golf-a94c",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "fcc7929e04a913eca73ae176279d0021f0d88fad",
-  "phase": "nonreconvergent_forest_rejected_conditional_screen",
+  "phase": "verified_record_optimization_partial",
   "active_research_run": null,
   "target": {
-    "maximum_signature_bytes": 2499,
-    "genuinely_stateless": true
+    "genuinely_stateless": true,
+    "goal": "beat_live_official_verified_score",
+    "priority": "signature_bytes_then_program_bytes",
+    "stretch_maximum_signature_bytes": 2499,
+    "upstream_submission_authorized_after_qualification": true
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "b33997e186d905c257f88c27c3fb08a79c5605c3",
-    "comparison_pr": 698,
-    "comparison_commit": "ff48d4aa0c615a2b764e5d5953c978b2abf8312e",
-    "comparison_revision_status": "rechecked_open_at_recorded_head"
+    "contract_commit": "5be167ae2c3057c6dca055f72eaab0b6c244ae14",
+    "promoted_source": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+    "verified": {
+      "S": 2761,
+      "A": 26510,
+      "C": 552200,
+      "score": 185287600014,
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/709#issuecomment-7558441233"
+    },
+    "pending": [
+      {
+        "pr": 722,
+        "S": 2760,
+        "A": 24677
+      },
+      {
+        "pr": 719,
+        "S": 2761,
+        "A": 24612
+      }
+    ]
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
@@ -57,8 +77,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "correlated_lane_code_or_outer_position_reallocation",
-    "action": "Read runs/20261209-r4-partition-8f2a/RESEARCH.md. Explore cross-lane frameproof constraints or changed digest/outer position allocation. Count residual same-route max-coverage and acceptance, not just complete repeat mixing; no independent uniform extra filter as repair.",
+    "kind": "live_verified_baseline_and_full_checker",
+    "action": "Recheck #722/#719 and current verified leader. If stronger verified candidate, optimize its startup/machine image or complete signature encoding instead. Supported host required for full checker.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -75,39 +95,24 @@
     ]
   },
   "current_search": {
-    "partition": "independent forest conditional count",
+    "partition": "signer codec fixed-delta bias 0..127",
     "completed_ranges": [
       {
-        "heights": [
-          4,
-          15
+        "bias": [
+          0,
+          127
         ],
-        "edge_caps": [
-          2,
-          9
-        ],
-        "guard_caps": [
-          8,
-          20
-        ],
-        "sum_range": "1..floor((hc+g+1)/2)",
-        "lane_counts": [
-          2,
-          6
-        ],
-        "profiles": 192,
-        "rows": 6384,
-        "exhaustive_tiny_families": 6
+        "legal_inplace": 60,
+        "seed": null
       }
     ],
-    "next_cursor": null,
-    "seed": null
+    "next_cursor": null
   },
   "current_proof": {
-    "file": null,
-    "theorem": null,
+    "file": "runs/20261209T1800Z-r13-image-golf-a94c/candidate/submission/Solution.lean",
+    "theorem": "ShrincsGolf.Challenge.certificate",
     "remaining_goals": [
-      "Actual hash framing, fixed-root binding, digest acceptance, strong unforgeability, keygen/sign exponential moments and all-message completeness, RV64IM cycle/termination proofs."
+      "Rebuild modified signer image symbolic block proofs, data and boot lemmas, complete certificate and official verifier. Reconfirm competitive score before submission."
     ]
   },
   "checkpoint_policy": {
@@ -450,5 +455,33 @@
     "actual_private_host_base_prefix_cached": false,
     "later_verifier_prefix_cached": true,
     "next": "Complete hosted CI, full host admission replay and supported-architecture qualification. Compare any future SHAKE profile with optimized multi-lane implementations and matched parameters. Preserve original Yukon research and release pins."
+  },
+  "record_image_optimization": {
+    "run": "runs/20261209T1800Z-r13-image-golf-a94c",
+    "source": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+    "source_commit": "66b0441c60a76625553755de84a0520917c67015",
+    "candidate": {
+      "S": 2761,
+      "A": 26382,
+      "score": 185287599886,
+      "byteSavings": 128,
+      "B": 33,
+      "stream": 1581,
+      "padded": 1584,
+      "data": 1728,
+      "base": "0xfff940",
+      "inplaceMargin": 4,
+      "decoder": {
+        "steps": 12853,
+        "loads": 1703,
+        "stores": 720,
+        "tableWords": 738,
+        "finalSP": "0xffe8f0"
+      }
+    },
+    "qualified": false,
+    "proof_status": "mechanically adapted existing Lean source; kernel unchecked",
+    "reproduction": "node reproduce.mjs /path/to/upstream-checkout /path/to/run/candidate",
+    "next": "Recheck #722/#719 and current verified leader. If stronger verified candidate, optimize its startup/machine image or complete signature encoding instead. Supported host required for full checker."
   }
 }
