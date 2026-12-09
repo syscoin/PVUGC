@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:08:00Z",
-  "run_id": "20261209-r3-topology-c4e1",
+  "updated_at": "2026-12-09T09:14:00Z",
+  "run_id": "20261209-r4-partition-8f2a",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "fcc7929e04a913eca73ae176279d0021f0d88fad",
-  "phase": "local_route_merge_obstruction_and_split_code_screen",
+  "phase": "nonreconvergent_forest_rejected_conditional_screen",
   "active_research_run": null,
   "target": {
     "maximum_signature_bytes": 2499,
@@ -35,7 +35,7 @@
     "prior_test_outputs": "imported_not_rerun",
     "new_research_experiments_run": true,
     "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin",
-    "new_research_scope": "Exact integer local coverage and split group DP, tiny exhaustive checks, no Lean or signer"
+    "new_research_scope": "Exact integer coefficient/DP screen, six brute crosschecks, no Lean or cryptographic signer."
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -45,7 +45,8 @@
     "Made the security-shortfall repair the first research target while keeping the original target",
     "Reproduced balanced central count and six tiny exhaustive crosschecks; screened 98 uniform fixed sums and 0..11 hypothetical independent labels",
     "Derived distribution-independent average cover lower bound for balanced sum=97 conditional iid model",
-    "Exact local bottom-substitution counts for all sums 0..97, four tiny exhaustive families; two fixed-sum group screen and local middle-substitution rejection of nine-bit top-only repair."
+    "Exact local bottom-substitution counts for all sums 0..97, four tiny exhaustive families; two fixed-sum group screen and local middle-substitution rejection of nine-bit top-only repair.",
+    "Constructed non-reconvergent fixed-root forest wire/cost model and exact 192-profile/6384-row conditional coverage screen with 6 exhaustive small cross-checks. Optimistic exponent upper bound 107.375 over scanned family; independent digest-gate repair contradicts completeness in this model."
   ],
   "unresolved": [
     "Two-disclosure coverage in the 2490 construction; authenticated route diversity and its full accounting",
@@ -56,8 +57,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "authenticated_position_partition_or_sparse_owner_topology",
-    "action": "Read runs/20261209-r3-topology-c4e1/RESEARCH.md. Explore position partitioning or sparse authenticated owner transitions preserving route diversity without multiplying eager build; run exact local substitution screen at all rounds. Do not reuse one WOTS leaf for distinct lower roots.",
+    "kind": "correlated_lane_code_or_outer_position_reallocation",
+    "action": "Read runs/20261209-r4-partition-8f2a/RESEARCH.md. Explore cross-lane frameproof constraints or changed digest/outer position allocation. Count residual same-route max-coverage and acceptance, not just complete repeat mixing; no independent uniform extra filter as repair.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -74,32 +75,29 @@
     ]
   },
   "current_search": {
-    "partition": "local route substitution, two fixed-work groups",
+    "partition": "independent forest conditional count",
     "completed_ranges": [
       {
-        "sum": [
-          0,
-          97
+        "heights": [
+          4,
+          15
         ],
-        "label": [
+        "edge_caps": [
+          2,
+          9
+        ],
+        "guard_caps": [
           8,
-          30
-        ]
-      },
-      {
-        "groupA": [
-          0,
-          97
+          20
         ],
-        "groupB": [
-          0,
-          38
+        "sum_range": "1..floor((hc+g+1)/2)",
+        "lane_counts": [
+          2,
+          6
         ],
-        "totalMax": 97,
-        "label": [
-          0,
-          11
-        ]
+        "profiles": 192,
+        "rows": 6384,
+        "exhaustive_tiny_families": 6
       }
     ],
     "next_cursor": null,
@@ -108,7 +106,9 @@
   "current_proof": {
     "file": null,
     "theorem": null,
-    "remaining_goals": []
+    "remaining_goals": [
+      "Actual hash framing, fixed-root binding, digest acceptance, strong unforgeability, keygen/sign exponential moments and all-message completeness, RV64IM cycle/termination proofs."
+    ]
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -117,7 +117,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "63d8d5c66c8fff91e78b99e607e86030d55d993e",
+  "previous_verified_checkpoint": "fe7410c71b48f0179d1b018743105a5c802f5bd5",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -144,6 +144,15 @@
     "term_scope": "one idealized conditional fixed-target contribution, not overall security",
     "lead": "Approximately ten independently authenticated route-diversity bits without ten extra siblings, or another two-disclosure-resistant topology.",
     "lead_status": "hypothesis_only_single_term_comparison_not_a_scheme",
-    "latest_result": "Previous sum86 b9 fails local route substitution even with persistent labels in the conditional model. Top-only labels require >=17 for unsplit local-bottom and repeat screens; two fixed sums plus b10 pass four limited screens, but no real routing mechanism."
+    "latest_result": "Independent non-reconvergent forest eliminates modulo-owner convergence, but independent uniform lanes permit complementary disclosures. New 2495B model (2046 modeled verification compressions; 325075 FTS build + group hashes) fails conditional fixed-pair gate at 106.8053; optimistic family upper bound 107.375. Not full SUF."
+  },
+  "rejected_forest": {
+    "wire_bytes": 2495,
+    "modeled_verify": 2046,
+    "modeled_fts_build": 325075,
+    "modeled_group_hashes": 2,
+    "conditional_event_exp": 106.80531768443623,
+    "optimistic_family_exp_upper": 107.375,
+    "scope": "uniform independent lane fixed sums, not full security"
   }
 }

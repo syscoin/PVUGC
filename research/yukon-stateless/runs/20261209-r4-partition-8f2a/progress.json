@@ -1,9 +1,31 @@
 {
-  "status": "active",
+  "status": "complete",
   "source_head": "4cb68787c413364421d88e524268ef1e84a032be",
   "contract": "b33997e186d905c257f88c27c3fb08a79c5605c3",
-  "candidate": "2490",
-  "partition": "joint outer routing / sparse transition accounting",
-  "plan": "Inspect actual reference outer binding; derive and screen a different owner topology that charges route entropy and build cost. Test independent FTS partition alternative if direct retention fails.",
-  "next": "Read reference Match/SkelScheme and SkelParams; derive build/route constraints. Publish exact screen and rejection reasons."
+  "candidate": "forest-2495-rejected",
+  "partition": "independent non-reconvergent binary forest",
+  "completed": {
+    "heights": [
+      4,
+      15
+    ],
+    "edge_caps": [
+      2,
+      9
+    ],
+    "guard_caps": [
+      8,
+      20
+    ],
+    "sum_range": "1..floor((hc+g+1)/2)",
+    "lane_counts": [
+      2,
+      6
+    ],
+    "profiles": 192,
+    "rows": 6384,
+    "exhaustive_tiny_families": 6
+  },
+  "seed": null,
+  "next": "Correlated frameproof lane code with exact acceptance/coverage accounting, or outer-position reallocation. Read RESEARCH.md. No live process required."
 }
