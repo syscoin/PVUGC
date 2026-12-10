@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T18:46:10.100Z",
+  "updated_at": "2026-12-10T18:59:02Z",
   "run_id": "20261210T1803Z-r38-split-prefix-7c2e",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -17,19 +17,18 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
-    "promoted_source": "7a9af5365f950889022925a5482258f7a521ea47",
+    "contract_commit": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
+    "promoted_source": "bbd1a4b13a16d47abbfaf007bdcade4c51523b6d",
     "verified": {
-      "pr": 775,
+      "pr": 784,
       "S": 2759,
-      "A": 22758,
+      "A": 22593,
       "C": 551800,
-      "score": 185153378534,
-      "verified": true,
-      "head": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
-      "contractCommit": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
-      "promoted_head": "7a9af5365f950889022925a5482258f7a521ea47",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/775#issuecomment-7591593862"
+      "score": 185153378369,
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/784#issuecomment-7596242829",
+      "head": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
+      "contractCommit": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
+      "verified": true
     },
     "pending": [
       {
@@ -92,7 +91,7 @@
         "verified": false
       }
     ],
-    "verified_source": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
+    "verified_source": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -2013,5 +2012,40 @@
     "note": "Published through official Yukon submit at the user's request. Full official verification is pending; no verified win is claimed.",
     "report": "research/yukon-stateless/runs/20261210T1845Z-r38-upstream-792/REPORT.md",
     "next_action": "Observe existing upstream #792 and official verifier48619733416, repair any actual checker failure from exact source, retain attribution, avoid duplicate upload. This is a pending submission, not an accepted result."
+  },
+  "r39": {
+    "pr": 784,
+    "S": 2759,
+    "A": 22593,
+    "C": 551800,
+    "score": 185153378369,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/784#issuecomment-7596242829",
+    "contract": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
+    "promoted": "bbd1a4b13a16d47abbfaf007bdcade4c51523b6d",
+    "candidate": {
+      "S": 2759,
+      "C": 551800,
+      "A": 22591,
+      "layout": {
+        "message": 48,
+        "secret_key": 0,
+        "public_key": 32,
+        "signature": 80
+      },
+      "score": 185153378367,
+      "images": {
+        "keygen": 4773,
+        "sign": 11887,
+        "verify": 5931
+      },
+      "status": "WIP; not kernel checked or submitted"
+    },
+    "run": "runs/20261210T1859Z-r39-verified784-2d51",
+    "existingOfficial": {
+      "pr": 792,
+      "run": 48619733416,
+      "status": "running; now overtaken; do not duplicate"
+    },
+    "next": "Read R38 actual verifier output; qualify exact R39 before upload; refresh record."
   }
 }

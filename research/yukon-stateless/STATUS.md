@@ -1,5 +1,9 @@
 # Current research status
 
+## R39 — verified #784 overtakes submitted R38
+
+#784 now verified and promoted S2759/A22593/C551800, score185153378369. R38 #792 remains under official verification but is 163 program bytes behind. New fourteen-file R39 WIP overlay S2759/A22591/C551800, score185153378367: exact finite byte replay restores 1424 bytes, all Lean token offsets match. Not kernel checked, no new submission. Independent R38 policy and isolation passed; verifier running. [Report](runs/20261210T1859Z-r39-verified784-2d51/REPORT.md).
+
 ## R38 is published upstream as #792
 
 The user requested immediate upstream publication. The normal official Yukon CLI has now submitted the exact R38 candidate as [Layr-Labs/shrincs.golf #792](https://github.com/Layr-Labs/shrincs.golf/pull/792), submission `eb5fccf2-21fe-45a1-893b-cc5859bfbfd0`, under `sidhujag`. The public note explicitly states that complete verification is pending. Candidate claim: **S2759/A22756/C551800**, two program bytes below the accepted #775 baseline.

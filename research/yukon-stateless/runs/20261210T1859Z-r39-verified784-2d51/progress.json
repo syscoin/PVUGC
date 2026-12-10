@@ -1,21 +1,28 @@
 {
-  "status": "active",
-  "baseline": {
-    "pr": 784,
-    "contract": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
-    "promoted": "bbd1a4b13a16d47abbfaf007bdcade4c51523b6d",
+  "status": "complete_wip",
+  "base": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
+  "candidate": {
     "S": 2759,
-    "A": 22593,
     "C": 551800,
-    "score": 185153378369,
-    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/784#issuecomment-7596242829"
+    "A": 22591,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    },
+    "score": 185153378367,
+    "images": {
+      "keygen": 4773,
+      "sign": 11887,
+      "verify": 5931
+    },
+    "status": "WIP; not kernel checked or submitted"
   },
-  "parent": "3e6b6765acda5c489ac2784d53e95a9c158dde82",
-  "existing": {
+  "next": "Await actual R38 proof diagnostics; qualify R39 exactly before submission; refresh floor.",
+  "existingOfficial": {
     "pr": 792,
-    "officialRun": 48619733416,
-    "independentRun": 48612688715,
-    "status": "both running; do not duplicate or upload again; R38 already submitted before full proof and overtaken"
-  },
-  "next": "Inspect exact accepted #784 image and decoder; screen embedded-data compression or safe padding trim, check proof continuity and preserve reproducible code/evidence; no unchecked upstream upload."
+    "run": 48619733416,
+    "status": "running; now overtaken; do not duplicate"
+  }
 }
