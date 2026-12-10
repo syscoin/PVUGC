@@ -1,5 +1,5 @@
 {
-  "status": "source_port_complete_uncompiled",
+  "status": "source_port_complete_ci_queued",
   "observedHead": "58f6a19347011cbf9f7955df68a791f76f4bef68",
   "verifiedFloor": {
     "pr": 785,
@@ -33,5 +33,14 @@
     "wholeSolution": "uncompiled",
     "axioms": "not audited"
   },
-  "next": "Qualify exact R42 source using pinned stock CI; monitor R40 and #792; refresh official verified floor and all proof gates before submission. #799 ties R40 if accepted."
+  "next": "Qualify exact R42 source using pinned stock CI; monitor R40 and #792; refresh official verified floor and all proof gates before submission. #799 ties R40 if accepted.",
+  "independentCI": {
+    "workflowCommit": "8ee4aa8c301f68995f35181553389af482ee4f39",
+    "branch": "ci/yukon-r42-verify-20261210",
+    "runId": 48658563887,
+    "jobId": 149552946991,
+    "status": "queued",
+    "url": "https://github.com/syscoin/PVUGC/actions/runs/48658563887",
+    "qualification": false
+  }
 }

@@ -7,7 +7,7 @@
   "research_root": "research/yukon-stateless",
   "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
   "phase": "qualify_current_record_candidate",
-  "active_research_run": "20261210T2003Z-r40-verified785-screen-64ce",
+  "active_research_run": "20261210T2157Z-r42-798-proof-port-38be",
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
@@ -2096,5 +2096,14 @@
     "fullSolution": false,
     "sourcePolicy": false,
     "finalAxiomAudit": false
+  },
+  "r42_independent_ci": {
+    "workflowCommit": "8ee4aa8c301f68995f35181553389af482ee4f39",
+    "branch": "ci/yukon-r42-verify-20261210",
+    "runId": 48658563887,
+    "jobId": 149552946991,
+    "status": "queued",
+    "url": "https://github.com/syscoin/PVUGC/actions/runs/48658563887",
+    "qualification": false
   }
 }

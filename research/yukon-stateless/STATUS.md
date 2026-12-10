@@ -4,6 +4,8 @@
 
 #785 remains verified S2759/A22534. R42 conditional S2758/A25872 (two own program bytes); 13 overlay paths, all 94 finite token conditions and 1424 reconstructed bytes checked; updated 14461 startup cost and both callers, no Lean/policy/axiom pass. #799 independently claims same R40 S2759/A22532, unverified. R40 queued, R39 verifier running, #792 awaiting official receipt. [R42 report](runs/20261210T2157Z-r42-798-proof-port-38be/REPORT.md).
 
+Independent exact R42 [run 48658563887](https://github.com/syscoin/PVUGC/actions/runs/48658563887), job 149552946991, at pinned workflow commit `8ee4aa8c301f68995f35181553389af482ee4f39` was observed queued; no steps or verification result yet. Existing R40, R39 and official #792 jobs preserved. No new upstream submission. 
+
 ## R41 — independent pending 2758 frontier screen
 
 #785 remains verified S2759/A22534; #798 pending S2758/A25874. Exact byte DP and baseline Lean offsets independently checked: 125→124 bytes per shared stream, conditional A25872 (two program bytes), 3870→3874 unsplit steps, no relocation. Image-only WIP, no full proof or official result. R40 queued; R39 and #792 running. [R41 report](runs/20261210T2103Z-r41-2758-frontier-29c1/REPORT.md).
