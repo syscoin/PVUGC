@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-10T07:04:04.993126+00:00",
+  "status": "Selected source-only hybrid adopted; source reconstruction/policy pass; full hybrid Solution and final audit pending",
+  "base_head": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "base_officially_verified": true,
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "previous_r25_tree_preserved": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "claim": {
+    "S": 2760,
+    "C": 552000,
+    "A": 23356,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "image_bytes": {
+    "keygen": 4974,
+    "sign": 12391,
+    "verify": 5991
+  },
+  "improvement_vs_accepted_record_bytes": 38,
+  "own_prefix_dictionary_contribution_bytes": 2,
+  "inherited_accepted_keygen_saving_vs_r25_bytes": 62,
+  "source_policy": {
+    "bytes": 15028486,
+    "claim": {
+      "A": 23356,
+      "C": 552000,
+      "S": 2760,
+      "layout": {
+        "message": 48,
+        "public_key": 32,
+        "secret_key": 0,
+        "signature": 80
+      }
+    },
+    "errors": [],
+    "files": 993,
+    "ok": true
+  },
+  "source_file_count": 982,
+  "source_bytes": 15028486,
+  "exact_accepted_replacements": [
+    "ShrincsGolfCandidate/Match/Machine/ImgKeygen.lean",
+    "ShrincsGolfCandidate/Match/Machine/KgDec.lean",
+    "ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+    "ShrincsGolfCandidate/Match/Machine/KeygenTop.lean",
+    "ShrincsGolfCandidate/Match/Machine/TreeAllAt.lean"
+  ],
+  "getd_header_repairs_checked_and_included": 4,
+  "bounded_pairEJ3_preserved": true,
+  "pending_pairEJ2_not_included": true,
+  "shared_checkout_adopted": true,
+  "hybrid_runtime_checked": false,
+  "full_certificate_checked": false,
+  "final_certificate_axiom_audit_checked": false,
+  "official_verifier_accepted": false,
+  "historical_component_receipts_preserved_with_original_identity": true,
+  "shared_overlay_adoption_receipt": "toolchain/retarget738-overlay-copy.json",
+  "shared_overlay_adoption_receipt_sha256": "a73356b2d87a06aa945d234fd2355db195eb302dc15e4757ab51007a04d27dc8",
+  "metadata_refreshed_utc": "2026-12-10T07:11:01.619292+00:00"
+}
