@@ -1,17 +1,118 @@
 {
-  "status": "active",
-  "sourceHead": "503b70ba83f5bd0375ae489412f8cc10a100437d",
-  "contract": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
+  "status": "active_ci",
+  "sourceHead": "8f5d0fa424dae2d9e611329081011df1cf03d48d",
+  "acceptedBase": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
   "promoted": "7a9af5365f950889022925a5482258f7a521ea47",
-  "verified": {
-    "pr": 775,
-    "S": 2759,
-    "A": 22758
-  },
   "candidate": {
-    "id": "R37",
+    "id": "R38",
     "S": 2759,
-    "A": 22756
+    "A": 22756,
+    "C": 551800,
+    "score": 185153378532,
+    "sourceCommit": "8ab6feb6a7f4b698063930a247ff5714413bd5ed",
+    "manifestCommit": "8f5d0fa424dae2d9e611329081011df1cf03d48d",
+    "sourcePolicy": "pending",
+    "fullSolution": "pending",
+    "finalAxiomAudit": "pending",
+    "officialSubmission": false
   },
-  "plan": "Port full-table absolute coordinate invariant from R25 into accepted split TailLZ; retain frame below tail start and original output theorem. Generate exact finite offsets from changed stream; adapt callers if possible. No duplicate R35 verifier; local compiler absent. Authenticated CI route ready only after full proof gates."
+  "ci": {
+    "commit": "b38a2a4067d62de0955d76b10fa058de4529c757",
+    "run": 48612688715,
+    "jobs": [
+      {
+        "id": 149389033993,
+        "status": "in_progress",
+        "conclusion": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the recorded research snapshot",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the exact trusted contract",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Record runner resources and prepare disk space",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "name": "Reconstruct and validate the exact candidate source",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Restore the pinned trusted dependency cache",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Install pinned host Go toolchain",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Provision the stock isolated checker",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Preserve the trusted cache before candidate execution",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Save the trusted dependency cache",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Restart dedicated judge user manager and probe stock isolation",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Run the unchanged isolated verifier on one CPU",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Preserve judge service and kernel diagnostics",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Collect score, proof logs and exact source receipts",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Publish verification evidence",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Check out the exact trusted contract",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Check out the recorded research snapshot",
+            "status": "pending",
+            "conclusion": null
+          }
+        ]
+      }
+    ]
+  },
+  "next": "Inspect exact CI source-policy and Lean diagnostics; no duplicate R38 job; compare current verified floor and use authenticated CLI only after gates pass."
 }

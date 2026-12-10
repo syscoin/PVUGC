@@ -1,5 +1,9 @@
 # Current research status
 
+## R38 — split/unsplit prefix proof and exact CI (2026-12-10)
+
+#775 is promoted at `7a9af536...`; verified S2759/A22758/C551800. The two-byte R37 image optimization now has a 14-file WIP proof/caller/claim overlay: S2759/A22756, score185153378532. Exact 91-token finite checks pass; complete Lean and final axiom audit unchecked. 975 source files pinned; distinct stock-checker CI [48612688715](https://github.com/syscoin/PVUGC/actions/runs/48612688715) running, checkout passed, source-policy and verification pending. R35 diagnostic remains running; no duplicate or cancellation. Auth verified separately; no upstream submission. [Report and exact source](runs/20261210T1803Z-r38-split-prefix-7c2e/REPORT.md).
+
 ## Yukon authentication verified (2026-12-10)
 
 The official CLI authenticated `sidhujag` through the protected repository Actions secret. All steps of [run48608296433](https://github.com/syscoin/PVUGC/actions/runs/48608296433) passed. [Receipt and continuation](runs/20261210T1747Z-yukon-auth-ci-56fc/REPORT.md). Authentication is available for CI submission; R37's full proof and official acceptance remain pending.
