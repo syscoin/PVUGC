@@ -1,3 +1,9 @@
+# BLAKE circuit/prover review — completed source audit
+
+See [REPORT.md](REPORT.md), [findings.json](findings.json), and [checkpoint.json](checkpoint.json) for final results. The candidate remains unqualified. Two profile-binding defects are confirmed at PR20 head ab8fe058803bbfff0ca60b26555a343258cc4bd6. The proposed patch is uncompiled and was not applied to the PR. The independent arithmetic check passed 45,396 cases; no Rust/CUDA/circuit/full-proof execution was performed.
+
+## Earlier in-progress checkpoint
+
 # BLAKE circuit/prover review — active checkpoint
 
 User request: deep dive on BLAKE usage in the circuit and prover, following discussion of seven versus ten rounds and IACR ePrint 2014/1012.
@@ -23,3 +29,4 @@ User request: deep dive on BLAKE usage in the circuit and prover, following disc
 - Save final report, source manifests, executable checks and precise next steps on this branch. Do not modify production release pins or assert qualification.
 
 This checkpoint preserves an ongoing review. Read the subsequent REPORT.md when present. The 2014 paper is evidence of internal permutation structure; no application-level collision or proof forgery has been established by this review.
+
