@@ -674,6 +674,6 @@
     "profiles": 10648,
     "inverseChecks": 394238,
     "verified": false,
-    "next": "Keep active full qualification; retarget generic decoder facts to accepted #746 if it wins; #745 raw tables match."
+    "next": "Keep active full qualification. #746 cancelled, replacement #749 pending S2759/A25264; if accepted compare its changed table and compressed boot against generic decoder; #745 pending same table as #732."
   }
 }
