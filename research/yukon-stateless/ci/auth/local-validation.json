@@ -1,0 +1,23 @@
+{
+  "workflow_sha256": "3678b5dd96a4632d0201ed03d027a4bbb4d8859edb023e6b437092a9959e9f32",
+  "yaml_syntax": "pass",
+  "trigger_and_secret_scope": "pass",
+  "embedded_python_syntax": "pass",
+  "bash_steps": [
+    {
+      "step": "Download and verify the pinned official executables",
+      "bash_syntax": "pass"
+    },
+    {
+      "step": "Verify the expected account using the repository secret",
+      "bash_syntax": "pass"
+    },
+    {
+      "step": "Remove temporary application files",
+      "bash_syntax": "pass"
+    }
+  ],
+  "executed_authentication": false,
+  "published_to_github": false,
+  "stage": "local pre-publication validation"
+}

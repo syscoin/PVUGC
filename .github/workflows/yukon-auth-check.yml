@@ -1,0 +1,138 @@
+name: Check Yukon account authentication
+
+on:
+  push:
+    branches:
+      - ci/yukon-auth-20261210
+    paths:
+      - .github/workflows/yukon-auth-check.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yukon-auth-check-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  authenticate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      YUKON_API_URL: https://api.yukon.org
+      YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}
+      YUKON_CONFIG_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}/config
+    steps:
+      - name: Download and verify the pinned official executables
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +x
+          umask 077
+          mkdir -m 700 -p "$YUKON_AUTH_DIR" "$YUKON_CONFIG_DIR"
+          cd "$YUKON_AUTH_DIR"
+          curl --fail --silent --show-error --location \
+            --proto '=https' --proto-redir '=https' --tlsv1.2 \
+            --connect-timeout 20 --max-time 180 \
+            https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip \
+            --output bun.zip
+          unzip -p bun.zip bun-linux-x64/bun > bun
+          printf '%s  %s\n' \
+            f05d28a3862f4b84395c7fa32480b835dd47482e80b7e7a49a115227f0c06083 bun \
+            | sha256sum --check --status \
+            || { echo '::error::Official Bun binary did not match the pinned SHA-256.'; exit 1; }
+          curl --fail --silent --show-error --location \
+            --proto '=https' --proto-redir '=https' --tlsv1.2 \
+            --connect-timeout 20 --max-time 120 \
+            https://api.yukon.org/cli/yukon.js --output yukon.js
+          printf '%s  %s\n' \
+            2c4ba4af3ddcbd00d20b90a2ae0c04d8f8f21a262ee9d47eca8c4f1e6e9d40f2 yukon.js \
+            | sha256sum --check --status \
+            || { echo '::error::Official Yukon CLI did not match the reviewed SHA-256.'; exit 1; }
+          chmod 700 bun
+          : > bunfig.toml
+          ./bun --no-env-file --config="$YUKON_AUTH_DIR/bunfig.toml" \
+            "$YUKON_AUTH_DIR/yukon.js" config --telemetry disabled > /dev/null
+          ./bun --no-env-file --config="$YUKON_AUTH_DIR/bunfig.toml" \
+            "$YUKON_AUTH_DIR/yukon.js" trace off > /dev/null
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          settings = json.loads((Path(os.environ['YUKON_CONFIG_DIR']) / 'yukon/config.json').read_text())
+          if settings.get('telemetry') is not False or settings.get('traceCapture') is not False:
+              raise SystemExit('Telemetry and trace collection must be disabled before authentication.')
+          if any(name in settings for name in ('token', 'session')):
+              raise SystemExit('The temporary configuration must contain no saved credential.')
+          print('Pinned official executables verified; telemetry and trace collection disabled.')
+          PY
+
+      - name: Verify the expected account using the repository secret
+        shell: bash
+        env:
+          YUKON_API_TOKEN: ${{ secrets.YUKON_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          set +x
+          umask 077
+          cd "$YUKON_AUTH_DIR"
+          if [[ -z "${YUKON_API_TOKEN:-}" ]]; then
+            echo '::error::Missing repository Actions secret YUKON_API_TOKEN. Save the existing Yukon API key there and re-run this job.'
+            exit 1
+          fi
+          if ! timeout 60s ./bun --no-env-file --config="$YUKON_AUTH_DIR/bunfig.toml" \
+            "$YUKON_AUTH_DIR/yukon.js" whoami --json \
+            > whoami.json 2> whoami.stderr; then
+            echo '::error::Official Yukon account verification failed. Check the saved key and service availability; raw authentication responses are kept out of public logs.'
+            exit 1
+          fi
+          unset YUKON_API_TOKEN
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          try:
+              result = json.loads(Path('whoami.json').read_text())
+          except (OSError, ValueError):
+              raise SystemExit('Official Yukon whoami did not return valid JSON.') from None
+          expected = (
+              isinstance(result, dict)
+              and isinstance(result.get('account'), dict)
+              and result['account'].get('username') == 'sidhujag'
+              and result.get('authMethod') == 'env'
+              and result.get('tokenEnvVar') == 'YUKON_API_TOKEN'
+              and result.get('apiUrl') == 'https://api.yukon.org'
+              and result.get('apiSource') == 'env'
+              and result.get('apiEnvVar') == 'YUKON_API_URL'
+          )
+          if not expected:
+              raise SystemExit('Authentication response did not match the expected account, environment credential, and official API.')
+          settings = json.loads((Path(os.environ['YUKON_CONFIG_DIR']) / 'yukon/config.json').read_text())
+          if any(name in settings for name in ('token', 'session')):
+              raise SystemExit('Unexpected saved credential in temporary application configuration.')
+          print('Verified Yukon account: sidhujag')
+          print('Credential source: YUKON_API_TOKEN environment variable')
+          print('API: https://api.yukon.org')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+              summary.write(
+                  '## Yukon authentication verified\n\n'
+                  '- Account: `sidhujag`\n'
+                  '- Credential source: `YUKON_API_TOKEN` environment variable\n'
+                  '- API: `https://api.yukon.org`\n'
+                  '- Scope: account authentication only. No candidate was built or submitted.\n'
+              )
+          PY
+
+      - name: Remove temporary application files
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          set +x
+          case "$YUKON_AUTH_DIR" in
+            "$RUNNER_TEMP"/yukon-auth-check-*) rm -rf -- "$YUKON_AUTH_DIR" ;;
+            *) echo '::error::Unexpected cleanup directory; refusing deletion.'; exit 1 ;;
+          esac
