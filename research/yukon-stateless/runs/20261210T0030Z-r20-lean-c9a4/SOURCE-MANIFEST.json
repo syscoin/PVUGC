@@ -1,0 +1,212 @@
+[
+  {
+    "path": "proofs/FiniteMemory.lean",
+    "sha256": "1167149b3d8124b18673e6b97d18def544be6eba5b40a0019639c47776a67417",
+    "bytes": 2092,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/MemoryBridge.lean",
+    "sha256": "de7605f242d64e5c7c14339b936128937558216a65d8df2e7a4626ed872de5e8",
+    "bytes": 1893,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/DecoderData.lean",
+    "sha256": "8f5214943293315d23fb4086bbdf28cc33952473d6267ebe3e4ca7aa67e81907",
+    "bytes": 23733,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/DecoderTrace.lean",
+    "sha256": "f8fb520138c6b447c55db169141f9f8b63b50298fdd035f9e726bc3f6035c94d",
+    "bytes": 12306,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/SparseTrace.lean",
+    "sha256": "2e8224e662961375a68e23ada1786a7dcc318893a53c841a4c737a9fd74eef94",
+    "bytes": 2197,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/LoadingBridge.lean",
+    "sha256": "700b4081acc3cc445d281a6860ae7289f3ada22d03f7c007f23628ba91c34aca",
+    "bytes": 6105,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/ConcreteLoading.lean",
+    "sha256": "c4a36f26d46a87e9a3b6495712bd7cbfae23b608b76ec5891988828c4251b684",
+    "bytes": 4711,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/LoadingStateCore.lean",
+    "sha256": "79f9e18e22f3b2457a080977d16b22c603589feb39e7997b3056e619964c4226",
+    "bytes": 1335,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/LoadingState.lean",
+    "sha256": "44c53aa153c409d7c869e520af852b96953b6f7c6427076e1e8010c29ec9a31e",
+    "bytes": 3715,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/WordPacking.lean",
+    "sha256": "a015667cfa9b4787b71e811b2f11b3349e1471509342066562b660b9c2882139",
+    "bytes": 2470,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/FiniteAll.lean",
+    "sha256": "20254dd905888ce4cd1420a39a29aeaeb9fb78acd71333dc7eba84dc89e5380a",
+    "bytes": 451,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "wip/PackedMemoryChecks.lean",
+    "sha256": "edbbd93c6dc15f108d239672960c5af89fc24e16006db790c78423adca59f601",
+    "bytes": 1970,
+    "status": "work_in_progress"
+  },
+  {
+    "path": "wip/ActualLoading.lean",
+    "sha256": "0b42f529ddf8946fe1d081675b4bc26ca280cd91ac63aa9ee2e450c315659b3c",
+    "bytes": 4681,
+    "status": "work_in_progress"
+  },
+  {
+    "path": "proofs/ShrincsGolfCandidate/R19/DecoderPrefix.lean",
+    "sha256": "865f58aa73145be09b2aaad6c14e3f70fd2b254ad5ea248fddb49430d3df4071",
+    "bytes": 4641,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/LocalOverlay.lean",
+    "sha256": "0a92bf6600469cd1c4315574df000b93d7849b1e270e687ad18c6d4961ced71e",
+    "bytes": 8172,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "proofs/LocalCoverage.lean",
+    "sha256": "bfd3004f14e15cd6e758c973b606054a25bcae17b0cd3026aa71896876429f1f",
+    "bytes": 5092,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "decoder-tools/generate_sparse_sign.py",
+    "sha256": "d2298f024458f2746ceafd744a59a16f5b7d021ff2edfc136d5e2a2e70d4d44d",
+    "bytes": 5080,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "decoder-tools/generate_sparse_modules.py",
+    "sha256": "97dbe7708b6cb041f58d6da3fb5348853e935c5e14ed14092203a512afbaad24",
+    "bytes": 3101,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "decoder-tools/generate_sign_restoration.py",
+    "sha256": "d9f818ba4ffb98a9124cc36a0b5d3bede76dae11c9b4b54751274cb35bf9e0c9",
+    "bytes": 3779,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "decoder-tools/run_sparse_sign.py",
+    "sha256": "7e7e8ad7a9bba694fe4e024671680232fc07781c7eb0769336a182d4928651b3",
+    "bytes": 1430,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "run_lean.py",
+    "sha256": "9c5978de9b8afe08ae64912a765896d1b38ea3ef8a176bf35bdea997cb669961",
+    "bytes": 1688,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "generate_replay.py",
+    "sha256": "aab497768954813e738a08a0bd595b68447174270429ee3973e4002840a40d38",
+    "bytes": 12273,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/keygen-axiom-audit.log",
+    "sha256": "80d9148db67f1cf1a07b0d85aef02819aecbe394bc7854e11c830791fae575c5",
+    "bytes": 461,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/loading-axiom-audit.log",
+    "sha256": "2f0d743d8da3974fea67824e0ed768025ee06219048734aad483b348ee212ff0",
+    "bytes": 656,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/transport-axiom-audit.log",
+    "sha256": "198a5707dfb1849bee4f32cc6ded0565bcc4536173a8b8cd8b9c356e5df9d9fd",
+    "bytes": 1261,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/environment-evidence.json",
+    "sha256": "59518211b5ff9f91ac9e514134d5c0625e5c82046bb494d8ba83ffd3682f5a49",
+    "bytes": 5075,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/submission-closure-estimate.json",
+    "sha256": "32aa77422a733f2c4e4b4038d33351813731a4798d18bd1987c10538f86e83bd",
+    "bytes": 49619,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign05.status.json",
+    "sha256": "e3078a17f2f5eb51f1a46269a91348d9d8a129768505a58d5bac20002bd34911",
+    "bytes": 188,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign04.status.json",
+    "sha256": "1a4ad56f756dc914eaab51e1fda47649ce484f8ec940c2dd995fba6aaa7c295f",
+    "bytes": 188,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign06.status.json",
+    "sha256": "9556a7fea99748d6a6117c861becb7417c311a4a314598ad4cdf2720e8db5538",
+    "bytes": 202,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign02.status.json",
+    "sha256": "2eb15c3f7f34790bf54ad7f485984901ed2c87a07b8fd5d89d09ca76d3ca8353",
+    "bytes": 189,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign03.status.json",
+    "sha256": "f6387aecd47eb18a179693bda1c77c6a8150410633e952bdc6edbcb5371100b8",
+    "bytes": 188,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign01.status.json",
+    "sha256": "75dfba86e8d7da55f0c3a660a33357f2c1757dcb9307178b4ba7249715644b92",
+    "bytes": 188,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSignProbe.status.json",
+    "sha256": "22e0b0fe2ed2ef0ebcea24e0f152ad652f067b810365071cd574b3bde18eca3b",
+    "bytes": 192,
+    "status": "checkpoint_component"
+  },
+  {
+    "path": "evidence/SparseSign00.status.json",
+    "sha256": "5ae91ba5680d38c7b7b8121bb527096d79c67be049a761e6f5d9f9ca3d25a921",
+    "bytes": 188,
+    "status": "checkpoint_component"
+  }
+]
