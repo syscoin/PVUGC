@@ -1,13 +1,9 @@
 {
   "run": "R41",
-  "status": "active",
-  "observed_head": "8b994c8f842a650f1f197a5c0e729ddfe7943e01",
-  "verified_floor": {
-    "pr": 785,
-    "S": 2759,
-    "A": 22534,
-    "contract": "23a80a91db187131d5a95b63583e04085ba92afd"
-  },
-  "plan": "Independent exact finite tail-stream optimization on pending #798 (2758); preserve active R40/R39 and #792 verification; do not submit unqualified or pending-baseline work.",
-  "next": "Read #798 image and TailLZ proof, optimize exact encoding under original decoder and memory bounds, save test results."
+  "status": "complete_scoped_screen",
+  "observed_head": "6bf1e2301df6bcb1505641582cd059631f2cc9aa",
+  "basePR": 798,
+  "baseHead": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+  "verified": false,
+  "next": "Monitor R40 and official #798; adapt exact prefix invariant and callers only if verified frontier justifies it."
 }

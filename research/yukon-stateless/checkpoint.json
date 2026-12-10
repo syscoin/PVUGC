@@ -32,6 +32,12 @@
     },
     "pending": [
       {
+        "pr": 798,
+        "S": 2758,
+        "A": 25874,
+        "verified": false
+      },
+      {
         "pr": 797,
         "S": 2758,
         "A": 33452,
@@ -49,12 +55,6 @@
       },
       {
         "pr": 794,
-        "verified": false
-      },
-      {
-        "pr": 791,
-        "S": 2759,
-        "A": 21955,
         "verified": false
       },
       {
@@ -112,7 +112,7 @@
   ],
   "next_step": {
     "kind": "qualify_current_record_candidate",
-    "action": "Observe exact R40 verifier, R39 verifier and official #792; repair genuine diagnostics and compare live verified record before any new upstream upload.",
+    "action": "Observe exact R40 verifier and official #792; check pending 2758 contenders; if #798 is accepted, qualify saved R41 image-only WIP with exact Lean prefix invariant and all gates.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2063,5 +2063,18 @@
       "finalAxiomAudit": "pending",
       "sourcePolicy": "pending"
     }
+  },
+  "r41_independent": {
+    "run": "runs/20261210T2103Z-r41-2758-frontier-29c1/",
+    "status": "conditional_image_only_wip",
+    "basePR": 798,
+    "baseHead": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+    "S": 2758,
+    "A": 25872,
+    "C": 551600,
+    "score": 185086272784,
+    "verified": false,
+    "transitions": 1109037,
+    "next": "Monitor R40 and official #798; adapt exact prefix invariant and callers only if verified frontier justifies it."
   }
 }

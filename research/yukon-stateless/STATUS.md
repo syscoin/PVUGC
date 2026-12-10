@@ -1,5 +1,9 @@
 # Current research status
 
+## R41 — independent pending 2758 frontier screen
+
+#785 remains verified S2759/A22534; #798 pending S2758/A25874. Exact byte DP and baseline Lean offsets independently checked: 125→124 bytes per shared stream, conditional A25872 (two program bytes), 3870→3874 unsplit steps, no relocation. Image-only WIP, no full proof or official result. R40 queued; R39 and #792 running. [R41 report](runs/20261210T2103Z-r41-2758-frontier-29c1/REPORT.md).
+
 ## R40 — #785 promoted, exact WIP transfer
 
 Verified #785 S2759/A22534/C551800, score185153378310. R40 S2759/A22532, two program bytes (not signature bytes), 14-file draft; all 1424 reconstructed table bytes and all 91 token offsets checked, 975 source blobs and 18 trusted root entries pinned. Independent exact R40 [run 48636222721](https://github.com/syscoin/PVUGC/actions/runs/48636222721) queued, no complete kernel or source-policy check. R39 independent isolation and policy succeeded, verifier executing; R38 #792 official benchmark executing, both overtaken. [R40 report](runs/20261210T2003Z-r40-verified785-screen-64ce/REPORT.md).
