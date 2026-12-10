@@ -1,5 +1,9 @@
 # Current research status
 
+## R34 — verified open #762 supersedes #751 (2026-12-10)
+
+Official verified #762 S2759/A24942/C551800, score185153380718; master still #751 at refresh. Exact R34 keygen trim S2759/A24940/C551800 (two program bytes, score185153380716) has all96 finite conditions per stream checked and exact inherited decoder code/inputs, not a complete Lean certificate. All967 base and six overlay blob IDs pinned; raw roWords/roBytes, msWords and msParams match. [Report](runs/20261210T1300Z-r34-verified762-4e6c/REPORT.md). CI branch updated to 75bf66f2dae6c30d02f40fe9ac846ad2f1981737 with stock checker workflow unchanged; new run observation: 48552066867 queued. Old R31 is overtaken. No upstream upload. Next: inspect exact CI and full certificate/axiom evidence before normal authenticated submission. Pending #785 is not verified and has a changed keygen decoder.
+
 Updated: 2026-12-10T10:12:00Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.

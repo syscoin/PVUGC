@@ -1,0 +1,12 @@
+{
+  "old": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+  "base": "9153b197346ecfd9a940f190fbe31301359be127",
+  "imgSignBlobs": [
+    "29ae972c61c2bca681b1da9ee8600fe667680f0c",
+    "b0dc43ad223c0976c1010342171f60498471d0c7"
+  ],
+  "literalEquality": {
+    "msWords": true,
+    "msParams": true
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:12:00Z",
+  "updated_at": "2026-12-10T13:03:49.743Z",
   "run_id": "20261210T0700Z-r25-738-composition-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -86,8 +86,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "qualify_exact_2759_improvement",
-    "action": "Monitor actual CI/source policy/kernel/score; refresh live official floor. If #768 accepted, use already replayed R30 A23204 overlay and verify exact source. Reuse only source/dependency-compatible artifacts; #751 and #768 differ in one non-Machine helper source, but #751 and older S2760 base differ in 141. Do not continue S2760 as a winning candidate. Local compiler workspace inaccessible, authentication remains unresolved.",
+    "kind": "qualify_current_record_candidate",
+    "action": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -1088,7 +1088,7 @@
     "ci_retarget_receipt": "runs/20261210T0900Z-r30-768-proof-port-42ad/ci-retarget-receipt.json"
   },
   "r31": {
-    "status": "complete_wip_pending_qualification",
+    "status": "overtaken_by_verified_762",
     "run": "runs/20261210T1004Z-r31-verified751-transfer-21b8/",
     "observed_verified_floor": {
       "pr": 751,
@@ -1283,5 +1283,63 @@
       "officially_verified": false
     },
     "next": "Keep exact R31 CI; if #778 accepted, port prefix invariant including split theorem and repair partial final word before full build."
+  },
+  "r34": {
+    "run": "runs/20261210T1300Z-r34-verified762-4e6c/",
+    "phase": "complete_wip_pending_qualification",
+    "observed_verified_floor": {
+      "pr": 762,
+      "S": 2759,
+      "A": 24942,
+      "C": 551800,
+      "score": 185153380718,
+      "verified": true,
+      "head": "9153b197346ecfd9a940f190fbe31301359be127",
+      "contractCommit": "9153b197346ecfd9a940f190fbe31301359be127",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/762#issuecomment-7585610020",
+      "promoted_head": "16d5e89230821980e2097094b483845f7c6fe3c1"
+    },
+    "candidate": {
+      "S": 2759,
+      "A": 24940,
+      "C": 551800,
+      "score": 185153380716,
+      "base": "9153b197346ecfd9a940f190fbe31301359be127",
+      "own_program_bytes": 2,
+      "full_certificate_checked": false,
+      "officially_verified": false
+    },
+    "source_commit": "0071482019d0ae14c60bb08991ace109eb37610f",
+    "manifest_commit": "a6b7224bf6cb161487ce0af9d0e2ad5b6ebc7008",
+    "finite_conditions_per_image": 96,
+    "restored_bytes_per_image": 768,
+    "prior_replay_same_keygen_source": true,
+    "msWords_and_msParams_identical": true,
+    "ci": {
+      "head": "75bf66f2dae6c30d02f40fe9ac846ad2f1981737",
+      "workflow_blob": "770d391959bcdcc70d93eb882797a1575c4be055",
+      "runs": [
+        {
+          "id": 48552066867,
+          "status": "queued"
+        }
+      ],
+      "previous_run": 48522448053,
+      "previous_jobs": [
+        {
+          "id": 149068423633,
+          "status": "completed",
+          "conclusion": "cancelled",
+          "steps": 0
+        }
+      ]
+    },
+    "pending785": {
+      "S": 2759,
+      "A": 22534,
+      "verified": false,
+      "no_direct_keygen_port": true
+    },
+    "next": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance."
   }
 }
