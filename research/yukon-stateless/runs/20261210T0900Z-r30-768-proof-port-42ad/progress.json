@@ -1,0 +1,16 @@
+{
+  "status": "active",
+  "observed_head": "9c220d03e867c8366721fca9baca59b654f9d9cd",
+  "contract": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "promoted": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
+  "selected": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "partition": "Check exact R29 decoder proof portability to lowest pending #768 and identify caller adaptation; do not disturb selected qualification or duplicate queued CI",
+  "pending_head": "59aa8001e7dd61fcb94edbe17555b74bd15ef35e",
+  "official_floor": {
+    "S": 2760,
+    "A": 23394,
+    "C": 552000,
+    "score": 185220488034
+  },
+  "environment": "Shared workspace inaccessible; no lean/lake/yukon executable on this shell. No assumption about remote compiler liveness."
+}
