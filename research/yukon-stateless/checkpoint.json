@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:03:07Z",
+  "updated_at": "2026-12-10T21:57:26Z",
   "run_id": "20261210T1803Z-r38-split-prefix-7c2e",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -31,6 +31,12 @@
       "verified": true
     },
     "pending": [
+      {
+        "pr": 799,
+        "S": 2759,
+        "A": 22532,
+        "verified": false
+      },
       {
         "pr": 798,
         "S": 2758,
@@ -112,7 +118,7 @@
   ],
   "next_step": {
     "kind": "qualify_current_record_candidate",
-    "action": "Observe exact R40 verifier and official #792; check pending 2758 contenders; if #798 is accepted, qualify saved R41 image-only WIP with exact Lean prefix invariant and all gates.",
+    "action": "Qualify exact R42 source using pinned stock CI; monitor R40 and #792; refresh official verified floor and all proof gates before submission. #799 ties R40 if accepted.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2076,5 +2082,19 @@
     "verified": false,
     "transitions": 1109037,
     "next": "Monitor R40 and official #798; adapt exact prefix invariant and callers only if verified frontier justifies it."
+  },
+  "r42_pending_frontier": {
+    "basePR": 798,
+    "baseHead": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+    "S": 2758,
+    "A": 25872,
+    "C": 551600,
+    "score": 185086272784,
+    "status": "uncompiled proof and image overlay",
+    "run": "research/yukon-stateless/runs/20261210T2157Z-r42-798-proof-port-38be/",
+    "sourceCommit": "58f6a19347011cbf9f7955df68a791f76f4bef68",
+    "fullSolution": false,
+    "sourcePolicy": false,
+    "finalAxiomAudit": false
   }
 }

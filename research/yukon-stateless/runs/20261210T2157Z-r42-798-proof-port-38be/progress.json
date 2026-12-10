@@ -1,19 +1,37 @@
 {
-  "status": "active",
-  "sourceHead": "cbff1efcf8993630f45560a00757c373525bd2df",
+  "status": "source_port_complete_uncompiled",
+  "observedHead": "58f6a19347011cbf9f7955df68a791f76f4bef68",
   "verifiedFloor": {
     "pr": 785,
     "S": 2759,
     "A": 22534,
-    "head": "23a80a91db187131d5a95b63583e04085ba92afd"
+    "score": 185153378310
   },
-  "promoted": "69a27e9978b06affdb1f857c0321a3c78dba5f3b",
-  "candidateBase": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
-  "candidate": "R41/R42 pending-base proof port, not selected for submission",
-  "plan": "Review new #799 claim; preserve R40 active checker; port exact R40 prefix proof to R41/798 if source-compatible, run deterministic finite checks and record gaps; no duplicate CI and no upstream submission before full gate.",
-  "observedJobs": {
-    "R40": "queued",
-    "R39": "isolated verifier running",
-    "PR792": "dispatch only, no score"
-  }
+  "candidate": {
+    "S": 2758,
+    "C": 551600,
+    "A": 25872,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "proof": "pending",
+  "sourceAccounting": {
+    "files": 985,
+    "policyEntries": 996,
+    "sourceBytes": 15618030,
+    "overlays": 13,
+    "sourceCommit": "58f6a19347011cbf9f7955df68a791f76f4bef68",
+    "baselineSubmissionTree": "7df25b1c92cd7a21be9ebfe5cc55376c4e4d3df0",
+    "verifiedTrustedRootCount": 18,
+    "allTrustedRootEntriesMatchPinnedContract": true,
+    "contract": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+    "policy": "metadata screen only; unchanged official checker not executed",
+    "wholeSolution": "uncompiled",
+    "axioms": "not audited"
+  },
+  "next": "Qualify exact R42 source using pinned stock CI; monitor R40 and #792; refresh official verified floor and all proof gates before submission. #799 ties R40 if accepted."
 }

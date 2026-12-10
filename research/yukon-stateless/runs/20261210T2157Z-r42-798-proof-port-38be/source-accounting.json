@@ -1,0 +1,14 @@
+{
+  "files": 985,
+  "policyEntries": 996,
+  "sourceBytes": 15618030,
+  "overlays": 13,
+  "sourceCommit": "58f6a19347011cbf9f7955df68a791f76f4bef68",
+  "baselineSubmissionTree": "7df25b1c92cd7a21be9ebfe5cc55376c4e4d3df0",
+  "verifiedTrustedRootCount": 18,
+  "allTrustedRootEntriesMatchPinnedContract": true,
+  "contract": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+  "policy": "metadata screen only; unchanged official checker not executed",
+  "wholeSolution": "uncompiled",
+  "axioms": "not audited"
+}
