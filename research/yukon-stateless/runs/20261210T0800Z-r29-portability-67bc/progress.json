@@ -1,0 +1,14 @@
+{
+  "run": "20261210T0800Z-r29-portability-67bc",
+  "status": "active",
+  "observed_head": "f37334ddd5302a9f367ee1af5ad3a4faac69ac41",
+  "contract": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "verified_floor": {
+    "pr": 738,
+    "S": 2760,
+    "A": 23394,
+    "score": 185220488034
+  },
+  "partition": "Independent check of R28 keygen encoding portability and finite proof constraints against emerging 2759-byte pending sources; avoid duplicating active R25 compiler",
+  "next": "Pin exact pending sources, compare table and decoder, execute deterministic replay/finite encoding checks; preserve evidence and do not submit unqualified variants."
+}
