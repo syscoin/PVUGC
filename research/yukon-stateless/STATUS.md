@@ -4,6 +4,10 @@ Updated: 2026-12-10T05:55:11.723Z
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
+## R27 independent proof-memory contingency
+
+[Generated WIP and exact source checks](runs/20261210T0555Z-r27-memory-review-9f2c/REPORT.md). The original PairEJ5 `chX` aggregate is decomposed into 36 kernel decision cells and eight row combiners; all 288 digit-check obligations remain. The independent integer guard passes (522-bit required integer, 561-bit bound). 510 small Boolean aggregation cases passed; no Lean check of the generated proof or cell truth claims. Use only if the active owner's unchanged PairEJ5 aggregate hits the memory guard. The active R25 source digest was updated by the concurrent owner to d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90 after checked import repairs. No new candidate, no submission, no duplicate build.
+
 ## R26 independent refresh
 
 Verified #736 now leads at S2760/A23657/C552000, score185220488297 ([receipt](https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381)). Frozen R25 A23418 remains nominally 239 bytes below this record, of which two bytes are our own change from pending #745. All 18 non-submission root entries match across old/new accepted, promoted and #745 sources. Eleven synthetic local axiom-audit parser regression tests passed; optional diagnostic hardening preserved. No new Lean pass, no upstream upload; active R25 whole-certificate partition remains unchanged. [Independent report](runs/20261210T0458Z-r26-independent-audit-7e2b/REPORT.md).

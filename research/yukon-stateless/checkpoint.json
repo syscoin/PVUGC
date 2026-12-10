@@ -811,5 +811,29 @@
     "officially_verified": false,
     "report": "runs/20261210T0407Z-r25-lean-745-c9a4/comparison-pr749/BYTE_ONLY_PROPOSAL.md",
     "scope": "Concrete fixed-startup replay, exact decoded bytes/registers and access/cost checks; no universal startup/frame/security certificate. Current R25 remains frozen."
+  },
+  "independent_r27": {
+    "run": "runs/20261210T0555Z-r27-memory-review-9f2c/",
+    "status": "complete_wip_not_kernel_checked",
+    "proof_contingency_commit": "c578f87c2f1907985d7b2eec87484267cdf688d0",
+    "cells": 36,
+    "slots": 288,
+    "aggregation_cases": 510,
+    "guard_bit_length": 522,
+    "baseline": {
+      "pr": 736,
+      "S": 2760,
+      "A": 23657,
+      "C": 552000,
+      "score": 185220488297
+    },
+    "candidate": {
+      "S": 2760,
+      "A": 23418,
+      "C": 552000,
+      "score": 185220488058,
+      "full_certificate_checked": false
+    },
+    "next": "Continue active R25. Only use sharded PairEJ5 if unsplit check hits memory guard."
   }
 }
