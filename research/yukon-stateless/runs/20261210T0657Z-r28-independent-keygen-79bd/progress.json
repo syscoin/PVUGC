@@ -1,0 +1,15 @@
+{
+  "run": "research/yukon-stateless/runs/20261210T0657Z-r28-independent-keygen-79bd",
+  "observed_head": "2e0c6b37d4ed67e84a8eca5398874f144f180e82",
+  "base": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "verified": {
+    "pr": 738,
+    "S": 2760,
+    "A": 23394,
+    "C": 552000,
+    "score": 185220488034
+  },
+  "partition": "Independent keygen data encoding and layout analysis on accepted #738; do not duplicate active proof/trace partition.",
+  "status": "active",
+  "plan": "Extract exact keygen stream and decoder constraints; search equivalent encodings and check reconstruction and in-place safety. Save concrete results and proof adaptation plan. No compiler claim from isolated environment."
+}
