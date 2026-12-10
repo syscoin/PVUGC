@@ -1,0 +1,12 @@
+{
+  "head": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+  "blobs": {
+    "ShrincsGolfCandidate/Match/Machine/ImgKeygen.lean": "92bf021f1d89684d133c6b5eff1d430f85116199",
+    "ShrincsGolfCandidate/Match/Machine/KgPrefix.lean": "992bbbbf315c4c982c722dbee179ca5ba6b6a3ce",
+    "ShrincsGolfCandidate/Match/Machine/KgDec.lean": "aef40ff650d809f52af5dcb1abc8c7836e94bd1e",
+    "ShrincsGolfCandidate/Match/Machine/RodInit.lean": "82e9f3a8b3727628df3f96889ebf7a9a5b4ca094",
+    "ShrincsGolfCandidate/Match/Machine/KeygenTop.lean": "0d7ab722ce020538cdd9c10cfff00e2cd6854392",
+    "Solution.lean": "df68dba8750b378ade60b424e7ace914a0f608c4",
+    "claim.json": "16508eef5a3cc3c95d35297b9af1ea6e5be560a1"
+  }
+}
