@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "review_in_progress",
+  "registered_pin": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+  "candidate_pin": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+  "candidate_pr": "https://github.com/syscoin/zksync-airbender/pull/20",
+  "last_confirmed_finding": "CPU DefaultTreeConstructor remains seven rounds while candidate verifier/GPU/transcript select ten",
+  "production_changes": false,
+  "next_action": "Complete profile propagation, circuit/runtime and outer-boundary review; save final report and validation evidence."
+}
