@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "patch": {
+    "repository": "syscoin/pali-wallet",
+    "sourceType": "pull_request_diff",
+    "base": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
+    "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+    "changedFiles": [
+      ".github/workflows/main.yml",
+      ".github/workflows/mobile-native-qualification.yml",
+      ".github/workflows/mobile.yml",
+      "apps/mobile/src/connections/controller.ts",
+      "apps/mobile/src/connections/host.ts",
+      "apps/mobile/src/connections/smartPreparationRequests.ts",
+      "apps/mobile/src/connections/types.ts",
+      "apps/mobile/src/connections/walletConnect.ts",
+      "apps/mobile/src/crypto/privateFreshPage.generated.ts",
+      "apps/mobile/src/custody/accounts.ts",
+      "apps/mobile/src/custody/evmTransferReadRpc.ts",
+      "apps/mobile/src/custody/keyringRuntime.ts",
+      "apps/mobile/src/custody/networkContext.ts",
+      "apps/mobile/src/platform/nativeFactory.native.ts",
+      "apps/mobile/src/screens/NativeAccounts.tsx",
+      "apps/mobile/src/screens/NativeConnections.tsx",
+      "apps/mobile/src/screens/NativeSmartPreparationReview.tsx",
+      "apps/mobile/src/screens/NativeWallet.native.tsx",
+      "apps/mobile/src/screens/PrivateZksysProfile.tsx",
+      "apps/mobile/src/screens/RealSettings.tsx",
+      "apps/mobile/src/smartAccount/preparation.ts",
+      "apps/mobile/src/smartAccount/runtime.ts",
+      "apps/mobile/tests/activityReceipt.test.ts",
+      "apps/mobile/tests/native-send-ui/entry.tsx",
+      "apps/mobile/tests/native-send-ui/nativeConnectionsFixture.tsx",
+      "apps/mobile/tests/native-send-ui/nativeEoaBatchFixture.tsx",
+      "apps/mobile/tests/native-send-ui/nativeSmartBatchFixture.tsx",
+      "apps/mobile/tests/native-send-ui/nativeSmartDappFixture.tsx",
+      "apps/mobile/tests/native-send-ui/nativeSmartPreparationFixture.tsx",
+      "apps/mobile/tests/native-send-ui/nativeTransactionReviewFixture.tsx",
+      "apps/mobile/tests/nativeConnections.test.ts",
+      "apps/mobile/tests/nativeConnectionsScreen.test.ts",
+      "apps/mobile/tests/nativeSmartAccount.test.ts",
+      "apps/mobile/tests/nativeSmartPreparation.test.ts",
+      "apps/mobile/tests/networkRegistry.test.ts",
+      "apps/mobile/tests/smartAccountOperations.test.ts",
+      "apps/mobile/tests/unsupportedDappPorts.ts",
+      "apps/mobile/tests/walletConnect.test.ts",
+      "apps/mobile/tests/walletConnectTerminal.integration.test.ts",
+      "docs/v33-frame-custody-release.md",
+      "e2e/visual/visual.spec.ts",
+      "scripts/shrincs-dev/eip8141-call-request.test.mjs",
+      "scripts/shrincs-dev/eip8141-private-rpc.test.mjs",
+      "scripts/shrincs-dev/eip8141-rpc-fixture.mjs",
+      "scripts/shrincs-dev/eip8141-tank-payment.test.mjs",
+      "scripts/shrincs-dev/evm-frames-launch-policy.test.mjs",
+      "scripts/shrincs-dev/frame-opening-cache.test.mjs",
+      "source/components/Header/AccountHeader.tsx",
+      "source/components/Header/Menus/GeneralMenu.navigation.spec.tsx",
+      "source/components/Header/Menus/GeneralMenu.tsx",
+      "source/components/Layout/AppLayout.tsx",
+      "source/pages/Connections/PrepareSmartAccount.authenticator.spec.tsx",
+      "source/pages/Connections/PrepareSmartAccount.retry.spec.tsx",
+      "source/pages/Connections/PrepareSmartAccount.slhDsa.spec.tsx",
+      "source/pages/Connections/PrepareSmartAccount.tsx",
+      "source/pages/Connections/SmartAccountModuleConsent.lifecycle.spec.tsx",
+      "source/pages/Connections/SmartAccountModuleConsent.originText.spec.tsx",
+      "source/pages/Connections/SmartAccountModuleConsent.requestValidation.spec.tsx",
+      "source/pages/Connections/SmartAccountModuleConsent.tsx",
+      "source/pages/Connections/index.tsx",
+      "source/pages/Settings/Advanced.tsx",
+      "source/pages/Settings/CreateAccount.accessibility.spec.tsx",
+      "source/pages/Settings/CreateAccount.smart.spec.tsx",
+      "source/pages/Settings/CreateAccount.tsx",
+      "source/pages/Settings/EditAccount.lifecycle.spec.tsx",
+      "source/pages/Settings/EditAccount.tsx",
+      "source/pages/Settings/PrivateZksysProfile.spec.tsx",
+      "source/pages/Settings/PrivateZksysProfile.tsx",
+      "source/pages/Settings/SmartAccountFeeConfirmation.spec.tsx",
+      "source/pages/Settings/SmartAccountFeeConfirmation.tsx",
+      "source/pages/Settings/SmartAccountInfrastructure.spec.tsx",
+      "source/pages/Settings/SmartAccountInfrastructure.tsx",
+      "source/pages/Settings/SmartAccountPolicy.dates.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.lifetime.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.navigation.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.observation.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.readiness.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.removal.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.spec.tsx",
+      "source/pages/Settings/SmartAccountPolicy.tsx",
+      "source/pages/Settings/framePaymentReview.spec.ts",
+      "source/pages/Settings/framePaymentReview.ts",
+      "source/pages/Settings/index.ts",
+      "source/pages/SmartAccount/CompositeApprovalDialog.spec.tsx",
+      "source/pages/SmartAccount/CompositeApprovalDialog.tsx",
+      "source/pages/SmartAccount/Hub.composite.spec.tsx",
+      "source/pages/SmartAccount/Hub.tsx",
+      "source/pages/SmartAccount/SmartAccountEntry.spec.tsx",
+      "source/pages/SmartAccount/SmartAccountEntry.tsx",
+      "source/pages/SmartAccount/index.ts",
+      "source/routers/index.tsx",
+      "source/routers/navigation.spec.tsx",
+      "source/scripts/Background/controllers/MainController.setupSigningAdmission.spec.ts",
+      "source/scripts/Background/controllers/MainController.smartPayerFees.spec.ts",
+      "source/scripts/Background/controllers/MainController.ts",
+      "source/scripts/Background/controllers/message-handler/method-handlers.security.spec.ts",
+      "source/scripts/Background/controllers/message-handler/method-handlers.ts",
+      "source/scripts/Background/controllers/message-handler/method-registry.retired-smart-account.spec.ts",
+      "source/scripts/Background/controllers/message-handler/method-registry.ts",
+      "source/scripts/Background/controllers/message-handler/popup-promise.security.spec.ts",
+      "source/scripts/Background/controllers/message-handler/popup-promise.ts",
+      "source/scripts/Background/controllers/message-handler/request-pipeline.smart-account-modules.spec.ts",
+      "source/scripts/Background/controllers/message-handler/request-pipeline.ts",
+      "source/scripts/Background/controllers/message-handler/requests.spec.ts",
+      "source/scripts/Background/controllers/message-handler/requests.ts",
+      "source/scripts/Background/controllers/message-handler/types.ts",
+      "source/scripts/Background/controllers/smartAccount/index.ts",
+      "source/shared/evmTransactionObservation.ts",
+      "source/shared/syscoinNetworkPolicy.ts",
+      "source/utils/smartAccount/payerPolicy.ts",
+      "source/utils/smartAccount/submitOperation.ts",
+      "source/wallet/eip8141NativeAccount.mjs",
+      "source/wallet/eip8141PrivateRpc.mjs",
+      "source/wallet/nativeFrameCallRequest.mjs",
+      "source/wallet/nativeFrameFunding.mjs",
+      "source/wallet/nativeFrameIntent.mjs",
+      "source/wallet/privateFrameChain.mjs",
+      "source/wallet/privateFrameSigning.ts",
+      "source/wallet/privateFreshCapability.ts",
+      "source/wallet/privateFreshWorker.ts",
+      "source/wallet/privateNativeFrameProfile.ts",
+      "source/wallet/privateZksysProfile.ts",
+      "source/wallet/usePrivateZksysProfile.replacement.spec.ts",
+      "source/wallet/usePrivateZksysProfile.ts"
+    ],
+    "sha256": "26afe6f0405672f3e832b78101fb18da195d1ebf09dca3c32528b6627767ebaf"
+  },
+  "recommendation": "revise",
+  "workflowLabel": "revise",
+  "impact": {
+    "rating": "moderate",
+    "rationale": "The extension must type-check against its reviewed SDK after retired routes/modules are removed."
+  },
+  "regressionLikelihood": {
+    "rating": "high",
+    "rationale": "Current exact-head TypeScript job fails with 154 diagnostics across six files. source/pages/index.ts still exports the deleted SmartAccount module."
+  },
+  "regressionProtection": {
+    "rating": "partial",
+    "rationale": "SDK admission is fixed and three current bootstrap jobs succeed. Compiler catches application cleanup defects; narrow Frame tests cover identical runtime files but not all app/controller code.",
+    "exactHeadChecksPassed": false
+  },
+  "recoverability": {
+    "rating": "easy",
+    "rationale": "A narrow correction is reviewable before promotion. Changed release artifacts and downstream composition require explicit qualification."
+  },
+  "confidence": {
+    "rating": "high",
+    "rationale": "Immutable source confirms the stale export, module absence was listed at the new head, and exact-head compiler log reproduces TS2307. Other failures are not counted as independent vulnerabilities."
+  },
+  "applicability": {
+    "status": "confirmed",
+    "rationale": "Applies to this candidate head; no claim that a public deployment already runs it."
+  },
+  "statusQuoRisk": {
+    "rating": "unknown",
+    "rationale": "The complete deployed baseline was not independently qualified in this candidate review."
+  },
+  "autoMergeExclusions": [
+    "privileged_boundary",
+    "persistent_state",
+    "other"
+  ],
+  "affectedRuntimeRoots": [
+    "source/pages/index.ts",
+    "source/scripts/Background/controllers/MainController.ts",
+    "source/pages/Settings/PrivateZksysProfile.tsx"
+  ],
+  "materialBoundaries": [
+    {
+      "id": "sdk_admission",
+      "invariant": "Same-repository reviewed branch receives its pinned SDK artifact.",
+      "runtimeRoot": ".github/workflows/main.yml",
+      "counterexample": "Previously missing branch skipped SDK build and forced registry lookup.",
+      "legitimateControl": "New branch added inside same-repository gate; all three current SDK bootstrap jobs succeed.",
+      "result": "supported"
+    },
+    {
+      "id": "application_build",
+      "invariant": "Retired modules leave no unresolved exports or incompatible controller/type references.",
+      "runtimeRoot": "source/pages/index.ts",
+      "counterexample": "Barrel still exports deleted SmartAccount module and exact compiler raises TS2307.",
+      "legitimateControl": "Removal of the stale reference and integration-consistent types should allow actual compiler/type tests to proceed while preserving public signing restrictions.",
+      "result": "contradicted"
+    }
+  ],
+  "validation": [
+    {
+      "name": "Three current reviewed-SDK bootstrap jobs",
+      "status": "passed",
+      "protects": "Establishes repaired workflow selection and reviewed artifact availability."
+    },
+    {
+      "name": "Exact-head dependency-resolved TypeScript job",
+      "status": "failed",
+      "protects": "Catches incomplete application/controller cleanup before downstream unit execution."
+    },
+    {
+      "name": "Earlier 31-case Frame suite on unchanged runtime/test/WASM files",
+      "status": "passed",
+      "protects": "Inherited evidence only; no new execution, full app build, device or real tank validation claimed."
+    }
+  ],
+  "unknowns": [
+    {
+      "summary": "Remaining browser/visual failures are not all diagnosed. Physical devices/public tank execution remain unqualified.",
+      "decisionCritical": true
+    }
+  ],
+  "evidencePlan": [
+    {
+      "question": "Does the intended current app compile and pass integration after cleanup?",
+      "action": "Remove stale retired-module references, repair actual controller/preview type mismatches and rerun dependency-resolved type/build/tests while retaining public signing gates.",
+      "outcomes": {
+        "compiler or app tests still fail": "revise",
+        "build and scoped integration pass but release/device qualification incomplete": "hold_for_evidence"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "pr": {
+    "repository": "syscoin/zksync-era",
+    "number": 28,
+    "title": "add sync fork workflow",
+    "url": "https://github.com/syscoin/zksync-era/pull/28",
+    "head": "4e4fb042653cda2ad161f612437f12a2b01b4401",
+    "branch": "add-sync-fork",
+    "base": "main",
+    "base_sha": "0be2f6c4e86f2192e3cefafa61bc795e63147e08",
+    "draft": false,
+    "created_at": "2025-10-09T14:34:49Z",
+    "updated_at": "2025-10-09T14:38:26Z",
+    "user": "AbdulmalikGiwa",
+    "body": "## What ❔\r\n\r\n<!-- What are the changes this PR brings about? -->\r\n<!-- Example: This PR adds a PR template to the repo. -->\r\n<!-- (For bigger PRs adding more context is appreciated) -->\r\n\r\n## Why ❔\r\n\r\n<!-- Why are these changes done? What goal do they contribute to? What are the principles behind them? -->\r\n<!-- The `Why` has to be clear to non-Matter Labs entities running their own ZK Chain -->\r\n<!-- Example: PR templates ensure PR reviewers, observers, and future iterators are in context about the evolution of repos. -->\r\n\r\n## Is this a breaking change?\r\n- [ ] Yes\r\n- [x] No\r\n\r\n## Operational changes\r\n<!-- Any config changes? Any new flags? Any changes to any scripts? -->\r\n<!-- Please add anything that non-Matter Labs entities running their own ZK Chain may need to know -->\r\n\r\n## Checklist\r\n\r\n<!-- Check your PR fulfills the following items. -->\r\n<!-- For draft PRs check the boxes as you complete them. -->\r\n\r\n- [ ] PR title corresponds to the body of PR (we generate changelog entries from PRs).\r\n- [ ] Tests for the changes have been added / updated.\r\n- [ ] Documentation comments have been added / updated.\r\n- [ ] Code has been formatted via `zkstack dev fmt` and `zkstack dev lint`.\r\n"
+  },
+  "comparison": {
+    "patches": [
+      {
+        "filename": ".github/workflows/sync-fork.yml",
+        "patch": "@@ -0,0 +1,82 @@\n+name: Sync Fork\n+\n+on:\n+  schedule:\n+    - cron: \"0 */6 * * *\"\n+  workflow_dispatch:\n+\n+permissions:\n+  contents: write\n+\n+concurrency:\n+  group: sync-fork\n+  cancel-in-progress: true\n+\n+jobs:\n+  sync:\n+    runs-on: ubuntu-latest\n+    steps:\n+      - name: Checkout\n+        uses: actions/checkout@v4\n+        with:\n+          fetch-depth: 0\n+\n+\n+      - name: Configure Git\n+        run: |\n+          git config --global user.name  \"github-actions[bot]\"\n+          git config --global user.email \"41898282+github-actions[bot]@users.noreply.github.com\"\n+          git config --global --add safe.directory \"$GITHUB_WORKSPACE\"\n+\n+      - name: Add upstream\n+        run: |\n+          git remote | grep -q \"^upstream$\" || \\\n+            git remote add upstream https://github.com/matter-labs/zksync-era.git\n+          git fetch --prune --tags upstream main\n+\n+      - name: Ensure local tracking branch\n+        run: |\n+          # Make sure we're on the branch we want to sync\n+          git switch -C main origin/main || git switch main\n+\n+      - id: fast_forward\n+        name: Try fast-forward update\n+        shell: bash\n+        run: |\n+          set -euo pipefail\n+          # Is fast-forward possible?\n+          if git merge-base --is-ancestor main upstream/main; then\n+            echo \"ff_needed=false\" >> \"$GITHUB_OUTPUT\"\n+            echo \"No update needed.\"\n+            exit 0\n+          fi\n+          if git merge-base --is-ancestor upstream/main main; then\n+            # upstream is ahead; fast-forward our branch\n+            git merge --ff-only upstream/main\n+            echo \"ff_needed=true\" >> \"$GITHUB_OUTPUT\"\n+            exit 0\n+          else\n+            # Diverged; cannot fast-forward\n+            echo \"ff_possible=false\" >> \"$GITHUB_OUTPUT\"\n+            exit 0\n+          fi\n+\n+      - name: Push fast-forward\n+        if: steps.fast_forward.outputs.ff_needed == 'true'\n+        run: |\n+          git push origin HEAD:main\n+\n+      # If we diverged, open a PR so a human can manually resolve conflicts\n+      - name: Create PR to resolve divergence\n+        if: steps.fast_forward.outputs.ff_possible == 'false'\n+        uses: peter-evans/create-pull-request@v6\n+        with:\n+          commit-message: \"Sync: merge upstream/main into main\"\n+          delete-branch: true\n+          title: \"Sync fork: upstream/main → main\"\n+          body: |\n+            This PR was opened because a fast-forward was not possible.\n+            Please resolve conflicts and merge.\n+          branch: 'create-pull-request/sync-upstream'\n+          base: main\n+          signoff: true"
+      }
+    ],
+    "url": "https://github.com/syscoin/zksync-era/pull/28",
+    "title": "syscoin/zksync-era#28 (patch)",
+    "display_url": "https://github.com/syscoin/zksync-era/pull/28",
+    "display_title": "syscoin/zksync-era#28 (patch)"
+  }
+}

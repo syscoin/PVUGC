@@ -1,0 +1,368 @@
+{
+  "observed_utc": "2026-12-10T17:18:26Z",
+  "before_count": 60,
+  "after_count": 60,
+  "changes": [],
+  "unchanged": [
+    {
+      "repository": "syscoin/blockbook",
+      "number": 37,
+      "head": "435dca7700a1ba2f850d84f198a43f7444109b43",
+      "base": "183c7c4aa063672a6d1c715a15f18f4026f33175"
+    },
+    {
+      "repository": "syscoin/blockbook",
+      "number": 38,
+      "head": "b896a4ae75bcf6d8e9ee8f66ead5af0b223ab17d",
+      "base": "183c7c4aa063672a6d1c715a15f18f4026f33175"
+    },
+    {
+      "repository": "syscoin/blockbook",
+      "number": 39,
+      "head": "d995a2e553bb748e05bd09e5c6a2af16fa8c3453",
+      "base": "b896a4ae75bcf6d8e9ee8f66ead5af0b223ab17d"
+    },
+    {
+      "repository": "syscoin/blockbook",
+      "number": 40,
+      "head": "1de4ab22ffc7f62f712dea14cfca1d954f4bd359",
+      "base": "b896a4ae75bcf6d8e9ee8f66ead5af0b223ab17d"
+    },
+    {
+      "repository": "syscoin/go-ethereum",
+      "number": 42,
+      "head": "91081e61ab6dd10a534b953f3017b45403215be3",
+      "base": "9a72dd5101b9ad149b505206387ad91058a36e38"
+    },
+    {
+      "repository": "syscoin/go-ethereum",
+      "number": 48,
+      "head": "8db7e8ae02fbd592e162ff943d1850b5a6f6d3b1",
+      "base": "91081e61ab6dd10a534b953f3017b45403215be3"
+    },
+    {
+      "repository": "syscoin/go-ethereum",
+      "number": 49,
+      "head": "c2675ebd12519cbfc9f35e7621b8f8e93381503a",
+      "base": "8db7e8ae02fbd592e162ff943d1850b5a6f6d3b1"
+    },
+    {
+      "repository": "syscoin/go-ethereum",
+      "number": 50,
+      "head": "e2e4d0de3db6a7b8bf984019f78f72de13b7850f",
+      "base": "91081e61ab6dd10a534b953f3017b45403215be3"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 609,
+      "head": "c6ce4a163b8e5631f80709c2001833a25c4bd4ff",
+      "base": "dd1457d89a5906288d0c0813a157413e79f75f6d"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 624,
+      "head": "97875513c0755650b7a96edc936b49b948170063",
+      "base": "8d3d08768dc035fe5422c523701165c4cea0ee56"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 625,
+      "head": "9f275264ce0c5ec319bd6b74623ea78c3a9b5c4b",
+      "base": "97598c5378858943105b67dd4255b24808facee7"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 632,
+      "head": "8bd593988660f9ff974ca18a6fb30c19f5c07151",
+      "base": "de30f6155497c33010697a61bc6f8797789a5491"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 633,
+      "head": "e394fad3b8560e57ac422688bd5b43c9e5689816",
+      "base": "c6ce4a163b8e5631f80709c2001833a25c4bd4ff"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 634,
+      "head": "f9a1b776cf99400713a53c9d43da8611a810990d",
+      "base": "e394fad3b8560e57ac422688bd5b43c9e5689816"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 635,
+      "head": "0ce694fd6424792e97d8954702bb12980e6c4c3d",
+      "base": "f9a1b776cf99400713a53c9d43da8611a810990d"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 636,
+      "head": "23264da5e7dd351e413cb75593b3d26da31929e1",
+      "base": "f9a1b776cf99400713a53c9d43da8611a810990d"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 637,
+      "head": "f496e92c279703bd232d4fd5000ddcd3d0fc7c3b",
+      "base": "fb2fa9c9d7b81bf6d58462e514b5cd31d6c64393"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 638,
+      "head": "089b7c910bed02bc9aae7151747fa3f5404f7de4",
+      "base": "fb2fa9c9d7b81bf6d58462e514b5cd31d6c64393"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 639,
+      "head": "ed5846174598cf6360aabdadf26547a4227cc716",
+      "base": "f496e92c279703bd232d4fd5000ddcd3d0fc7c3b"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 640,
+      "head": "e369948b6d6bcc45b9af69b5d2f3f190390ff44b",
+      "base": "fb2fa9c9d7b81bf6d58462e514b5cd31d6c64393"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 641,
+      "head": "f06ec063d1e1c6b20e5276b3b7d959414a606ba2",
+      "base": "f496e92c279703bd232d4fd5000ddcd3d0fc7c3b"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 642,
+      "head": "aa24d95b6e0c8c559c60e35b57da847be8b1b2bb",
+      "base": "ed5846174598cf6360aabdadf26547a4227cc716"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 643,
+      "head": "0a1a3c43496d5a050c1a064355df2b1870ccc0d8",
+      "base": "f06ec063d1e1c6b20e5276b3b7d959414a606ba2"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 644,
+      "head": "0664a73d109ec41283879bfd22569c415842130a",
+      "base": "e369948b6d6bcc45b9af69b5d2f3f190390ff44b"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 645,
+      "head": "a736b6515688c7049c4837934407a301001b4610",
+      "base": "0664a73d109ec41283879bfd22569c415842130a"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 646,
+      "head": "f73f9164a845fa822fd0014b20046d6c5c0d7cc9",
+      "base": "aa24d95b6e0c8c559c60e35b57da847be8b1b2bb"
+    },
+    {
+      "repository": "syscoin/syscoin",
+      "number": 647,
+      "head": "49ac71b007f62151f2bf65c944a570cf02097d22",
+      "base": "f73f9164a845fa822fd0014b20046d6c5c0d7cc9"
+    },
+    {
+      "repository": "syscoin/syscoin-bridge",
+      "number": 112,
+      "head": "8e2cd7f6e9633a6d6285e86bf15873d8788b4cd5",
+      "base": "3a8fad7c5d3174f39ce786a9b16d738dfadeb4b4"
+    },
+    {
+      "repository": "syscoin/syscoin-bridge",
+      "number": 114,
+      "head": "970df1f7d5e824a8e7d564e11120c9bf639a37a1",
+      "base": "8e2cd7f6e9633a6d6285e86bf15873d8788b4cd5"
+    },
+    {
+      "repository": "syscoin/syscoin-bridge",
+      "number": 115,
+      "head": "d19bfe13230ef12bafb9850064b37e85682a12fa",
+      "base": "8e2cd7f6e9633a6d6285e86bf15873d8788b4cd5"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 55,
+      "head": "42727a08d64f4a761c33485f0b40b46c98a410e9",
+      "base": "94a3fc5c9b56523b73c65feec234d697708ece98"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 68,
+      "head": "29c926716927d06c765e37501089c76cdbf162c3",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 71,
+      "head": "36ed170fd6486b6250035fcc6b4742f55ea8a817",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 72,
+      "head": "1f8a1def0105e5d698e472fa80b6a472b1e9b463",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 73,
+      "head": "fc2bfc1aa2e339cf38a4c3a6cdabe9cbc8c6a840",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 74,
+      "head": "c069ad888591aba91547da3a392704fc607ac645",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 76,
+      "head": "a63c7a3ef9a8c73352837ac6694fe907544a0ba8",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 77,
+      "head": "4e95e99366575c8d3e0952f6115dbffb8579a112",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 78,
+      "head": "468609c3a847e868d40893c4c25bd964d5b99bd0",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 79,
+      "head": "a0e980f504a750a38996eca1ec714da91cfd59eb",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 80,
+      "head": "55de2ae2f6867f562c5efc1155fef33b01b41f80",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 81,
+      "head": "5026029fe8d6f42915a883963963123512891852",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 82,
+      "head": "a2c74d3c412f71453abc062642ef9b3f9c68f613",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 83,
+      "head": "8b54133c545c038aad207edbba853085d510df36",
+      "base": "626ea33dbacb4b0c58df7c000ab9b0d83351c6e4"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 94,
+      "head": "9b42c2af05b9a41ce0721e57a7583ed9746f7447",
+      "base": "cf04db591bf30746ade2979240705bafa0c6c3e7"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 103,
+      "head": "f20bf56b8fd7944d698f52b7364cc7a6673fd00b",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 104,
+      "head": "4be4e291f9e902e63861e044821b087f1a133e0b",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 105,
+      "head": "9215973250d72795420670e53ea2709f4e0e5640",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 106,
+      "head": "7daa3c8b20aff5e3ccbb4b5f3a85ea5053b63f83",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 107,
+      "head": "65ec6458b3033073bf07c57f0685e16170694d15",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 108,
+      "head": "ce6d3f2fb7fc84a81596b17025723d1e9668558f",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 109,
+      "head": "8cb333e3bceeed8f58f31d0d872dd7d9f62fb672",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 110,
+      "head": "3d8f42940ecfa30e1b4c5625e06d3d1e1d2f3ab4",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "number": 111,
+      "head": "5b866a71113b7c2c79a1524bc91e3ea9625d6f83",
+      "base": "74adecef2d0167d77d5cd65fe00661bf9f80445f"
+    },
+    {
+      "repository": "syscoin/sysnode-backend",
+      "number": 59,
+      "head": "95deb1a581edfa0bdaddd11c740d4cd4c5f31e6f",
+      "base": "3b4ff7d7837bc42199f363289f17aef19f317916"
+    },
+    {
+      "repository": "syscoin/sysnode-info",
+      "number": 62,
+      "head": "4b83a92b282d07adf286445e2d5cf16c138dd038",
+      "base": "5eb32f3e058bfdbc6be04e255ed03a2c428de895"
+    },
+    {
+      "repository": "syscoin/sysnode-info",
+      "number": 63,
+      "head": "a96a8547e589d597325bc087306a084b75004926",
+      "base": "4b83a92b282d07adf286445e2d5cf16c138dd038"
+    },
+    {
+      "repository": "syscoin/sysnode-info",
+      "number": 64,
+      "head": "c592cafe8f70d05ca12b40180d3f3ea5e46d377e",
+      "base": "55715ad9bd2d8c2c8b7b6f11a5cb69ca96cf0f46"
+    },
+    {
+      "repository": "syscoin/sysnode-info",
+      "number": 65,
+      "head": "c27e5f135ae14ce7faa15ab0cab333992345be26",
+      "base": "a96a8547e589d597325bc087306a084b75004926"
+    },
+    {
+      "repository": "syscoin/zksys-bridge",
+      "number": 156,
+      "head": "72ab049865c3f1e72dac93f0af72945e2d8860ef",
+      "base": "20ceaab28220dce7c6b6a0d8fb53054adc180eb9"
+    }
+  ]
+}
