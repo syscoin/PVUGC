@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T14:02:29-00:00",
+  "updated_at": "2026-12-10T17:47:02Z",
   "run_id": "20261210T0700Z-r25-738-composition-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -1799,5 +1799,18 @@
     "local_lean": false,
     "upstream_submission": false,
     "next": "Port checked R25 prefix invariant to #775 TailLZ split/unsplit run and callers, preserve original frame and all 178 table words. Update length, steps and resource bounds; complete full proof build and audit; recheck current verified floor; normal authenticated Yukon submission. Let existing R35 diagnostic finish without duplicate job."
+  },
+  "authentication": {
+    "status": "verified_in_github_actions",
+    "account": "sidhujag",
+    "api": "https://api.yukon.org",
+    "secret_name": "YUKON_API_TOKEN",
+    "workflow_branch": "ci/yukon-auth-20261210",
+    "workflow_commit": "56fc8cca1e5c95cb8250b280a6213d098640e2f0",
+    "run_id": 48608296433,
+    "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48608296433",
+    "receipt": "runs/20261210T1747Z-yukon-auth-ci-56fc/receipt.json",
+    "local_cli_authenticated": false,
+    "next": "Use the repository Actions secret directly in the trusted official CLI step after completing the candidate proof and source-policy gates; no further device login required."
   }
 }

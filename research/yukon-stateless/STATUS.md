@@ -1,5 +1,9 @@
 # Current research status
 
+## Yukon authentication verified (2026-12-10)
+
+The official CLI authenticated `sidhujag` through the protected repository Actions secret. All steps of [run48608296433](https://github.com/syscoin/PVUGC/actions/runs/48608296433) passed. [Receipt and continuation](runs/20261210T1747Z-yukon-auth-ci-56fc/REPORT.md). Authentication is available for CI submission; R37's full proof and official acceptance remain pending.
+
 ## R37 — verified #775 and stock isolation probe passes (2026-12-10)
 
 Verified open #775 S2759/A22758/C551800, score185153378534, supersedes #760. [Receipt](https://github.com/Layr-Labs/shrincs.golf/pull/775#issuecomment-7591593862). Exact two-byte tail-stream image-only WIP S2759/A22756, 130 paired actual 17-word startup replays pass, 3862→3866 steps, all 1424 table bytes restored. Keygen fixed-mask/bias screen finds no reduction. Full proof adaptation and checker pending; no complete candidate or submission. R35 obsolete but its stock isolation probe passed and unchanged isolated verifier is running; retain as diagnostic, no duplicate. [R37 evidence](runs/20261210T1605Z-r37-verified775-screen-9f41/REPORT.md).
