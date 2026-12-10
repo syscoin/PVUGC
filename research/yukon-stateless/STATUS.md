@@ -1,5 +1,9 @@
 # Current research status
 
+## R35 — verified #760 and actual CI provisioning repair (2026-12-10)
+
+Verified open #760 S2759/A23538/C551800, score185153379314, overtakes #762; master still #751 at refresh. R35 six-byte keygen overlay S2759/A23532, score185153379308, 65 exact startup replays per image passed (2005→2020 instructions), all 96 words restored and proof offsets match. 976 base and five overlay identities pinned. Full Lean and audit pending. R34 independent CI actually passed exact reconstruction and policy but failed before setup on missing `golang-go` (apt exit100). Independent workflow only repaired to pin Go 1.26.11 and expose it to `sig`; trusted checker, isolation and verification command unchanged. [New CI run](https://github.com/syscoin/PVUGC/actions/runs/48564223962) queued; no official submission. [Report](runs/20261210T1402Z-r35-host-repair-760/REPORT.md). Next: observe new actual job outcome and qualify exact candidate before authenticated upstream submission.
+
 ## R34 — verified open #762 supersedes #751 (2026-12-10)
 
 Official verified #762 S2759/A24942/C551800, score185153380718; master still #751 at refresh. Exact R34 keygen trim S2759/A24940/C551800 (two program bytes, score185153380716) has all96 finite conditions per stream checked and exact inherited decoder code/inputs, not a complete Lean certificate. All967 base and six overlay blob IDs pinned; raw roWords/roBytes, msWords and msParams match. [Report](runs/20261210T1300Z-r34-verified762-4e6c/REPORT.md). CI branch updated to 75bf66f2dae6c30d02f40fe9ac846ad2f1981737 with stock checker workflow unchanged; new run observation: 48552066867 queued. Old R31 is overtaken. No upstream upload. Next: inspect exact CI and full certificate/axiom evidence before normal authenticated submission. Pending #785 is not verified and has a changed keygen decoder.

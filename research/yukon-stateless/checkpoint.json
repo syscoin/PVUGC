@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T13:03:49.743Z",
+  "updated_at": "2026-12-10T14:02:29-00:00",
   "run_id": "20261210T0700Z-r25-738-composition-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
-  "phase": "verified_2759_floor_retarget_required",
+  "phase": "qualify_current_record_candidate",
   "active_research_run": "20261210T0700Z-r25-738-composition-c9a4",
   "target": {
     "genuinely_stateless": true,
@@ -17,19 +17,19 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
-    "promoted_source": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
+    "contract_commit": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+    "promoted_source": "16d5e89230821980e2097094b483845f7c6fe3c1",
     "verified": {
-      "pr": 751,
+      "pr": 760,
       "S": 2759,
-      "A": 25180,
+      "A": 23538,
       "C": 551800,
-      "score": 185153380956,
+      "score": 185153379314,
       "verified": true,
-      "head": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
-      "contractCommit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827",
-      "evidence": "Official scored open PR receipt explicitly verified=true. Master still #738 when read."
+      "head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+      "contractCommit": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+      "promoted_head": "16d5e89230821980e2097094b483845f7c6fe3c1",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/760#issuecomment-7587169573"
     },
     "pending": [
       {
@@ -45,7 +45,7 @@
         "verified": false
       }
     ],
-    "verified_source": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+    "verified_source": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -87,7 +87,7 @@
   ],
   "next_step": {
     "kind": "qualify_current_record_candidate",
-    "action": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance.",
+    "action": "Observe new CI setup and exact certificate result; resolve actual failures without weakening checker, and submit only after full build, permitted axiom audit and policy pass, rechecking floor and authenticating normally.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -1340,6 +1340,86 @@
       "verified": false,
       "no_direct_keygen_port": true
     },
-    "next": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance."
+    "next": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance.",
+    "status": "overtaken_by_verified_760",
+    "ci_actual_failure": "failure: apt package golang-go not found before stock setup"
+  },
+  "r35": {
+    "run": "runs/20261210T1402Z-r35-host-repair-760/",
+    "phase": "candidate_published_independent_ci_queued",
+    "observed_verified_floor": {
+      "pr": 760,
+      "S": 2759,
+      "A": 23538,
+      "C": 551800,
+      "score": 185153379314,
+      "verified": true,
+      "head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+      "contractCommit": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+      "promoted_head": "16d5e89230821980e2097094b483845f7c6fe3c1",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/760#issuecomment-7587169573"
+    },
+    "source_commit": "19d87caccbf99912199789e30f0268fd429fcb0a",
+    "candidate": {
+      "S": 2759,
+      "C": 551800,
+      "A": 23532,
+      "layout": {
+        "message": 48,
+        "secret_key": 0,
+        "public_key": 32,
+        "signature": 80
+      }
+    },
+    "score": 185153379308,
+    "own_program_bytes_saved": 6,
+    "source_files": 976,
+    "overlay_files": 5,
+    "actual_startup_replay": {
+      "baseline_steps": 2005,
+      "candidate_steps": 2020,
+      "cases_each": 65,
+      "all_96_words": true,
+      "offset_witness": true
+    },
+    "whole_certificate_checked": false,
+    "officially_verified": false,
+    "ci": {
+      "head": "9ec247136cf03114d0fd3fc99650abc5b52d58d8",
+      "request_sha": "188ca83dc6afa1ccf1ee84358be0b506662ffc8d",
+      "workflow_blob": "3507593c6f5e9b1c662717097a2bfcf13a254c65",
+      "run_id": 48564223962,
+      "url": "https://github.com/syscoin/PVUGC/actions/runs/48564223962",
+      "status": "in_progress",
+      "jobs": [
+        {
+          "id": 149214457928,
+          "status": "in_progress",
+          "steps": 15,
+          "conclusion": null
+        }
+      ],
+      "previous_run": 48552066867,
+      "previous_status": "failure: apt package golang-go not found before stock setup",
+      "previous_source_policy_passed": true,
+      "previous_source_digest": "31482307e81e30f36a62e060fd398d5eeec12c8e4e0171b0ecedb8965b498ac2",
+      "candidate_base": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+      "source_research_commit": "19d87caccbf99912199789e30f0268fd429fcb0a",
+      "claim": {
+        "S": 2759,
+        "C": 551800,
+        "A": 23532,
+        "layout": {
+          "message": 48,
+          "secret_key": 0,
+          "public_key": 32,
+          "signature": 80
+        }
+      },
+      "proof_checked": false,
+      "official_acceptance": false,
+      "host_fix": "pinned setup-go 924ae3a1cded613372ab5595356fb5720e22ba16 Go 1.26.11, explicit PATH for unprivileged sig, all stock checker sources and isolation unchanged"
+    },
+    "next": "Observe new CI setup and exact certificate result; resolve actual failures without weakening checker, and submit only after full build, permitted axiom audit and policy pass, rechecking floor and authenticating normally."
   }
 }
