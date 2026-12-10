@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T05:55:11.723Z",
+  "updated_at": "2026-12-10T06:13:13.336Z",
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -81,7 +81,7 @@
   ],
   "next_step": {
     "kind": "complete_selected_candidate_qualification",
-    "action": "Complete the guarded bounded PairEJ3 proof or the independent pinned isolated CI check; resume remaining dependency closure, build exact Solution and audit all five exports; refresh the live officially verified record; submit for hosted verification only once the complete qualification gates pass.",
+    "action": "Finish genuine Lake builds for the checked bounded PairEJ3 replacement, resume SkelSolution/USearch and remaining dependencies, compile exact Solution and audit all five exports, then refresh the verified floor and submit the qualifying candidate through the normal upstream process. Preserve the queued independent CI source identity; it targets the preceding d5 source.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -107,13 +107,13 @@
   "current_proof": {
     "candidate": "R25",
     "run": "runs/20261210T0407Z-r25-lean-745-c9a4",
-    "status": "complete_certificate_pending_memory_work",
+    "status": "whole_candidate_build_in_progress",
     "claim": {
       "S": 2760,
       "A": 23418,
       "C": 552000
     },
-    "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+    "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
     "base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
     "base_officially_verified": false,
     "full_solution_checked": false,
@@ -123,7 +123,7 @@
     "runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
     "submission_checkout_staged": true,
     "final_certificate_axiom_audit": false,
-    "heartbeat_utc": "2026-12-10T05:55:11.723Z",
+    "heartbeat_utc": "2026-12-10T06:13:13.336Z",
     "build_concurrency": 1,
     "final_audit_prepared": true,
     "final_audit_procedure": "runs/20261210T0407Z-r25-lean-745-c9a4/audit/FINAL_CERTIFICATE_AUDIT.md",
@@ -131,8 +131,10 @@
     "upload_readiness": "Full certificate/final audit still pending. Normal Yukon device sign-in is absent. No upstream upload.",
     "build_ownership_lock": "toolchain/shared-build.lock",
     "last_observed_live_compiler": {
-      "observed_utc": "2026-12-10T05:12:29.245024+00:00",
-      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP27a0.lean"
+      "observed_utc": "2026-12-10T06:11:43.981619+00:00",
+      "modules": [
+        "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean"
+      ]
     },
     "last_interruption": {
       "receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/serial-build-interruption-20261210T0447Z.json",
@@ -141,7 +143,7 @@
       "candidate_source_unchanged": true
     },
     "nominal_reduction_from_observed_verified": 239,
-    "previous_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+    "previous_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
     "source_continuity": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/runtime-source-continuity.json",
     "checked_CodeWP_table_modules": 78,
     "CodeWPathAll_passed": true,
@@ -163,9 +165,30 @@
       "public_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/cache-recovery/PUBLIC-CACHE-RECEIPT.json",
       "full_certificate": false
     },
-    "memory_blocker": "The original serial PairEJ3 table check reached the 1536MiB available-memory guard. A single direct retry also stopped. A separate staged proof is prepared; it has not yet passed.",
+    "memory_blocker": null,
     "CI_preparation": "A separate standard-runner workflow is prepared for the exact pinned isolated verifier; no hosted run or acceptance claimed.",
-    "last_compiler_observation_is_historical": true
+    "last_compiler_observation_is_historical": true,
+    "source_file_count": 982,
+    "source_policy_entries": 993,
+    "changed_paths_vs_base": 24,
+    "PairEJ3_bounded_proof_checked": true,
+    "PairEJ3_component_axiom_audit_checked": true,
+    "PairEJ3_bounded_proof_report": "runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/PROOF_REPORT.md",
+    "PairEJ3_bounded_proof_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/adoption-receipt.json",
+    "PairEJ3_bounded_modules": 5,
+    "PairEJ3_component_elapsed_seconds": 294.342,
+    "PairEJ3_component_peak_rss_kib": 5015824,
+    "PairEJ3_compiler_measurements_not_signature_runtime": true,
+    "previous_memory_blocker_resolved": true,
+    "CI_verification": {
+      "run_id": 48483624266,
+      "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48483624266",
+      "head_sha": "94459116971c5d26b072e928fcab81a1803f4f23",
+      "status_last_observed": "queued",
+      "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+      "covers_current_source": false,
+      "official_yukon_acceptance": false
+    }
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -811,5 +834,29 @@
     "officially_verified": false,
     "report": "runs/20261210T0407Z-r25-lean-745-c9a4/comparison-pr749/BYTE_ONLY_PROPOSAL.md",
     "scope": "Concrete fixed-startup replay, exact decoded bytes/registers and access/cost checks; no universal startup/frame/security certificate. Current R25 remains frozen."
+  },
+  "independent_r27": {
+    "run": "runs/20261210T0555Z-r27-memory-review-9f2c/",
+    "status": "complete_wip_not_kernel_checked",
+    "proof_contingency_commit": "c578f87c2f1907985d7b2eec87484267cdf688d0",
+    "cells": 36,
+    "slots": 288,
+    "aggregation_cases": 510,
+    "guard_bit_length": 522,
+    "baseline": {
+      "pr": 736,
+      "S": 2760,
+      "A": 23657,
+      "C": 552000,
+      "score": 185220488297
+    },
+    "candidate": {
+      "S": 2760,
+      "A": 23418,
+      "C": 552000,
+      "score": 185220488058,
+      "full_certificate_checked": false
+    },
+    "next": "Continue active R25. Only use sharded PairEJ5 if unsplit check hits memory guard."
   }
 }

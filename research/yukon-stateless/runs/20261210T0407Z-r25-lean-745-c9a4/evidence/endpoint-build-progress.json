@@ -1,12 +1,12 @@
 {
-  "measured_utc": "2026-12-10T05:29:02.153931+00:00",
+  "measured_utc": "2026-12-10T06:05:37.111400+00:00",
   "note": "Timestamp estimates are conservative; Lake compares hashes. Only the completed exact endpoint build establishes the complete result.",
   "endpoints": {
     "ShrincsGolfCandidate.Match.TopP": {
-      "closure_modules": 753,
-      "artifact_and_trace_present": 372,
-      "missing_artifact_or_trace": 381,
-      "conservative_transitive_timestamp_current": 367,
+      "closure_modules": 757,
+      "artifact_and_trace_present": 388,
+      "missing_artifact_or_trace": 369,
+      "conservative_transitive_timestamp_current": 383,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SkelTop",
@@ -16,10 +16,10 @@
       ]
     },
     "ShrincsGolfCandidate.Match.SearchP6": {
-      "closure_modules": 754,
-      "artifact_and_trace_present": 372,
-      "missing_artifact_or_trace": 382,
-      "conservative_transitive_timestamp_current": 367,
+      "closure_modules": 758,
+      "artifact_and_trace_present": 388,
+      "missing_artifact_or_trace": 370,
+      "conservative_transitive_timestamp_current": 383,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SearchP5",
@@ -27,10 +27,10 @@
       ]
     },
     "ShrincsGolfCandidate.Match.Machine.KeygenTopOk": {
-      "closure_modules": 859,
-      "artifact_and_trace_present": 393,
-      "missing_artifact_or_trace": 466,
-      "conservative_transitive_timestamp_current": 386,
+      "closure_modules": 863,
+      "artifact_and_trace_present": 409,
+      "missing_artifact_or_trace": 454,
+      "conservative_transitive_timestamp_current": 402,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.KeygenTop",
@@ -40,10 +40,10 @@
       ]
     },
     "ShrincsGolfCandidate.Match.Machine.SignAll": {
-      "closure_modules": 926,
-      "artifact_and_trace_present": 414,
-      "missing_artifact_or_trace": 512,
-      "conservative_transitive_timestamp_current": 402,
+      "closure_modules": 930,
+      "artifact_and_trace_present": 430,
+      "missing_artifact_or_trace": 500,
+      "conservative_transitive_timestamp_current": 418,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.SignTop",
@@ -56,10 +56,10 @@
       ]
     },
     "ShrincsGolfCandidate.Match.Machine.VerifyOk": {
-      "closure_modules": 797,
-      "artifact_and_trace_present": 407,
-      "missing_artifact_or_trace": 390,
-      "conservative_transitive_timestamp_current": 399,
+      "closure_modules": 801,
+      "artifact_and_trace_present": 420,
+      "missing_artifact_or_trace": 381,
+      "conservative_transitive_timestamp_current": 412,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.VerifyDone",
@@ -67,10 +67,10 @@
       ]
     },
     "ShrincsGolfCandidate.Match.SkelSolution": {
-      "closure_modules": 975,
-      "artifact_and_trace_present": 415,
-      "missing_artifact_or_trace": 560,
-      "conservative_transitive_timestamp_current": 403,
+      "closure_modules": 979,
+      "artifact_and_trace_present": 431,
+      "missing_artifact_or_trace": 548,
+      "conservative_transitive_timestamp_current": 419,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SearchP6",
@@ -97,10 +97,10 @@
       ]
     },
     "Solution": {
-      "closure_modules": 976,
-      "artifact_and_trace_present": 415,
-      "missing_artifact_or_trace": 561,
-      "conservative_transitive_timestamp_current": 403,
+      "closure_modules": 980,
+      "artifact_and_trace_present": 431,
+      "missing_artifact_or_trace": 549,
+      "conservative_transitive_timestamp_current": 419,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SkelSolution",

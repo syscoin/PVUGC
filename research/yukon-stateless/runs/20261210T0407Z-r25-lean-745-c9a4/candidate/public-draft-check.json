@@ -1,9 +1,9 @@
 {
   "ready_to_submit": false,
   "reason": "The exact complete local Solution certificate and final axiom audit remain pending; source policy passed. Official hosted acceptance is a separate later status.",
-  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "candidate_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
   "source_manifest_unchanged": false,
-  "source_files": 978,
+  "source_files": 982,
   "note_limits_passed": true,
   "presentation_schema_limits_passed": true,
   "presentation_summary_characters": 271,
@@ -28,8 +28,8 @@
   "files": [
     {
       "file": "upstream-note.draft.md",
-      "bytes": 25277,
-      "sha256": "7458ebc2d4b52d82f5a4f80d450ced8025910f1bf0e3e0f8b99954fa7adc4cb3"
+      "bytes": 26419,
+      "sha256": "662f17acc17b8d9451c658b1e13788d950aa7f9db7e22890ce2122c62eaa2421"
     },
     {
       "file": "dependencies.draft.json",
@@ -38,13 +38,13 @@
     },
     {
       "file": "dependencies.all-sources.draft.json",
-      "bytes": 5992,
-      "sha256": "ac798ddc127c040ef4b78b4863b9aadbf4ea614f3d2636072ff95f81e73720da"
+      "bytes": 6123,
+      "sha256": "9497eee765d079eca64d46945a970d3d6453a1b3fded888ba42b8d2c6fb637ba"
     },
     {
       "file": "dependencies.deferred.draft.json",
-      "bytes": 3100,
-      "sha256": "04ec6c42c7c27d430df5f718c075c48346414a86e03123efb3d690cf3a40b122"
+      "bytes": 3231,
+      "sha256": "883aef4a1dbbe47f3abd06251eec91ef1b7be70a34aab72aff02ceb4626334ce"
     }
   ],
   "remote_mutations": false,
@@ -58,17 +58,18 @@
   "official_acceptance_status": "pending; requires successful official isolated verification, which may follow normal authorized submission",
   "recovery_checkpoint_commit": "735726671c892e1142136f34866f5c44656e9ea7",
   "live_baseline_refresh": "live-baseline-refresh.json",
-  "metadata_refreshed_utc": "2026-12-10T05:53:14.007958+00:00",
+  "metadata_refreshed_utc": "2026-12-10T06:06:14.985584+00:00",
   "source_manifest_matches_current_package": true,
-  "previous_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
-  "only_two_header_repairs_since_previous_tree": true,
-  "source_entries": 989,
-  "source_bytes": 15021742,
-  "changed_paths_from_base": 19,
-  "unchanged_files_from_base": 959,
+  "previous_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "source_entries": 993,
+  "source_bytes": 15034606,
+  "changed_paths_from_base": 24,
+  "unchanged_files_from_base": 958,
   "runtime_source_continuity": "runtime-source-continuity.json",
-  "runtime_source_continuity_sha256": "f6d2506e4bfd81bc7ea786bb0289bef02d7a6da0cbbd7f83b72649fead12d7f1",
+  "runtime_source_continuity_sha256": "63380e88c12fd6d17f32392da9f0fb111d5a2dd0f6bbdf0128e189ec1f7049c7",
   "historical_recovery_checkpoint_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
-  "recovery_commands_apply_later_header_repairs": true,
-  "current_public_checkpoint_pending": true
+  "current_public_checkpoint_pending": true,
+  "added_files_from_base": 4,
+  "recovery_uses_current_frozen_candidate_bundle": true,
+  "bounded_pairproof_component_and_audit_passed": true
 }

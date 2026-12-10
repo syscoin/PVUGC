@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-12-10T05:46:21.997194+00:00",
+  "updated_utc": "2026-12-10T06:11:43.981619+00:00",
   "build_pid": 5,
-  "lean_num_threads": 2,
+  "lean_num_threads": 1,
   "inherited_build_lock": {
     "descriptor": 3,
     "verified_in_lake_child": true
@@ -11,15 +11,15 @@
       "pid": 5,
       "program": "lake",
       "module": null,
-      "cpu_seconds": 1.37,
-      "rss_bytes": 886788096
+      "cpu_seconds": 4.25,
+      "rss_bytes": 954814464
     },
     {
-      "pid": 75,
+      "pid": 89,
       "program": "lean",
-      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/PairEval.lean",
-      "cpu_seconds": 2.82,
-      "rss_bytes": 2064658432
+      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean",
+      "cpu_seconds": 58.07,
+      "rss_bytes": 3984818176
     }
   ]
 }

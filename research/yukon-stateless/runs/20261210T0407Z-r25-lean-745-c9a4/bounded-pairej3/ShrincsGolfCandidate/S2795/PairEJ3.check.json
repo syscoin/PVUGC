@@ -1,0 +1,53 @@
+{
+  "module": "ShrincsGolfCandidate.S2795.PairEJ3",
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3.lean",
+  "inputs": {
+    "source_sha256": "62b8e63599c8cbffe8ca0bc52e7f45ac516bc7844ba1141727f8892d6bfe56e7",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "direct_import_artifacts": {
+      "ShrincsGolfCandidate.S2795.PairEJ3FinalRows": {
+        "path": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3FinalRows.olean",
+        "sha256": "bdfa564f38241be7226f1c3415126739d80b0ef0b200371c202393067f9cccf5"
+      }
+    }
+  },
+  "status": "passed",
+  "exit_code": 0,
+  "started_utc": "2026-12-10T06:00:36.226956+00:00",
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DautoImplicit=false",
+    "--profile",
+    "-Dtrace.Elab.command=true",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3.olean",
+    "-i",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3.ilean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3.lean"
+  ],
+  "cwd": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout",
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3.check.log",
+  "output": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3.olean",
+  "memory_floor_mib": 1536,
+  "selected_original_sha256": "2c0b563c0b0589e2f852ab7bb2fc881efbc7f284e24b40042c0ad658f28eb837",
+  "selected_candidate_mutated": false,
+  "pid": 23,
+  "inherited_build_lock": {
+    "descriptor": 3,
+    "verified_in_lean_child": true
+  },
+  "finished_utc": "2026-12-10T06:00:39.247539+00:00",
+  "elapsed_seconds": 3.02,
+  "source_unchanged": true,
+  "selected_original_unchanged": true,
+  "direct_import_artifacts_unchanged": true,
+  "minimum_available_memory_mib": 8606,
+  "peak_rss_kib": 3809732,
+  "stop_reason": null,
+  "log_sha256": "f3abca2b41d0491f685bd3aefaaf791b92d269b889b4b475a82527084a843fa1",
+  "output_sha256": "3bededb5686fbda8b7523b48f478895f3cfa10f1174b0e2e8245f31ea749954e"
+}

@@ -38,3 +38,8 @@ The workflow lives on a separate CI branch. Its only repository permission is
 uploaded even when setup or verification fails. Preserve the observed distinction
 between a source check, a successful full checker run, and Yukon's own later
 acceptance or promotion.
+
+The standard hosted job has a 360-minute total limit, including setup and cache
+handling. The pinned checker permits up to 600 minutes, so a cold single-CPU
+run can time out before its own budget expires. Such a timeout is an incomplete
+run, not a failed theorem or a verification pass.

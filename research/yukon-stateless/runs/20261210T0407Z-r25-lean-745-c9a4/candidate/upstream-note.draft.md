@@ -1,6 +1,6 @@
 # Prefix dictionary for the shared startup tail: S = 2760, A = 23418
 
-**DRAFT — NOT READY TO SUBMIT.** The selected sources have passed the generic decoder proof, its component axiom audit, both adapted startup proofs, and source policy. The complete local `Solution.lean` certificate and its final axiom audit remain pending. Passing those local checks on the exact source-policy-compliant archive establishes readiness to upload for hosted verification. A successful official isolated run is required for acceptance and may occur after the normal authorized submission. That result also remains pending. This document records a reproducible candidate and completed component checks; it does not report an accepted score, promotion, or a new verified leaderboard record.
+**DRAFT — NOT READY TO SUBMIT.** The selected sources have passed the generic decoder proof, its component axiom audit, both adapted startup proofs, the bounded PairEJ3 component and its axiom audit, and source policy. The complete local `Solution.lean` certificate and its final axiom audit remain pending. Passing those local checks on the exact source-policy-compliant archive establishes readiness to upload for hosted verification. A successful official isolated run is required for acceptance and may occur after the normal authorized submission. That result also remains pending. This document records a reproducible candidate and completed component checks; it does not report an accepted score, promotion, or a new verified leaderboard record.
 
 ```sig-golf-presentation
 {
@@ -15,7 +15,7 @@
     {"label": "Decoded table", "value": "178 words: 103 existing prefix words plus 75 decoded tail words."},
     {"label": "Tail execution", "value": "3865 semantic steps/cycles; 4 more than the inherited tail proof."},
     {"label": "Verifier bound", "value": "551379 by source proof accounting, within the claimed 552000 cap."},
-    {"label": "Validation status", "value": "Decoder and both startup proofs passed; complete certificate and official verification pending."}
+    {"label": "Validation status", "value": "Decoder, startup, and bounded PairEJ3 proofs passed; complete certificate and hosted verification pending."}
   ]
 }
 ```
@@ -35,7 +35,7 @@ The immediate source is ercw's [PR #745](https://github.com/Layr-Labs/shrincs.go
 
 The larger reductions already present in #745 belong to its authors and credited predecessors. For example, accepted [PR #729](https://github.com/Layr-Labs/shrincs.golf/pull/729) reports A = 24532; the difference from that value to #745's claimed 23420 is 1112 bytes of inherited improvement. Our additional change is exactly two bytes. We do not attribute the combined 1114-byte difference to the prefix dictionary.
 
-The six import-header changes described below improve build dependency selection. They contribute zero bytes to the algorithm-size saving. This work does not propose a new signature construction or a new security assumption.
+The six import-header changes described below improve build dependency selection. They contribute zero bytes to the algorithm-size saving. The bounded PairEJ3 proof restructuring likewise changes no program image or execution bound. This work does not propose a new signature construction or a new security assumption.
 
 ## Public source pins and recovery checkpoint
 
@@ -48,9 +48,9 @@ The historical runtime-source package and recovery evidence are published in [th
 | Original Q-table/TailLZ proof source | PR #729, `0c97626d3503db7632b342a234f85d229a2f7b13` |
 | Trusted contract and verifier checkout | `3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2` |
 | Historical runtime recovery checkpoint | `735726671c892e1142136f34866f5c44656e9ea7` in `syscoin/PVUGC` |
-| Candidate source-tree SHA-256 | `d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90` |
+| Candidate source-tree SHA-256 | `43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8` |
 
-The candidate digest is SHA-256 of the sorted records `relative_path + NUL + SHA256(file) + LF`, with paths relative to the `submission` directory. The current `all-source-hashes.json` and frozen reconstruction inputs record every file; fresh reconstruction matched all 978 selected files. The linked historical checkpoint retains source tree `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`. The current revision adds only direct imports to `PairLaw` and `PairEval`; all prior proof-body bytes are preserved. `runtime-source-continuity.json` connects those exact revisions without rewriting the old component or cache receipts. The reproduction commands below explicitly apply these two later header repairs to the linked checkpoint.
+The candidate digest is SHA-256 of the sorted records `relative_path + NUL + SHA256(file) + LF`, with paths relative to the `submission` directory. The current `all-source-hashes.json` and frozen reconstruction inputs record every file; fresh reconstruction matched all 982 selected files. The linked historical checkpoint retains source tree `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`. Later revisions added direct imports to `PairLaw` and `PairEval`, then replaced the inherited PairEJ3 equality proof with bounded kernel-checked stages while preserving its original public types and literal computations. Four helper modules were added. `runtime-source-continuity.json` connects those exact revisions without rewriting the old component or cache receipts. The current note is accompanied by its complete frozen `candidate/` reconstruction inputs; use that bundle for the new revision. The linked historical checkpoint remains evidence for the earlier runtime milestone, not a claim that its source archive already contains these later proof changes.
 
 The build uses `leanprover/lean4:v4.33.1`. The unchanged manifest pins Mathlib to `0df444a360eaa60ab8c11dca51a86af692955474`, PolyFun to `2348446013d72990237232444e656955f85f97c9`, and loom2 to `2f65f311fae959c302586b07aa45390999b935d4`. The complete dependency manifest has SHA-256 `3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996`.
 
@@ -81,7 +81,7 @@ Every RISC-V instruction word, program-code composition, branch encoding, and co
 
 The verifier retains #745's startup jumps around instructions placed in existing code gaps. In particular, the main dword decoder remains at `0x171c`, the tail decoder at `0x2590`, and the exit sequence at `0x1774`. The signer retains its tail decoder at `0x3094`. The changed data lengths do not cross an alignment boundary, so the original data-base addresses remain valid.
 
-Nineteen source paths differ from the immediate source, with no additions or deletions. Eleven are under `ShrincsGolfCandidate/Match/Machine`: `Img`, `ImgSign`, `Rod`, `MtExpandQ`, `TailLZ`, `SgGen`, `RestoreSign`, `VfBoot`, `SignBoot`, `VerifyTopStart`, and `VerifyTop`. Six are import headers: `SearchChernoff`, `SearchProb`, `SearchNode`, and `SearchAll` narrow broad dependencies; `PairLaw` and `PairEval` add explicit prerequisites identified by actual consumer build failures. All six proof bodies are byte-identical to the source. `PairLaw` imports `Mathlib.Logic.Equiv.Fin.Basic`; `PairEval` imports `Mathlib.Data.ZMod.Basic`, `Mathlib.Data.List.GetD`, and `Mathlib.Tactic.LinearCombination`. The remaining two are `Solution.lean` and `claim.json`, whose A literal changes from 23420 to 23418. The inherited attribution comment in `Solution.lean` is retained.
+Twenty-four source paths differ from the immediate source: twenty modified files and four added proof helpers, with no deletions. Eleven are under `ShrincsGolfCandidate/Match/Machine`: `Img`, `ImgSign`, `Rod`, `MtExpandQ`, `TailLZ`, `SgGen`, `RestoreSign`, `VfBoot`, `SignBoot`, `VerifyTopStart`, and `VerifyTop`. Six are import headers: `SearchChernoff`, `SearchProb`, `SearchNode`, and `SearchAll` narrow broad dependencies; `PairLaw` and `PairEval` add explicit prerequisites identified by actual consumer build failures. All six proof bodies are byte-identical to the source. `PairLaw` imports `Mathlib.Logic.Equiv.Fin.Basic`; `PairEval` imports `Mathlib.Data.ZMod.Basic`, `Mathlib.Data.List.GetD`, and `Mathlib.Tactic.LinearCombination`. The PairEJ3 proof wrapper is replaced and four bounded-proof helpers are added. The final two paths are `Solution.lean` and `claim.json`, whose A literal changes from 23420 to 23418. The inherited attribution comment in `Solution.lean` is retained.
 
 ## What the Lean proof establishes
 
@@ -117,22 +117,31 @@ The [published TailLZ proof report](https://github.com/syscoin/PVUGC/blob/735726
 
 The component axiom audit finished with exit code 0 in 4.428 seconds. It reported `propext` alone for `tokOk_all` and `tokStepsFrom_all`; `TailLZ.run` used only `propext`, `Classical.choice`, and `Quot.sound`. No `sorryAx`, `native_decide`, additional axiom, or unproved execution premise was used to establish this component. The audit source hashes to `e8480e2382b86e4cc0b225394c99db50b3a25ba2edd08a77234d00bb44a8b810`.
 
-A later build against the exact selected #745-based sources passed all fourteen runtime prerequisite modules, recorded at 04:16:40 UTC in the [runtime milestone receipt](https://github.com/syscoin/PVUGC/blob/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json). This included a fresh `TailLZ` build in 84 seconds, `VfBoot` in 9.3 seconds, and `SignBoot` in 14 seconds. The receipt records each module's exact source hash and the historical whole-tree digest `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`. A separate source-continuity check confirms that all fourteen module sources and their complete 52-module candidate import closure are byte-identical in the current revision. The later PairLaw and PairEval repairs lie outside that closure. Their exact module checks passed in 4.2 and 4.8 seconds, and the coherent seven-root consumer batch completed successfully at 05:46:23 UTC. The 402-module archived candidate cache closure is also unchanged; ordinary Lake dependency checks remain necessary before cache reuse. Historical evidence is not relabeled as a whole build of the new tree. The complete certificate and its final axiom audit remain pending.
+A later build against the exact selected #745-based sources passed all fourteen runtime prerequisite modules, recorded at 04:16:40 UTC in the [runtime milestone receipt](https://github.com/syscoin/PVUGC/blob/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json). This included a fresh `TailLZ` build in 84 seconds, `VfBoot` in 9.3 seconds, and `SignBoot` in 14 seconds. The receipt records each module's exact source hash and the historical whole-tree digest `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`. A separate source-continuity check confirms that all fourteen module sources and their complete 52-module candidate import closure are byte-identical in the current revision. The later PairLaw, PairEval, and PairEJ3 proof changes lie outside that closure. Their exact module checks passed in 4.2 and 4.8 seconds, and the coherent seven-root consumer batch completed successfully at 05:46:23 UTC. The 402-module archived candidate cache closure is also unchanged; ordinary Lake dependency checks remain necessary before cache reuse. Historical evidence is not relabeled as a whole build of the new tree. The complete certificate and its final axiom audit remain pending.
 
 | Check | Current result | What it establishes |
 |---|---|---|
 | Unchanged source-policy checker | Passed, no errors | Archive shape, allowed files and claim syntax |
-| Source policy size | 989 entries; 15,021,742 bytes | Below the 1000-entry and 32 MiB source limits |
-| Source reconstruction | All 978 regular files matched | Exact reproducibility of the frozen candidate |
-| Common security-source comparison | All 754 current modules match after six header-only changes | The reused security build uses these exact source bodies |
+| Source policy size | 993 entries; 15,034,606 bytes | Below the 1000-entry and 32 MiB source limits |
+| Source reconstruction | All 982 regular files matched | Exact reproducibility of the frozen candidate |
+| Common security-source comparison | All 758 current modules match the shared source overlay | The reused security build uses these exact source bodies |
 | Generic TailLZ execution theorem | Passed | Actual decoder execution and table restoration under explicit premises |
 | Generic TailLZ axiom audit | Passed | Only the contract-permitted logical axioms listed above |
 | Fourteen selected runtime prerequisites | Passed | Includes both adapted startup proofs on the selected source hashes |
+| Bounded PairEJ3 component and seven-export audit | Passed in isolation | Original exports retained; only permitted axioms |
 | Complete local `Solution.lean` certificate | Pending | Required for readiness to upload |
 | Final certificate axiom audit | Pending | Required on the exact final certificate before upload |
 | Official isolated `scripts/run.py` acceptance | Pending | Required for acceptance; may follow normal hosted submission |
 
-The 989 source-policy entries consist of 978 regular files and 11 directories. The proof and policy checks above must not be read as an official acceptance result. The trusted README explicitly requires a successful `python3 scripts/run.py` run on the exact candidate.
+The 993 source-policy entries consist of 982 regular files and 11 directories. The proof and policy checks above must not be read as an official acceptance result. The trusted README explicitly requires a successful `python3 scripts/run.py` run on the exact candidate.
+
+### Bounded finite-table proof checking
+
+The inherited `P512G.tX15_eq` theorem in PairEJ3 expresses the same finite calculation in this revision. Its `WXa`, `WXa_eq`, and `tX15` declarations are preserved textually in `PairEJ3Data`, and the exported equality keeps its original exact type. The proof is organized into 18 owner blocks of width 16, nine projection blocks of width 32, and eight outer result rows. Generic structural list equalities reconstruct the complete calculation from those separately kernel-checked pieces.
+
+All five candidate modules and an external audit completed successfully in the isolated check at 06:00:42 UTC. The audit checked the original export types and seven complete axiom reports. The three literal exports and grouped equality use no axioms; the final theorem uses only `propext`, `Classical.choice`, and `Quot.sound`, and the owner/projection equalities use only subsets of those. The original upstream attribution and license are preserved. No additional image saving is claimed for this proof change.
+
+Only the five checked Lean source files were adopted. The isolated object overlay, symbolic links, and compiled artifacts are excluded from the submission. A normal selected Lake rebuild is required before the complete Solution certificate and final audit. The historical seven-root consumer batch retains an unchanged 20-module candidate dependency closure, so its PairLaw and PairEval results remain source-current. The component audit is separate from the still-pending final certificate audit.
 
 ## Cycle accounting: semantic proof bounds
 
@@ -166,40 +175,18 @@ These terms account for entry, restoration, startup preparation, the middle-tabl
 
 ## Reproducing the sources and checks
 
-Use a fresh working directory. The commands below identify public repositories and exact commits; they contain no machine-specific paths. The reconstruction first creates a separate candidate directory, so it can validate the result before the fresh verification checkout adopts it.
+Use the `candidate/` directory accompanying this exact draft and frozen manifest. The historical public checkpoint above records the earlier runtime stage; it does not contain the later bounded PairEJ3 files. Current publication of the refreshed package is a separate checkpoint step. The following commands contain no machine-specific paths and do not depend on any compiled cache:
 
 ```sh
 git clone https://github.com/Layr-Labs/shrincs.golf.git shrincs-check
 git -C shrincs-check checkout --detach 3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2
 git -C shrincs-check fetch origin fce6f70653e4b22ac2587a5040e8b982af950bba
-git clone https://github.com/syscoin/PVUGC.git proof-checkpoint
-git -C proof-checkpoint checkout --detach 735726671c892e1142136f34866f5c44656e9ea7
-R25_CANDIDATE=proof-checkpoint/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/candidate
+R25_CANDIDATE=./candidate
 python3 "$R25_CANDIDATE/reconstruct.py" --checkout shrincs-check --output reconstructed/submission
-python3 - <<'PY'
-from pathlib import Path
-import hashlib
-root = Path("reconstructed/submission/ShrincsGolfCandidate/Match")
-repairs = {
-    "PairLaw": ("daabccbd611cd3e3fb0e3df319604d95a22ed33059841d57954d51020f8a3d03", ["Mathlib.Logic.Equiv.Fin.Basic"]),
-    "PairEval": ("6aa83353814eb2b1f744bedd71fe65253d67c008b0e5cc19ebd35d488a7336ab", ["Mathlib.Data.ZMod.Basic", "Mathlib.Data.List.GetD", "Mathlib.Tactic.LinearCombination"]),
-}
-for name, (expected, modules) in repairs.items():
-    path = root / (name + ".lean")
-    original = path.read_bytes()
-    assert hashlib.sha256(original).hexdigest() == expected
-    path.write_bytes("".join("import " + module + "\n" for module in modules).encode() + original)
-package = Path("reconstructed/submission")
-records = []
-for path in sorted(package.rglob("*")):
-    if path.is_file():
-        records.append(path.relative_to(package).as_posix() + "\0" + hashlib.sha256(path.read_bytes()).hexdigest() + "\n")
-assert hashlib.sha256("".join(records).encode()).hexdigest() == "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90"
-PY
 python3 shrincs-check/verifier/check_submission.py reconstructed/submission
 ```
 
-After the two explicit header repairs, the expected source digest is the candidate SHA-256 above; the expected policy result is `ok: true`, 989 entries and 15,021,742 bytes. The script validates the exact base submission Git tree and every frozen override hash before writing the candidate. The full candidate includes the original security proof sources rather than only the nineteen changed files.
+The expected reconstructed source digest is `43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8`; the expected policy result is `ok: true`, 993 entries and 15,034,606 bytes. The script validates the exact base Git tree and every frozen override hash before writing all 982 files. The twenty-two frozen helper overrides include the five checked PairEJ3 sources. No compiled object, credential, or private cache pointer is needed to reproduce the candidate.
 
 To reproduce the complete verification workflow locally, use the fresh `shrincs-check` checkout and the reconstructed candidate:
 

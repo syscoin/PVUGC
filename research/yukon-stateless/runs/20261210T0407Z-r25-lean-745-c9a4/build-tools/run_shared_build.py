@@ -50,6 +50,7 @@ status = {
     "affinity_cpu_count": len(os.sched_getaffinity(0)),
     "completed": False,
     "memory_floor_mib": args.memory_floor_mib,
+    "mimalloc_purge_delay": env.get("MIMALLOC_PURGE_DELAY"),
     "log_offset_bytes": (toolchain / "reuse-replay-build.log").stat().st_size
         if (toolchain / "reuse-replay-build.log").exists() else 0,
 }
