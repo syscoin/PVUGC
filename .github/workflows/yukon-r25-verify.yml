@@ -1,4 +1,4 @@
-name: Verify exact Yukon R40 candidate
+name: Verify exact Yukon R43 candidate
 
 on:
   push:
