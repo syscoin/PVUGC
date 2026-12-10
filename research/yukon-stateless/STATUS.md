@@ -4,6 +4,10 @@ Updated: 2026-12-10T10:12:00Z
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
+## R32 — independent R31 qualification review
+
+#751 is now promoted at 16d5e89230821980e2097094b483845f7c6fe3c1; its accepted and promoted trees are identical. Still S2759/A25180, verified. R31 remains S2759/A25178 (unverified). All 967 base and candidate Git blob IDs and all six overlay IDs match; 978 entries, 15,164,900 source bytes. Independent executed trace verifies exact Lean finite offsets and all 96 words, checks all 252 restored logical bytes, confines loads above 0xffff00 and writes to the 768-byte table, and explains the two reads of initial zero bytes. No low input dependency in this fixed startup model; not a Lean pass. #768 cancelled; #775/#776/#774 smaller pending claims change all six R31 overlay paths and KeygenTop. [Review and replay](runs/20261210T1059Z-r32-qualification-review-a83e/REPORT.md). Exact R31 CI remains queued, no new compiler or authentication; no upstream submission.
+
 ## R31 — verified 2,759-byte frontier and accepted-base transfer
 
 **Official open PR #751 is now verified** at S2759/A25180/C551800, score185153380956 ([accepting receipt](https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827)). Promoted master was still #738 at refresh; #751's official receipt is the lower verified floor. The earlier selected S2760/A23356 is now overtaken. Its source and component proofs remain historical evidence, not a winning result.
