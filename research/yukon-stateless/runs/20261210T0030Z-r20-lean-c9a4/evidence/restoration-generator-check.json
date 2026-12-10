@@ -1,0 +1,74 @@
+{
+  "SignCoverage00.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "d619c1402495af7d81de7ebd7424edf265923c865af517693d4cd06e92e0226f"
+  },
+  "SignCoverage01.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "a9b3e91bc015bf8caac2e121afac07669099da4eeb5fd57ee126fc2e4aa3bd5a"
+  },
+  "SignCoverage02.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "d03a7d528f48445855bda6a6ca40acde56daba02c761e5e3b4c99ff582c90771"
+  },
+  "SignCoverage03.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "13faf58a173d610b11604abcd87dcefdecf8c1408005824ccdb663dc9aef6d0f"
+  },
+  "SignCoverage04.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "20c5d3c8778a773117984d987001a04d220f76b320cd36b62d0e21d8fe7051aa"
+  },
+  "SignCoverage05.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "1a8270ed95df86bbfaaf3cda8434678cf529c4d13c97db481bcd08bac50ed8f8"
+  },
+  "SignCoverage06.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "b9ed80d0a89d37e1140ae778aa3d99f97391805009289aeaab3db0ddb9ca64b6"
+  },
+  "SignCoverage07.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "e27cdb74e82c0557086919508f8c02d724266cca5b9ac2878ab6105719c11457"
+  },
+  "SignCoverage08.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "11deec4fc2111d8a5e26a0e4e281de243931d2bc4f4e22931a97389818277fbf"
+  },
+  "SignCoverage09.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "25e7e4b7bd321a5b4b04256bff5686321f2411fa4215b6843a44ffe8342b3be4"
+  },
+  "SignCoverage10.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "962d87e44db2a495af568f808752c464b9130e5c2fa416acaeddabd66b350734"
+  },
+  "SignCoverage11.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "19ea184bdc544f2aaf845f174f80726eb2362b79ed73fad057673a16878216f3"
+  },
+  "SignCoverage12.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "7c7bbcaec273ad13eafb93b0ed761fdb36d2ca2a3fbafe12f5823c3da47f9a12"
+  },
+  "SignCoverage13.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "6ee7e92833aa076cfb981629c175a55c584d980887e5155fceb625dfe9548bdf"
+  },
+  "SignCoverage14.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "3ef727f7d94704be86561a71bf46ae6fce1999d4e7f0b008cc1ef18643afde57"
+  },
+  "SignCoverage15.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "25c205c8c86a4162247f45bb3c67bf1be59e81b490c3f6c72d3b1e15ff7f6da6"
+  },
+  "SignValues.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "ae643e0e95d2961d147edc5858c3c7741d2def9ad870fff1700d146b57006a2e"
+  },
+  "SignTrace.lean": {
+    "exact_reproduction": true,
+    "source_sha256": "669de827a9b0d71d36ce94100451f06c412b466d2429f9218c23605b54fef77a"
+  }
+}

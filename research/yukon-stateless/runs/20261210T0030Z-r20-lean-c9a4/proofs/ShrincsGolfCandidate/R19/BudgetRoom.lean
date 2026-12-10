@@ -13,7 +13,7 @@ ordinary instructions, so a certified cycle surcharge is also a step surcharge.
 namespace ShrincsGolfCandidate.R19
 
 open ShrincsGolf
-open ShrincsGolfCandidate.R19.Replay.Machine
+open ShrincsGolfCandidate.S2769.R19Replay.Machine
 
 set_option maxRecDepth 8000
 

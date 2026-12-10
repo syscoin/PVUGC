@@ -24,11 +24,12 @@ lake_path = subprocess.check_output(
     [str(bin_dir / "lake"), "env", "printenv", "LEAN_PATH"],
     cwd=checkout, env=env, text=True,
 ).strip()
-extra = [base / "integration", base / "decoder", base / "transport", base / "toolchain/imports"]
+extra = [base / "integration", base / "decoder", checkout / ".lake/build/lib/lean",
+         base / "transport", base / "toolchain/imports"]
 env["LEAN_PATH"] = os.pathsep.join(map(str, extra)) + os.pathsep + lake_path
 log = source.with_suffix(".build.log")
 receipt = source.with_suffix(".build.json")
-cmd = [str(bin_dir / "lean"), "-M", str(args.memory), "-R", str(source.parent),
+cmd = [str(bin_dir / "lean"), "-j1", "-M", str(args.memory), "-R", str(source.parent),
        "-o", str(source.with_suffix(".olean")), str(source)]
 started = datetime.datetime.now(datetime.timezone.utc).isoformat()
 source_sha256 = hashlib.sha256(source.read_bytes()).hexdigest()

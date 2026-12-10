@@ -1,7 +1,5 @@
 import CandidateImages
 import ActualLoading
-import ShrincsGolfCandidate.R19.Replay.KeygenTop
-import ShrincsGolfCandidate.R19.Replay.SignTop
 
 namespace ShrincsGolfCandidate.R19.Candidate
 
@@ -11,13 +9,13 @@ open ShrincsGolfCandidate.S2769.Machine.R19
 
 theorem keygen_prefix (sk : SecretKey) :
     Steps keygenImage (initialState submission .keygen sk) 7490 7490
-      (Replay.Machine.KeygenTopP.afterFirst
-        (initialState Replay.Machine.submission69 .keygen sk)) := by
+      (((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .keygen sk).setReg .x15
+        ((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .keygen sk).getReg .x2)).setPC 0x1004#64) := by
   have hi := Decoder.keygen_initialState submission rfl rfl sk
-  have ht : Replay.Machine.KeygenTopP.afterFirst
-      (initialState Replay.Machine.submission69 .keygen sk) =
+  have ht : ((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .keygen sk).setReg .x15
+      ((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .keygen sk).getReg .x2)).setPC 0x1004#64 =
       Decoder.keygenTarget.toState (Decoder.keygenInput sk) 0x1004#64 :=
-    Decoder.keygen_after_first_state Replay.Machine.submission69 original_keygen_data rfl sk
+    Decoder.keygen_after_first_state ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 original_keygen_data rfl sk
   rw [hi, ht]
   exact DecoderPrefix.keygen_prefix keygenImage (Decoder.keygenInput sk)
     keygen_loader_at (keygen_entry _)
@@ -29,13 +27,13 @@ theorem sign_prefix (sk : SecretKey) (msg : Message)
       60271 60271
       (Decoder.signTarget.toState (Decoder.signInput sk msg) Decoder.signReturn)) :
     Steps signImage (initialState submission .sign (sk, msg)) 60272 60272
-      (Replay.Machine.SgTop.afterFirst
-        (initialState Replay.Machine.submission69 .sign (sk, msg))) := by
+      (((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .sign (sk, msg)).setReg .x15
+        0x1000000#64).setPC 0x1004#64) := by
   have hi := Decoder.sign_initialState submission rfl rfl rfl sk msg
-  have ht : Replay.Machine.SgTop.afterFirst
-      (initialState Replay.Machine.submission69 .sign (sk, msg)) =
+  have ht : ((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .sign (sk, msg)).setReg .x15
+      0x1000000#64).setPC 0x1004#64 =
       Decoder.signTarget.toState (Decoder.signInput sk msg) 0x1004#64 :=
-    Decoder.sign_after_first_state Replay.Machine.submission69 original_sign_data rfl rfl sk msg
+    Decoder.sign_after_first_state ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 original_sign_data rfl rfl sk msg
   rw [hi, ht]
   exact DecoderPrefix.sign_prefix_of_trace signImage (Decoder.signInput sk msg)
     sign_loader_at (sign_entry _) htrace

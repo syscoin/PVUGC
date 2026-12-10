@@ -12,12 +12,13 @@ open ShrincsGolfCandidate.S2769.Machine.R19
 
 set_option maxRecDepth 200000
 set_option maxHeartbeats 0
+set_option Elab.async false
 
 def keygenImage : Image :=
-  { Replay.Machine.keygenImage with data := Decoder.keygenPackedData }
+  { ShrincsGolfCandidate.S2769.R19Replay.Machine.keygenImage with data := Decoder.keygenPackedData }
 
 def signImage : Image :=
-  { Replay.Machine.signImage with data := Decoder.signPackedData }
+  { ShrincsGolfCandidate.S2769.R19Replay.Machine.signImage with data := Decoder.signPackedData }
 
 def images : Program → Image
   | .keygen => keygenImage
@@ -27,20 +28,20 @@ def images : Program → Image
 def submission : Submission :=
   { sizes := { signature := 2760 }, layout := layout69, image := images }
 
-theorem keygen_code_eq : Replay.Machine.keygenImage.code = keygenImage.code := rfl
-theorem sign_code_eq : Replay.Machine.signImage.code = signImage.code := rfl
+theorem keygen_code_eq : ShrincsGolfCandidate.S2769.R19Replay.Machine.keygenImage.code = keygenImage.code := rfl
+theorem sign_code_eq : ShrincsGolfCandidate.S2769.R19Replay.Machine.signImage.code = signImage.code := rfl
 theorem verify_image_eq : images .verify = verifyImage := rfl
 
-theorem original_keygen_data : Replay.Machine.keygenImage.data = Decoder.keygenRawData := by
+theorem original_keygen_data : ShrincsGolfCandidate.S2769.R19Replay.Machine.keygenImage.data = Decoder.keygenRawData := by
   decide +kernel
 
-theorem original_sign_data : Replay.Machine.signImage.data = Decoder.signRawData := by
+theorem original_sign_data : ShrincsGolfCandidate.S2769.R19Replay.Machine.signImage.data = Decoder.signRawData := by
   decide +kernel
 
 theorem keygen_loader_at :
     CodeAt keygenImage DecoderPrefix.keygenLoaderBase Decoder.keygenLoader := by
   apply CodeAt.of_append
-    (pre := [0x35c0106f#32] ++ Replay.Machine.keygenCode.drop 1)
+    (pre := [0x35c0106f#32] ++ ShrincsGolfCandidate.S2769.R19Replay.Machine.keygenCode.drop 1)
     (post := [])
   · simp only [List.append_nil]
     rfl
@@ -50,7 +51,7 @@ theorem keygen_loader_at :
 theorem sign_loader_at :
     CodeAt signImage DecoderPrefix.signLoaderBase Decoder.signLoader := by
   apply CodeAt.of_append
-    (pre := [0x0b00306f#32] ++ Replay.Machine.signCode.drop 1)
+    (pre := [0x0b00306f#32] ++ ShrincsGolfCandidate.S2769.R19Replay.Machine.signCode.drop 1)
     (post := [])
   · simp only [List.append_nil]
     rfl

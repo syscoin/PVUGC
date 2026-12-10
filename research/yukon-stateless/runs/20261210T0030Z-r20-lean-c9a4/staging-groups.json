@@ -1,8 +1,6 @@
 {
   "ShrincsGolfCandidate.R19.Helpers": [
-    "FiniteMemory", "MemoryBridge", "MemoryReversal", "LocalOverlay", "LocalCoverage", "SparseTrace",
-    "ShrincsGolfCandidate.R19.TraceTransport", "ShrincsGolfCandidate.R19.Relocation",
-    "ShrincsGolfCandidate.R19.ContinuationCode"
+    "FiniteMemory", "MemoryBridge", "MemoryReversal", "LocalOverlay", "LocalCoverage", "SparseTrace", "AgreementChunks"
   ],
   "ShrincsGolfCandidate.R19.LoadingSupport": [
     "LoadingBridge", "ConcreteLoading", "LoadingStateCore", "LoadingState",
@@ -17,6 +15,8 @@
   "ShrincsGolfCandidate.R19.SignProof05": ["SparseSign10", "SparseSign11"],
   "ShrincsGolfCandidate.R19.SignProof06": ["SparseSign12", "SparseSign13"],
   "ShrincsGolfCandidate.R19.SignProof07": ["SparseSign14", "SparseSign15"],
+  "ShrincsGolfCandidate.R19.CandidateImages": ["ShrincsGolfCandidate.R19.DecoderPrefix", "CandidateImages"],
+  "ShrincsGolfCandidate.R19.ProgramCorrect": ["RunProof", "ProgramCorrect"],
   "ShrincsGolfCandidate.R19.SignCoverageFirst": [
     "SignCoverageRange", "SignCoverage00", "SignCoverage01", "SignCoverage02", "SignCoverage03",
     "SignCoverage04", "SignCoverage05", "SignCoverage06", "SignCoverage07"

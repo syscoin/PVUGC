@@ -11,7 +11,7 @@ theorem certificate : ShrincsGolf.Certificate submission 552000 :=
   ShrincsGolfCandidate.S2769.SearchP.certificateP admission
     (fun
       | .keygen => keygen_ok
-      | .sign => sign_ok ShrincsGolfCandidate.S2769.Machine.R19.Decoder.sign_steps_restored
+      | .sign => sign_ok
       | .verify => ShrincsGolfCandidate.S2769.Machine.verify_ok rfl)
     (ShrincsGolfCandidate.S2769.Machine.verify_cycles rfl) (by decide)
 

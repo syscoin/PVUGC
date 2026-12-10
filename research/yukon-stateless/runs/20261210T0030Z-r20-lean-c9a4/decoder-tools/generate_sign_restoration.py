@@ -31,9 +31,9 @@ theorem sign_initial_covered :
 '''
     for i in range(lo,hi+1):
         previous = "sign_initial_covered" if i == 0 else f"sign_global_covered{i-1}"
-        local_proof = "by decide +kernel" if group < 5 else "\n  sign_keys_covered_of_footprint _ (by decide +kernel)"
+        local_proof = " by decide +kernel" if group < 5 else "\n  sign_keys_covered_of_footprint _ (by decide +kernel)"
         source += f'''theorem sign_local_covered{i} :
-    FiniteMemory.keysCovered (literalWords signLocal{i}.res.st.mem) signTargetWords = true := {local_proof}
+    FiniteMemory.keysCovered (literalWords signLocal{i}.res.st.mem) signTargetWords = true :={local_proof}
 
 theorem sign_global_covered{i} :
     FiniteMemory.keysCovered sgGlobalWords{i} signTargetWords = true :=
@@ -43,32 +43,28 @@ theorem sign_global_covered{i} :
     source += f"end {namespace}\n"
     (root/f"SignCoverage{group:02d}.lean").write_text(source)
 
-source = "import SignCoverage15\n\n" + opening
-source += '''theorem agrees_append {xs ys global : List (Word × Word)}
-    (hx : FiniteMemory.agreesWith xs global = true)
-    (hy : FiniteMemory.agreesWith ys global = true) :
-    FiniteMemory.agreesWith (xs ++ ys) global = true := by
-  change (xs ++ ys).all _ = true
-  rw [List.all_append]
-  change FiniteMemory.agreesWith xs global && FiniteMemory.agreesWith ys global = true
-  rw [hx, hy]
-  rfl
-
-'''
+sign_opening = opening.replace("set_option maxHeartbeats 0\n", "set_option maxHeartbeats 0\nset_option Elab.async false\n")
+source = "import SignCoverage15\n\n" + sign_opening
 for i in range(97):
     source += f'''def signTargetBlock{i} : List (Word × Word) := (signTargetWords.drop {16*i}).take 16
 theorem signTargetBlock{i}_checked :
     FiniteMemory.agreesWith signTargetBlock{i} sgGlobalWords470 = true := by decide +kernel
 
 '''
-source += "def signTargetJoined : List (Word × Word) :=\n  " + " ++ ".join(f"signTargetBlock{i}" for i in range(97)) + "\n\n"
-source += '''theorem signTargetJoined_eq : signTargetJoined = signTargetWords := by decide +kernel
+source += f"end {namespace}\n"
+(root/"SignValues.lean").write_text(source)
 
-theorem sign_final_values :
+source = "import SignValues\nimport AgreementChunks\nimport Mathlib.Tactic.IntervalCases\n\n" + sign_opening
+source += '''theorem sign_final_values :
     FiniteMemory.agreesWith signTargetWords sgGlobalWords470 = true := by
-  rw [← signTargetJoined_eq]
-  exact '''
-source += "".join(f"(agrees_append signTargetBlock{i}_checked " for i in range(96)) + "signTargetBlock96_checked" + ")"*96 + "\n\n"
+  apply FiniteMemory.agreesWith_of_blocks signTargetWords sgGlobalWords470 16 97
+  · simp only [signTargetWords, List.length_append, zeroWordsAt, wordsAt,
+      List.length_map, List.length_zipIdx, List.length_replicate, sign_raw_words_length]
+    decide
+  · intro i hi
+    interval_cases i
+'''
+source += "".join(f"    · exact signTargetBlock{i}_checked\n" for i in range(97)) + "\n"
 source += '''theorem sign_final_eq (s : MachineState) :
     sgGlobal470.toState s signReturn = signTarget.toState s signReturn :=
   state_eq_of_coverage s signReturn sgGlobal470 signTarget sgGlobalWords470 signTargetWords

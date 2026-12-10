@@ -17,7 +17,7 @@ COMMIT = "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
 OLD_MOD = "ShrincsGolfCandidate.Match.Machine."
 NEW_MOD = "ShrincsGolfCandidate.R19.Replay."
 OLD_NS = "ShrincsGolfCandidate.S2769.Machine"
-NEW_NS = "ShrincsGolfCandidate.R19.Replay.Machine"
+NEW_NS = "ShrincsGolfCandidate.S2769.R19Replay.Machine"
 
 
 def replace_once(text, old, new):
@@ -31,7 +31,8 @@ def entry_tail(text, tag, stem, image, count):
   refine ⟨by decide, by decide, by decide +kernel, ?_⟩
   have h : ({image}.code.drop 0).take {count} = CODE_{stem} := by decide +kernel
   exact h ▸ List.take_prefix {count} ({image}.code.drop 0)"""
-    new = f"""/-- The unchanged entry-block tail; instruction zero is the R19 decoder jump. -/
+    new = f"""set_option maxRecDepth 16000 in
+/-- The unchanged entry-block tail; instruction zero is the R19 decoder jump. -/
 theorem codeAt_{tag}_{stem} : CodeAt {image} 0x1004#64 (CODE_{stem}.drop 1) := by
   refine ⟨by decide, by decide, by decide +kernel, ?_⟩
   have h : ({image}.code.drop 1).take {count - 1} = CODE_{stem}.drop 1 := by decide +kernel
@@ -40,6 +41,10 @@ theorem codeAt_{tag}_{stem} : CodeAt {image} 0x1004#64 (CODE_{stem}.drop 1) := b
 
 
 def keygen_top(text):
+    # The ProgOkP/certificate wrappers below all_run are removed.  Their TopP
+    # security closure is not needed to replay this execution continuation;
+    # IfaceSign already imports BudGen and SearchUP for its ideal/search terms.
+    text = replace_once(text, "import ShrincsGolfCandidate.Match.TopP\n", "")
     text = replace_once(text, "(h : k + len ≤ 36)", "(h : k + len ≤ 36 ∧ 0 < k)")
     text = replace_once(text,
         "(CodeAt.sub codeAt_KG_kg_start k len h)",
@@ -95,6 +100,12 @@ theorem t1_afterFirst (s : MachineState) :
 
 
 def sign_top(text):
+    # Only the SimRun continuation remains; full TopP is imported by the final
+    # certificate, not by the runtime continuation or its arithmetic bounds.
+    text = replace_once(text, "import ShrincsGolfCandidate.Match.TopP\n", "")
+    text = replace_once(text,
+        "open ShrincsGolfCandidate.S2795 ShrincsGolfCandidate.S2769.Scheme ShrincsGolfCandidate.S2769.Bud ShrincsGolfCandidate.S2769.Top",
+        "open ShrincsGolfCandidate.S2795 ShrincsGolfCandidate.S2769.Scheme ShrincsGolfCandidate.S2769.Bud")
     text = replace_once(text,
         "    SimRun signImage s (htTreeS searchP seed 3 0 none [] >>= fun t => match t.top with",
         "    SimRun signImage (afterFirst s) (htTreeS searchP seed 3 0 none [] >>= fun t => match t.top with")
@@ -152,8 +163,11 @@ def main():
         path = modules[name]
         original = path.read_text()
         text = original.replace(OLD_NS, NEW_NS)
-        # Two qualified references refer to an unchanged shared memory predicate.
+        # Qualified references to unchanged shared predicates/helpers must keep
+        # their original declaration namespace.  PathBits/PathSlots are not
+        # image-dependent and are not part of this replay closure.
         text = text.replace(NEW_NS + ".CoefAt", OLD_NS + ".CoefAt")
+        text = text.replace(NEW_NS + ".PathP", OLD_NS + ".PathP")
         for old, new in mapping.items():
             text = re.sub(rf"(?m)^import {re.escape(old)}$", f"import {new}", text)
         # Generic helper definitions remain in their accepted namespace.
@@ -193,6 +207,11 @@ def main():
             text = replace_once(text, "d3.frame", NEW_NS + ".DigestInMem.frame d3")
             text = replace_once(text, "d5.frame", NEW_NS + ".DigestInMem.frame d5")
         elif short == "KeygenTopOk":
+            text = replace_once(text,
+                "open ShrincsGolfCandidate.S2769.Top ShrincsGolfCandidate.S2769.Bud",
+                "open ShrincsGolfCandidate.S2769.Bud")
+            text = replace_once(text, "/-! # `ProgOkP` for keygen -/",
+                "/-! # The keygen continuation after its displaced first instruction -/")
             begin = text.index("/-- **The key generator is correct.")
             text = text[:begin] + """/-- All routine hypotheses discharged for the post-entry keygen run. -/
 def keygen_after_first_run :=
@@ -200,6 +219,7 @@ def keygen_after_first_run :=
 
 """ + f"end {NEW_NS}\n"
         elif short == "SignAll":
+            text = replace_once(text, "open ShrincsGolfCandidate.S2769.Top\n", "")
             begin = text.index("theorem sign_all ")
             text = text[:begin] + """/-- All lower signing routines discharged; tree hypotheses remain explicit. -/
 def sign_after_first_run (hT3 : HtTreeSpec3 signImage SG_PC_ht_tree)
@@ -209,6 +229,20 @@ def sign_after_first_run (hT3 : HtTreeSpec3 signImage SG_PC_ht_tree)
     (htSign_spec hT) PackP.packSig
 
 """ + f"end {NEW_NS}\n"
+        # Stp is a shared old-Sr structure.  Lean resolves field notation in
+        # the receiver type's namespace, so its replay-specific conversions
+        # to the new Run predicate must be applied explicitly.
+        if short == "SrUse":
+            text, count = re.subn(r"\b([a-z][\w']*)\.toRun\b",
+                lambda m: f"({NEW_NS}.Sr.Stp.toRun {m.group(1)})", text)
+            if count != 15:
+                raise ValueError(f"Expected 15 Stp.toRun uses in SrUse, found {count}")
+        stp_r_counts = {"SrBatchY": 1, "SrBatchYl": 9, "SrBatchX": 14}
+        if short in stp_r_counts:
+            text, count = re.subn(r"\b(r(?:\d+|[A-Z])?)\.r\b",
+                lambda m: f"({NEW_NS}.Sr.Stp.r {m.group(1)})", text)
+            if count != stp_r_counts[short]:
+                raise ValueError(f"Unexpected Stp.r use count in {short}: {count}")
         for tag, stem in (("KG", "kg_start"), ("SG", "sg_start")):
             text = re.sub(rf"CodeAt\.fetch_at codeAt_{tag}_{stem} (\d+)",
                 rf"ShrincsGolfCandidate.R19.ContinuationCode.fetch_at codeAt_{tag}_{stem} \1 (by decide)", text)
