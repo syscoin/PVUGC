@@ -12,10 +12,10 @@
   "own_git_config": "/workspace/scratch/208b9feaa22d/yukon-proof/submit745/.git/config",
   "shared_git_config_sha256": "efb25aec75eea2c76a5dba0649bbef804c2f07fefcd2f371cb76ead66489d641",
   "active_checkout_configuration_changed": false,
-  "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
   "tree_hash_encoding": "SHA256 of sorted relative_path + NUL + source_SHA256 + newline",
-  "source_files": 978,
-  "source_manifest_sha256": "2b790d2b2ddaafff25d1b4faf84eec03fed34cda206751e4c1efc5d6379f115c",
+  "source_files": 982,
+  "source_manifest_sha256": "ed7516f3449fa85c7a2825cadd60e8a2d49bf68ae32a1a363fd7457db2bf45b0",
   "source_and_destination_byte_identical": true,
   "source_unchanged_during_staging": true,
   "modified_paths": [
@@ -36,6 +36,11 @@
     "submission/ShrincsGolfCandidate/Match/SearchChernoff.lean",
     "submission/ShrincsGolfCandidate/Match/SearchNode.lean",
     "submission/ShrincsGolfCandidate/Match/SearchProb.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3Bounds.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3Data.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3FinalRows.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean",
     "submission/Solution.lean",
     "submission/claim.json"
   ],
@@ -61,7 +66,7 @@
   "policy_working_directory": "/workspace/scratch/208b9feaa22d/yukon-proof/submit745",
   "policy_exit_code": 0,
   "policy_result": {
-    "bytes": 15021742,
+    "bytes": 15034606,
     "claim": {
       "A": 23418,
       "C": 552000,
@@ -74,7 +79,7 @@
       }
     },
     "errors": [],
-    "files": 989,
+    "files": 993,
     "ok": true
   },
   "git_diff_check_exit_code": 0,
@@ -86,9 +91,15 @@
   "push_or_submission_performed": false,
   "qualification_status": "Full certificate build is separate and ongoing; policy/staging does not establish acceptance.",
   "refresh_required": "Refresh this staging copy and receipt after any future source fix, and revalidate it immediately before upload.",
-  "refreshed_utc": "2026-12-10T05:53:14.007958+00:00",
-  "previous_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "refreshed_utc": "2026-12-10T06:06:14.985584+00:00",
+  "previous_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
   "runtime_source_continuity": "retarget745/runtime-source-continuity.json",
-  "runtime_source_continuity_sha256": "f6d2506e4bfd81bc7ea786bb0289bef02d7a6da0cbbd7f83b72649fead12d7f1",
-  "previous_staging_receipt": "retarget745/history/bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4/submit745-staging-receipt.json"
+  "runtime_source_continuity_sha256": "63380e88c12fd6d17f32392da9f0fb111d5a2dd0f6bbdf0128e189ec1f7049c7",
+  "previous_staging_receipt": "retarget745/history/d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90/submit745-staging-receipt.json",
+  "new_candidate_source_paths": [
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3Bounds.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3Data.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3FinalRows.lean",
+    "submission/ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean"
+  ]
 }

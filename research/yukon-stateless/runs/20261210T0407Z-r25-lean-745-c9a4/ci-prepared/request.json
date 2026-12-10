@@ -1,4 +1,5 @@
 {
+  "source_research_commit": "4cc9983253c54efacc564419f46e578b60a376bc",
   "candidate_directory": "research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/candidate",
   "candidate_base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
   "contract_head": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",

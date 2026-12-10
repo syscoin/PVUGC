@@ -1,29 +1,19 @@
 {
-  "started_utc": "2026-12-10T05:46:16.990414+00:00",
+  "started_utc": "2026-12-10T06:07:23.010840+00:00",
   "command": [
     "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
     "build",
-    "+ShrincsGolfCandidate.Match.CodeWPair0",
-    "+ShrincsGolfCandidate.S2795.PairKSGen",
-    "+ShrincsGolfCandidate.S2795.PairTSGen",
-    "+ShrincsGolfCandidate.S2795.PairKSProg",
-    "+ShrincsGolfCandidate.S2795.PairTSProg",
-    "+ShrincsGolfCandidate.Match.PairEval",
-    "+ShrincsGolfCandidate.Match.PairStop"
+    "+ShrincsGolfCandidate.S2795.PairEJ3"
   ],
-  "lean_num_threads": 2,
+  "lean_num_threads": 1,
   "visible_cpu_count": 9,
   "affinity_cpu_count": 9,
-  "completed": true,
+  "completed": false,
   "memory_floor_mib": 1536,
-  "log_offset_bytes": 391601,
+  "mimalloc_purge_delay": "0",
+  "log_offset_bytes": 393997,
   "inherited_build_lock": {
     "descriptor": 3,
     "verified_in_lake_child": true
-  },
-  "minimum_available_memory_mib": 8562,
-  "finished_utc": "2026-12-10T05:46:23.998863+00:00",
-  "exit_code": 0,
-  "elapsed_seconds": 7.008152603000781,
-  "child_peak_rss_kib": 2095116
+  }
 }

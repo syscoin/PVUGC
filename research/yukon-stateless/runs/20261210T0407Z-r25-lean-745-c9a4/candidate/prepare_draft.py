@@ -151,6 +151,21 @@ for name, modules in {
     assert body(before) == body(after)
     p.write_bytes(after)
 
+# The later bounded PairEJ3 proof is replayed from its exact checked frozen sources.
+proof_inputs = json.loads((HERE / "inputs-manifest.json").read_text())
+for info in proof_inputs["overrides"]:
+    if not info["target"].startswith("ShrincsGolfCandidate/S2795/PairEJ3"):
+        continue
+    path = DEST / info["target"]
+    if info["base_sha256"] is None:
+        assert not path.exists()
+    else:
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == info["base_sha256"]
+    data = (HERE / info["snapshot"]).read_bytes()
+    assert hashlib.sha256(data).hexdigest() == info["snapshot_sha256"]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+
 p = DEST / "Solution.lean"
 p.write_text(once(p.read_text(), "= 23420 :=", "= 23418 :="))
 p = DEST / "claim.json"

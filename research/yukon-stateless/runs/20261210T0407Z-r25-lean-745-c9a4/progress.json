@@ -3,7 +3,7 @@
   "base_officially_verified": false,
   "draft_officially_verified": false,
   "full_certificate_checked": false,
-  "status": "all 14 unchanged runtime prerequisites retain exact checked source/dependency closure; two later direct-import consumer repairs passed their bounded build; full Solution certificate, final audit, and official verification pending",
+  "status": "checked runtime sources and their closure remain unchanged; bounded PairEJ3 component and seven-export audit passed in isolation and its five source files were adopted; normal selected Lake rebuild, full Solution, final audit, and official verification pending",
   "base_claim": {
     "S": 2760,
     "A": 23420,
@@ -19,10 +19,10 @@
     "sign": 12391,
     "verify": 5991
   },
-  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "candidate_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
   "same_code_and_addresses_as_pending_base": true,
   "active_732_sources_unchanged": true,
-  "common_security_closure": 754,
+  "common_security_closure": 758,
   "tail_lz_source_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
   "tail_lz_component_prior_kernel_and_axiom_audit_passed": true,
   "verifier_boot_steps": 7290,
@@ -35,8 +35,8 @@
   "runtime_caller_proofs_checked_in_this_environment": true,
   "policy_check": {
     "ok": true,
-    "entries": 989,
-    "bytes": 15021742
+    "entries": 993,
+    "bytes": 15034606
   },
   "latest_pending_receipt_check_utc": "2026-12-10 04:04:52 UTC",
   "independent_changed_caller_review": {
@@ -70,13 +70,13 @@
     "all_source_hashes_match_selected_candidate": true,
     "whole_certificate_checked": false,
     "receipt_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
-    "current_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+    "current_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
     "candidate_dependency_closure_unchanged": true
   },
-  "metadata_refreshed_utc": "2026-12-10T05:53:14.007958+00:00",
+  "metadata_refreshed_utc": "2026-12-10T06:06:14.985584+00:00",
   "all_common_security_sources_match_shared_after_six_header_overrides": true,
   "runtime_source_continuity": "runtime-source-continuity.json",
-  "runtime_source_continuity_sha256": "f6d2506e4bfd81bc7ea786bb0289bef02d7a6da0cbbd7f83b72649fead12d7f1",
+  "runtime_source_continuity_sha256": "63380e88c12fd6d17f32392da9f0fb111d5a2dd0f6bbdf0128e189ec1f7049c7",
   "later_header_only_repairs": [
     {
       "path": "ShrincsGolfCandidate/Match/PairLaw.lean",
@@ -111,8 +111,13 @@
   ],
   "bounded_consumer_batch_passed": true,
   "bounded_consumer_batch_receipt": "toolchain/bounded-light-batch-success.json",
+  "bounded_pairproof_component_checked": true,
+  "bounded_pairproof_component_axiom_audit_checked": true,
+  "bounded_pairproof_adoption": "toolchain/pairej3-bounded-adoption.json",
+  "bounded_pairproof_normal_lake_build": "pending",
+  "added_candidate_files": 4,
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
-  "updated_at": "2026-12-10T05:55:56.305553+00:00",
+  "updated_at": "2026-12-10T06:11:46.025636+00:00",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_partition": "Complete pinned Lean qualification and upstream submission",
   "candidate_claim": {
@@ -141,7 +146,7 @@
   "candidate_claim_beats_observed_verified": true,
   "own_stream_reduction_from_pending_base": 2,
   "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
-  "build_strategy": "Keep one worker for heavy finite checks and the continuous 1536MiB available-memory guard. All78 CodeWP table modules and CodeWPathAll passed. A bounded seven-root light batch passed after two explicit consumer import repairs. The original PairEJ3 closed table check reached the memory guard; an exact-source diagnostic and separately prepared bounded proof are under investigation. Completed artifacts are retained.",
+  "build_strategy": "Keep one worker for heavy finite checks and the continuous 1536MiB available-memory guard. All 78 CodeWP table modules and CodeWPathAll passed. A bounded seven-root light batch passed after two explicit consumer import repairs. The bounded replacement for PairEJ3 passed all five modules and its seven-declaration axiom audit, then was adopted source-only. Obtain genuine Lake outputs for the new modules and resume the remaining full graph. Completed artifacts are retained.",
   "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in expired without approval; there is no authenticated session. A fresh sign-in will be required for submission. Do not preserve session credentials or device codes in research artifacts.",
   "local_root": "/workspace/scratch/208b9feaa22d/yukon-proof",
   "restartable": true,

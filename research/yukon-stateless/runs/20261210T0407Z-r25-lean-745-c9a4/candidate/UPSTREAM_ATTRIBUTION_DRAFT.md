@@ -69,3 +69,13 @@ instruction or HASH profile is asserted.
 
 These are current checkpoint facts. A later submission note should state only
 the verification results actually obtained for its exact final source.
+
+## Later bounded proof restructuring
+
+The selected package also restructures the inherited PairEJ3 finite equality
+into checked bounded blocks and rows. Its original literal declarations and
+exported theorem type remain unchanged; original authorship and repository
+licensing continue to apply. Four helper source files are added. This proof
+checking change contributes zero image bytes to the claimed two-byte saving.
+The isolated component and its seven-export axiom audit passed; the complete
+Solution certificate and final audit are still pending.

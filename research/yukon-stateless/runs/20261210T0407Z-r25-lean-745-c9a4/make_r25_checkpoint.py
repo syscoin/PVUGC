@@ -51,6 +51,10 @@ for source, destination in [
     ("toolchain/pairlaw-header-pass.json", "evidence/pairlaw-header-pass.json"),
     ("toolchain/paireval-header-fix.json", "evidence/paireval-header-fix.json"),
     ("toolchain/paireval-header-pass.json", "evidence/paireval-header-pass.json"),
+    ("toolchain/pairej3-bounded-adoption.json", "evidence/pairej3-bounded-adoption.json"),
+    ("toolchain/check_pairej3_direct.py", "build-tools/check_pairej3_direct.py"),
+    ("toolchain/isolated/PairEJ3-direct.build.json", "evidence/PairEJ3-direct.build.json"),
+    ("toolchain/isolated/PairEJ3-direct.build.log", "evidence/PairEJ3-direct.build.log"),
     ("toolchain/bounded-light-batch-first.json", "evidence/bounded-light-batch-first.json"),
     ("toolchain/bounded-light-batch-second.json", "evidence/bounded-light-batch-second.json"),
     ("toolchain/bounded-light-batch-success.json", "evidence/bounded-light-batch-success.json"),
@@ -68,7 +72,17 @@ for source, destination in [
 ]:
     add(source, destination)
 
+# Preserve checked proof source and receipts, never the shadow artifact overlay.
+shadow = root / "decoder/pairej3-bounded"
+for directory in [shadow, shadow / "ShrincsGolfCandidate/S2795"]:
+    for p in sorted(directory.iterdir()):
+        if p.is_file() and p.suffix in [".lean", ".py", ".json", ".md", ".log", ".sha256"]:
+            add(p.relative_to(root), "bounded-pairej3/" + str(p.relative_to(shadow)))
+for name in ["prepare_candidate.py", "yukon-r25-verify.yml", "README.md", "request.json", "local-preflight-receipt.json", "github-ci-push-receipt.json", "workflow-observation.json"]:
+    add("ci-r25/" + name, "ci-prepared/" + name)
+
 status = json.loads((root / "retarget745/status.json").read_text())
+source_report = json.loads((root / "retarget745/changed-files.json").read_text())
 baseline = json.loads((root / "retarget745/verified-baseline.json").read_text())
 assert baseline["verified"] is True
 same_signature_size = baseline["S"] == status["draft_claim"]["S"]
@@ -77,7 +91,7 @@ candidate_score = (status["draft_claim"]["S"] << 26) | status["draft_claim"]["A"
 runtime = json.loads((root / "toolchain/retarget745-runtime-success.json").read_text())
 if runtime["source_tree_sha256"] != status["candidate_source_tree_sha256"]:
     continuity = json.loads((root / "retarget745/runtime-source-continuity.json").read_text())
-    assert continuity["previous_source_tree_sha256"] == runtime["source_tree_sha256"]
+    assert continuity.get("runtime_receipt_source_tree_sha256", continuity["previous_source_tree_sha256"]) == runtime["source_tree_sha256"]
     assert continuity["current_source_tree_sha256"] == status["candidate_source_tree_sha256"]
     assert continuity["runtime_receipt_sha256"] == hashlib.sha256((root / "toolchain/retarget745-runtime-success.json").read_bytes()).hexdigest()
     assert continuity["runtime_candidate_dependency_closure_unchanged"] is True
@@ -102,7 +116,7 @@ status.update({
     "candidate_claim_beats_observed_verified": candidate_score < baseline["score"],
     "own_stream_reduction_from_pending_base": 2,
     "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
-    "build_strategy": "Keep one worker for heavy finite checks and the continuous 1536MiB available-memory guard. All78 CodeWP table modules and CodeWPathAll passed. A bounded seven-root light batch passed after two explicit consumer import repairs. The original PairEJ3 closed table check reached the memory guard; an exact-source diagnostic and separately prepared bounded proof are under investigation. Completed artifacts are retained.",
+    "build_strategy": "Keep one worker for heavy finite checks and the continuous 1536MiB available-memory guard. All 78 CodeWP table modules and CodeWPathAll passed. A bounded seven-root light batch passed after two explicit consumer import repairs. The bounded replacement for PairEJ3 passed all five modules and its seven-declaration axiom audit, then was adopted source-only. Obtain genuine Lake outputs for the new modules and resume the remaining full graph. Completed artifacts are retained.",
     "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in expired without approval; there is no authenticated session. A fresh sign-in will be required for submission. Do not preserve session credentials or device codes in research artifacts.",
     "local_root": str(root),
     "restartable": True,
@@ -125,11 +139,15 @@ Keygen is 5,036 bytes; signing is 12,391; verification is 5,991. The generic dec
 
 The pending upstream base combines the code savings from #732, #736, #742 and #729. It has not yet received an accepting receipt at this snapshot. Selecting it for our own complete verification avoids repeatedly rebuilding older runtime layouts as queued results arrive; it does not treat another author's claim as an accepted result. Four earlier narrow import headers preserve their proof bodies. Two consumers, PairLaw and PairEval, now explicitly import definitions they formerly obtained through the Mathlib umbrella. Those two repaired modules passed Lean with byte-identical proof bodies. The new source identity and continuity from the historical runtime/cache receipts are recorded separately; old pass receipts were not relabeled as new executions.
 
-All78 classified CodeWP finite-table modules and the combining CodeWPathAll theorem passed. A subsequent serial PairEJ3 calculation reached the continuous1536MiB available-memory floor, without emitting a logical error. The bounded seven-root light batch then found missing imports in PairLaw and PairEval; their local header repairs passed, and the complete batch exited0. The exact-source PairEJ3 memory diagnostic and a separately prepared staged calculation are not yet passing results. The complete certificate and final axiom audit must still finish before submission. No complete-Solution success or official acceptance is claimed here.
+All 78 classified CodeWP finite-table modules and the combining CodeWPathAll theorem passed. A subsequent serial PairEJ3 calculation reached the continuous 1536MiB available-memory floor, without emitting a logical error. The bounded seven-root light batch then found missing imports in PairLaw and PairEval; their local header repairs passed, and the complete batch exited 0. One exact-source PairEJ3 diagnostic also reached the memory guard.
 
-A dependency-closed partial cache of402 completed candidate modules has been preserved for recovery:415798003bytes, SHA2564e49a7315d914d0342402e9a5f34534d0d1ef919b162ef2ff691f29430207873. Every2817 archive member was checked by size and SHA256. It contains the earlier source snapshot's genuine completed artifacts, including CodeWPathAll and both startup modules, and excludes the unfinished certificate. Public recovery metadata is in cache-recovery; private transfer locations are deliberately omitted. This is a partial development cache, not a verification certificate.
+The large table equality has now been proved through smaller checked stages. All five replacement/helper modules and the external seven-declaration axiom audit passed pinned Lean in 294.342 seconds total, with highest sampled RSS about 4.78 GiB. The original exported theorem type, literal calculations, machine images and claim are unchanged. Its final theorem uses only propext, Classical.choice and Quot.sound. The five checked source files were adopted; shadow objects and traces were not copied into the shared cache. See bounded-pairej3/PROOF_REPORT.md and its hash-linked receipts. These are compiler measurements, not signature-runtime benchmarks. The complete certificate and final axiom audit must still finish before submission.
 
-An isolated upstream submission checkout has also been prepared. Its 978 candidate files match the frozen source digest, its 37 tracked files outside submission match the trusted base, and its source policy and git diff whitespace check pass. The staging receipt is preserved with this checkpoint. No upstream upload has occurred.
+A dependency-closed partial cache of 402 completed candidate modules has been preserved for recovery: 415798003 bytes, SHA256 4e49a7315d914d0342402e9a5f34534d0d1ef919b162ef2ff691f29430207873. Every one of its 2817 archive members was checked by size and SHA256. It contains the earlier source snapshot's genuine completed artifacts, including CodeWPathAll and both startup modules, and excludes the unfinished certificate. Public recovery metadata is in cache-recovery; private transfer locations are deliberately omitted. This is a partial development cache, not a verification certificate.
+
+An isolated upstream submission checkout has also been prepared. Its {source_report['candidate_files']} candidate files match the frozen source digest, its 37 tracked files outside submission match the trusted base, and its source policy and git diff whitespace check pass. The staging receipt is preserved with this checkpoint. No upstream upload has occurred.
+
+An independent stock-checker CI job is queued at https://github.com/syscoin/PVUGC/actions/runs/48483624266 on the separate ci/yukon-r25-verify-20261210 branch. That job pins the preceding d5e6 source tree and does not cover this newer bounded-proof revision. The workflow and current observation are preserved in ci-prepared/. It is not a Yukon submission or acceptance; monitor its actual outcome and keep source identities distinct.
 
 The existing hourly task follows the latest live verified record and the current remote checkpoint. Preserve the active full-build partition, avoid duplicate expensive jobs, and use expected-head Git updates. Normal Yukon device authentication expired without approval while the build continued; a fresh sign-in is required for submission. Credentials and device codes are excluded from this public evidence.
 """

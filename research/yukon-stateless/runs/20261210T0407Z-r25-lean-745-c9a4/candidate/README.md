@@ -1,9 +1,11 @@
 # PR #745-based prefix dictionary: selected qualification candidate
 
 **Selected for whole-candidate qualification; all 14 runtime prerequisite modules
-passed, while the full certificate and official verification remain pending.** Root selected this exact package in the
-2026-12-10 04:02 UTC direction. Toolchain adopted it after checking the frozen
-source-tree hash and byte equality of all 754 common security modules. The
+passed, while the full certificate and official verification remain pending.** Root selected the prefix-dictionary candidate in the
+2026-12-10 04:02 UTC direction; the current revision also contains the later
+checked import repairs and bounded PairEJ3 proof. Toolchain adopted it after checking the frozen
+then-current source-tree hash and byte equality of its 754 common security
+modules. The current bounded-proof revision has 758 common modules. The
 common security build continues. The exact selected `VfBoot` and `SignBoot`
 proofs now passed, together with twelve other runtime prerequisite modules. The
 earlier #732 package is preserved unchanged.
@@ -80,8 +82,8 @@ not accepting-run instruction or HASH measurements.
 
 ## Shared security sources and attribution
 
-The union of the `Match.TopP` and `Match.SearchP6` closures contains 754 candidate
-modules and no Machine modules. Six header-only files now differ from #745:
+The union of the `Match.TopP` and `Match.SearchP6` closures contains 758 candidate
+modules and no Machine modules. Six header-only files differ from #745, alongside the five-file bounded PairEJ3 proof:
 `SearchChernoff`, `SearchProb`, `SearchNode`, `SearchAll`, `PairLaw`, and
 `PairEval`. The first four narrow umbrella imports. The latter two add the
 direct Mathlib imports required by concrete downstream checks after that
@@ -91,19 +93,37 @@ build. The preserved #732 package remains unchanged.
 
 The original submission's attribution block remains unchanged. Its credited
 lineage includes prasincs, bal7hazar, ty-perbole, suredesigntshirts, ercw, stepsii,
-and PRabahy. The candidate introduces only the known prefix-dictionary encoding
-and the corresponding proof arguments, bounds, and byte counts.
+and PRabahy. The algorithm change is the known prefix-dictionary encoding with its proof
+arguments, bounds, and byte counts. Additional proof engineering makes the
+inherited PairEJ3 finite equality tractable without changing its public type.
+
+## Bounded PairEJ3 proof
+
+The original finite equality is now checked through 18 owner blocks, nine
+projection blocks, and eight outer result rows. Its original literal declarations
+and exported `tX15_eq` type are preserved. Five isolated module builds and the
+seven-export axiom audit passed on exact source hashes at 06:00:42 UTC; only
+`propext`, `Quot.sound`, and `Classical.choice` occurred. Four helper files are
+added and the original PairEJ3 proof wrapper is replaced. This contributes no
+image-byte or cycle change. Only source files were adopted; a genuine normal
+Lake rebuild and the complete certificate remain separate pending work.
+
+The previous d5e6 source revision is retained under `history/d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90`.
+The earlier runtime/cache identities remain unchanged. The seven-root consumer
+batch's 20-module candidate closure is also unchanged, preserving the PairLaw
+and PairEval passes without relabeling their receipts.
 
 ## Exact source and checks
 
 - Pending base submission Git tree: `7909c4e2cc393667a4c8e348dee395268837c67e`.
 - Candidate source tree SHA-256:
-  `d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90`.
+  `43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8`.
 - The digest hashes sorted relative path, NUL, source SHA-256, newline records.
-- 978 regular files, 11 directories, 989 policy entries; 959 base files unchanged.
-- Nineteen paths differ: eleven runtime/proof files, six import headers,
-  `Solution.lean`, and `claim.json`; no additions or deletions.
-- The unchanged policy checker passes: 15,021,742 bytes and no errors.
+- 982 regular files, 11 directories, 993 policy entries; 958 base files unchanged.
+- Twenty-four paths differ: eleven runtime/proof files, six import headers,
+  the replaced PairEJ3 proof and four added helpers, `Solution.lean`, and
+  `claim.json`; no deletions.
+- The unchanged policy checker passes: 15,034,606 bytes and no errors.
 - Fresh reconstruction matches every materialized draft file exactly.
 - All 14 runtime prerequisites passed on the exact selected source hashes,
   recorded at 2026-12-10 04:16:40 UTC in `retarget745-runtime-success.json`.
@@ -120,7 +140,7 @@ and the corresponding proof arguments, bounds, and byte counts.
   2026-12-10 05:46:23 UTC. Historical receipts are preserved byte-for-byte.
 
 `prepare_draft.py` records the guarded source transformation. `inputs/` freezes
-the seventeen changed helper sources; `inputs-manifest.json` records hashes and
+the twenty-two changed or added helper sources; `inputs-manifest.json` records hashes and
 provenance. `changed-files.json` and `all-source-hashes.json` cover the complete
 candidate. Reconstruct into a new directory using the pinned Git commit:
 

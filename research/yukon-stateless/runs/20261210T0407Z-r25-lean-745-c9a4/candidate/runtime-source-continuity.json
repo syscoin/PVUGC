@@ -1,40 +1,40 @@
 {
   "kind": "source-only continuity attestation; not a complete certificate",
-  "recorded_utc": "2026-12-10T05:53:14.007958+00:00",
-  "previous_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
-  "current_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
-  "candidate_source_files": 978,
-  "unchanged_source_files_since_previous_tree": 976,
+  "recorded_utc": "2026-12-10T06:06:14.985584+00:00",
+  "previous_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "current_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "candidate_source_files": 982,
+  "unchanged_source_files_since_previous_tree": 977,
   "changed_sources": [
     {
-      "path": "ShrincsGolfCandidate/Match/PairLaw.lean",
-      "previous_sha256": "daabccbd611cd3e3fb0e3df319604d95a22ed33059841d57954d51020f8a3d03",
-      "current_sha256": "bfe315e05b63f95be3d30e67a23a1456fc0072541745b3f66d46e89fde6f6f62",
-      "added_imports": [
-        "Mathlib.Logic.Equiv.Fin.Basic"
-      ],
-      "bytes_added": 37,
-      "all_prior_bytes_preserved": true,
-      "proof_body_unchanged": true,
-      "proof_body_sha256": "1b1bb8ef535cd96dfb14f892c868ad67063ee5b6bf96a9a8eec2f79521bb228f",
-      "compile_receipt": "toolchain/pairlaw-header-pass.json",
-      "compile_receipt_sha256": "97b203815ab60c30066fb9b6615237c06d1f440035f3b7612dbd7ca81b2462aa"
+      "path": "ShrincsGolfCandidate/S2795/PairEJ3Data.lean",
+      "old_sha256": null,
+      "new_sha256": "b92b668ac0f4e313a715019556a287781f46a2dd0bf4b7ce7e371777374885fb",
+      "actual_shadow_receipt": "decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3Data.check.json"
     },
     {
-      "path": "ShrincsGolfCandidate/Match/PairEval.lean",
-      "previous_sha256": "6aa83353814eb2b1f744bedd71fe65253d67c008b0e5cc19ebd35d488a7336ab",
-      "current_sha256": "b74ffe501e01a198e77b11ad51e347dcfb245374e7ac757f88368cbf2f5973fe",
-      "added_imports": [
-        "Mathlib.Data.ZMod.Basic",
-        "Mathlib.Data.List.GetD",
-        "Mathlib.Tactic.LinearCombination"
-      ],
-      "bytes_added": 101,
-      "all_prior_bytes_preserved": true,
-      "proof_body_unchanged": true,
-      "proof_body_sha256": "2b747d81193463dacce04324f5b8718dbae30746653c74e00276d6c3fb23ddc7",
-      "compile_receipt": "toolchain/paireval-header-pass.json",
-      "compile_receipt_sha256": "4da71424cf6de9480c4c28a306371c674b04f5b8b3a6c2bb8a104e90116d20e8"
+      "path": "ShrincsGolfCandidate/S2795/PairEJ3Bounds.lean",
+      "old_sha256": null,
+      "new_sha256": "a20b2ce1e63490a4d754ee3f59d5ece96e4097d94fe142c581ab240feabdfd0f",
+      "actual_shadow_receipt": "decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3Bounds.check.json"
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean",
+      "old_sha256": null,
+      "new_sha256": "91e21ce695817ba798bc47599c8840bec0563823622473b07b8400a5deac130e",
+      "actual_shadow_receipt": "decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3Mapped.check.json"
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEJ3FinalRows.lean",
+      "old_sha256": null,
+      "new_sha256": "82fceabc041d03eadc2444d423fd9a349666ccac4a864e0eb7ad08b8dc8618c2",
+      "actual_shadow_receipt": "decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3FinalRows.check.json"
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEJ3.lean",
+      "old_sha256": "2c0b563c0b0589e2f852ab7bb2fc881efbc7f284e24b40042c0ad658f28eb837",
+      "new_sha256": "62b8e63599c8cbffe8ca0bc52e7f45ac516bc7844ba1141727f8892d6bfe56e7",
+      "actual_shadow_receipt": "decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3.check.json"
     }
   ],
   "runtime_receipt": "toolchain/retarget745-runtime-success.json",
@@ -513,5 +513,49 @@
   "full_certificate_checked": false,
   "final_certificate_axiom_audit_checked": false,
   "official_acceptance": false,
-  "limits": "Earlier component/cache records retain their original whole-tree identity. Their candidate source and import closures are unchanged here. Normal Lake hash validation, complete Solution compilation, and final axiom audit remain required; this attestation creates no compiler artifact or acceptance receipt."
+  "limits": "The bounded PairEJ3 component and audit passed in an isolated object overlay. Only checked sources were adopted; no shadow compiler object or trace was copied. Earlier runtime/cache and consumer records retain their original whole-tree identities and unchanged candidate source/import closures. A normal selected Lake rebuild, complete Solution compilation, final axiom audit, and official verification remain separate requirements.",
+  "runtime_receipt_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "source_revisions_since_runtime": [
+    "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+    "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+    "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8"
+  ],
+  "previous_continuity_receipt": "history/d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90/runtime-source-continuity.json",
+  "previous_continuity_receipt_sha256": "f6d2506e4bfd81bc7ea786bb0289bef02d7a6da0cbbd7f83b72649fead12d7f1",
+  "prior_consumer_batch_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "prior_consumer_batch_receipt_sha256": "95a0075575046f7be1752092a8ac8807d76c6362aef62bb129ff366808b2ffaa",
+  "prior_consumer_batch_candidate_dependency_closure_unchanged": true,
+  "prior_consumer_batch_candidate_dependency_closure_count": 20,
+  "prior_consumer_batch_candidate_dependency_source_hashes": {
+    "ShrincsGolfCandidate.M167_2832.SplitData": "4e0eaa19d683c4070d938948a5cec714220d318c592586746d3a7524b77d8538",
+    "ShrincsGolfCandidate.M167_2832.SplitLocalProg": "e437b3892ae9f6bed2f21f713f50fe3344ab1e40168e399116bed29f23c4ff7f",
+    "ShrincsGolfCandidate.M167_2832.SplitProg": "8f3132f7d84e1ac1fcec52dc34866858f8afc1125c3052e7cc93802a4ec856c0",
+    "ShrincsGolfCandidate.Match.CodeWPair0": "d0bc2bd6545fd6a5445be9c652fd718a666ab6e3187429d7edbd29b8231371c4",
+    "ShrincsGolfCandidate.Match.PairEval": "b74ffe501e01a198e77b11ad51e347dcfb245374e7ac757f88368cbf2f5973fe",
+    "ShrincsGolfCandidate.Match.PairLaw": "bfe315e05b63f95be3d30e67a23a1456fc0072541745b3f66d46e89fde6f6f62",
+    "ShrincsGolfCandidate.Match.PairStop": "60b0372165079be5d9e44dc1666f4b46d45a124021668fb8901f38b2b980f14f",
+    "ShrincsGolfCandidate.Match.SearchChernoff": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+    "ShrincsGolfCandidate.Match.SearchNode": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+    "ShrincsGolfCandidate.Match.SearchProb": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+    "ShrincsGolfCandidate.S2795.PairD0Prog": "a1603fb55e26788668213f7c10a927edce494d650a6479e4e4713858c55d8d41",
+    "ShrincsGolfCandidate.S2795.PairGen": "d7d43a83dbf99f121136cfbbe83db5c9efde5a0a581d2cc94dedb83e4aa00de0",
+    "ShrincsGolfCandidate.S2795.PairK2Gen": "aa14ce0e278d11a455b6a19c7207efd97ff505629f647ef588a91190230f6f4c",
+    "ShrincsGolfCandidate.S2795.PairKDProg": "7fabb6e1aa15a8f6ef38799e1a05551ea621f2d1d9e12867dc246268562f165a",
+    "ShrincsGolfCandidate.S2795.PairKSGen": "6e313215e1afa07c7fb835fb32ad2b34cd9fe193358df8b4f52145a0eadab5b8",
+    "ShrincsGolfCandidate.S2795.PairKSProg": "2a0d4b211182b39fb441c1b110be1ba9891a0f21936c75780025e5e3218d6efe",
+    "ShrincsGolfCandidate.S2795.PairLawProg": "5cdb5e93a3052b471f04ad13ae59d1b274b1616383430326f52258d4a40393ad",
+    "ShrincsGolfCandidate.S2795.PairProg": "13a4a59c4e9cac2a6e3fd0b69d49f0961e97524a2ff35e0a275f1e1f940a1397",
+    "ShrincsGolfCandidate.S2795.PairTSGen": "d257251d7c1c2b481520e3bf27980746d65fa8863d7acd303318b749d132ca0a",
+    "ShrincsGolfCandidate.S2795.PairTSProg": "68e4f2f2403b5fa9fe2fcfcd4785c1b00fdaf02f609658c85b94559bdd27faae"
+  },
+  "pairlaw_paireval_passes_remain_source_current": true,
+  "pairlaw_paireval_candidate_dependency_closure_count": 5,
+  "bounded_pairproof_adoption_receipt": "toolchain/pairej3-bounded-adoption.json",
+  "bounded_pairproof_adoption_receipt_sha256": "ebb5d71d1c21db9950524bfa5e9316175a0b373b75be69056c20790a241c8760",
+  "bounded_pairproof_shadow_receipt_sha256": "0e440248a5edba3a0a70a2a002f44a5e247aa49b1e0c689cb4b411f470874a8e",
+  "bounded_pairproof_audit_receipt_sha256": "a31134071eed93508e6f2e6770cc4b8bb3ac10051c64329b41b19821fd3056d0",
+  "runtime_images_claim_and_solution_source_unchanged": true,
+  "four_candidate_source_files_added": true,
+  "one_candidate_proof_implementation_replaced": true,
+  "normal_selected_pairproof_lake_build_status": "pending separate genuine Lake build"
 }
