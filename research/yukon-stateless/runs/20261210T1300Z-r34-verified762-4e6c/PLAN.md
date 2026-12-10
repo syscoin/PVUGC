@@ -1,0 +1,2 @@
+# R34 plan
+Live verified open #762 (S2759/A24942/C551800, head and contract 9153b197346ecfd9a940f190fbe31301359be127) overtakes R31. Master still #751. Compare exact #762 keygen dependency closure against #751, apply the existing two-byte trim if identical, and test source/trace continuity. Inspect #785 pending portability. Do not submit without full certificate and audit. No local shared workspace or compiler; preserve exact source and assess existing CI rather than duplicating it.
