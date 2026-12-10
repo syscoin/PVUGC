@@ -1,0 +1,19 @@
+{
+  "status": "active",
+  "sourceHead": "cbff1efcf8993630f45560a00757c373525bd2df",
+  "verifiedFloor": {
+    "pr": 785,
+    "S": 2759,
+    "A": 22534,
+    "head": "23a80a91db187131d5a95b63583e04085ba92afd"
+  },
+  "promoted": "69a27e9978b06affdb1f857c0321a3c78dba5f3b",
+  "candidateBase": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+  "candidate": "R41/R42 pending-base proof port, not selected for submission",
+  "plan": "Review new #799 claim; preserve R40 active checker; port exact R40 prefix proof to R41/798 if source-compatible, run deterministic finite checks and record gaps; no duplicate CI and no upstream submission before full gate.",
+  "observedJobs": {
+    "R40": "queued",
+    "R39": "isolated verifier running",
+    "PR792": "dispatch only, no score"
+  }
+}
