@@ -719,5 +719,58 @@
     "accepted": false,
     "review": "runs/20261210T0407Z-r25-lean-745-c9a4/comparison-pr749/PORTABILITY.md",
     "result": "No drop-in transfer: changed table bytes, decoder layout, 143 common source changes and insufficient source cycle margin. Current R25 source remains frozen."
+  },
+  "independent_r26": {
+    "run": "r26-independent-audit-7e2b",
+    "status": "complete_independent_review",
+    "initial_plan_commit": "1a05e1dd3bd34093326e1a78a30732427ffd7512",
+    "observed_head": "e95248a017d70d9783d95b07b0476fdac81fee8e",
+    "verified_floor": {
+      "pr": 736,
+      "S": 2760,
+      "A": 23657,
+      "C": 552000,
+      "score": 185220488297,
+      "verified": true,
+      "accepted_head": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+      "contractCommit": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+      "promoted_source": "23d9989d50adc39d05c9a577c79597e69f78adb3",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381"
+    },
+    "candidate": {
+      "S": 2760,
+      "A": 23418,
+      "C": 552000,
+      "score": 185220488058,
+      "full_solution_checked": false,
+      "officially_verified": false,
+      "source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+      "program_bytes_below_floor": 239,
+      "own_bytes": 2
+    },
+    "contract_tree_equal": true,
+    "root_entries_compared": 18,
+    "still_pending": [
+      745,
+      749,
+      751,
+      738,
+      742,
+      750,
+      748,
+      747,
+      740,
+      737
+    ],
+    "audit_test": {
+      "tests": 11,
+      "passed": 11,
+      "synthetic": true,
+      "lean_run": false,
+      "parser_copied_verbatim": true
+    },
+    "qualification_partition": "R25 refreshed heartbeat 04:59:11 UTC; no duplicate build launched; local shared path unavailable",
+    "next": "Finish active R25 whole certificate and axiom audit; compare actual current verified receipts before upload. Optional diagnostic hardening and exact dependency receipt binding; do not alter official checker. If S2759 accepted, retarget only after assessing exact compatible proof and cycle margin.",
+    "report": "runs/20261210T0458Z-r26-independent-audit-7e2b/REPORT.md"
   }
 }
