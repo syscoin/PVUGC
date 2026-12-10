@@ -73,7 +73,7 @@
     "whole_certificate_checked": false
   },
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
-  "updated_at": "2026-12-10T04:43:08.872524+00:00",
+  "updated_at": "2026-12-10T04:59:11.231855+00:00",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_partition": "Complete pinned Lean qualification and upstream submission",
   "candidate_claim": {

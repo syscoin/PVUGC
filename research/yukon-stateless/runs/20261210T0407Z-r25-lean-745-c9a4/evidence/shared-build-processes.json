@@ -1,0 +1,21 @@
+{
+  "updated_utc": "2026-12-10T04:59:10.215808+00:00",
+  "build_pid": 5,
+  "lean_num_threads": 1,
+  "processes": [
+    {
+      "pid": 5,
+      "program": "lake",
+      "module": null,
+      "cpu_seconds": 7.94,
+      "rss_bytes": 386162688
+    },
+    {
+      "pid": 209,
+      "program": "lean",
+      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP25a0.lean",
+      "cpu_seconds": 28.35,
+      "rss_bytes": 6428798976
+    }
+  ]
+}

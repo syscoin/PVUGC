@@ -4,6 +4,7 @@
 from pathlib import Path
 from datetime import datetime, timezone
 import argparse
+import fcntl
 import json
 import os
 import resource
@@ -22,6 +23,13 @@ if args.threads < 1:
 
 toolchain = Path(__file__).resolve().parent
 checkout = toolchain.parent / "checkout"
+build_lock = (toolchain / "shared-build.lock").open("a+")
+try:
+    fcntl.flock(build_lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+except BlockingIOError:
+    print(json.dumps({"build_not_started": True,
+                      "reason": "another live shared build holds the inherited lock"}), flush=True)
+    sys.exit(75)
 targets = args.targets or [
     "+ShrincsGolfCandidate.Match.Machine.VfBoot",
     "+ShrincsGolfCandidate.Match.TopP",
@@ -51,6 +59,20 @@ def save_status():
     temporary = status_path.with_suffix(".tmp")
     temporary.write_text(json.dumps(status, indent=2) + "\n")
     temporary.replace(status_path)
+
+
+def inherited_lock_state(build_pid):
+    """Check the actual Lake descriptor from this runner's PID namespace."""
+    descriptor = build_lock.fileno()
+    try:
+        expected = os.fstat(descriptor)
+        actual = (Path("/proc") / str(build_pid) / "fd" / str(descriptor)).stat()
+        return {"descriptor": descriptor,
+                "verified_in_lake_child": (actual.st_dev, actual.st_ino) ==
+                                          (expected.st_dev, expected.st_ino)}
+    except OSError as exc:
+        return {"descriptor": descriptor, "verified_in_lake_child": False,
+                "error": type(exc).__name__}
 
 
 def save_process_snapshot(build_pid):
@@ -88,6 +110,7 @@ def save_process_snapshot(build_pid):
     snapshot = {
         "updated_utc": datetime.now(timezone.utc).isoformat(),
         "build_pid": build_pid, "lean_num_threads": args_threads,
+        "inherited_build_lock": inherited_lock_state(build_pid),
         "processes": processes,
     }
     temporary = toolchain / "shared-build-processes.tmp"
@@ -127,8 +150,10 @@ try:
     with (toolchain / "reuse-replay-build.log").open("a") as log:
         process = subprocess.Popen(
             command, cwd=checkout, env=env, stdout=log, stderr=subprocess.STDOUT,
-            start_new_session=True,
+            start_new_session=True, pass_fds=(build_lock.fileno(),),
         )
+        status["inherited_build_lock"] = inherited_lock_state(process.pid)
+        save_status()
         next_snapshot = 0
         while process.poll() is None:
             available = next(int(line.split()[1]) // 1024

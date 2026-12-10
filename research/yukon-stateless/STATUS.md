@@ -1,15 +1,18 @@
 # Current research status
 
-Updated: 2026-12-10T04:43:57.984Z  
+Updated: 2026-12-10T05:00:05.490Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
 ## Current Lean qualification — R25
 
-Updated 2026-12-10T04:28:02.781Z. Selected source targets S2760/A23418/C552000 using pending #745 plus the checked prefix-dictionary stream. The new stream saves one byte in each of signer and verifier; all instruction words and code addresses match that pending base. This is a nominal 323-byte reduction from the latest observed verified #732 A23741, with 321 bytes inherited from the upstream composition and two from our new encoding. The full generic decoder and its component axiom audit passed. Both exact startup callers now PASS Lean: VfBoot in 9.3 seconds and SignBoot in 14 seconds, with all fourteen runtime prerequisites checked against the frozen source hashes. The isolated submission checkout matches all 978 candidate files and all 37 trusted files outside submission; policy and whitespace checks pass. The complete certificate and final axiom audit remain pending. The active full build uses one worker for heavy arithmetic after a two-worker overlap reached the memory guard; all successful artifacts are retained. [Pinned source, reconstruction, checked evidence and next step](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md). Continue this active build; refresh official receipts before submission. This is a research checkpoint, not an accepted full-track result.
+Updated 2026-12-10T05:00:05.490Z. Selected source targets S2760/A23418/C552000 using pending #745 plus the checked prefix-dictionary stream. The new stream saves one byte in each of signer and verifier; all instruction words and code addresses match that pending base. This is a nominal 323-byte reduction from the latest observed verified #732 A23741, with 321 bytes inherited from the upstream composition and two from our new encoding. The full generic decoder and its component axiom audit passed. Both exact startup callers now PASS Lean: VfBoot in 9.3 seconds and SignBoot in 14 seconds, with all fourteen runtime prerequisites checked against the frozen source hashes. The isolated submission checkout matches all 978 candidate files and all 37 trusted files outside submission; policy and whitespace checks pass. The complete certificate and final axiom audit remain pending. The active full build uses one worker for heavy arithmetic after a two-worker overlap reached the memory guard; all successful artifacts are retained. [Pinned source, reconstruction, checked evidence and next step](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md). Continue this active build; refresh official receipts before submission. This is a research checkpoint, not an accepted full-track result.
 
 
 The final five-export axiom audit is prepared for the genuine direct pinned-Lean Solution build; it does not require a fabricated Lake trace or a trusted lakefile edit. The public note now explicitly separates readiness to upload from subsequent hosted acceptance.
+
+
+The build session interrupted at approximately 04:41 UTC without a recorded exit result or Lean error. Its evidence is preserved as an unknown exit. A new cached build started at 04:49 UTC and has passed further unchanged table proofs. The sole build owner now uses an exclusive ownership lock; do not launch a duplicate compiler while it is held. The exact candidate remains frozen and the full certificate remains pending.
 
 ## Previous Lean checkpoint — R24
 

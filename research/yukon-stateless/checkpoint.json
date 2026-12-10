@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:43:57.984Z",
+  "updated_at": "2026-12-10T05:00:05.490Z",
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "735726671c892e1142136f34866f5c44656e9ea7",
+  "source_base_commit": "1a05e1dd3bd34093326e1a78a30732427ffd7512",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_research_run": "20261210T0407Z-r25-lean-745-c9a4",
   "target": {
@@ -104,7 +104,7 @@
     "active_owner": "20261210T0407Z-r25-lean-745-c9a4",
     "completed_ranges": [],
     "next_cursor": "Full SkelSolution/USearch, exact Solution and final certificate axiom audit",
-    "heartbeat_utc": "2026-12-10T04:43:57.984Z"
+    "heartbeat_utc": "2026-12-10T05:00:05.490Z"
   },
   "current_proof": {
     "candidate": "R25",
@@ -125,12 +125,23 @@
     "runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
     "submission_checkout_staged": true,
     "final_certificate_axiom_audit": false,
-    "heartbeat_utc": "2026-12-10T04:43:57.984Z",
+    "heartbeat_utc": "2026-12-10T05:00:05.490Z",
     "build_concurrency": 1,
     "final_audit_prepared": true,
     "final_audit_procedure": "runs/20261210T0407Z-r25-lean-745-c9a4/audit/FINAL_CERTIFICATE_AUDIT.md",
     "public_note": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/upstream-note.draft.md",
-    "upload_readiness": "Full local Solution and final axiom audit still pending; official hosted acceptance may follow the qualified upload."
+    "upload_readiness": "Full local Solution and final axiom audit still pending; official hosted acceptance may follow the qualified upload.",
+    "build_ownership_lock": "toolchain/shared-build.lock",
+    "last_observed_live_compiler": {
+      "observed_utc": "2026-12-10T04:59:10.215808+00:00",
+      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP25a0.lean"
+    },
+    "last_interruption": {
+      "receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/serial-build-interruption-20261210T0447Z.json",
+      "exit_status": "unknown",
+      "resumed_utc": "2026-12-10T04:49:12.800786+00:00",
+      "candidate_source_unchanged": true
+    }
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,

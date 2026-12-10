@@ -41,6 +41,9 @@ for source, destination in [
     ("transport/pr749/portability-report.json", "comparison-pr749/portability-report.json"),
     ("r25-checkpoint-packets/automation-runtime-update.json", "evidence/automation-runtime-update.json"),
     ("toolchain/reuse-replay-status.json", "evidence/shared-build-status.json"),
+    ("toolchain/shared-build-processes.json", "evidence/shared-build-processes.json"),
+    ("toolchain/serial-build-interruption-20261210T0447Z.json", "evidence/serial-build-interruption-20261210T0447Z.json"),
+    ("toolchain/agent-state.json", "evidence/build-owner-state.json"),
     ("toolchain/environment-evidence.json", "evidence/environment-evidence.json"),
     ("toolchain/run_shared_build.py", "build-tools/run_shared_build.py"),
     ("make_r25_checkpoint.py", "make_r25_checkpoint.py")
