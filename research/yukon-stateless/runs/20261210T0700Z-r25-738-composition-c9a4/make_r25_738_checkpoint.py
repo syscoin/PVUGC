@@ -78,6 +78,7 @@ for source, destination in [
     ("toolchain/build_final_solution738.py", "build-tools/build_final_solution738.py"),
     ("toolchain/retarget738-overlay-copy.json", "evidence/retarget738-overlay-copy.json"),
     ("toolchain/retarget738-runtime-success.json", "evidence/retarget738-runtime-success.json"),
+    ("toolchain/retarget738-runtime-success.log", "evidence/retarget738-runtime-success.log"),
     ("toolchain/final-solution738-build.json", "evidence/final-solution738-build.json"),
     ("toolchain/final-dependencies738-success.json", "evidence/final-dependencies738-success.json"),
     ("decoder/Retarget738FinalAxioms.lean", "audit/Retarget738FinalAxioms.lean"),
@@ -95,6 +96,17 @@ for source, destination in [
     add(source, destination, optional=True)
 
 claim = status["claim"]
+runtime_path = ROOT / "toolchain/retarget738-runtime-success.json"
+runtime = json.loads(runtime_path.read_text()) if runtime_path.exists() else None
+runtime_current = bool(runtime and runtime.get("status") == "passed" and runtime.get("source_tree_sha256") == tree)
+runtime_note = "The exact combined startup/runtime group remains pending."
+if runtime_current:
+    build = runtime["actual_build_status"]
+    assert build["exit_code"] == 0
+    runtime_note = (f"The exact selected-source startup/runtime group passed normal pinned Lake in {build['elapsed_seconds']:.3f} seconds, "
+                    f"with {build['minimum_available_memory_mib']} MiB minimum available RAM. Its eleven requested targets cover the three images, "
+                    "keygen decoder and initialization, both startup callers and the four import consumers. Exact source and artifact hashes "
+                    "are in evidence/retarget738-runtime-success.json. This group pass is separate from the complete security certificate.")
 report = f"""# R25: combine the accepted key generator with the smaller signer and verifier
 
 **Claim: S={claim['S']}, A={claim['A']}, C={claim['C']}. The complete combined certificate is still being checked.**
@@ -110,6 +122,8 @@ The source identity is {tree}, with {len(actual)} regular files. Reconstruction 
 The bounded PairEJ3 theorem, its component axiom audit and genuine selected-source Lake rebuild are already recorded in [the preceding R25 checkpoint](../20261210T0407Z-r25-lean-745-c9a4/REPORT.md). Four explicit Mathlib.Data.List.GetD consumer imports passed pinned Lean with all existing proof bodies unchanged and are included here. Their isolated receipts are preserved. The larger PairEJ2 calculation still needs bounded prefix staging; an owner-pair-only split hit the RAM guard and is not a completed proof.
 
 The new keygen and four import changes affect dependent Lean modules. Exact source continuity is recorded in candidate/source-continuity.json. The previous startup pass receipts must not be relabeled as new executions. Normal Lake hash checks will rebuild affected dependencies; the final Solution compile and all-five-export axiom audit remain mandatory.
+
+{runtime_note}
 
 The independent GitHub workflow's request and observation, when included, carry their own exact source identity. A queued job is not a verification pass. Full local certificate checking, the isolated stock verifier, and official Yukon acceptance are separate milestones. No official acceptance or upstream upload is claimed by this checkpoint.
 """
@@ -136,6 +150,7 @@ progress = {
     "base_verified": True,
     "base_head": status["base_head"],
     "candidate_full_certificate_checked": False,
+    "runtime_group_checked_for_current_source": runtime_current,
     "official_yukon_acceptance": False,
     "upstream_uploaded": False,
     "note": "Read exact receipts for executed component results; claim remains unqualified until the complete certificate and official checker finish.",

@@ -1,6 +1,6 @@
 # Current research status
 
-Updated: 2026-12-10T07:14:33.150Z  
+Updated: 2026-12-10T07:18:40.482Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
@@ -25,6 +25,8 @@ The new keygen bytes exactly match accepted #738. The signer and verifier bytes 
 Current source identity is `91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c`. It has 982 regular files, 993 policy entries and 15,028,486 source bytes. It changes exactly eleven files from preserved 43c6: five accepted keygen files, four checked explicit-import repairs, the claim and final export comment/size. Fresh reconstruction and the unchanged source-policy checker pass; all four import repairs passed pinned Lean with original proof bodies. Source-only adoption checked every file and all 37 trusted files, preserving old receipts and copying no shadow artifacts or traces.
 
 The common security closure contains 758 modules; only one checked import header changes within it. The whole Solution closure contains 979 modules, with 174 dependencies affected by keygen/import changes. These require normal rebuilding. Earlier generic decoder, startup, CodeWP and bounded PairEJ3 receipts are preserved under their original source identities. PairEJ3 also has a genuine selected-source Lake pass. The next oversized PairEJ2 calculation is being decomposed through its common prefix; that full repair is still unproved.
+
+The exact new-source runtime group has now passed normal pinned Lake in 186.654 seconds: three images, keygen decoder/initialization, both startup callers and four import consumers. The run retained at least 5,797 MiB available RAM. [Exact runtime receipt](runs/20261210T0700Z-r25-738-composition-c9a4/evidence/retarget738-runtime-success.json). These are genuine new-source results; the full security certificate remains pending.
 
 The separate final Solution compiler and all-five-export axiom audit are prepared for this exact source. Their source-only preflights are not compiler results. The currently queued [independent CI run](https://github.com/syscoin/PVUGC/actions/runs/48485951887) still targets the previous source and will receive a new exact request after this publication. **No full certificate result, final audit pass, upstream upload or official acceptance is claimed yet.**
 

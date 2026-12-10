@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T07:14:33.150Z",
+  "updated_at": "2026-12-10T07:18:40.482Z",
   "run_id": "20261210T0700Z-r25-738-composition-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -104,7 +104,7 @@
     "active_owner": "20261210T0700Z-r25-738-composition-c9a4",
     "completed_ranges": [],
     "next_cursor": "Rebuild affected image/startup modules; finish bounded PairEJ2 and the common graph; exact Solution and final axiom audit",
-    "heartbeat_utc": "2026-12-10T07:14:33.150Z"
+    "heartbeat_utc": "2026-12-10T07:18:40.482Z"
   },
   "current_proof": {
     "candidate": "R25 accepted-738 composition",
@@ -155,8 +155,8 @@
     "whole_solution_closure_modules": 979,
     "affected_candidate_dependency_modules": 174,
     "source_continuity": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/source-continuity.json",
-    "runtime_caller_proofs_checked": false,
-    "hybrid_runtime_full_group_checked": false,
+    "runtime_caller_proofs_checked": true,
+    "hybrid_runtime_full_group_checked": true,
     "historical_startup_runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
     "historical_receipts_not_relabelled": true,
     "normal_dependency_rebuild_required": true,
@@ -179,7 +179,7 @@
     "final_audit_procedure": "runs/20261210T0700Z-r25-738-composition-c9a4/audit/RETARGET738_FINAL_CERTIFICATE_AUDIT.md",
     "final_solution_runner": "runs/20261210T0700Z-r25-738-composition-c9a4/build-tools/build_final_solution738.py",
     "public_note": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/upstream-note.draft.md",
-    "heartbeat_utc": "2026-12-10T07:14:33.150Z",
+    "heartbeat_utc": "2026-12-10T07:18:40.482Z",
     "build_ownership_lock": "toolchain/shared-build.lock",
     "heavy_build_concurrency": 1,
     "continuous_available_memory_floor_mib": 1536,
@@ -215,7 +215,11 @@
     },
     "upload_readiness": "The exact composition claims a38-byte program improvement, but its complete certificate/final axiom audit are pending. Normal Yukon sign-in absent; no upstream upload.",
     "submission_checkout_staged": true,
-    "submission_checkout_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/staging-receipt.json"
+    "submission_checkout_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/staging-receipt.json",
+    "checked_runtime_requested_targets": 11,
+    "runtime_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/evidence/retarget738-runtime-success.json",
+    "runtime_elapsed_seconds": 186.65445767799974,
+    "runtime_minimum_available_ram_mib": 5797
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,

@@ -14,4 +14,6 @@ The bounded PairEJ3 theorem, its component axiom audit and genuine selected-sour
 
 The new keygen and four import changes affect dependent Lean modules. Exact source continuity is recorded in candidate/source-continuity.json. The previous startup pass receipts must not be relabeled as new executions. Normal Lake hash checks will rebuild affected dependencies; the final Solution compile and all-five-export axiom audit remain mandatory.
 
+The exact selected-source startup/runtime group passed normal pinned Lake in 186.654 seconds, with 5797 MiB minimum available RAM. Its eleven requested targets cover the three images, keygen decoder and initialization, both startup callers and the four import consumers. Exact source and artifact hashes are in evidence/retarget738-runtime-success.json. This group pass is separate from the complete security certificate.
+
 The independent GitHub workflow's request and observation, when included, carry their own exact source identity. A queued job is not a verification pass. Full local certificate checking, the isolated stock verifier, and official Yukon acceptance are separate milestones. No official acceptance or upstream upload is claimed by this checkpoint.

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T07:12:13.299305+00:00",
+  "updated_utc": "2026-12-10T07:18:40.066191+00:00",
   "run": "research/yukon-stateless/runs/20261210T0700Z-r25-738-composition-c9a4",
   "source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
   "claim": {
@@ -18,6 +18,7 @@
   "base_verified": true,
   "base_head": "8ff2aff450a5394148651e617c124ec061a68ff8",
   "candidate_full_certificate_checked": false,
+  "runtime_group_checked_for_current_source": true,
   "official_yukon_acceptance": false,
   "upstream_uploaded": false,
   "note": "Read exact receipts for executed component results; claim remains unqualified until the complete certificate and official checker finish."

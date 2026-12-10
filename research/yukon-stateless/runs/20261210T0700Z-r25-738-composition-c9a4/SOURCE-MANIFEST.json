@@ -20,6 +20,26 @@
     "sha256": "6938822598359ddd6f1940176c29cbe9b9a0d3511d0d1dcbb63717fe541bf208"
   },
   {
+    "path": "candidate/checked-imports.json",
+    "bytes": 4221,
+    "sha256": "fb5babc7f21a2c0cdf8d5c5dc34ff6ab28fbc3c9390af1f9ea993986e5699072"
+  },
+  {
+    "path": "candidate/dependencies.all-sources.draft.json",
+    "bytes": 7698,
+    "sha256": "1478b76e15beaae3273fc11b81df37a538c6fe5aafd9901e13fd1b770272e6b9"
+  },
+  {
+    "path": "candidate/dependencies.deferred.draft.json",
+    "bytes": 2692,
+    "sha256": "a3e5fcb4e12b2656cdfe28ca68bd9ee8dda71b352df4d115b0d23f931414c4ac"
+  },
+  {
+    "path": "candidate/dependencies.draft.json",
+    "bytes": 5009,
+    "sha256": "cd45e1cd2a5f52fa1f23a943b2617ab48875e24ec6d7e16c28136d1d24e6a913"
+  },
+  {
     "path": "candidate/dependency-publication-check.json",
     "bytes": 22541,
     "sha256": "9870681a320466e2ca787c199623ee7eb37d7ffd85d161283b6d45f3d840fced"
@@ -50,6 +70,16 @@
     "sha256": "91a6faa7dc4f13ed5163d0c333565859eaedcbf06430fb07b16cd143c1afd237"
   },
   {
+    "path": "candidate/prior-runtime-receipt.json",
+    "bytes": 4238,
+    "sha256": "1bc3a375ff4a0e144953ff1b1c13bc740171a111089d6b784a18f77e440512c6"
+  },
+  {
+    "path": "candidate/public-draft-check.json",
+    "bytes": 2337,
+    "sha256": "94d3f054b0300d0a1ace16649eab1e39d018f83f3aa84d1da4546bde49359e90"
+  },
+  {
     "path": "candidate/reconstruct.py",
     "bytes": 5751,
     "sha256": "04fe151bcc95531773c703d5f9e3af2d7f70d6631a77a4af5a9dc5304e7f5921"
@@ -68,6 +98,11 @@
     "path": "candidate/source-continuity.json",
     "bytes": 12720,
     "sha256": "a8fff0b9392e1649349bae2add3ce13128b079ccfa36b57f2efaaf80c7e63e34"
+  },
+  {
+    "path": "candidate/source-overlay-adoption.json",
+    "bytes": 7189,
+    "sha256": "a73356b2d87a06aa945d234fd2355db195eb302dc15e4757ab51007a04d27dc8"
   },
   {
     "path": "candidate/source-policy.json",
@@ -93,6 +128,11 @@
     "path": "candidate/upstream-note.draft.md",
     "bytes": 16331,
     "sha256": "665488ad69d3991e039943dbe91a4fad0c786a04d89e145d5a453aa016cf67f4"
+  },
+  {
+    "path": "candidate/verified-baseline.json",
+    "bytes": 911,
+    "sha256": "1a99de4a70bfda5af47309167f8e772fdf31d9fa75d3919b6e71a8299c04c7e2"
   },
   {
     "path": "candidate/inputs/ShrincsGolfCandidate/Match/BudCode.lean",
@@ -346,8 +386,8 @@
   },
   {
     "path": "evidence/build-owner-state.json",
-    "bytes": 7300,
-    "sha256": "6761482e600f866da96fb71c9908c1e7bb4a0ed949b0aa24185f677d3cb68d63"
+    "bytes": 6759,
+    "sha256": "955c96b03cc8dc30bfed64a835375f14ea44f822b21749eff5893e9a6758c365"
   },
   {
     "path": "evidence/endpoint-build-progress.json",
@@ -381,8 +421,8 @@
   },
   {
     "path": "make_r25_738_checkpoint.py",
-    "bytes": 10124,
-    "sha256": "8ed6a5841842bc0d3dd836c8ae3119601e38863387e2bdecf11fd5680d9c436c"
+    "bytes": 11312,
+    "sha256": "2af5ad9cc9b04e503032b7516fb59de6a294ee34756ce1dc14f3de4338a2c19a"
   },
   {
     "path": "import-repairs/ShrincsGolfCandidate/Match/BudCode.check.json",
@@ -488,6 +528,16 @@
     "path": "evidence/retarget738-overlay-copy.json",
     "bytes": 7189,
     "sha256": "a73356b2d87a06aa945d234fd2355db195eb302dc15e4757ab51007a04d27dc8"
+  },
+  {
+    "path": "evidence/retarget738-runtime-success.json",
+    "bytes": 8364,
+    "sha256": "227d176d2f70f55116c5b9a23e9449cd037498d6899548e00f731858f64cc01c"
+  },
+  {
+    "path": "evidence/retarget738-runtime-success.log",
+    "bytes": 8190,
+    "sha256": "0fc1d7c6443ac54581635f2bae07e4e3f63e1f4f438c8d940e333cba3074e60c"
   },
   {
     "path": "audit/Retarget738FinalAxioms.lean",

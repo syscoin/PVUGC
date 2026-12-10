@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T07:11:14.043849+00:00",
+  "updated_utc": "2026-12-10T07:17:06.714259+00:00",
   "role": "/root/lean_toolchain",
   "active_package": "retarget738/submission",
   "source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
@@ -10,7 +10,7 @@
     "A": 23356,
     "C": 552000
   },
-  "active_tool_session": 89612,
+  "active_tool_session": 4651,
   "session_handle_note": "Ephemeral; after metadata resets verify whether process exists, do not assume status file alone proves liveness.",
   "build_status": "toolchain/reuse-replay-status.json",
   "build_log": "toolchain/reuse-replay-build.log",
@@ -20,7 +20,7 @@
   "common_security_closure_modules": 758,
   "current_full_solution_closure_modules": 979,
   "source_guard_receipt": "toolchain/retarget738-overlay-copy.json",
-  "passing_runtime_receipt": "toolchain/retarget745-runtime-success.json",
+  "passing_runtime_receipt": "toolchain/retarget738-runtime-success.json",
   "tail_proof_receipt": "toolchain/retarget729-taillz-success.json",
   "tail_axiom_audit": "decoder/RetargetTailAxioms.build.json",
   "outstanding": [
@@ -65,28 +65,16 @@
   "final_axiom_audit_runner_sha256": "75775e1d5e473ac89446abb4a03e9349d4745ec15b25ccb999d994b0395a8a8f",
   "final_axiom_audit_prepared_manifest_sha256": "3d636c84e07fc7abf5caa99692c396f824c855d78df369aaeb8d38e8c94bacaa",
   "final_axiom_audit_preparation_status": "source-only preflight passed; inherited shared lock and 1536 MiB continuous guard enabled; no audit compiler started",
-  "current_phase": "genuine738 image/startup/boot/header Lake group",
-  "current_targets": [
-    "+ShrincsGolfCandidate.Match.Machine.Img",
-    "+ShrincsGolfCandidate.Match.Machine.ImgSign",
-    "+ShrincsGolfCandidate.Match.Machine.ImgKeygen",
-    "+ShrincsGolfCandidate.Match.Machine.KgDec",
-    "+ShrincsGolfCandidate.Match.Machine.RodInit",
-    "+ShrincsGolfCandidate.Match.Machine.VfBoot",
-    "+ShrincsGolfCandidate.Match.Machine.SignBoot",
-    "+ShrincsGolfCandidate.Match.Machine.SrBatch",
-    "+ShrincsGolfCandidate.Match.Machine.SrCall",
-    "+ShrincsGolfCandidate.Match.BudCode",
-    "+ShrincsGolfCandidate.Match.Machine.FoldRun"
-  ],
+  "current_phase": "serial shadow Core/Data/Mapped/Prefix/PairEJ2/Audit",
+  "current_targets": [],
   "inherited_lock_observation": {
     "descriptor": 3,
     "verified_in_lake_child": true
   },
   "bounded_phase_receipt": "toolchain/bounded-light-batch-success.json",
-  "active_process_kind": "full selected endpoint Lake build",
-  "active_status": "toolchain/reuse-replay-status.json",
-  "active_log": "toolchain/reuse-replay-build.log",
+  "active_process_kind": "isolated staged PairEJ2 proof check",
+  "active_status": "decoder/pairej2-bounded/shadow-build.json",
+  "active_log": "decoder/pairej2-bounded/ShrincsGolfCandidate/S2795/PairEJ2Data.check.log",
   "source_identity_metadata_state": "exact91796 selected; old43c6 package and all historical receipts preserved",
   "previous_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
   "last_direct_diagnostic": "toolchain/isolated/PairEJ3-direct.build.json",
@@ -99,7 +87,7 @@
   "selected_bounded_lake_receipt": "toolchain/pairej3-selected-lake-pass.json",
   "continuous_disk_floor_mib": 512,
   "latest_resume_utc": "2026-12-10T06:39:58.511366+00:00",
-  "active_session_id": 89612,
+  "active_session_id": 4651,
   "shadow_retirement_receipt": "toolchain/shadow-output-retirement.json",
   "static_archive_inventory": "toolchain/static-linker-archive-inventory.json",
   "static_archive_dependency_analysis": "toolchain/native-link-source-closure.json",
@@ -113,12 +101,7 @@
   "isolated_getd_header_receipts": "toolchain/usearch-import-proposals/validated.json",
   "qualification_note": "claimed A23356 is38B below accepted23394; complete local proof and official acceptance pending",
   "historical_runtime_receipt": "toolchain/retarget745-runtime-success.json",
-  "current_runtime_group_status": "toolchain/reuse-replay-status.json",
-  "pending_genuine_selected_header_builds": [
-    "Match.Machine.SrBatch",
-    "Match.Machine.SrCall",
-    "Match.BudCode",
-    "Match.Machine.FoldRun"
-  ],
+  "current_runtime_group_status": "passed",
+  "pending_genuine_selected_header_builds": [],
   "final_axiom_audit_prepared_manifest": "decoder/Retarget738FinalAxioms.prepared.json"
 }
