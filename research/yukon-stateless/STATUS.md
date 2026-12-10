@@ -1,5 +1,9 @@
 # Current research status
 
+## R43 — verified #787, exact draft prefix port
+
+#787 verified and promoted S2759/A22109/C551800, score185153377885. R43 draft S2759/A22107, two own program bytes; 1,045,047 DP transitions, exact 1424-byte replay, 12 source overlays, 977 source files pinned. R43 verifier [48669512933](https://github.com/syscoin/PVUGC/actions/runs/48669512933) queued; complete Lean/policy/axioms pending. Superseded queued R40 branch retargeted, R42/R39/#792 preserved. No new upstream submission. [R43 report](runs/20261210T2300Z-r43-verified787-screen-c6d1/REPORT.md).
+
 ## R42 — pending #798 complete draft prefix proof port
 
 #785 remains verified S2759/A22534. R42 conditional S2758/A25872 (two own program bytes); 13 overlay paths, all 94 finite token conditions and 1424 reconstructed bytes checked; updated 14461 startup cost and both callers, no Lean/policy/axiom pass. #799 independently claims same R40 S2759/A22532, unverified. R40 queued, R39 verifier running, #792 awaiting official receipt. [R42 report](runs/20261210T2157Z-r42-798-proof-port-38be/REPORT.md).
