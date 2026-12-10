@@ -658,5 +658,22 @@
       "full_solution_checked": false,
       "officially_verified": false
     }
-  ]
+  ],
+  "independent_r24_stream": {
+    "run": "runs/20261210T0355Z-r24-independent-stream-8a32/",
+    "status": "complete_no_improvement",
+    "source": "be3d45a31762833e078ad2fa5111e628f77be795",
+    "contract": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
+    "baseline": {
+      "S": 2760,
+      "A": 23741,
+      "C": 552000,
+      "score": 185220488381
+    },
+    "rawStreamMin": 250,
+    "profiles": 10648,
+    "inverseChecks": 394238,
+    "verified": false,
+    "next": "Keep active full qualification; retarget generic decoder facts to accepted #746 if it wins; #745 raw tables match."
+  }
 }

@@ -156,3 +156,7 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## R22 — verified #729 supersedes R19
 
 [Report](runs/20261210T0304Z-r22-729-transfer-dcb8/REPORT.md). Verified floor S2760 A24532; R19 A27859 no longer wins. Exact R22 draft A24526 (six program bytes), finite model passed; complete Lean build, audit, policy, and official verification pending. Preserve concurrent R20 work. No upstream submission.
+
+## Independent R24 — keygen stream screen and portability triage
+
+[Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
