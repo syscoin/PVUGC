@@ -1,0 +1,65 @@
+{
+  "baseline": {
+    "dataBytes": 400,
+    "signDataBytes": 496,
+    "base": "0xfffe70",
+    "signBase": "0xfffe10",
+    "wordBytes": 256,
+    "tailBytes": 120,
+    "wordCycles": 2192,
+    "tailCycles": 3860,
+    "copyWords": 45,
+    "delta": 480,
+    "tailStart": "0xffff88",
+    "minimumWordGap": 480,
+    "minimumNonfinalTailGap": 19,
+    "exactDecodedBytes": 1424,
+    "signAndVerifyTableIdentical": true
+  },
+  "candidate": {
+    "dataBytes": 397,
+    "signDataBytes": 493,
+    "base": "0xfffe70",
+    "signBase": "0xfffe10",
+    "wordBytes": 253,
+    "tailBytes": 120,
+    "wordCycles": 2177,
+    "tailCycles": 3860,
+    "copyWords": 45,
+    "delta": 477,
+    "tailStart": "0xffff85",
+    "minimumWordGap": 477,
+    "minimumNonfinalTailGap": 16,
+    "exactDecodedBytes": 1424,
+    "signAndVerifyTableIdentical": true
+  },
+  "source": "0c97626d3503db7632b342a234f85d229a2f7b13",
+  "claim": {
+    "S": 2760,
+    "C": 552000,
+    "A": 24526,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "checks": "PASS: executed finite in-place decoder model, not RV64 whole-program execution or Lean",
+  "sourceBlobs": {
+    "submission/ShrincsGolfCandidate/Match/Machine/Img.lean": "e671853c24c662763c0d273047ef76ec760f683f",
+    "submission/ShrincsGolfCandidate/Match/Machine/ImgSign.lean": "3c66496a20c7cad65906e0844612a935787c87ec",
+    "submission/ShrincsGolfCandidate/Match/Machine/Rod.lean": "3c49e78e0653c6c5577939597b8582a177e8ff9d",
+    "submission/ShrincsGolfCandidate/Match/Machine/RodecQ.lean": "7371b0a06ad218f2ffb35c98a4ef744814eb4ad0",
+    "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean": "6c874f5f87680dc68d2d80b487a4e67663263bfa",
+    "submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean": "47b9d6d5c539b5560dfe1151eda1f0b7b0300a90",
+    "submission/ShrincsGolfCandidate/Match/Machine/SignBoot.lean": "a79fb85292ebf0f5d826833db33df6110af294fb",
+    "submission/ShrincsGolfCandidate/Match/Machine/RestoreSign.lean": "871ef4593bb84242785bd4c547bbda6161ead4ef",
+    "submission/ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean": "f46b95b68898c4515a4ff89ff2b8c7a4c7ce2eaa",
+    "submission/ShrincsGolfCandidate/Match/Machine/SgGen.lean": "55e2510dbfb2574d4811945563e9fed5a763ae31",
+    "submission/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean": "5ce57d9ae7621d618c2f084ea16a4abc0180aab1",
+    "submission/ShrincsGolfCandidate/Match/Machine/SignTop.lean": "65d95749cb3652cc0c90bd5d1883b01745d5c2ed",
+    "submission/Solution.lean": "620e02dd712a1b8eba596fbff0b6c11efbd001f8",
+    "submission/claim.json": "8ae1998abf16c13772b4cfc4e278543d374d432b"
+  }
+}
