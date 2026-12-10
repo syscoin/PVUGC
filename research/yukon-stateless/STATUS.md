@@ -4,6 +4,10 @@ Updated: 2026-12-10T07:18:40.482Z
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
+## R29 independent finite witness repair
+
+[Exact defect, corrected WIP and portability evidence](runs/20261210T0800Z-r29-portability-67bc/REPORT.md): R28's unchecked Lean offset at index 93 was incorrectly 253; correct value 250 restores strict monotonicity. Original finite checks reject words 92/93; corrected checks pass all 96, 2017 loop/2020 startup steps. No new executable change or Lean pass. The fixed profile also encodes the three changed words of pending #760 (S2759), retaining 244 physical bytes, 253 logical bytes; conditional six-byte program reduction, unqualified. Current selected accepted-738 qualification unchanged.
+
 ## R28 independent accepted-base keygen encoding
 
 [Exact replay, source and proof draft](runs/20261210T0657Z-r28-independent-keygen-79bd/REPORT.md): #738's 250-byte embedded stream becomes 244 bytes by using negative continuation digits and zero terminators, with nine implicit initial zeros (253 logical bytes). 5208 profiles tested, 29 candidate machine replays pass, including all 96 words and strict stream safety. Exact projected A23388 at unchanged S2760; six own program bytes. 2005→2020 startup steps; all code addresses unchanged. **Lean draft unchecked, no whole certificate or submission.** Preserve active proof/trace work; retarget if a lower pending claim is accepted.
