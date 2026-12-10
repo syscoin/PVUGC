@@ -1,0 +1,26 @@
+{
+  "status": "active",
+  "sourceHead": "c52e456afa844bb87a4fd7de7966d51b9a3b0eeb",
+  "contract": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
+  "upstream": "be3d45a31762833e078ad2fa5111e628f77be795",
+  "baseline": {
+    "S": 2760,
+    "A": 23741,
+    "C": 552000,
+    "score": 185220488381
+  },
+  "partition": "independent keygen/sign embedded-stream optimization and proof impact; do not duplicate R23 verifier or shared Lean build",
+  "ownership": "R23 recent durable checkpoint, active host not accessible in this container",
+  "pendingPRs": [
+    747,
+    746,
+    745,
+    744,
+    742,
+    740,
+    738,
+    737,
+    736
+  ],
+  "next": "inspect exact upstream embedded images and decoder, search for proof-preserving size reductions; record code and actual checks"
+}
