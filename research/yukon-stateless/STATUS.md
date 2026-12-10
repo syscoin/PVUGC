@@ -2,7 +2,7 @@
 
 ## R39 — verified #784 overtakes submitted R38
 
-#784 now verified and promoted S2759/A22593/C551800, score185153378369. R38 #792 remains under official verification but is 163 program bytes behind. New fourteen-file R39 WIP overlay S2759/A22591/C551800, score185153378367: exact finite byte replay restores 1424 bytes, all Lean token offsets match. Not kernel checked, no new submission. Independent R38 policy and isolation passed; verifier running. [Report](runs/20261210T1859Z-r39-verified784-2d51/REPORT.md).
+#784 now verified and promoted S2759/A22593/C551800, score185153378369. R38 #792 remains under official verification but is 163 program bytes behind. New fourteen-file R39 WIP overlay S2759/A22591/C551800, score185153378367: exact finite byte replay restores 1424 bytes, all Lean token offsets match. Not kernel checked, no new submission. Independent R38 policy and isolation passed; verifier running. R39 exact 975-file manifest, 14 overlay identities and all 18 trusted non-submission root entries pinned; independent R39 stock-checker [run 48623979426](https://github.com/syscoin/PVUGC/actions/runs/48623979426) queued, not a proof pass. [Report](runs/20261210T1859Z-r39-verified784-2d51/REPORT.md).
 
 ## R38 is published upstream as #792
 

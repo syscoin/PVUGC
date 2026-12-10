@@ -2046,6 +2046,16 @@
       "run": 48619733416,
       "status": "running; now overtaken; do not duplicate"
     },
-    "next": "Read R38 actual verifier output; qualify exact R39 before upload; refresh record."
+    "next": "Inspect actual R39 exact checker output, and R38 official diagnostics; no duplicate uploads or jobs; verify live floor before submitting any fully qualified candidate.",
+    "verification": {
+      "run": 48623979426,
+      "head": "ab14166be82f50a86cb807a8ff154827dbf4fc58",
+      "sourceCommit": "1378acccbcf518bd6d908096d95f5d74ae899feb",
+      "manifestCommit": "cd8599b721a97c61eecf1aaf44667a4c0ee5ab31",
+      "status": "queued",
+      "fullSolution": "pending",
+      "finalAxiomAudit": "pending",
+      "sourcePolicy": "pending"
+    }
   }
 }
