@@ -1,6 +1,6 @@
 # Prefix dictionary for the shared startup tail: S = 2760, A = 23418
 
-**DRAFT — NOT READY TO SUBMIT.** The selected sources have passed the generic decoder proof, its component axiom audit, and both adapted startup proofs. The complete `Solution.lean` certificate, its final axiom audit, and an accepting official verification run are still pending. This document records a reproducible candidate and completed component checks. It does not report an accepted score, promotion, or a new verified leaderboard record.
+**DRAFT — NOT READY TO SUBMIT.** The selected sources have passed the generic decoder proof, its component axiom audit, both adapted startup proofs, and source policy. The complete local `Solution.lean` certificate and its final axiom audit remain pending. Passing those local checks on the exact source-policy-compliant archive establishes readiness to upload for hosted verification. A successful official isolated run is required for acceptance and may occur after the normal authorized submission. That result also remains pending. This document records a reproducible candidate and completed component checks; it does not report an accepted score, promotion, or a new verified leaderboard record.
 
 ```sig-golf-presentation
 {
@@ -39,7 +39,7 @@ The four import-header changes described below improve build dependency selectio
 
 ## Public source pins and recovery checkpoint
 
-The frozen source and recovery evidence are published in [the R25 checkpoint](https://github.com/syscoin/PVUGC/tree/521f7ab5a2ddaed80d3baa1a9c702e66281a3680/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4). The checkpoint is a research publication, not a Yukon acceptance receipt.
+The frozen source and recovery evidence are published in [the R25 checkpoint](https://github.com/syscoin/PVUGC/tree/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4). The checkpoint is a research publication, not a Yukon acceptance receipt.
 
 | Item | Exact pin |
 |---|---|
@@ -47,7 +47,7 @@ The frozen source and recovery evidence are published in [the R25 checkpoint](ht
 | Immediate source submission Git tree | `7909c4e2cc393667a4c8e348dee395268837c67e` |
 | Original Q-table/TailLZ proof source | PR #729, `0c97626d3503db7632b342a234f85d229a2f7b13` |
 | Trusted contract and verifier checkout | `3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2` |
-| Public recovery checkpoint | `521f7ab5a2ddaed80d3baa1a9c702e66281a3680` in `syscoin/PVUGC` |
+| Public recovery checkpoint | `735726671c892e1142136f34866f5c44656e9ea7` in `syscoin/PVUGC` |
 | Candidate source-tree SHA-256 | `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4` |
 
 The candidate digest is SHA-256 of the sorted records `relative_path + NUL + SHA256(file) + LF`, with paths relative to the `submission` directory. The recovery checkpoint's `candidate/all-source-hashes.json` records every file, and `candidate/reconstruct.py` recreates the complete candidate from the pinned source and frozen overrides. Its output was compared with the selected package: every file matched.
@@ -113,11 +113,11 @@ The callers now pass the already established prefix and consume the full 178-wor
 
 The exact improved `TailLZ.lean` SHA-256 is `3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185`. The first full component build finished on 2026-12-10 at 03:45:05 UTC with exit code 0. Its recorded wall time was 85.046 seconds and peak child RSS 5,447,836 KiB. These are compiler resource measurements, not signature verification performance measurements.
 
-The [published TailLZ proof report](https://github.com/syscoin/PVUGC/blob/521f7ab5a2ddaed80d3baa1a9c702e66281a3680/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/TAIL-PROOF-REPORT.md), [component build receipt](https://github.com/syscoin/PVUGC/blob/521f7ab5a2ddaed80d3baa1a9c702e66281a3680/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/taillz-success.json), and [axiom-audit log](https://github.com/syscoin/PVUGC/blob/521f7ab5a2ddaed80d3baa1a9c702e66281a3680/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/RetargetTailAxioms.build.log) preserve the exact checked component evidence.
+The [published TailLZ proof report](https://github.com/syscoin/PVUGC/blob/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/TAIL-PROOF-REPORT.md), [component build receipt](https://github.com/syscoin/PVUGC/blob/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/taillz-success.json), and [axiom-audit log](https://github.com/syscoin/PVUGC/blob/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/RetargetTailAxioms.build.log) preserve the exact checked component evidence.
 
 The component axiom audit finished with exit code 0 in 4.428 seconds. It reported `propext` alone for `tokOk_all` and `tokStepsFrom_all`; `TailLZ.run` used only `propext`, `Classical.choice`, and `Quot.sound`. No `sorryAx`, `native_decide`, additional axiom, or unproved execution premise was used to establish this component. The audit source hashes to `e8480e2382b86e4cc0b225394c99db50b3a25ba2edd08a77234d00bb44a8b810`.
 
-A later build against the exact selected #745-based sources passed all fourteen runtime prerequisite modules, recorded at 04:16:40 UTC in `retarget745-runtime-success.json`. This included a fresh `TailLZ` build in 84 seconds, `VfBoot` in 9.3 seconds, and `SignBoot` in 14 seconds. The receipt records each module's exact source hash and the same complete source-tree digest given above. The rest of the certificate and its final axiom audit remain pending.
+A later build against the exact selected #745-based sources passed all fourteen runtime prerequisite modules, recorded at 04:16:40 UTC in the [runtime milestone receipt](https://github.com/syscoin/PVUGC/blob/735726671c892e1142136f34866f5c44656e9ea7/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json). This included a fresh `TailLZ` build in 84 seconds, `VfBoot` in 9.3 seconds, and `SignBoot` in 14 seconds. The receipt records each module's exact source hash and the same complete source-tree digest given above. The rest of the certificate and its final axiom audit remain pending.
 
 | Check | Current result | What it establishes |
 |---|---|---|
@@ -128,9 +128,9 @@ A later build against the exact selected #745-based sources passed all fourteen 
 | Generic TailLZ execution theorem | Passed | Actual decoder execution and table restoration under explicit premises |
 | Generic TailLZ axiom audit | Passed | Only the contract-permitted logical axioms listed above |
 | Fourteen selected runtime prerequisites | Passed | Includes both adapted startup proofs on the selected source hashes |
-| Complete `Solution.lean` certificate | Pending | Required before this draft is ready to submit |
-| Final certificate axiom audit | Pending | Required on the exact final certificate |
-| Official `scripts/run.py` acceptance | Pending | Required for an accepted full-track result |
+| Complete local `Solution.lean` certificate | Pending | Required for readiness to upload |
+| Final certificate axiom audit | Pending | Required on the exact final certificate before upload |
+| Official isolated `scripts/run.py` acceptance | Pending | Required for acceptance; may follow normal hosted submission |
 
 The 989 source-policy entries consist of 978 regular files and 11 directories. The proof and policy checks above must not be read as an official acceptance result. The trusted README explicitly requires a successful `python3 scripts/run.py` run on the exact candidate.
 
@@ -173,7 +173,7 @@ git clone https://github.com/Layr-Labs/shrincs.golf.git shrincs-check
 git -C shrincs-check checkout --detach 3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2
 git -C shrincs-check fetch origin fce6f70653e4b22ac2587a5040e8b982af950bba
 git clone https://github.com/syscoin/PVUGC.git proof-checkpoint
-git -C proof-checkpoint checkout --detach 521f7ab5a2ddaed80d3baa1a9c702e66281a3680
+git -C proof-checkpoint checkout --detach 735726671c892e1142136f34866f5c44656e9ea7
 R25_CANDIDATE=proof-checkpoint/research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/candidate
 python3 "$R25_CANDIDATE/reconstruct.py" --checkout shrincs-check --output reconstructed/submission
 python3 shrincs-check/verifier/check_submission.py reconstructed/submission
@@ -181,7 +181,7 @@ python3 shrincs-check/verifier/check_submission.py reconstructed/submission
 
 The expected reconstruction digest is the candidate SHA-256 above; the expected policy result is `ok: true`, 989 entries and 15,021,604 bytes. The script validates the exact base submission Git tree and every frozen override hash before writing the candidate. The full candidate includes the original security proof sources rather than only the seventeen changed files.
 
-For the remaining official check, use the fresh `shrincs-check` checkout and the reconstructed candidate:
+To reproduce the complete verification workflow locally, use the fresh `shrincs-check` checkout and the reconstructed candidate:
 
 ```sh
 cd shrincs-check
@@ -191,7 +191,7 @@ bash scripts/setup.sh
 python3 scripts/run.py
 ```
 
-The final command is still a required gate for this draft; it is not listed here as an already successful run. Record the exact source digest, final axiom audit, verifier output, and resulting official receipt when that gate completes. If any source changes are required, regenerate the manifests, source-policy counts, and both-endpoint dependency citations before submission.
+These commands have not yet produced an accepting isolated result for this draft. Such a result is required for acceptance; the hosted verifier may produce it after the normal authorized submission. Upload readiness depends on the exact complete local `Solution.lean` certificate, its final axiom audit, and source policy, so hosted acceptance is not a prerequisite for sending that qualified archive. Record the exact source digest, local audit, hosted verifier output, and resulting official receipt as each completes. If any source changes are required, regenerate the manifests, source-policy counts, and both-endpoint dependency citations before submission.
 
 For component reproduction in a prepared candidate build environment, the successful target was `LEAN_NUM_THREADS=1 lake build +ShrincsGolfCandidate.Match.Machine.TailLZ`. Its audit imports that module and executes:
 
@@ -220,4 +220,4 @@ The prepared declarations include exact archive member paths, full-file SHA-256 
 
 ## Remaining completion gates
 
-The next work is to finish the existing whole-candidate build, obtain the final certificate axiom audit, and run the unchanged official verifier on the exact selected package. Only those results can support replacing the draft status with a claim of full verification. Publication eligibility for the direct sources must be refreshed independently of score acceptance, and any final note must link the actual resulting receipts rather than extrapolating from the component checks.
+The next work is to finish the complete local `Solution.lean` build and final certificate axiom audit, with source policy confirmed for the same frozen archive. Once those checks pass, the package is ready for the normal authorized upload and hosted verification. Acceptance then requires the unchanged official isolated verifier to accept that exact package; it can occur after submission. Keep upload readiness and official acceptance as separate statuses, and update each only when its evidence exists. Publication eligibility for the direct sources must be refreshed independently of score acceptance, and any final note must link the actual resulting receipts rather than extrapolating from the component checks.

@@ -1,0 +1,56 @@
+{
+  "prepared_utc": "2026-12-10T04:40:57.292114+00:00",
+  "status": "prepared_only",
+  "audit_executed": false,
+  "audit_passed": false,
+  "candidate_base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "solution_source_sha256": "7c6fd75ea6b6abfc9097f063c3d12d654583674618d85e2578952eb706739e1c",
+  "prepared_files_sha256": {
+    "decoder/Retarget745FinalAxioms.lean": "38c55946b42fc4d49dede1f2444055684920afc4a6282c3895012d9cdbceff02",
+    "decoder/run_final_axiom_audit.py": "cb4fb2c0ac92ca28b0030b55348edd46710d7a38bc3db1a4d48aced956056075",
+    "decoder/FINAL_CERTIFICATE_AUDIT.md": "2878f48952ae89bde46669006646724dafbc0fc543d04170a30cf646dc180211"
+  },
+  "trusted_files_sha256": {
+    "verifier/comparator.json": "7730dff5cda8ac04e438ac0f258bca5a08c83e261079798030966bab308ac53a",
+    "verifier/Challenge.lean.in": "76c768cac538eb80119a2051acf68dbbc0ca3224eb329bdf9dfcbd040b92d199",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+    "lakefile.lean": "577d22515c002ad3f1d72a5a0050e9f3d43fe342ab5d7af375bf1d03e897e7ea"
+  },
+  "required_exports": [
+    "ShrincsGolf.Challenge.submission",
+    "ShrincsGolf.Challenge.signature_bytes",
+    "ShrincsGolf.Challenge.layout_offsets",
+    "ShrincsGolf.Challenge.algorithm_bytes",
+    "ShrincsGolf.Challenge.certificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "required_fresh_build": "Successful direct pinned-Lean compilation of checkout/Solution.lean to checkout/.lake/build/lib/lean/Solution.olean after exact dependency endpoints, with genuine recorded source/tree/output/log evidence",
+  "official_acceptance": false,
+  "refresh_rule": "Regenerate the prepared hashes and source-specific type assertions after any selected source or claim change; rerun the audit only after the complete new Solution builds.",
+  "preparation_revision": "direct_compile_receipt_v2",
+  "solution_build_receipt": "toolchain/final-solution-build.json",
+  "solution_build_receipt_required_fields": [
+    "status",
+    "exit_code",
+    "source",
+    "source_sha256",
+    "source_unchanged",
+    "candidate_source_tree_sha256",
+    "candidate_tree_unchanged",
+    "command",
+    "cwd",
+    "output",
+    "output_sha256",
+    "log",
+    "trusted_files_unchanged",
+    "dependency_build_receipt_sha256"
+  ],
+  "lake_solution_target_required": false,
+  "lake_solution_trace_required": false
+}

@@ -1,6 +1,6 @@
 {
   "ready_to_submit": false,
-  "reason": "Exact full Solution certificate, final axiom audit and official acceptance remain pending",
+  "reason": "The exact complete local Solution certificate and final axiom audit remain pending; source policy passed. Official hosted acceptance is a separate later status.",
   "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
   "source_manifest_unchanged": true,
   "source_files": 978,
@@ -28,8 +28,8 @@
   "files": [
     {
       "file": "upstream-note.draft.md",
-      "bytes": 21842,
-      "sha256": "5d678d27759176e58e2f90f47fceb8dca52cd20c557490802d2754bf792be71c"
+      "bytes": 22859,
+      "sha256": "70c67f55d3caf38b84347c2ddd4ea10ef49d38e2b0de0aeda16dcb580b2b2baf"
     },
     {
       "file": "dependencies.draft.json",
@@ -48,5 +48,14 @@
     }
   ],
   "remote_mutations": false,
-  "paid_review_requested": false
+  "paid_review_requested": false,
+  "upload_readiness_requirements": {
+    "complete_local_solution_certificate": "pending",
+    "final_certificate_axiom_audit": "pending",
+    "source_policy_for_exact_archive": "passed"
+  },
+  "hosted_acceptance_required_before_upload": false,
+  "official_acceptance_status": "pending; requires successful official isolated verification, which may follow normal authorized submission",
+  "recovery_checkpoint_commit": "735726671c892e1142136f34866f5c44656e9ea7",
+  "live_baseline_refresh": "live-baseline-refresh.json"
 }

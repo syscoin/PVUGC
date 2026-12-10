@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:28:02.781Z",
+  "updated_at": "2026-12-10T04:43:57.984Z",
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "521f7ab5a2ddaed80d3baa1a9c702e66281a3680",
+  "source_base_commit": "735726671c892e1142136f34866f5c44656e9ea7",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_research_run": "20261210T0407Z-r25-lean-745-c9a4",
   "target": {
@@ -104,7 +104,7 @@
     "active_owner": "20261210T0407Z-r25-lean-745-c9a4",
     "completed_ranges": [],
     "next_cursor": "Full SkelSolution/USearch, exact Solution and final certificate axiom audit",
-    "heartbeat_utc": "2026-12-10T04:28:02.781Z"
+    "heartbeat_utc": "2026-12-10T04:43:57.984Z"
   },
   "current_proof": {
     "candidate": "R25",
@@ -125,8 +125,12 @@
     "runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
     "submission_checkout_staged": true,
     "final_certificate_axiom_audit": false,
-    "heartbeat_utc": "2026-12-10T04:28:02.781Z",
-    "build_concurrency": 1
+    "heartbeat_utc": "2026-12-10T04:43:57.984Z",
+    "build_concurrency": 1,
+    "final_audit_prepared": true,
+    "final_audit_procedure": "runs/20261210T0407Z-r25-lean-745-c9a4/audit/FINAL_CERTIFICATE_AUDIT.md",
+    "public_note": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/upstream-note.draft.md",
+    "upload_readiness": "Full local Solution and final axiom audit still pending; official hosted acceptance may follow the qualified upload."
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -698,5 +702,11 @@
     "inverseChecks": 394238,
     "verified": false,
     "next": "Keep active full qualification. #746 cancelled, replacement #749 pending S2759/A25264; if accepted compare its changed table and compressed boot against generic decoder; #745 pending same table as #732."
+  },
+  "pending_749_portability": {
+    "head": "943c543bac225a5e1a8f6c472a5406c487f87271",
+    "accepted": false,
+    "review": "runs/20261210T0407Z-r25-lean-745-c9a4/comparison-pr749/PORTABILITY.md",
+    "result": "No drop-in transfer: changed table bytes, decoder layout, 143 common source changes and insufficient source cycle margin. Current R25 source remains frozen."
   }
 }

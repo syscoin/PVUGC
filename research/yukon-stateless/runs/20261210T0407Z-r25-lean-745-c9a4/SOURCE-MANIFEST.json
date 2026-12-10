@@ -60,6 +60,11 @@
     "bytes": 10895
   },
   {
+    "path": "candidate/live-baseline-refresh.json",
+    "sha256": "0cb09523d05f93a8f8eb73f9ace94cbcd6f7406b1899ed5cc342cbb6af2d1bf3",
+    "bytes": 3805
+  },
+  {
     "path": "candidate/pending-receipts.json",
     "sha256": "b72854e16ff55a896490601d03a3be457357630e10e7bc3d09a459574c6718ce",
     "bytes": 1778
@@ -76,8 +81,8 @@
   },
   {
     "path": "candidate/public-draft-check.json",
-    "sha256": "ea4948faf0d1a06edc43da5dc44b9a65153680aa4791d0eb32969d82110be2e1",
-    "bytes": 1647
+    "sha256": "c6430559c979b915de16957dae3a8f1d4da04f1e602731e581603fa9dbbe7273",
+    "bytes": 2238
   },
   {
     "path": "candidate/reconstruct.py",
@@ -101,8 +106,8 @@
   },
   {
     "path": "candidate/upstream-note.draft.md",
-    "sha256": "5d678d27759176e58e2f90f47fceb8dca52cd20c557490802d2754bf792be71c",
-    "bytes": 21842
+    "sha256": "70c67f55d3caf38b84347c2ddd4ea10ef49d38e2b0de0aeda16dcb580b2b2baf",
+    "bytes": 22859
   },
   {
     "path": "candidate/inputs/ShrincsGolfCandidate/Match/Machine/Img.lean",
@@ -250,6 +255,41 @@
     "bytes": 555
   },
   {
+    "path": "audit/Retarget745FinalAxioms.lean",
+    "sha256": "38c55946b42fc4d49dede1f2444055684920afc4a6282c3895012d9cdbceff02",
+    "bytes": 1272
+  },
+  {
+    "path": "audit/run_final_axiom_audit.py",
+    "sha256": "cb4fb2c0ac92ca28b0030b55348edd46710d7a38bc3db1a4d48aced956056075",
+    "bytes": 10020
+  },
+  {
+    "path": "audit/FINAL_CERTIFICATE_AUDIT.md",
+    "sha256": "2878f48952ae89bde46669006646724dafbc0fc543d04170a30cf646dc180211",
+    "bytes": 5147
+  },
+  {
+    "path": "audit/Retarget745FinalAxioms.prepared.json",
+    "sha256": "69b8a6deb8aa9e2f53dd15c8082282c593284f43f27e5021fa1d4b5303c25f96",
+    "bytes": 2614
+  },
+  {
+    "path": "comparison-pr749/PORTABILITY.md",
+    "sha256": "864465f72099c7dcd56b6eb7e54d83d50966ffcaf6f795c8dc4d8b8ec5daea59",
+    "bytes": 5967
+  },
+  {
+    "path": "comparison-pr749/portability-report.json",
+    "sha256": "abfbab1fabde9e105b6ec1f08ef00eaa86137c594f727ca516f1032b59a447aa",
+    "bytes": 4961
+  },
+  {
+    "path": "evidence/automation-runtime-update.json",
+    "sha256": "dc5d54bb9f2b95937a0a7c70aace2696a29a717521e9f5dbc7741eb7b2c600ef",
+    "bytes": 633
+  },
+  {
     "path": "evidence/shared-build-status.json",
     "sha256": "a7f3ba955eb31d592ec0159c3456088420c5d88321e06b99cd0e0f973381ff12",
     "bytes": 619
@@ -266,7 +306,7 @@
   },
   {
     "path": "make_r25_checkpoint.py",
-    "sha256": "b7435c1acd20f8ac46cf225ad4819d638d2e64e53177c359dd172140098988d1",
-    "bytes": 9046
+    "sha256": "1e0a5431d94ba2f616ece98c7e8d280069fabb10e598839db280bbd7773794ae",
+    "bytes": 9658
   }
 ]
