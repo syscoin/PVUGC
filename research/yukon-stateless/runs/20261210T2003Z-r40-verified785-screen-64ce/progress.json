@@ -1,7 +1,16 @@
 {
-  "status": "active",
-  "parent": "9dc32a4bd236bb939861d6163904018d156df125",
-  "baseline": "23a80a91db187131d5a95b63583e04085ba92afd",
-  "promoted": "69a27e9978b06affdb1f857c0321a3c78dba5f3b",
-  "plan": "Read exact #785 compressed tables and test reuse of R39 tail stream; if different search exact in-place stream and record proof portability. Do not duplicate active verification or submit unchecked."
+  "status": "complete_draft",
+  "source": "9015038bc6f1fe57e904687aabcaa091c79c6138",
+  "claim": {
+    "S": 2759,
+    "C": 551800,
+    "A": 22532,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "next": "Independent full stock checker and final audit; refresh verified floor; no unchecked submission."
 }
