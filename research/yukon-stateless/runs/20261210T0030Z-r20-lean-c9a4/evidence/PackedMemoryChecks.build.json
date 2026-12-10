@@ -1,8 +1,9 @@
 {
   "source": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/PackedMemoryChecks.lean",
-  "started_at": "2026-12-10T01:10:50.923870+00:00",
-  "duration_seconds": 154.442,
-  "exit_code": 1,
+  "source_sha256": "1df9ca2c38cb7c55ce0cc0c89deb9890787fa5dee139b552eeddccb501894b7e",
+  "started_at": "2026-12-10T01:58:54.099553+00:00",
+  "status": "finished",
+  "exit_code": 0,
   "command": [
     "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
     "-M",
@@ -13,5 +14,7 @@
     "/workspace/scratch/208b9feaa22d/yukon-proof/integration/PackedMemoryChecks.olean",
     "/workspace/scratch/208b9feaa22d/yukon-proof/integration/PackedMemoryChecks.lean"
   ],
-  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/PackedMemoryChecks.build.log"
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/PackedMemoryChecks.build.log",
+  "duration_seconds": 25.74,
+  "source_unchanged": true
 }

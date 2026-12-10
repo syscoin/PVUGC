@@ -17,6 +17,8 @@ for group in range(16):
     hi = 0 if group == 0 else min(group*32-1,470)
     source = f"import SparseSign{group:02d}\n"
     source += "import LocalCoverage\n" if group == 0 else f"import SignCoverage{group-1:02d}\n"
+    if group >= 5:
+        source += "import SignCoverageRange\n"
     source += "\n" + opening
     if group == 0:
         source += '''theorem sign_initial_keys :
@@ -29,8 +31,9 @@ theorem sign_initial_covered :
 '''
     for i in range(lo,hi+1):
         previous = "sign_initial_covered" if i == 0 else f"sign_global_covered{i-1}"
+        local_proof = "by decide +kernel" if group < 5 else "\n  sign_keys_covered_of_footprint _ (by decide +kernel)"
         source += f'''theorem sign_local_covered{i} :
-    FiniteMemory.keysCovered (literalWords signLocal{i}.res.st.mem) signTargetWords = true := by decide +kernel
+    FiniteMemory.keysCovered (literalWords signLocal{i}.res.st.mem) signTargetWords = true := {local_proof}
 
 theorem sign_global_covered{i} :
     FiniteMemory.keysCovered sgGlobalWords{i} signTargetWords = true :=

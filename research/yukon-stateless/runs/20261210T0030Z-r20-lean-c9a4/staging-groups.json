@@ -1,0 +1,28 @@
+{
+  "ShrincsGolfCandidate.R19.Helpers": [
+    "FiniteMemory", "MemoryBridge", "MemoryReversal", "LocalOverlay", "LocalCoverage", "SparseTrace",
+    "ShrincsGolfCandidate.R19.TraceTransport", "ShrincsGolfCandidate.R19.Relocation",
+    "ShrincsGolfCandidate.R19.ContinuationCode"
+  ],
+  "ShrincsGolfCandidate.R19.LoadingSupport": [
+    "LoadingBridge", "ConcreteLoading", "LoadingStateCore", "LoadingState",
+    "WordPacking", "WordReversal", "WordReversalChecks", "PackedDataSplits", "PartialWord", "ZeroPrefix", "FiniteAll",
+    "PackedMemoryChecks", "SignMemoryChecks", "ActualLoading"
+  ],
+  "ShrincsGolfCandidate.R19.SignProof00": ["SparseSignProbe", "SparseSign00", "SparseSign01"],
+  "ShrincsGolfCandidate.R19.SignProof01": ["SparseSign02", "SparseSign03"],
+  "ShrincsGolfCandidate.R19.SignProof02": ["SparseSign04", "SparseSign05"],
+  "ShrincsGolfCandidate.R19.SignProof03": ["SparseSign06", "SparseSign07"],
+  "ShrincsGolfCandidate.R19.SignProof04": ["SparseSign08", "SparseSign09"],
+  "ShrincsGolfCandidate.R19.SignProof05": ["SparseSign10", "SparseSign11"],
+  "ShrincsGolfCandidate.R19.SignProof06": ["SparseSign12", "SparseSign13"],
+  "ShrincsGolfCandidate.R19.SignProof07": ["SparseSign14", "SparseSign15"],
+  "ShrincsGolfCandidate.R19.SignCoverageFirst": [
+    "SignCoverageRange", "SignCoverage00", "SignCoverage01", "SignCoverage02", "SignCoverage03",
+    "SignCoverage04", "SignCoverage05", "SignCoverage06", "SignCoverage07"
+  ],
+  "ShrincsGolfCandidate.R19.SignCoverageSecond": [
+    "SignCoverage08", "SignCoverage09", "SignCoverage10", "SignCoverage11",
+    "SignCoverage12", "SignCoverage13", "SignCoverage14", "SignCoverage15"
+  ]
+}

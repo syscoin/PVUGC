@@ -1,14 +1,11 @@
 {
-  "started_utc": "2026-12-10T01:34:18.772402+00:00",
+  "started_utc": "2026-12-10T01:55:49.716838+00:00",
   "command": [
     "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
     "build",
-    "+ShrincsGolfCandidate.Match.TopP",
-    "+ShrincsGolfCandidate.Match.SearchP6",
-    "+ShrincsGolfCandidate.R19.Replay.KeygenTopOk",
-    "+ShrincsGolfCandidate.R19.Replay.SignAll",
-    "+ShrincsGolfCandidate.R19.Replay.USearch",
-    "+ShrincsGolfCandidate.Match.Machine.VerifyOk"
+    "+ShrincsGolfCandidate.S2795.Machine.Base",
+    "+ShrincsGolfCandidate.R19.Replay.ImgSign",
+    "+ShrincsGolfCandidate.R19.ImageDataTransport"
   ],
   "lean_num_threads": 2,
   "visible_cpu_count": 9,

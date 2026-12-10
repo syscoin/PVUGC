@@ -43,6 +43,14 @@ theorem sign_cycles_room :
     2 ^ 26 * 260 + 26 * SG_TRY + SG_ONCE + signSurcharge < CYCLE_LIMIT := by
   decide +kernel
 
+/-- The original conversion from the precise continuation bound to the shared
+signer budget, including the final halt. -/
+theorem sign_continuation_cycles_bound :
+    SgTop.MAIN_CYC (130 * trBl 3 + (trCyc 3 + msCyc 3))
+      (SgTop.LOOP_CYC (2 ^ 26) 0) + 1 ≤
+        2 ^ 26 * 260 + 26 * SG_TRY + SG_ONCE := by
+  decide +kernel
+
 /-- Replay deliberately retains the original conservative continuation bound.
 These variants reserve the entire certified prefix, including the displaced
 original instruction, without using a cancellation of that one old step. -/
@@ -56,6 +64,13 @@ theorem sign_full_prefix_room :
     SgTop.MAIN_STEPS (trCyc 3 + msCyc 3 + trBl 3)
       (SgTop.LOOP_STEPS (2 ^ 26) 0) + 1 + (signSurcharge + 1) ≤ CYCLE_LIMIT ∧
       2 ^ 26 * 260 + 26 * SG_TRY + SG_ONCE + (signSurcharge + 1) < CYCLE_LIMIT := by
+  decide +kernel
+
+/-- Direct room for the actual replay continuation's cycle postcondition,
+the entire decoder prefix, and its final halt. -/
+theorem sign_full_prefix_execution_room :
+    SgTop.MAIN_CYC (130 * trBl 3 + (trCyc 3 + msCyc 3))
+      (SgTop.LOOP_CYC (2 ^ 26) 0) + (signSurcharge + 1) + 1 < CYCLE_LIMIT := by
   decide +kernel
 
 end ShrincsGolfCandidate.R19

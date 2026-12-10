@@ -1,6 +1,7 @@
 """Materialize small actual-machine trace obligations from candidate seeds."""
 from pathlib import Path
 import json
+import sys
 
 root = Path(__file__).resolve().parent
 chunks = json.loads((root / "sign-local-seeds.json").read_text())["chunks"]
@@ -31,13 +32,18 @@ set_option maxHeartbeats 0
 '''
 
 
-for group in range(1, 16):
+first_group = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+last_group = int(sys.argv[2]) if len(sys.argv) > 2 else 15
+for group in range(first_group, last_group + 1):
     lo = 1 if group == 1 else (group - 1) * 32
     hi = min(group * 32 - 1, 470)
     source = header(f"SparseSign{group-1:02d}")
     for i in range(lo, hi + 1):
         chunk = chunks[i]
-        pairs = ", ".join(f"({word(a)}, {word(v)})" for a, v in chunk["initial_words"])
+        # Earlier checked batches used the conservative full access seed.
+        # Only the final batch was regenerated with read-only dependencies.
+        seed = chunk["initial_words"] if group == 15 else chunk.get("all_initial_words", chunk["initial_words"])
+        pairs = ", ".join(f"({word(a)}, {word(v)})" for a, v in seed)
         source += f'''def localInputWords{i} : List (Word × Word) := [{pairs}]
 def localInput{i} : SymState :=
   ⟨{registers(chunk['start_regs'])}, literalMem localInputWords{i}, []⟩
@@ -76,4 +82,4 @@ theorem sparse_step{i} (s : MachineState) :
     source += f"end {namespace}\n"
     (root / f"SparseSign{group:02d}.lean").write_text(source)
 
-print("Generated 15 bounded sign modules; kernel compilation remains required.")
+print(f"Generated sign modules {first_group:02d}–{last_group:02d}; kernel compilation remains required.")

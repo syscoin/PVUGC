@@ -1,6 +1,6 @@
 {
   "run_id": "20261210T0030Z-r20-lean-c9a4",
-  "updated_at": "2026-12-10T01:42:39.438135+00:00",
+  "updated_at": "2026-12-10T01:59:51.605706+00:00",
   "status": "active",
   "qualified": false,
   "upstream_head": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
@@ -25,7 +25,10 @@
     9,
     10,
     11,
-    12
+    12,
+    13,
+    14,
+    15
   ],
   "full_certificate_checked": false,
   "officially_verified": false

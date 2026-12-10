@@ -2,6 +2,7 @@
 """Run one pinned Lean module with durable stdout and exit-status evidence."""
 import argparse
 import datetime
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -23,19 +24,24 @@ lake_path = subprocess.check_output(
     [str(bin_dir / "lake"), "env", "printenv", "LEAN_PATH"],
     cwd=checkout, env=env, text=True,
 ).strip()
-extra = [base / "integration", base / "decoder", base / "toolchain/imports"]
+extra = [base / "integration", base / "decoder", base / "transport", base / "toolchain/imports"]
 env["LEAN_PATH"] = os.pathsep.join(map(str, extra)) + os.pathsep + lake_path
 log = source.with_suffix(".build.log")
 receipt = source.with_suffix(".build.json")
 cmd = [str(bin_dir / "lean"), "-M", str(args.memory), "-R", str(source.parent),
        "-o", str(source.with_suffix(".olean")), str(source)]
 started = datetime.datetime.now(datetime.timezone.utc).isoformat()
+source_sha256 = hashlib.sha256(source.read_bytes()).hexdigest()
+record = {"source": str(source), "source_sha256": source_sha256,
+          "started_at": started, "status": "running", "exit_code": None,
+          "command": cmd, "log": str(log)}
+receipt.write_text(json.dumps(record, indent=2) + "\n")
 t0 = time.monotonic()
 with log.open("w") as output:
     result = subprocess.run(cmd, cwd=checkout, env=env, stdout=output, stderr=subprocess.STDOUT)
-record = {"source": str(source), "started_at": started,
-          "duration_seconds": round(time.monotonic() - t0, 3),
-          "exit_code": result.returncode, "command": cmd, "log": str(log)}
+record.update({"duration_seconds": round(time.monotonic() - t0, 3),
+               "status": "finished", "exit_code": result.returncode,
+               "source_unchanged": source_sha256 == hashlib.sha256(source.read_bytes()).hexdigest()})
 receipt.write_text(json.dumps(record, indent=2) + "\n")
 print(json.dumps(record))
 raise SystemExit(result.returncode)

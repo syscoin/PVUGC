@@ -8,16 +8,16 @@ namespace ShrincsGolfCandidate.R19.Candidate
 open ShrincsGolf ShrincsGolf.Riscv RiscvZkvm.Rv64
 open ShrincsGolfCandidate.M167_2832.Machine.Rv
 open ShrincsGolfCandidate.S2769.Machine
-open ShrincsGolfCandidate.S2769.Scheme
+open ShrincsGolfCandidate.S2769.Machine.R19
 
 set_option maxRecDepth 200000
 set_option maxHeartbeats 0
 
 def keygenImage : Image :=
-  { Replay.Machine.keygenImage with data := R19.Decoder.keygenPackedData }
+  { Replay.Machine.keygenImage with data := Decoder.keygenPackedData }
 
 def signImage : Image :=
-  { Replay.Machine.signImage with data := R19.Decoder.signPackedData }
+  { Replay.Machine.signImage with data := Decoder.signPackedData }
 
 def images : Program → Image
   | .keygen => keygenImage
@@ -31,14 +31,14 @@ theorem keygen_code_eq : Replay.Machine.keygenImage.code = keygenImage.code := r
 theorem sign_code_eq : Replay.Machine.signImage.code = signImage.code := rfl
 theorem verify_image_eq : images .verify = verifyImage := rfl
 
-theorem original_keygen_data : Replay.Machine.keygenImage.data = R19.Decoder.keygenRawData := by
+theorem original_keygen_data : Replay.Machine.keygenImage.data = Decoder.keygenRawData := by
   decide +kernel
 
-theorem original_sign_data : Replay.Machine.signImage.data = R19.Decoder.signRawData := by
+theorem original_sign_data : Replay.Machine.signImage.data = Decoder.signRawData := by
   decide +kernel
 
 theorem keygen_loader_at :
-    CodeAt keygenImage DecoderPrefix.keygenLoaderBase R19.Decoder.keygenLoader := by
+    CodeAt keygenImage DecoderPrefix.keygenLoaderBase Decoder.keygenLoader := by
   apply CodeAt.of_append
     (pre := [0x35c0106f#32] ++ Replay.Machine.keygenCode.drop 1)
     (post := [])
@@ -48,7 +48,7 @@ theorem keygen_loader_at :
   · decide +kernel
 
 theorem sign_loader_at :
-    CodeAt signImage DecoderPrefix.signLoaderBase R19.Decoder.signLoader := by
+    CodeAt signImage DecoderPrefix.signLoaderBase Decoder.signLoader := by
   apply CodeAt.of_append
     (pre := [0x0b00306f#32] ++ Replay.Machine.signCode.drop 1)
     (post := [])
@@ -58,11 +58,11 @@ theorem sign_loader_at :
   · decide +kernel
 
 theorem keygen_entry (fallback : MachineState) :
-    fetch keygenImage (R19.Decoder.keygenInitial.toState fallback 0x1000#64) =
+    fetch keygenImage (Decoder.keygenInitial.toState fallback 0x1000#64) =
       decodeInstruction 0x35c0106f#32 := rfl
 
 theorem sign_entry (fallback : MachineState) :
-    fetch signImage (R19.Decoder.signInitial.toState fallback 0x1000#64) =
+    fetch signImage (Decoder.signInitial.toState fallback 0x1000#64) =
       decodeInstruction 0x0b00306f#32 := rfl
 
 theorem keygen_bytes : keygenImage.byteSize = 5384 := by decide +kernel

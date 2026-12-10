@@ -46,6 +46,7 @@ chunks = []
 while pc != RETURN:
     start_pc, start_regs, initial_mem = pc, regs.copy(), mem.copy()
     accesses = set()
+    all_accesses = set()
     steps = 0
     while steps < FUEL and pc != RETURN:
         assert pc >= START and (pc - START) % 4 == 0
@@ -76,7 +77,11 @@ while pc != RETURN:
             assert address % width == 0 and address + width <= 1 << 24
             aligned = address & ~7
             assert aligned in initial_mem, "read/write outside fixed known footprint"
-            accesses.add(aligned)
+            all_accesses.add(aligned)
+            # Only reads and subword read/modify/write stores need an initial
+            # value. A full-word SD overwrites its old value without reading it.
+            if opcode == 3 or width == 1:
+                accesses.add(aligned)
             if opcode == 3:
                 value = word_at(mem, aligned)
                 put(rd, (value >> (8 * (address % 8))) & 255 if width == 1 else value)
@@ -102,6 +107,7 @@ while pc != RETURN:
     chunks.append({"index": len(chunks), "steps": steps, "start_pc": start_pc, "end_pc": pc,
                    "start_regs": start_regs, "end_regs": regs.copy(),
                    "initial_words": [[a, initial_mem[a]] for a in sorted(accesses)],
+                   "all_initial_words": [[a, initial_mem[a]] for a in sorted(all_accesses)],
                    "final_words": [[a, mem[a]] for a in sorted(accesses)]})
 
 assert total_steps == 60271 and len(chunks) == 471
