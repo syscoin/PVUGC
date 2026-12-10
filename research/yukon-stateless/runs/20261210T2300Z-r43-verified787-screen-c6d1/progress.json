@@ -1,0 +1,11 @@
+{
+  "status": "active",
+  "parent": "44f855e7a68d3a2fc5cf2a5d36239c740b6a4056",
+  "baseline": "PR #787",
+  "acceptedContract": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+  "promoted": "248bc2094066e6566975fd8dfd486af571b9af6d",
+  "S": 2759,
+  "A": 22109,
+  "score": 185153377885,
+  "plan": "Inspect accepted #787 TailLZ stream/decoder and screen exact transferable prefix compression; preserve ongoing R42 and official #792 jobs; publish finite evidence and next proof obligations."
+}
