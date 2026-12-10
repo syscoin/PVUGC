@@ -1,0 +1,56 @@
+{
+  "recorded_utc": "2026-12-10T05:36:57.436267+00:00",
+  "classification": "resource_guard_stop_not_proof_failure",
+  "source_unchanged": true,
+  "source": "ShrincsGolfCandidate/S2795/PairEJ3.lean",
+  "source_sha256": "2c0b563c0b0589e2f852ab7bb2fc881efbc7f284e24b40042c0ad658f28eb837",
+  "source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "status": {
+    "started_utc": "2026-12-10T04:49:12.800786+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.Match.Machine.VfBoot",
+      "+ShrincsGolfCandidate.Match.Machine.SignBoot",
+      "+ShrincsGolfCandidate.Match.TopP",
+      "+ShrincsGolfCandidate.Match.SearchP6",
+      "+ShrincsGolfCandidate.Match.SkelSolution",
+      "+ShrincsGolfCandidate.Match.Machine.USearch"
+    ],
+    "lean_num_threads": 1,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": true,
+    "memory_floor_mib": 1536,
+    "log_offset_bytes": 330310,
+    "minimum_available_memory_mib": 1524,
+    "stop_reason": "available_memory_below_floor",
+    "stopped_available_memory_mib": 1524,
+    "finished_utc": "2026-12-10T05:36:08.139004+00:00",
+    "exit_code": 130,
+    "elapsed_seconds": 2815.337346868,
+    "child_peak_rss_kib": 7321964
+  },
+  "last_owned_telemetry": {
+    "updated_utc": "2026-12-10T05:36:06.119968+00:00",
+    "build_pid": 5,
+    "lean_num_threads": 1,
+    "processes": [
+      {
+        "pid": 5,
+        "program": "lake",
+        "module": null,
+        "cpu_seconds": 19.85,
+        "rss_bytes": 240996352
+      },
+      {
+        "pid": 806,
+        "program": "lean",
+        "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/S2795/PairEJ3.lean",
+        "cpu_seconds": 51.14,
+        "rss_bytes": 7467798528
+      }
+    ]
+  },
+  "prior_successful_artifacts_preserved": true
+}

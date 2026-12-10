@@ -1,42 +1,64 @@
 {
+  "recorded_utc": "2026-12-10T05:53:14.007958+00:00",
   "pending_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
   "common_security_closure_count": 754,
   "machine_modules_in_common_security_closure": [],
   "different_common_security_modules": [
     {
+      "module": "ShrincsGolfCandidate.Match.PairEval",
+      "base_sha256": "6aa83353814eb2b1f744bedd71fe65253d67c008b0e5cc19ebd35d488a7336ab",
+      "current_sha256": "b74ffe501e01a198e77b11ad51e347dcfb245374e7ac757f88368cbf2f5973fe",
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "2b747d81193463dacce04324f5b8718dbae30746653c74e00276d6c3fb23ddc7",
+      "shared_overlay_matches_current": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.PairLaw",
+      "base_sha256": "daabccbd611cd3e3fb0e3df319604d95a22ed33059841d57954d51020f8a3d03",
+      "current_sha256": "bfe315e05b63f95be3d30e67a23a1456fc0072541745b3f66d46e89fde6f6f62",
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "1b1bb8ef535cd96dfb14f892c868ad67063ee5b6bf96a9a8eec2f79521bb228f",
+      "shared_overlay_matches_current": true
+    },
+    {
       "module": "ShrincsGolfCandidate.Match.SearchAll",
-      "pending_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
-      "shared_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
-      "current732_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
-      "shared_matches_current732": true
+      "base_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+      "current_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "e6aeccb02311490ce2036b16761fb8a66b2c2a84feead9ee6b442d7497c1dbf7",
+      "shared_overlay_matches_current": true
     },
     {
       "module": "ShrincsGolfCandidate.Match.SearchChernoff",
-      "pending_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
-      "shared_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
-      "current732_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
-      "shared_matches_current732": true
+      "base_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
+      "current_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "ec434c84817b11de15178fb195e4a6ac362959e08e8c19f36b39f533e348174a",
+      "shared_overlay_matches_current": true
     },
     {
       "module": "ShrincsGolfCandidate.Match.SearchNode",
-      "pending_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
-      "shared_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
-      "current732_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
-      "shared_matches_current732": true
+      "base_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+      "current_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "e487495e4508255930c30c779729664e85bc25b6430d8461e2deb946641da8e7",
+      "shared_overlay_matches_current": true
     },
     {
       "module": "ShrincsGolfCandidate.Match.SearchProb",
-      "pending_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
-      "shared_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
-      "current732_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
-      "shared_matches_current732": true
+      "base_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
+      "current_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "bc164069ac9b456f68b1303d36754766738bdc93dae809ab77b8d6791f016a2c",
+      "shared_overlay_matches_current": true
     }
   ],
-  "all_non_machine_differences_from_current732": [
-    "ShrincsGolfCandidate.Match.SearchChernoff",
-    "ShrincsGolfCandidate.Match.SearchProb",
-    "ShrincsGolfCandidate.Match.SearchNode",
-    "ShrincsGolfCandidate.Match.SearchAll"
-  ],
-  "after_four_checked_header_overrides_all_754_match_shared": true
+  "all_common_security_sources_match_shared_overlay": true,
+  "all_non_header_proof_bodies_unchanged_from_base": true,
+  "historical_four_header_comparison": "history/bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4/common-security-comparison.json",
+  "later_consumer_header_fixes": [
+    "ShrincsGolfCandidate/Match/PairEval.lean",
+    "ShrincsGolfCandidate/Match/PairLaw.lean"
+  ]
 }

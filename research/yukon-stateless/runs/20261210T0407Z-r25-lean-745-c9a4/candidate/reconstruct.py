@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reconstruct the verifier-only combination from exact pending PR #745 plus frozen inputs.
+"""Reconstruct the signer/verifier prefix-dictionary candidate from exact pending PR #745 plus frozen inputs.
 
 The destination must not already exist. This script never mutates the source Git
 checkout or a remote repository. Run the unchanged official verifier separately.

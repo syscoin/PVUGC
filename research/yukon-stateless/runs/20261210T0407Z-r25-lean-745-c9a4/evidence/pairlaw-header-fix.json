@@ -1,0 +1,17 @@
+{
+  "changed_utc": "2026-12-10T05:40:53.613625+00:00",
+  "path": "ShrincsGolfCandidate/Match/PairLaw.lean",
+  "old_sha256": "daabccbd611cd3e3fb0e3df319604d95a22ed33059841d57954d51020f8a3d03",
+  "new_sha256": "bfe315e05b63f95be3d30e67a23a1456fc0072541745b3f66d46e89fde6f6f62",
+  "change": "Prepend import Mathlib.Logic.Equiv.Fin.Basic",
+  "all_prior_bytes_preserved": true,
+  "proof_body_unchanged": true,
+  "declared_definition": "finSumFinEquiv",
+  "declaration_module": "Mathlib.Logic.Equiv.Fin.Basic",
+  "mathlib_pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "previous_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "provisional_new_tree_sha256": "8108737e60bafecce5892619eb9ce390b7c459998eceb377c6209136a295f422",
+  "full_certificate_checked": false,
+  "header_compile_status": "not yet checked",
+  "metadata_owner": "/root/lean_trace_transport"
+}

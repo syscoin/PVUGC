@@ -47,6 +47,9 @@ adds the prefix-memory premise and establishes the full decoded table; the
 callers and cycle/data-length bounds are adjusted accordingly. The decoder
 instruction words and all program code addresses are preserved. Four precise
 import headers reduce build dependencies without changing their proof bodies.
+Two later consumer headers, PairLaw and PairEval, add the direct imports needed
+by their unchanged proofs; their exact builds passed. All six header changes
+contribute zero bytes to the algorithm-size saving.
 
 We retain the earlier credits of the direct sources: prasincs (`722b1b0a`),
 PRabahy (`8281c265`), bal7hazar (`e204f005`), ty-perbole (`4e516b17`),

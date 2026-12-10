@@ -17,7 +17,7 @@ The complete permitted set is exactly `propext`, `Quot.sound`, and
 `Classical.choice`; an export may depend on any subset, including none.
 
 The frozen candidate tree is
-`bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`.
+`d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90`.
 `Retarget745FinalAxioms.prepared.json` pins the audit source, runner, this procedure,
 trusted comparator/template, selected `Solution.lean`, and the complete source
 tree digest. Refresh those pins after any deliberate source change.

@@ -12,10 +12,10 @@
   "own_git_config": "/workspace/scratch/208b9feaa22d/yukon-proof/submit745/.git/config",
   "shared_git_config_sha256": "efb25aec75eea2c76a5dba0649bbef804c2f07fefcd2f371cb76ead66489d641",
   "active_checkout_configuration_changed": false,
-  "source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
   "tree_hash_encoding": "SHA256 of sorted relative_path + NUL + source_SHA256 + newline",
   "source_files": 978,
-  "source_manifest_sha256": "9f3d155cabf5b6ff45f6b888aedc3bb1de71b9e4532867d4448bdcd318980f26",
+  "source_manifest_sha256": "2b790d2b2ddaafff25d1b4faf84eec03fed34cda206751e4c1efc5d6379f115c",
   "source_and_destination_byte_identical": true,
   "source_unchanged_during_staging": true,
   "modified_paths": [
@@ -30,6 +30,8 @@
     "submission/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
     "submission/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
     "submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+    "submission/ShrincsGolfCandidate/Match/PairEval.lean",
+    "submission/ShrincsGolfCandidate/Match/PairLaw.lean",
     "submission/ShrincsGolfCandidate/Match/SearchAll.lean",
     "submission/ShrincsGolfCandidate/Match/SearchChernoff.lean",
     "submission/ShrincsGolfCandidate/Match/SearchNode.lean",
@@ -59,7 +61,7 @@
   "policy_working_directory": "/workspace/scratch/208b9feaa22d/yukon-proof/submit745",
   "policy_exit_code": 0,
   "policy_result": {
-    "bytes": 15021604,
+    "bytes": 15021742,
     "claim": {
       "A": 23418,
       "C": 552000,
@@ -83,5 +85,10 @@
   "commit_created": false,
   "push_or_submission_performed": false,
   "qualification_status": "Full certificate build is separate and ongoing; policy/staging does not establish acceptance.",
-  "refresh_required": "Refresh this staging copy and receipt after any future source fix, and revalidate it immediately before upload."
+  "refresh_required": "Refresh this staging copy and receipt after any future source fix, and revalidate it immediately before upload.",
+  "refreshed_utc": "2026-12-10T05:53:14.007958+00:00",
+  "previous_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "runtime_source_continuity": "retarget745/runtime-source-continuity.json",
+  "runtime_source_continuity_sha256": "f6d2506e4bfd81bc7ea786bb0289bef02d7a6da0cbbd7f83b72649fead12d7f1",
+  "previous_staging_receipt": "retarget745/history/bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4/submit745-staging-receipt.json"
 }

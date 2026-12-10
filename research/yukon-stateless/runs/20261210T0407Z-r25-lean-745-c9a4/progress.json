@@ -3,7 +3,7 @@
   "base_officially_verified": false,
   "draft_officially_verified": false,
   "full_certificate_checked": false,
-  "status": "selected for whole-candidate qualification; all 14 runtime prerequisite modules including both adapted startup proofs passed on exact source hashes; full certificate and official verification pending",
+  "status": "all 14 unchanged runtime prerequisites retain exact checked source/dependency closure; two later direct-import consumer repairs passed their bounded build; full Solution certificate, final audit, and official verification pending",
   "base_claim": {
     "S": 2760,
     "A": 23420,
@@ -19,11 +19,10 @@
     "sign": 12391,
     "verify": 5991
   },
-  "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
   "same_code_and_addresses_as_pending_base": true,
   "active_732_sources_unchanged": true,
   "common_security_closure": 754,
-  "all_common_security_sources_match_shared_after_four_headers": true,
   "tail_lz_source_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
   "tail_lz_component_prior_kernel_and_axiom_audit_passed": true,
   "verifier_boot_steps": 7290,
@@ -37,7 +36,7 @@
   "policy_check": {
     "ok": true,
     "entries": 989,
-    "bytes": 15021604
+    "bytes": 15021742
   },
   "latest_pending_receipt_check_utc": "2026-12-10 04:04:52 UTC",
   "independent_changed_caller_review": {
@@ -69,11 +68,51 @@
     "recorded_utc": "2026-12-10T04:16:40.468062+00:00",
     "receipt": "retarget745-runtime-success.json",
     "all_source_hashes_match_selected_candidate": true,
-    "selected_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
-    "whole_certificate_checked": false
+    "whole_certificate_checked": false,
+    "receipt_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+    "current_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+    "candidate_dependency_closure_unchanged": true
   },
+  "metadata_refreshed_utc": "2026-12-10T05:53:14.007958+00:00",
+  "all_common_security_sources_match_shared_after_six_header_overrides": true,
+  "runtime_source_continuity": "runtime-source-continuity.json",
+  "runtime_source_continuity_sha256": "f6d2506e4bfd81bc7ea786bb0289bef02d7a6da0cbbd7f83b72649fead12d7f1",
+  "later_header_only_repairs": [
+    {
+      "path": "ShrincsGolfCandidate/Match/PairLaw.lean",
+      "previous_sha256": "daabccbd611cd3e3fb0e3df319604d95a22ed33059841d57954d51020f8a3d03",
+      "current_sha256": "bfe315e05b63f95be3d30e67a23a1456fc0072541745b3f66d46e89fde6f6f62",
+      "added_imports": [
+        "Mathlib.Logic.Equiv.Fin.Basic"
+      ],
+      "bytes_added": 37,
+      "all_prior_bytes_preserved": true,
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "1b1bb8ef535cd96dfb14f892c868ad67063ee5b6bf96a9a8eec2f79521bb228f",
+      "compile_receipt": "toolchain/pairlaw-header-pass.json",
+      "compile_receipt_sha256": "97b203815ab60c30066fb9b6615237c06d1f440035f3b7612dbd7ca81b2462aa"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/PairEval.lean",
+      "previous_sha256": "6aa83353814eb2b1f744bedd71fe65253d67c008b0e5cc19ebd35d488a7336ab",
+      "current_sha256": "b74ffe501e01a198e77b11ad51e347dcfb245374e7ac757f88368cbf2f5973fe",
+      "added_imports": [
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.List.GetD",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "bytes_added": 101,
+      "all_prior_bytes_preserved": true,
+      "proof_body_unchanged": true,
+      "proof_body_sha256": "2b747d81193463dacce04324f5b8718dbae30746653c74e00276d6c3fb23ddc7",
+      "compile_receipt": "toolchain/paireval-header-pass.json",
+      "compile_receipt_sha256": "4da71424cf6de9480c4c28a306371c674b04f5b8b3a6c2bb8a104e90116d20e8"
+    }
+  ],
+  "bounded_consumer_batch_passed": true,
+  "bounded_consumer_batch_receipt": "toolchain/bounded-light-batch-success.json",
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
-  "updated_at": "2026-12-10T05:12:31.582792+00:00",
+  "updated_at": "2026-12-10T05:55:56.305553+00:00",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_partition": "Complete pinned Lean qualification and upstream submission",
   "candidate_claim": {
@@ -102,7 +141,7 @@
   "candidate_claim_beats_observed_verified": true,
   "own_stream_reduction_from_pending_base": 2,
   "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
-  "build_strategy": "One worker for the remaining heavy arithmetic after the continuous 1.5GiB available-memory floor guard stopped a two-worker overlap. Successful artifacts are retained. Reuse all 754 unchanged common security sources.",
+  "build_strategy": "Keep one worker for heavy finite checks and the continuous 1536MiB available-memory guard. All78 CodeWP table modules and CodeWPathAll passed. A bounded seven-root light batch passed after two explicit consumer import repairs. The original PairEJ3 closed table check reached the memory guard; an exact-source diagnostic and separately prepared bounded proof are under investigation. Completed artifacts are retained.",
   "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in expired without approval; there is no authenticated session. A fresh sign-in will be required for submission. Do not preserve session credentials or device codes in research artifacts.",
   "local_root": "/workspace/scratch/208b9feaa22d/yukon-proof",
   "restartable": true,

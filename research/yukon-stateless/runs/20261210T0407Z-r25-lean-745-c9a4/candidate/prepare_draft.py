@@ -140,6 +140,17 @@ for module, info in headers["overrides"].items():
     assert body(data) == body((DEST / path).read_bytes())
     (DEST / path).write_bytes(data)
 
+# Later concrete consumer checks required these direct imports. Preserve bodies.
+for name, modules in {
+    "PairLaw": ["Mathlib.Logic.Equiv.Fin.Basic"],
+    "PairEval": ["Mathlib.Data.ZMod.Basic", "Mathlib.Data.List.GetD", "Mathlib.Tactic.LinearCombination"],
+}.items():
+    p = DEST / "ShrincsGolfCandidate/Match" / (name + ".lean")
+    before = p.read_bytes()
+    after = "".join("import " + module + "\n" for module in modules).encode() + before
+    assert body(before) == body(after)
+    p.write_bytes(after)
+
 p = DEST / "Solution.lean"
 p.write_text(once(p.read_text(), "= 23420 :=", "= 23418 :="))
 p = DEST / "claim.json"

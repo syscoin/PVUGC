@@ -1,6 +1,6 @@
 # Current research status
 
-Updated: 2026-12-10T05:13:04.830Z  
+Updated: 2026-12-10T05:55:11.723Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
@@ -10,16 +10,15 @@ Verified #736 now leads at S2760/A23657/C552000, score185220488297 ([receipt](ht
 
 ## Current Lean qualification — R25
 
-Updated 2026-12-10T05:13:04.830Z. Selected source targets S2760/A23418/C552000 using pending #745 plus the checked prefix-dictionary stream. The new stream saves one byte in each of signer and verifier; all instruction words and code addresses match that pending base. This is a nominal 239-byte reduction from the latest observed verified #736 A23657, with 237 bytes inherited from the upstream composition and two from our new encoding. The full generic decoder and its component axiom audit passed. Both exact startup callers now PASS Lean: VfBoot in 9.3 seconds and SignBoot in 14 seconds, with all fourteen runtime prerequisites checked against the frozen source hashes. The isolated submission checkout matches all 978 candidate files and all 37 trusted files outside submission; policy and whitespace checks pass. The complete certificate and final axiom audit remain pending. The active full build uses one worker for heavy arithmetic after a two-worker overlap reached the memory guard; all successful artifacts are retained. [Pinned source, reconstruction, checked evidence and next step](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md). Continue this active build; refresh official receipts before submission. This is a research checkpoint, not an accepted full-track result.
+Updated 2026-12-10T05:55:11.723Z. Selected source is now `d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90`, after two explicit-import repairs in PairLaw and PairEval. Both repaired modules passed Lean with unchanged proof bodies, and the complete seven-root light batch passed. Exact reconstruction, source policy, staged checkout and shared overlay agree on all 978 files: 989 entries, 15,021,742 source bytes, and 19 changed paths from pending #745.
 
+The candidate still claims **S2760/A23418/C552000**. The encoding saves one byte in each of signer and verifier; instruction words and code addresses match the pending base. Relative to the latest observed verified #736 A23657, this is a nominal 239-byte reduction, with 237 inherited bytes and two bytes from our encoding. It is not yet a complete verified result.
 
-The final five-export axiom audit is prepared for the genuine direct pinned-Lean Solution build; it does not require a fabricated Lake trace or a trusted lakefile edit. The public note now explicitly separates readiness to upload from subsequent hosted acceptance.
+The full decoder and component axiom audit passed. Both startup callers and all fourteen runtime prerequisites passed on the earlier frozen tree; their entire 52-module source/import closure is unchanged in the new tree. The historical receipts remain unchanged, with [explicit source continuity](runs/20261210T0407Z-r25-lean-745-c9a4/candidate/runtime-source-continuity.json). All 78 CodeWP table modules and CodeWPathAll passed. PairEJ3 then reached the memory guard; one unchanged direct diagnostic also stopped. A separate bounded calculation is prepared for controlled checking. The complete Solution and final five-export axiom audit remain pending.
 
+A dependency-closed partial cache of 402 compiled modules is preserved with [recovery metadata](runs/20261210T0407Z-r25-lean-745-c9a4/cache-recovery/PUBLIC-CACHE-RECEIPT.json). It covers the earlier source snapshot and retains genuine Lake traces; it is not a certificate. A separate standard-runner CI workflow is prepared to run the unchanged pinned isolated checker. No hosted run is claimed at this checkpoint. The exclusive build lock protects local compiler ownership. [Exact source, checked evidence and next step](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md).
 
-The build session interrupted at approximately 04:41 UTC without a recorded exit result or Lean error. Its evidence is preserved as an unknown exit. A new cached build started at 04:49 UTC and has passed further unchanged table proofs. The sole build owner now uses an exclusive ownership lock; do not launch a duplicate compiler while it is held. The exact candidate remains frozen and the full certificate remains pending.
-
-
-A separate bounded #749 scan found a two-byte keygen proposal (take 228 to take 226, plus ten startup cycles). Its exact all-zero-input replay and source accounting pass, but it has no Lean startup theorem or full certificate and its base remains unverified. It is preserved as a contingency only; it is not the selected build or a verified result.
+Normal Yukon device sign-in remains absent after two expired attempts. No upstream submission or official acceptance has occurred. A separate two-byte keygen proposal on pending #749 remains concrete-replay evidence only; pending #751 already claims a smaller program, so do not treat that proposal as a current winning result.
 
 ## Previous Lean checkpoint — R24
 

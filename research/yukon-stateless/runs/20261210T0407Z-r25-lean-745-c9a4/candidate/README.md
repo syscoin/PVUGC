@@ -81,13 +81,13 @@ not accepting-run instruction or HASH measurements.
 ## Shared security sources and attribution
 
 The union of the `Match.TopP` and `Match.SearchP6` closures contains 754 candidate
-modules and no Machine modules. Before applying our header overrides, the only
-four source differences from the active shared closure are `SearchChernoff`,
-`SearchProb`, `SearchNode`, and `SearchAll`. Their original proof bodies are
-identical. After applying the four checked precise headers, every common
-security-source hash matches the active build. All remaining non-Machine
-sources match the #732 candidate as well. This port requires no restart of that
-common security compilation.
+modules and no Machine modules. Six header-only files now differ from #745:
+`SearchChernoff`, `SearchProb`, `SearchNode`, `SearchAll`, `PairLaw`, and
+`PairEval`. The first four narrow umbrella imports. The latter two add the
+direct Mathlib imports required by concrete downstream checks after that
+narrowing. All six original proof bodies remain byte-identical. The focused
+consumer batch passed, and every current common source matches the shared
+build. The preserved #732 package remains unchanged.
 
 The original submission's attribution block remains unchanged. Its credited
 lineage includes prasincs, bal7hazar, ty-perbole, suredesigntshirts, ercw, stepsii,
@@ -98,21 +98,29 @@ and the corresponding proof arguments, bounds, and byte counts.
 
 - Pending base submission Git tree: `7909c4e2cc393667a4c8e348dee395268837c67e`.
 - Candidate source tree SHA-256:
-  `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`.
+  `d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90`.
 - The digest hashes sorted relative path, NUL, source SHA-256, newline records.
-- 978 regular files, 11 directories, 989 policy entries; 961 base files unchanged.
-- Seventeen paths differ: eleven runtime/proof files, four import headers,
+- 978 regular files, 11 directories, 989 policy entries; 959 base files unchanged.
+- Nineteen paths differ: eleven runtime/proof files, six import headers,
   `Solution.lean`, and `claim.json`; no additions or deletions.
-- The unchanged policy checker passes: 15,021,604 bytes and no errors.
+- The unchanged policy checker passes: 15,021,742 bytes and no errors.
 - Fresh reconstruction matches every materialized draft file exactly.
 - All 14 runtime prerequisites passed on the exact selected source hashes,
   recorded at 2026-12-10 04:16:40 UTC in `retarget745-runtime-success.json`.
   The rebuilt `TailLZ` took 84 seconds, `VfBoot` 9.3 seconds, and `SignBoot`
   14 seconds; these are compiler times, not measured verification timings.
 - Every source in the preserved #732 package hash manifest was checked and still matches.
+- The historical runtime receipt retains tree `bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4`.
+  `runtime-source-continuity.json` verifies all 14 source hashes and their full
+  52-module candidate dependency closure are unchanged in this revision. The
+  402-module archived cache closure is unchanged too; it still requires normal
+  Lake validation. Neither continuity check is a full certificate.
+- `PairLaw` and `PairEval` passed their exact module builds after import-only
+  repairs. The coherent seven-root batch completed with exit code 0 at
+  2026-12-10 05:46:23 UTC. Historical receipts are preserved byte-for-byte.
 
 `prepare_draft.py` records the guarded source transformation. `inputs/` freezes
-the fifteen changed helper sources; `inputs-manifest.json` records hashes and
+the seventeen changed helper sources; `inputs-manifest.json` records hashes and
 provenance. `changed-files.json` and `all-source-hashes.json` cover the complete
 candidate. Reconstruct into a new directory using the pinned Git commit:
 

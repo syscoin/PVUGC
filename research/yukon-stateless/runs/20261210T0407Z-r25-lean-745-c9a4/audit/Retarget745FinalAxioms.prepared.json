@@ -4,12 +4,12 @@
   "audit_executed": false,
   "audit_passed": false,
   "candidate_base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
-  "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
   "solution_source_sha256": "7c6fd75ea6b6abfc9097f063c3d12d654583674618d85e2578952eb706739e1c",
   "prepared_files_sha256": {
     "decoder/Retarget745FinalAxioms.lean": "38c55946b42fc4d49dede1f2444055684920afc4a6282c3895012d9cdbceff02",
     "decoder/run_final_axiom_audit.py": "e1c89ec609c62dd580be4027daa47c2d8f7a7c8e175227c6c5b4cda933741fa3",
-    "decoder/FINAL_CERTIFICATE_AUDIT.md": "8000e9af9ca0710180cf140d1d6a1fe945b2d50a4e3ac4f66baae95f1151d1d0"
+    "decoder/FINAL_CERTIFICATE_AUDIT.md": "ca31dc96ccbdc3f1a9b23ba23ddbfe6c00672a8750f5794f1e23f7cb5d382d40"
   },
   "trusted_files_sha256": {
     "verifier/comparator.json": "7730dff5cda8ac04e438ac0f258bca5a08c83e261079798030966bab308ac53a",
@@ -60,5 +60,9 @@
     "memory_floor_mib": 1536,
     "memory_poll_seconds": 0.5,
     "guard_execution_status": "prepared_only_not_exercised_by_audit"
-  }
+  },
+  "previous_prepared_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "metadata_refreshed_utc": "2026-12-10T05:55:15.446413+00:00",
+  "metadata_refresh_reason": "PairLaw and PairEval direct-import-only repairs; Solution and audit Lean source unchanged; actual audit not run",
+  "runtime_source_continuity": "retarget745/runtime-source-continuity.json"
 }
