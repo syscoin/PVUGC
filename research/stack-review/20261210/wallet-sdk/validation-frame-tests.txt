@@ -1,0 +1,39 @@
+✔ ordinary private Frame Send uses the same chain-bound review as a single app request (32.774009ms)
+✔ private custody rejects a different Frame profile before using wallet keys or RPC (1.176624ms)
+✔ a saved Frame must match the paired genesis and unlocked owner before any RPC or journal writes (1.059277ms)
+✔ preview review and submit generate, check and journal the exact Frame before sending (610.212256ms)
+✔ wrong permissions, stale funding and expired requests never reserve a signer (13.602356ms)
+✔ an app cannot select fee, nonce, deployment, rotation, or policy actions (1.110715ms)
+✔ no-proofs (0.525132ms)
+✔ empty-proof (0.400244ms)
+✔ mixed (0.891765ms)
+✔ replace-sighash-proof (0.670641ms)
+✔ replace-explicit-proof (0.56351ms)
+✔ reserve each witness length before signing (1.14715ms)
+✔ reject invalid wire fields before hashing (0.31849ms)
+✔ only the locally selected domain binds an account and its next owner (150.323644ms)
+✔ birth and authorized module installation use the same account with real SHRINCS (1134.108032ms)
+✔ declined and stale authorizations do not touch the signer (2.508211ms)
+✔ paired private RPC binds the chain, code and ownership reads before a leaf is used (1.617729ms)
+✔ private RPC obtains the deployment state, signs a reviewed spend and checks its sealed rollover (164.187695ms)
+✔ frame replacement fees account for each competing unit price and the new witness length (5.468384ms)
+✔ a larger proof can hit the calldata gas floor and the signed wire protects all unchanged frames (1.629848ms)
+✔ a pending nonce must resolve to a reviewed, still pooled frame from this account (0.511471ms)
+✔ fresh local enrollment consumes three exact indexes across signer reopen (1.700734ms)
+✔ only one writer wins a concurrent reservation; failed commit returns no authority (0.423729ms)
+✔ quoting later keys does not retire the current one; reserving a newer key keeps older ones retired (0.449417ms)
+✔ portable import, a copied backup, and invalid state never initialize compact indexes (0.248996ms)
+✔ a confirmed successor retires old slots before signing and a rollback never opens them (0.375035ms)
+✔ a new process cannot restore compact eligibility using the encrypted backup alone (0.155755ms)
+✔ reopen preserves available indexes, and explicit restore invalidates even a matching local grant (0.270888ms)
+✔ zero SYS plus tank credit covers a full zkSYS token Send without reducing its amount (154.262041ms)
+✔ confirmed Frames report the exact paid asset, not their quote, even on app revert (183.526359ms)
+✔ tank affordability never spends native value or silently replaces the reviewed funding source (151.613477ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2779.47308

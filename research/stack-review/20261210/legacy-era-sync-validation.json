@@ -1,0 +1,31 @@
+{
+  "pr": "https://github.com/syscoin/zksync-era/pull/28",
+  "head": "4e4fb042653cda2ad161f612437f12a2b01b4401",
+  "method": "Executed Git ancestry checks on isolated local commit graph; did not execute GitHub Actions, fetch remotes, push or create PRs. The decision order matches the captured workflow.",
+  "results": [
+    {
+      "case": "equal",
+      "expected": "no update",
+      "workflow_decision": "no update",
+      "matches": true
+    },
+    {
+      "case": "upstream ahead",
+      "expected": "fast-forward",
+      "workflow_decision": "no update",
+      "matches": false
+    },
+    {
+      "case": "fork ahead",
+      "expected": "no update",
+      "workflow_decision": "fast-forward",
+      "matches": false
+    },
+    {
+      "case": "diverged",
+      "expected": "manual merge",
+      "workflow_decision": "manual merge",
+      "matches": true
+    }
+  ]
+}

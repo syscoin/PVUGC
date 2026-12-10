@@ -1,0 +1,6 @@
+{"backend":"standard","paired_hardware":false,"pair_cases":4096,"d64_batches":1024,"d64_hashes":8688,"passed":true}
+{"backend":"x86_shani(1way,2way)","paired_hardware":true,"pair_cases":4096,"d64_batches":1024,"d64_hashes":8688,"passed":true}
+{"modes_tested":2,"executed_paired_hardware":true,"passed":true}
+standard: 5251 differential cases passed; paired=0
+x86_shani(1way,2way): 5251 differential cases passed; paired=1
+Total 10502 exact-source WOTS recovery comparisons passed

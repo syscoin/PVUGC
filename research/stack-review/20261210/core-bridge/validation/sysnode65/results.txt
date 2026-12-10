@@ -1,0 +1,1 @@
+{"tests":6,"all_pass":true,"stale_browser_fixture_disables_signing":true,"matching_chain_control_allows_signing":true,"scope_mismatch_rejected":true}

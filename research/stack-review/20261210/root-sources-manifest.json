@@ -1,0 +1,122 @@
+[
+  {
+    "repo": "syscoin/era-contracts",
+    "n": 26,
+    "path": "l1-contracts/contracts/state-transition/verifiers/ZKsyncOSGkrVerifier.sol",
+    "ref": "2ceb5a65b607be9fcf7940b16f948d0bea2262d5",
+    "encoding": "utf-8",
+    "sha": "3e063e559eda916ecbc7622b1d23e2460ccc5b6f",
+    "display_url": "https://github.com/syscoin/era-contracts/blob/2ceb5a65b607be9fcf7940b16f948d0bea2262d5/l1-contracts/contracts/state-transition/verifiers/ZKsyncOSGkrVerifier.sol",
+    "display_title": "ZKsyncOSGkrVerifier.sol",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_era-contracts/2ceb5a65b607be9fcf7940b16f948d0bea2262d5/l1-contracts/contracts/state-transition/verifiers/ZKsyncOSGkrVerifier.sol"
+  },
+  {
+    "repo": "syscoin/era-contracts",
+    "n": 28,
+    "path": "l1-contracts/contracts/state-transition/verifiers/ZKsyncOSGkrProofRelay.sol",
+    "ref": "059b96bb263ed1a165c91f17cde405342bb67905",
+    "encoding": "utf-8",
+    "sha": "25bd23fc4b1bab9e62eb1c52604b1c46dcb0e3f6",
+    "display_url": "https://github.com/syscoin/era-contracts/blob/059b96bb263ed1a165c91f17cde405342bb67905/l1-contracts/contracts/state-transition/verifiers/ZKsyncOSGkrProofRelay.sol",
+    "display_title": "ZKsyncOSGkrProofRelay.sol",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_era-contracts/059b96bb263ed1a165c91f17cde405342bb67905/l1-contracts/contracts/state-transition/verifiers/ZKsyncOSGkrProofRelay.sol"
+  },
+  {
+    "repo": "syscoin/zksync-airbender",
+    "n": 20,
+    "path": "prover/src/merkle_trees/mod.rs",
+    "ref": "02a4060ea2752cdf1d82e18c4b7e48f6385546aa",
+    "encoding": "utf-8",
+    "sha": "ce3763f63b644317e73fbeb4c0696fbaf023a54f",
+    "display_url": "https://github.com/syscoin/zksync-airbender/blob/02a4060ea2752cdf1d82e18c4b7e48f6385546aa/prover/src/merkle_trees/mod.rs",
+    "display_title": "mod.rs",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_zksync-airbender/02a4060ea2752cdf1d82e18c4b7e48f6385546aa/prover/src/merkle_trees/mod.rs"
+  },
+  {
+    "repo": "syscoin/zksync-airbender",
+    "n": 20,
+    "path": "program_prover/src/unified.rs",
+    "ref": "02a4060ea2752cdf1d82e18c4b7e48f6385546aa",
+    "encoding": "utf-8",
+    "sha": "944b2be8815cf397e1856861ebea5f9751334ed3",
+    "display_url": "https://github.com/syscoin/zksync-airbender/blob/02a4060ea2752cdf1d82e18c4b7e48f6385546aa/program_prover/src/unified.rs",
+    "display_title": "unified.rs",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_zksync-airbender/02a4060ea2752cdf1d82e18c4b7e48f6385546aa/program_prover/src/unified.rs"
+  },
+  {
+    "repo": "syscoin/zksync-airbender",
+    "n": 20,
+    "path": "program_prover/src/unrolled.rs",
+    "ref": "02a4060ea2752cdf1d82e18c4b7e48f6385546aa",
+    "encoding": "utf-8",
+    "sha": "f86de9e6543b6f842999d942ca5374b87194c09f",
+    "display_url": "https://github.com/syscoin/zksync-airbender/blob/02a4060ea2752cdf1d82e18c4b7e48f6385546aa/program_prover/src/unrolled.rs",
+    "display_title": "unrolled.rs",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_zksync-airbender/02a4060ea2752cdf1d82e18c4b7e48f6385546aa/program_prover/src/unrolled.rs"
+  },
+  {
+    "repo": "syscoin/zksync-os-server",
+    "n": 439,
+    "path": "node/bin/src/batcher/direct_poda.rs",
+    "ref": "25c61f35c618ce063bac83d20552b4018a34fc02",
+    "encoding": "utf-8",
+    "sha": "cc907c882ed85bfe5c29b5dcc8612547a84c0f1e",
+    "display_url": "https://github.com/syscoin/zksync-os-server/blob/25c61f35c618ce063bac83d20552b4018a34fc02/node/bin/src/batcher/direct_poda.rs",
+    "display_title": "direct_poda.rs",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_zksync-os-server/25c61f35c618ce063bac83d20552b4018a34fc02/node/bin/src/batcher/direct_poda.rs"
+  },
+  {
+    "repo": "syscoin/zksync-os-server",
+    "n": 438,
+    "path": "node/bin/src/local_finality.rs",
+    "ref": "92e08ceb782042f5e7def215d8cf8ba72e0fe6b5",
+    "encoding": "utf-8",
+    "sha": "bee9ae78cd2976d74b8271f14fe7655b2051df96",
+    "display_url": "https://github.com/syscoin/zksync-os-server/blob/92e08ceb782042f5e7def215d8cf8ba72e0fe6b5/node/bin/src/local_finality.rs",
+    "display_title": "local_finality.rs",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_zksync-os-server/92e08ceb782042f5e7def215d8cf8ba72e0fe6b5/node/bin/src/local_finality.rs"
+  },
+  {
+    "repo": "syscoin/zksync-os-server",
+    "n": 441,
+    "path": "node/bin/src/prover_api/direct_receipts.rs",
+    "ref": "234857c621643a72023de551c654079493b83cfb",
+    "encoding": "utf-8",
+    "sha": "4aca6c0d4514ef6dc26e1c6869ccc552779befd0",
+    "display_url": "https://github.com/syscoin/zksync-os-server/blob/234857c621643a72023de551c654079493b83cfb/node/bin/src/prover_api/direct_receipts.rs",
+    "display_title": "direct_receipts.rs",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_zksync-os-server/234857c621643a72023de551c654079493b83cfb/node/bin/src/prover_api/direct_receipts.rs"
+  },
+  {
+    "repo": "syscoin/era-contracts",
+    "n": 31,
+    "path": "tools/zksync-os-genesis-gen/qualification/plan.go",
+    "ref": "5fdad7341379ea5f61343182f0a8b00a50aca915",
+    "encoding": "utf-8",
+    "sha": "bd8125de67938eb40d5a1e4401750303e8513831",
+    "display_url": "https://github.com/syscoin/era-contracts/blob/5fdad7341379ea5f61343182f0a8b00a50aca915/tools/zksync-os-genesis-gen/qualification/plan.go",
+    "display_title": "plan.go",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_era-contracts/5fdad7341379ea5f61343182f0a8b00a50aca915/tools/zksync-os-genesis-gen/qualification/plan.go"
+  },
+  {
+    "repo": "syscoin/era-contracts",
+    "n": 25,
+    "path": "da-contracts/contracts/SyscoinL1DAValidatorZKsyncOS.sol",
+    "ref": "02aa69aaf4956a1d7b0874791d69e51abce98776",
+    "encoding": "utf-8",
+    "sha": "f27a7424cb5c86b9c8ca796e0775a0a953b3296e",
+    "display_url": "https://github.com/syscoin/era-contracts/blob/02aa69aaf4956a1d7b0874791d69e51abce98776/da-contracts/contracts/SyscoinL1DAValidatorZKsyncOS.sol",
+    "display_title": "SyscoinL1DAValidatorZKsyncOS.sol",
+    "error": false,
+    "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/root-sources/syscoin_era-contracts/02aa69aaf4956a1d7b0874791d69e51abce98776/da-contracts/contracts/SyscoinL1DAValidatorZKsyncOS.sol"
+  }
+]

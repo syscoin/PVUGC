@@ -1,0 +1,420 @@
+{
+  "note": "Hashes cover the published packet excluding this self-referential manifest. Some source mirrors/raw logs are intentionally not published.",
+  "artifacts": [
+    {
+      "path": "METHOD.md",
+      "bytes": 4915,
+      "sha256": "405e234d3412a93cae30c47715200006824c4180babea2465ae2be1d77641293"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 30146,
+      "sha256": "816788c45d1bd42922f391d9d237f2bfb268ad6fe1fdb15c3713c01289e9a8a7"
+    },
+    {
+      "path": "RESTART.md",
+      "bytes": 3702,
+      "sha256": "04447e54406931758b869c14e8e71a3e3c0c8d0284e5eabcafcf46bc3ed1faf7"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 1148,
+      "sha256": "c765d7451279c3db6b79a29c84331d92748b5241cf2ca723aa332d175f4cebc0"
+    },
+    {
+      "path": "TRIAGE.md",
+      "bytes": 65092,
+      "sha256": "51f387bf3f6d601688a8d858698b85fe44f279e6162ae145b40869bee20df50b"
+    },
+    {
+      "path": "assessment-validation.json",
+      "bytes": 436,
+      "sha256": "e96bbb015e250bd22e9629cbd1055209a18f7ec210a57eee0553d8329b6c68c7"
+    },
+    {
+      "path": "assessments/legacy-era-28.json",
+      "bytes": 3430,
+      "sha256": "b2f79cbe2a0e20264ad9636c96e5c0c751d24c00ed023d5afaa6e276a2f7a027"
+    },
+    {
+      "path": "assessments/os-28.json",
+      "bytes": 4255,
+      "sha256": "f911a4171aed199bd8ddce8e5894084c9a240e45e28a8132d368519e59da1606"
+    },
+    {
+      "path": "assessments/pali-1653.json",
+      "bytes": 11025,
+      "sha256": "8a117a3fccb4ff9b35de268bd85d5a9dbd2eeaa33de2d40d468de321733982da"
+    },
+    {
+      "path": "core-bridge/REVIEW.md",
+      "bytes": 26065,
+      "sha256": "81c180c65f7584e5353ef748fb8e212ef3a50588fef7751c55851badf610b22a"
+    },
+    {
+      "path": "core-bridge/TRIAGE.md",
+      "bytes": 22444,
+      "sha256": "b36f6c2a65aa77acc070007d950cf672ae14c1a7ef33808b3e60a653a554629c"
+    },
+    {
+      "path": "core-bridge/all-source-verified.json",
+      "bytes": 43667,
+      "sha256": "738c6f5703edd7e03b8b185c2743867cca5f55d3b923ede4a9df317d7d971578"
+    },
+    {
+      "path": "core-bridge/ci-findings.json",
+      "bytes": 10364,
+      "sha256": "d8f8c654dcd3244ccf4174290657753b4829146d5b7daeb4c5c5288ce3bd4a77"
+    },
+    {
+      "path": "core-bridge/combined-statuses.json",
+      "bytes": 5432,
+      "sha256": "85e76d0ca2e2f511b4c47c754b2ab25c7e321069716343d1dbb99e266e32ec7f"
+    },
+    {
+      "path": "core-bridge/identity-refresh-summary.json",
+      "bytes": 11792,
+      "sha256": "d3f1700e213f82902afc49d1defc9d65c1f61fce54cee3a6e44a68604211f31f"
+    },
+    {
+      "path": "core-bridge/patch-manifest-final.json",
+      "bytes": 472804,
+      "sha256": "4954126118bedf942445a80662eb782198f9f34cba235bac5bccc54aba543b74"
+    },
+    {
+      "path": "core-bridge/triage.json",
+      "bytes": 67084,
+      "sha256": "43de6c2cbbb9c7cadbe208a81bf508cad88663da6067a6c4f90af9b83a485036"
+    },
+    {
+      "path": "core-bridge/validation/core636/base_shrincs_dev.cpp",
+      "bytes": 7971,
+      "sha256": "f75b32a944c541fee908370e4e648c8e596b543537aee77094f9a2cb79834dfc"
+    },
+    {
+      "path": "core-bridge/validation/core636/lane_differential.cpp",
+      "bytes": 3235,
+      "sha256": "b6393c059a8df7d0bc46a4c31204c4b49aba440db2d0ee0463b1ff656affad5f"
+    },
+    {
+      "path": "core-bridge/validation/core636/results.txt",
+      "bytes": 480,
+      "sha256": "db7ac8d76fc044deaf44ce59f29dab9c3616b4840439fdfe4e54b3440e29a896"
+    },
+    {
+      "path": "core-bridge/validation/core636/run.sh",
+      "bytes": 688,
+      "sha256": "9d7d10d8ed913f41333aab3453ec3696e64f935506f383465ad3069c75ee1435"
+    },
+    {
+      "path": "core-bridge/validation/core636/sha_primitive_regression.cpp",
+      "bytes": 5391,
+      "sha256": "a68a912d03b001a5502266bd8e6689b81a4f97e4c0abd781f32e82e1783b61a3"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/attributes.h",
+      "bytes": 742,
+      "sha256": "12686ec392f2653f633e26ecf0596247bfac646cc56104b238f07aac2408dd40"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/compat/byteswap.h",
+      "bytes": 2301,
+      "sha256": "98867358e83c9ee5841cc5a86f88fdc5614132f4f6342a25a99567d0827d8e1d"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/compat/cpuid.h",
+      "bytes": 842,
+      "sha256": "d1cef250b76e1198b74fbc7301b496d8d8a5a424b6bd3baf9114ddcceb4b2131"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/compat/endian.h",
+      "bytes": 2985,
+      "sha256": "2fddde4b9b022b10a08da6b9cd05e0a004eafa2d524bb63e998c6ebea175a48b"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/common.h",
+      "bytes": 1811,
+      "sha256": "94efe19fc1c6ec340c61dbcca7cb53e4d5a79fe21c982f2b7df3440bf43742ad"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/sha256.cpp",
+      "bytes": 38325,
+      "sha256": "a5d56ae1df203996d2311327d743c13226eff5259fd2a1967070231c9e5d3746"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/sha256.h",
+      "bytes": 2043,
+      "sha256": "9157e9a53d75a98908a4d8d42be309e5f82a3575a3c9610305cdb48cedcd61b8"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/sha256_sse4.cpp",
+      "bytes": 42903,
+      "sha256": "2760bfe0bfa48edbaa3570631ce6d59f12084f8b10f8aa1e5d7cc0f077b1cdbf"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/sha256_x86_shani.cpp",
+      "bytes": 17080,
+      "sha256": "a480ff423a31a1af3903b13e9cc7c2e9d7ee647bc79d7897fc7b761166dccdcd"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/shrincs_dev.cpp",
+      "bytes": 10458,
+      "sha256": "197204e6666ac4c3e40a28bd71d0038f1ab89e73d35dc3887774a285d2806f73"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/crypto/shrincs_dev.h",
+      "bytes": 940,
+      "sha256": "9d32592e77d2fa4065f567aac81064e0cf83c20e267909cbc321772f8ab56df7"
+    },
+    {
+      "path": "core-bridge/validation/core636/src/span.h",
+      "bytes": 13908,
+      "sha256": "94fac999499c88a178177c6143557b5a569d83fbb9f25a3c1211e86f4385101f"
+    },
+    {
+      "path": "core-bridge/validation/core643/results.txt",
+      "bytes": 236,
+      "sha256": "bd67544956a4f5adb55505867de3a1d2f59a447123f28fbc57b06f05f63f9379"
+    },
+    {
+      "path": "core-bridge/validation/core643/run.sh",
+      "bytes": 579,
+      "sha256": "5ded02435dd4c7d83d761d0b35cbad23b213e9597d7360bad7a4189a1b19c8e1"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/attributes.h",
+      "bytes": 742,
+      "sha256": "12686ec392f2653f633e26ecf0596247bfac646cc56104b238f07aac2408dd40"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/boost/test/unit_test.hpp",
+      "bytes": 779,
+      "sha256": "bd29344d4f2270b3387218ef35b0501450a78e1ed3a072f1b358d1dc8b0cda10"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/compat/byteswap.h",
+      "bytes": 2301,
+      "sha256": "98867358e83c9ee5841cc5a86f88fdc5614132f4f6342a25a99567d0827d8e1d"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/compat/cpuid.h",
+      "bytes": 842,
+      "sha256": "d1cef250b76e1198b74fbc7301b496d8d8a5a424b6bd3baf9114ddcceb4b2131"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/compat/endian.h",
+      "bytes": 2985,
+      "sha256": "2fddde4b9b022b10a08da6b9cd05e0a004eafa2d524bb63e998c6ebea175a48b"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/common.h",
+      "bytes": 1811,
+      "sha256": "94efe19fc1c6ec340c61dbcca7cb53e4d5a79fe21c982f2b7df3440bf43742ad"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/sha256.cpp",
+      "bytes": 38325,
+      "sha256": "a5d56ae1df203996d2311327d743c13226eff5259fd2a1967070231c9e5d3746"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/sha256.h",
+      "bytes": 2043,
+      "sha256": "9157e9a53d75a98908a4d8d42be309e5f82a3575a3c9610305cdb48cedcd61b8"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/sha256_sse4.cpp",
+      "bytes": 42903,
+      "sha256": "2760bfe0bfa48edbaa3570631ce6d59f12084f8b10f8aa1e5d7cc0f077b1cdbf"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/sha256_x86_shani.cpp",
+      "bytes": 17080,
+      "sha256": "a480ff423a31a1af3903b13e9cc7c2e9d7ee647bc79d7897fc7b761166dccdcd"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/shrincs_dev.cpp",
+      "bytes": 11007,
+      "sha256": "bb0f6d99a788c71c841ed5b8bcc03a32bb8e2f93f2c797e5e7f7c5c99c9475a7"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/crypto/shrincs_dev.h",
+      "bytes": 1811,
+      "sha256": "f2fddc8460757b48566e8cc8eae1c97af936b037272ba6ff3beba1558a415a3c"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/llmq/pq_shrincs_warm_cache.cpp",
+      "bytes": 4347,
+      "sha256": "459517c86b5a7eaaab5620bbd5a78365b36fcf1ed49e86f63ee9cae4a6cd3b91"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/llmq/pq_shrincs_warm_cache.h",
+      "bytes": 3730,
+      "sha256": "0c10c6620cb83975f85e0ede166ac8b203db7f40e350f08f78e0a4103cfade60"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/span.h",
+      "bytes": 13908,
+      "sha256": "94fac999499c88a178177c6143557b5a569d83fbb9f25a3c1211e86f4385101f"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/test/data/shrincs_scheduled_share_vector.h",
+      "bytes": 2267,
+      "sha256": "c251154a8837f49f1a9a18196ef64af6ed9cfc40781a253ae07127634ff15c7f"
+    },
+    {
+      "path": "core-bridge/validation/core643/src/test/shrincs_warm_cache_tests.cpp",
+      "bytes": 7197,
+      "sha256": "758e991fdadf8138ae3f84662516a23a316b3f674050879059f330906e24871e"
+    },
+    {
+      "path": "core-bridge/validation/core643/test_main.cpp",
+      "bytes": 459,
+      "sha256": "eff39873c9bdcf634fcd3fd7411575e895a91d3b9c07102ecf0d81e4b287c487"
+    },
+    {
+      "path": "core-bridge/validation/sysnode65/predicate-check.js",
+      "bytes": 1166,
+      "sha256": "ea98e6a3478e37397dbf4ca49b3f848de8ebfb47063beb755a75975b008da1b7"
+    },
+    {
+      "path": "core-bridge/validation/sysnode65/results.txt",
+      "bytes": 150,
+      "sha256": "3264bf6a62395fbd84588de01e99e5c1dce3d2b6dc889c834816bace2b246c22"
+    },
+    {
+      "path": "exact-head-checks.json",
+      "bytes": 1663831,
+      "sha256": "6214db99b2917356af649364f773a942b5c787a8e6bee9242fd1d1cc8c7ef71a"
+    },
+    {
+      "path": "inventory.json",
+      "bytes": 130321,
+      "sha256": "36b22533646abfba3e855707da6eec1a6cd6629d8f20ff8e4caeaf273a121517"
+    },
+    {
+      "path": "legacy-era-sync-validation.json",
+      "bytes": 873,
+      "sha256": "416f84406f0316fe366368645bbede876edc2d9f42109e3f4996a25ffc7d15b6"
+    },
+    {
+      "path": "native-gas/README.md",
+      "bytes": 1057,
+      "sha256": "f2d4f7a2a2da69310b660bb8fee5664a073fb85b35ec4ee4822f3ec9611ec4e9"
+    },
+    {
+      "path": "native-gas/allocator-source-manifest.json",
+      "bytes": 4494,
+      "sha256": "2e7d3c444c891c1a521132d2e9c188f085626d82f54502a66f40189dd0e593c8"
+    },
+    {
+      "path": "native-gas/legacy-manifest.json",
+      "bytes": 2155,
+      "sha256": "07fe5b43c76bffd40a51e71b5311b98107130dbde8ed4c7e219bf979975cd34e"
+    },
+    {
+      "path": "native-gas/native-fee-review.md",
+      "bytes": 16478,
+      "sha256": "3b8745c29788e297aeb5c071ed46f087ed6125022d04662ade895e9772797b3a"
+    },
+    {
+      "path": "native-gas/os-breadth/28-patch.json",
+      "bytes": 11655,
+      "sha256": "aa60ad431238889292855e2b327eb279fe0299f2c34dc042771b48b5759aeb44"
+    },
+    {
+      "path": "native-gas/os28-allocator-finding.md",
+      "bytes": 6442,
+      "sha256": "21431a4fe73b43c8e103f39d5e24b1b6c6a38e1f09190faea1a051f00635ac3a"
+    },
+    {
+      "path": "native-gas/os28_no_grow_regression.rs",
+      "bytes": 1654,
+      "sha256": "410b80c57f36ab02951c288d05bba8102cc9ce810319bc046db90b3f90c435cb"
+    },
+    {
+      "path": "native-gas/source-manifest.json",
+      "bytes": 21129,
+      "sha256": "a4a3eeee0006360b8571c65a6789a5f93314956f92ed1d4ac760d786ebb1d136"
+    },
+    {
+      "path": "patch-manifest.json",
+      "bytes": 270028,
+      "sha256": "ea3ad75a4a9127479ce7a6a0d1e58648937b89dce2d29a1943ab786d7acefa32"
+    },
+    {
+      "path": "prover/expected-vector-validation.txt",
+      "bytes": 361,
+      "sha256": "6cd21f8c80780938ceea8397b735ba213611ee31baef347725447be0929fbb62"
+    },
+    {
+      "path": "root-patches/syscoin_zksync-era-28.json",
+      "bytes": 4847,
+      "sha256": "37fb928e25c4842fc7383e88dc18ebcdea89d218349f7d0b5138a75e2a9eb8df"
+    },
+    {
+      "path": "root-sources-manifest.json",
+      "bytes": 6727,
+      "sha256": "6c7b2e0a97a65ad2ad81acbe40ec3a36d6549ed5a9b31bac9f5d9ad4871fcf79"
+    },
+    {
+      "path": "triage.csv",
+      "bytes": 98216,
+      "sha256": "e72a55172d4240e576f54211b0e1ad8b599ca04bb1996fd1b4d548b3c7317cce"
+    },
+    {
+      "path": "triage.json",
+      "bytes": 235865,
+      "sha256": "9b77edba7d5c7274ff213a97ed502950e71d9f7874f65c806fbaf4caddb2fd2a"
+    },
+    {
+      "path": "wallet-sdk/REVIEW.md",
+      "bytes": 19488,
+      "sha256": "d6c2e18b728df3f3980ec451375f29ba761874898978d6e9af590e2572d62126"
+    },
+    {
+      "path": "wallet-sdk/VALIDATION.md",
+      "bytes": 2571,
+      "sha256": "5e59b77f1e05e35e802557f72ec4d2f41ae15a54b503443db32fe07f82d44073"
+    },
+    {
+      "path": "wallet-sdk/findings.json",
+      "bytes": 862,
+      "sha256": "62067ea9712b4ba87fa36a6c765d82a93642359dfcdbad5e9a08ef538b25949d"
+    },
+    {
+      "path": "wallet-sdk/head-recheck.json",
+      "bytes": 8384,
+      "sha256": "92e036f72f5a5bf02b02f4aa1d52ab0bd2401d4ff1544e76021bd428d952b1b1"
+    },
+    {
+      "path": "wallet-sdk/pr-triage.json",
+      "bytes": 42870,
+      "sha256": "9433a7d4cc29efecf5f7f2a10e51079e4e4230e55a5e7b1402a17713c1c82497"
+    },
+    {
+      "path": "wallet-sdk/server-second-look/REVIEW.md",
+      "bytes": 11187,
+      "sha256": "d684f98f0850b1c66fce2409a750605cdbebeb921a33e223c3f1e68370e76c55"
+    },
+    {
+      "path": "wallet-sdk/server-second-look/head-recheck.json",
+      "bytes": 1290,
+      "sha256": "0df9bc9a89ed92a536cc27874ba01cdb77d76f36ae3d4ecb3a8ef51efbae89cb"
+    },
+    {
+      "path": "wallet-sdk/server-second-look/provenance.json",
+      "bytes": 2803,
+      "sha256": "00d5dfb0debf9db071617d8e0f2a2ddd493d17e47f28ac4680b8f1ddc90685c0"
+    },
+    {
+      "path": "wallet-sdk/source-manifest.json",
+      "bytes": 22796,
+      "sha256": "1b08019e7acc088462a274ef60da165e5c74bfb425f9275a873d7a31002ce29a"
+    },
+    {
+      "path": "wallet-sdk/validation-frame-tests.txt",
+      "bytes": 2831,
+      "sha256": "e2aed5f5ce952cd20e8217ed4fd98cc5ba4f710af999981312916a7399d56ff5"
+    }
+  ]
+}

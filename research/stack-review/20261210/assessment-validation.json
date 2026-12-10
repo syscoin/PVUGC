@@ -1,0 +1,11 @@
+{
+  "schema": "patch-risk-assessment.schema.json",
+  "source": "installed codex-security plugin 0.1.15",
+  "schema_sha256": "62ae051695104c9fc6237f189f8f1c3d99de7a7f37d899614c24a8b0d0306b3f",
+  "schema_validated": [
+    "assessments/legacy-era-28.json",
+    "assessments/os-28.json",
+    "assessments/pali-1653.json"
+  ],
+  "semantic_validator": "unavailable: patch-risk-validation command absent; no semantic-validator pass claimed"
+}

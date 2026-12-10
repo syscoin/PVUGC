@@ -1,0 +1,46 @@
+{
+  "tag": "v0.24.4",
+  "commit": "d22deb8a5ba6ab96296a913d34934d6af27b6909",
+  "sources": [
+    {
+      "k": "legacy",
+      "path": "contracts/src/zksys/ZkSysGasTank.sol",
+      "ref": "d22deb8a5ba6ab96296a913d34934d6af27b6909",
+      "sha": "68e928b817d3e391a8bf99ea23849256cd382a77",
+      "url": "https://github.com/syscoin/zksync-os-server/blob/d22deb8a5ba6ab96296a913d34934d6af27b6909/contracts/src/zksys/ZkSysGasTank.sol",
+      "characters": 10440,
+      "verified_git_blob": true,
+      "local_sha256": "6648675cd0d6b1918d4076d9d0e34d4e9d0ef682677f639a750dc0fa05f35836"
+    },
+    {
+      "k": "legacy",
+      "path": "lib/revm_consistency_checker/src/syscoin_gas_tank.rs",
+      "ref": "d22deb8a5ba6ab96296a913d34934d6af27b6909",
+      "sha": "4da850d324b2849f35c05c486d002ac30e21e0f4",
+      "url": "https://github.com/syscoin/zksync-os-server/blob/d22deb8a5ba6ab96296a913d34934d6af27b6909/lib/revm_consistency_checker/src/syscoin_gas_tank.rs",
+      "characters": 37795,
+      "verified_git_blob": true,
+      "local_sha256": "d0273b2ca096d610676cc37d857d824808fc592f4ef657ceb17f786f3e41db22"
+    },
+    {
+      "k": "legacy",
+      "path": "contracts/src/zksys/SyscoinZKSYSToken.sol",
+      "ref": "d22deb8a5ba6ab96296a913d34934d6af27b6909",
+      "sha": "725a90095eec10ec8fceece1ac451425748c051a",
+      "url": "https://github.com/syscoin/zksync-os-server/blob/d22deb8a5ba6ab96296a913d34934d6af27b6909/contracts/src/zksys/SyscoinZKSYSToken.sol",
+      "characters": 4839,
+      "verified_git_blob": true,
+      "local_sha256": "d1a4d5d71a5295f348e0f3e0e419c3c908d87197800c8e158d9ef7e25b6e8db1"
+    },
+    {
+      "k": "legacy",
+      "path": "integration-tests/test-contracts/test/ZkSysGasTank.t.sol",
+      "ref": "d22deb8a5ba6ab96296a913d34934d6af27b6909",
+      "sha": "6aec6a36ddf59f7d3c79672b509928f5e65985cd",
+      "url": "https://github.com/syscoin/zksync-os-server/blob/d22deb8a5ba6ab96296a913d34934d6af27b6909/integration-tests/test-contracts/test/ZkSysGasTank.t.sol",
+      "characters": 35921,
+      "verified_git_blob": true,
+      "local_sha256": "339bd2893966b02e9f2c9db4686c865beb4d8a0c42514091026d6878d527b989"
+    }
+  ]
+}

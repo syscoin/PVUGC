@@ -1,0 +1,445 @@
+[
+  {
+    "k": "os",
+    "path": "AGENTS.md",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "b12510385db9d6f9da15701c6f79488183eb5876",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/AGENTS.md",
+    "characters": 8183,
+    "local_sha256": "39fcbbe6d67edc34a1a58350804c2e07ec28901d4736d7846dbd8e72ddd05cb7",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "AGENTS.md",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/AGENTS.md",
+    "characters": 2145,
+    "local_sha256": "0f8f6b261a3b83347cff01e5c17c307bc5dadb5f293c005fe09514319fc63c47",
+    "verified_git_blob": false,
+    "symlink_target": "CLAUDE.md",
+    "resolved_blob_sha": "6b30f772dea51540693a2458e904be9760cd45f4",
+    "verified_resolved_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "docs/zksys-frame-fee-tank.md",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "0922b68807d765aff2f4da3b78ed0cb11bf12348",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/docs/zksys-frame-fee-tank.md",
+    "characters": 6636,
+    "local_sha256": "a796fede6b1fe8bb1d26b050a64a30963610b75d073f57bec0088c0d32a5a0f5",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "zk_ee/src/system/frame_context/fee_tank.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "ab44c1d41c5cb6df6775b4409e88436bc23ab24b",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/zk_ee/src/system/frame_context/fee_tank.rs",
+    "characters": 24740,
+    "local_sha256": "a26605eba99bec5df6692707333f5fe1ed0adddfb259815b35c683d474ff72e4",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/frame_validation/body.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "245357be06860eb33f8248171434de77d5f09df5",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/frame_validation/body.rs",
+    "characters": 15514,
+    "local_sha256": "46d7fbf2f932d6efc5fa76e071881e7f44a880b58c652725d20dd840406c7601",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/frame_validation.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "504bdfccb4db8c5dbef4e671574ff3a9534e5c2c",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/frame_validation.rs",
+    "characters": 16161,
+    "local_sha256": "465c1833c4c5f90f5f16cba4651ddc39ad52c17b172a1032c004e633d714f033",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/multivm/src/frame_fee_admission.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "9b4c4ab6d395a541ed2f21095c4e0981991a4cdd",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/multivm/src/frame_fee_admission.rs",
+    "characters": 15705,
+    "local_sha256": "c82a635e163170f7fd4159b5d7a5c942b6651a2495a631d7382780d94ef67742",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "docs/src/design/v33_frame_bootstrap.md",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "824ac2fda1df74e1ed790ff405c4d5e6b3aab60e",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/docs/src/design/v33_frame_bootstrap.md",
+    "characters": 10622,
+    "local_sha256": "00b8576c06790b877fa4d390018e101ed8fe15b04682e5d8bbe118e8f2cd25c6",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/rpc/src/eth_call_handler.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "fd2a7feca6fa03f7686ce36fd33d53bb5dde7729",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/rpc/src/eth_call_handler.rs",
+    "characters": 33170,
+    "local_sha256": "96c6e9f3c8545a22e68e5f89c0eee3d81b8d51d06636b6c9bffdea3223781104",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/rpc/src/tx_handler.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "a2f360909be72c858d3f1a76fced756147be53cb",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/rpc/src/tx_handler.rs",
+    "characters": 27663,
+    "local_sha256": "8b79c431a293b5b237a2d8088d22ab090799251af36bc9c45964406ebe2fb92c",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_system/src/system_implementation/caches/generic_pubdata_aware_plain_storage.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "447e680e2415570788766233ab7ac9e67ad3e173",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_system/src/system_implementation/caches/generic_pubdata_aware_plain_storage.rs",
+    "characters": 39790,
+    "local_sha256": "5b82866f7f39e113a0e5cce9757c347f8922cf3feb8864402b1efc4dd31ed447",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "evm_interpreter/src/instructions/frame.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "05b2de7399cb5c40d69392280436f7a538e45cbd",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/evm_interpreter/src/instructions/frame.rs",
+    "characters": 10941,
+    "local_sha256": "af7f12eca6fd9e6468b8df5be6052d53f6b84ed3417a23a65825763aac79534b",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/block_flow/zk/receipt/frame.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "9290d13c4d12449b50b4566709e653edd8a053cf",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/block_flow/zk/receipt/frame.rs",
+    "characters": 11239,
+    "local_sha256": "cac7164e4b452e87118ce787d4db6d217b96610de72d7752eead34aa288e6beb",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/frame_validation/ordinary.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "e0a43d86c5db7843d6820ecbbd846fd5f5400cbc",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/frame_validation/ordinary.rs",
+    "characters": 9559,
+    "local_sha256": "ebfb659b2f1439d7f82e41804f932d859f24397bed4b74ad5f2071fd2fb968de",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/mod.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "3790a8f01af9abbebca3c2fad9727091e199aeed",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/mod.rs",
+    "characters": 7849,
+    "local_sha256": "a3144cd05042343427058ad56b8863c4beb8e9c306596b0fc24e78a7365869b3",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/transaction_flow/zk/mod.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "882623222418d29a8cabff3de707f9fbd3ae2356",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/transaction_flow/zk/mod.rs",
+    "characters": 43190,
+    "local_sha256": "00f16d626474c5513cf9fccdfeebb65c8ee83362430f979e9db8ff4e0d4f1a0d",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "docs/not-a-bug.md",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "155e9cd9cd9eb7e63ca5792fb7e8e12c0648458d",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/docs/not-a-bug.md",
+    "characters": 2393,
+    "local_sha256": "dd4d811fbea9b3ac88b297ff3335e0801cd45addf63db42aed931dd0779f2b78",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/types/src/block_output.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "8c00d098415d05180648860c415d840847ddb292",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/types/src/block_output.rs",
+    "characters": 15964,
+    "local_sha256": "48361899f7a6dbe9fe3e84acc18c393f14b29381f2eaa3b93dd25e574d2e8e96",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/types/src/receipt/frame.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "16ca1f7a26ee82edf47b67974667a9d9efd16eef",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/types/src/receipt/frame.rs",
+    "characters": 10245,
+    "local_sha256": "97c7920c39c79d1e4c1942dda195f7ca3e841f604b0f4a4d4580e3dd83d2e9bd",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/types/src/frame_fee.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "ef51391dd951ec6acfd0d8656f2815acc674164e",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/types/src/frame_fee.rs",
+    "characters": 1924,
+    "local_sha256": "2787e99d03388b1182d35a796ce26d954a6a6c1744ed891bd68b46cf629644f6",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/storage_api/src/model.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "634d6932c601b83025218c51c8fc6c88f49b22b6",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/storage_api/src/model.rs",
+    "characters": 14723,
+    "local_sha256": "bfd941a04178b7397721a7ef9efebb9b849ab14023cc3ac46fc6790710535dad",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/rpc/src/pending_parent.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "8f9923542a9be35fb56b737cdb1fe0b6bcb63eb9",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/rpc/src/pending_parent.rs",
+    "characters": 2994,
+    "local_sha256": "e34e278f305669922efa8196968843c7173e6c7061aa3ea06c263266c032de8f",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/transaction/rlp_encoded/frame_wire/constraints.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "99ff92bdef6f18c0b5cbc8b29c5cda3d0d3b9da9",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/transaction/rlp_encoded/frame_wire/constraints.rs",
+    "characters": 7327,
+    "local_sha256": "36a6c690dfb3fed639d28a2ed6ab1796f14112483ca3aa191017730cc3547963",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/transaction/rlp_encoded/frame_wire/profile.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "931fa179befaa590b9be6084f3c25c4dfa1113ff",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/transaction/rlp_encoded/frame_wire/profile.rs",
+    "characters": 2243,
+    "local_sha256": "aed68c5f590da38aa45731f9aabdf97ac9bca0b1a255de318b044134467977c4",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "zk_ee/src/system/frame_context.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "860f30f6a86f78ed58d9f9add11e7fe14daa9af3",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/zk_ee/src/system/frame_context.rs",
+    "characters": 4102,
+    "local_sha256": "adc898cea7634a21b6dc5c657e3c72679411b9a20f13c5bcf120df39d17701f7",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "zk_ee/src/system/frame_context/storage.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "f2aa0d40a3dc6520acf15433969468a0f7a32edc",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/zk_ee/src/system/frame_context/storage.rs",
+    "characters": 6336,
+    "local_sha256": "18234b4e4d564169a4e654ec5e0687d21cbecb0b4d3056da093c7b25c45dc55e",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_system/src/system_implementation/system/mod.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "b4b157ee9b6c215092198406ec4a2507b2231a2c",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_system/src/system_implementation/system/mod.rs",
+    "characters": 8185,
+    "local_sha256": "582f4080bf3a6b6773ff2b6fe07a16d12513184a4a021fb1168e837b47389425",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "forward_system/src/run/result_keeper.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "b766baf61c39b0270f42ce157ca18f8ed8f86479",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/forward_system/src/run/result_keeper.rs",
+    "characters": 10004,
+    "local_sha256": "647701ad987acac5f43de0d7b03161a9d13c4d91727ae09556bfeec829f932ac",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "forward_system/src/run/interface_impl.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "498d15f06c0475b95965fbae06555855cb02ef0c",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/forward_system/src/run/interface_impl.rs",
+    "characters": 6122,
+    "local_sha256": "e4d44ac6134c72976b7c7cdaaa4ce75b698d3c42f33de0c8ad2d4c9e41c71a31",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/types/src/transaction/frame.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "a329738d76c847fb15b5fbf3e001e85889cc3299",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/types/src/transaction/frame.rs",
+    "characters": 17092,
+    "local_sha256": "449ff9f9e84683b55f7b431fe6c5a755a85819f2ae61a7c88ae04e81895c4eed",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/multivm/src/lib.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "241b7bdd5f24583450598a0edd16162b87676d92",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/multivm/src/lib.rs",
+    "characters": 16019,
+    "local_sha256": "a847a0962edd15056a26c0a66e1e0a6fa0be8cb810870870e4b5a2915c69d5e8",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/rpc/src/private_payments.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "ccd7e958177559d73619c7123026993f255bcb8d",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/rpc/src/private_payments.rs",
+    "characters": 9196,
+    "local_sha256": "82859353b15b3fee72638ffba2eb909aa1a8453d58181503d4330af6c22790af",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/rpc/src/estimate_tank_fixture.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "176128079f15e8531bea33fe472f7dfb09d42e11",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/rpc/src/estimate_tank_fixture.rs",
+    "characters": 20852,
+    "local_sha256": "803af988e7bf20a0a9b8c339b974edddf24e25c7aff670cf315bf1ec0001ad3e",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "api/tests/frame_contract_vm.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "6b4eff3e8b1a15e30db4fcc115531cdbac8e30b5",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/api/tests/frame_contract_vm.rs",
+    "characters": 31386,
+    "local_sha256": "8da767d5ffc93006a4e3052fb8e5be2b446b89e36d0a2574ebf6b4858f316319",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "contracts/yul/pali/PaliFrameAccount.yul",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "1a6075559b1d4e3994fa6be87628eff68a3c1c11",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/contracts/yul/pali/PaliFrameAccount.yul",
+    "characters": 8756,
+    "local_sha256": "ca2b792e20be90e2f301ca463478323f45a67870aa39a2e0f3aae80367b7e7fb",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "contracts/yul/pali/PaliFrameAccountProxy.yul",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "aee87c33165c70a754c33fd6ea4106396429b2ec",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/contracts/yul/pali/PaliFrameAccountProxy.yul",
+    "characters": 1061,
+    "local_sha256": "e8f21895b3cf55946f7d00a4018c8c0c861071ca9f4911176c7c4a387de1d119",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "contracts/src/pali/PaliFrameRecovery.sol",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "cf1b2585d7a713584fd7af3db1e330888de07dd9",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/contracts/src/pali/PaliFrameRecovery.sol",
+    "characters": 4022,
+    "local_sha256": "6068ab9f01b446e08fbb955ccfa00750e3d0a8f26912ce21bfdf5919623d7429",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_system/src/system_implementation/system/io_subsystem.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "115bf4d83295db5bf3c1c8a02c8d437d72af6f40",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_system/src/system_implementation/system/io_subsystem.rs",
+    "characters": 34347,
+    "local_sha256": "b74a254c56d97d92776ee450485acfb3138c6ec73955ce7f686beb6258223345",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/block_flow/zk/tx_loop.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "d1630609e1e775ea1bbdbc1911b53043da746ec9",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/block_flow/zk/tx_loop.rs",
+    "characters": 20474,
+    "local_sha256": "3eb0cb05e20b403088ed72c1a3484fc0ff88f4b900cbe701f1bbacc3bbb65414",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/sequencer/src/execution/execute_block_in_vm.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "df857f5b56f9b6dd457d39490fad4c260dacbd3e",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/sequencer/src/execution/execute_block_in_vm.rs",
+    "characters": 30273,
+    "local_sha256": "bdbb1c5da8df902d741b3eabceaa553a760df44898ed03466f3e49d9a1d95183",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/network/src/wire/replays/impls.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "b23d55c53854fc147c85d0fad12456cd41747026",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/network/src/wire/replays/impls.rs",
+    "characters": 9811,
+    "local_sha256": "11d5598a58e8beef6f31288f035feabc555fa163e9e93dc44a9d1cd4cdf9a37b",
+    "verified_git_blob": true
+  },
+  {
+    "k": "server",
+    "path": "lib/rpc/src/simulate.rs",
+    "ref": "134a28c912cc3e5a4f44571fc8324be3e9714ead",
+    "sha": "2030f705b0e2921c0ad55e4e828a3f5b1445e57e",
+    "url": "https://github.com/syscoin/zksync-os-server/blob/134a28c912cc3e5a4f44571fc8324be3e9714ead/lib/rpc/src/simulate.rs",
+    "characters": 28466,
+    "local_sha256": "8a2619c4b99ed296cd0efc0daaf2c27d87416afac2298d5cf65a7957a4431c3e",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "basic_bootloader/src/bootloader/transaction_flow/zk/validation_impl.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "87e7446fc5849abd482b8e04bf17f7b6c5b1b3f2",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/basic_bootloader/src/bootloader/transaction_flow/zk/validation_impl.rs",
+    "characters": 31027,
+    "local_sha256": "e9067187c484a8e804cb2a86e4f61af3de265bde0280fa0a6da79af9fca4a820",
+    "verified_git_blob": true
+  },
+  {
+    "k": "os",
+    "path": "zk_ee/src/system/mod.rs",
+    "ref": "d093bc08aab366e7dd1015229c441d8bf040ec12",
+    "sha": "f861876b048e46c492c578b6ec921c93a6ebdd5b",
+    "url": "https://github.com/syscoin/zksync-os/blob/d093bc08aab366e7dd1015229c441d8bf040ec12/zk_ee/src/system/mod.rs",
+    "characters": 18844,
+    "local_sha256": "a806a227005f5978d115b41ab426555a15f3c65ac5fd24c654956da819b9360b",
+    "verified_git_blob": true
+  }
+]

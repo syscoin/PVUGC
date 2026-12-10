@@ -1,0 +1,74 @@
+[
+  {
+    "repository": "syscoin/zksync-os",
+    "ref": "98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c",
+    "path": "basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/da_commitment_generator/syscoin_commitment_generator.rs",
+    "local_path": "native-gas/os-perf/28/basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/da_commitment_generator/syscoin_commitment_generator.rs",
+    "git_blob_sha": "d3dfe89f1c5e81b1cf66fd8febac4691bdef7b41",
+    "url": "https://github.com/syscoin/zksync-os/blob/98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c/basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/da_commitment_generator/syscoin_commitment_generator.rs",
+    "local_git_blob_sha": "d3dfe89f1c5e81b1cf66fd8febac4691bdef7b41",
+    "sha256": "e7c0d798e1342c2da94c6ddb63a11a1fdd07964ab16379bf8df233866a9d6558",
+    "verified": true,
+    "local_copy_correction": "Removed one tool-added trailing LF; resulting bytes match upstream Git blob."
+  },
+  {
+    "repository": "syscoin/zksync-os",
+    "ref": "98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c",
+    "path": "proof_running_system/src/system/bootloader.rs",
+    "local_path": "native-gas/os-perf/28/proof_running_system/src/system/bootloader.rs",
+    "git_blob_sha": "c53469fabed812f6328334208bec42c1f124c355",
+    "url": "https://github.com/syscoin/zksync-os/blob/98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c/proof_running_system/src/system/bootloader.rs",
+    "local_git_blob_sha": "c53469fabed812f6328334208bec42c1f124c355",
+    "sha256": "f98fe82cfcd8984454d66b500692c2f22433b84c184f0117b387ebf4720da3fd",
+    "verified": true,
+    "local_copy_correction": "Removed one tool-added trailing LF; resulting bytes match upstream Git blob."
+  },
+  {
+    "repository": "syscoin/zksync-os",
+    "ref": "98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c",
+    "path": "proof_running_system/src/system/mod.rs",
+    "local_path": "native-gas/os-perf/28/proof_running_system/src/system/mod.rs",
+    "git_blob_sha": "4bf75de75eb540c03eafe4a43959e9ece0a6a259",
+    "url": "https://github.com/syscoin/zksync-os/blob/98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c/proof_running_system/src/system/mod.rs",
+    "local_git_blob_sha": "4bf75de75eb540c03eafe4a43959e9ece0a6a259",
+    "sha256": "43a82ea053e18c1900ba26f351db4ac5a8867487a8a93e773312f57222a765aa",
+    "verified": true,
+    "local_copy_correction": "Removed one tool-added trailing LF; resulting bytes match upstream Git blob."
+  },
+  {
+    "repository": "syscoin/zksync-os",
+    "ref": "98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c",
+    "path": "proof_running_system/src/talc/mod.rs",
+    "local_path": "native-gas/os-perf/28/proof_running_system/src/talc/mod.rs",
+    "git_blob_sha": "bb6dda92d86e716dd816784acad01f1bd94444cf",
+    "url": "https://github.com/syscoin/zksync-os/blob/98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c/proof_running_system/src/talc/mod.rs",
+    "local_git_blob_sha": "bb6dda92d86e716dd816784acad01f1bd94444cf",
+    "sha256": "0188915c355b0c2a99f9301f3a2e3101ee2a5b067efcf57875ad6d7ecc95f359",
+    "verified": true,
+    "local_copy_correction": "Removed one tool-added trailing LF; resulting bytes match upstream Git blob."
+  },
+  {
+    "repository": "rust-lang/rust",
+    "ref": "771916f9028e7fe56d2685f2c4f698de5d7d6a45",
+    "path": "library/alloc/src/raw_vec/mod.rs",
+    "local_path": "native-gas/rust/library/alloc/src/raw_vec/mod.rs",
+    "git_blob_sha": "5d4ad3ac4bf98b49c3bdaedefa9c791095799d50",
+    "url": "https://github.com/rust-lang/rust/blob/771916f9028e7fe56d2685f2c4f698de5d7d6a45/library/alloc/src/raw_vec/mod.rs",
+    "local_git_blob_sha": "5d4ad3ac4bf98b49c3bdaedefa9c791095799d50",
+    "sha256": "cda0e96514e65a55b8ed559b02b7bc5f2dcb7854695a501ac0b03b0eeab0361c",
+    "verified": true,
+    "local_copy_correction": "Removed one tool-added trailing LF; resulting bytes match upstream Git blob."
+  },
+  {
+    "repository": "rust-lang/rust",
+    "ref": "771916f9028e7fe56d2685f2c4f698de5d7d6a45",
+    "path": "library/alloc/src/vec/mod.rs",
+    "local_path": "native-gas/rust/library/alloc/src/vec/mod.rs",
+    "git_blob_sha": "a619aa6e5427bf6a4c9ce83af9fb603c2a4c617f",
+    "url": "https://github.com/rust-lang/rust/blob/771916f9028e7fe56d2685f2c4f698de5d7d6a45/library/alloc/src/vec/mod.rs",
+    "local_git_blob_sha": "a619aa6e5427bf6a4c9ce83af9fb603c2a4c617f",
+    "sha256": "b4c0a69a2995480dea6946a57b329c21099e429f603430b405a04b7ca1066159",
+    "verified": true,
+    "local_copy_correction": "Removed one tool-added trailing LF; resulting bytes match upstream Git blob."
+  }
+]

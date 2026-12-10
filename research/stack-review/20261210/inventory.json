@@ -1,6 +1,160 @@
 {
-  "captured_at": "2026-12-10",
-  "scope": "Open PR inventory, not blanket qualification",
+  "captured_at": "2026-12-10 17:21:08 UTC",
+  "scope": "Open-PR inventory and refreshed head/base identities; not blanket qualification",
+  "repositories": [
+    {
+      "repository": "syscoin/syscoin",
+      "count": 19
+    },
+    {
+      "repository": "syscoin/go-ethereum",
+      "count": 4
+    },
+    {
+      "repository": "syscoin/zksync-os",
+      "count": 29
+    },
+    {
+      "repository": "syscoin/zksync-os-server",
+      "count": 45
+    },
+    {
+      "repository": "syscoin/zksync-airbender",
+      "count": 8
+    },
+    {
+      "repository": "syscoin/era-contracts",
+      "count": 13
+    },
+    {
+      "repository": "syscoin/pali-wallet",
+      "count": 25
+    },
+    {
+      "repository": "syscoin/syscoinjs-lib",
+      "count": 1
+    },
+    {
+      "repository": "syscoin/syscointx-js",
+      "count": 2
+    },
+    {
+      "repository": "syscoin/coinselectsyscoin",
+      "count": 1
+    },
+    {
+      "repository": "syscoin/syscoin-bridge",
+      "count": 3
+    },
+    {
+      "repository": "syscoin/sysethereum-contracts",
+      "count": 24
+    },
+    {
+      "repository": "syscoin/blockbook",
+      "count": 4
+    },
+    {
+      "repository": "syscoin/sysnode-backend",
+      "count": 1
+    },
+    {
+      "repository": "syscoin/sysnode-info",
+      "count": 4
+    },
+    {
+      "repository": "syscoin/dapp-portal",
+      "count": 1
+    },
+    {
+      "repository": "syscoin/zksys-bridge",
+      "count": 1
+    },
+    {
+      "repository": "sidhujag/sysweb3",
+      "count": 9
+    },
+    {
+      "repository": "syscoin/airbender-platform",
+      "count": 3
+    },
+    {
+      "repository": "syscoin/rustcrypto-elliptic-curves",
+      "count": 2
+    },
+    {
+      "repository": "syscoin/reth",
+      "count": 1
+    },
+    {
+      "repository": "syscoin/zksync-era",
+      "count": 4
+    },
+    {
+      "repository": "syscoin/rustcrypto-traits",
+      "count": 1
+    },
+    {
+      "repository": "syscoin/PVUGC",
+      "count": 2
+    },
+    {
+      "repository": "syscoin/sys-docs",
+      "count": 17
+    },
+    {
+      "repository": "syscoin/sysweb3",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/syscoinwire",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/pali-mobile",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/zksys-e2e",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/zksync-airbender-prover",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/zkos-wrapper",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/zksync-crypto",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/zksync-protocol",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/NEVMRegistry",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/website",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/bitcoin_da_client",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/descriptors",
+      "count": 0
+    },
+    {
+      "repository": "syscoin/research",
+      "count": 0
+    }
+  ],
   "pull_requests": [
     {
       "repository": "syscoin/syscoin",
