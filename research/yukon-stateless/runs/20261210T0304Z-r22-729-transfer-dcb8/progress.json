@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "checkpointed_unqualified",
   "sourceHead": "69ad19fbe739ddba6fd025f931e47b87af3c341b",
   "upstream": "0c97626d3503db7632b342a234f85d229a2f7b13",
   "contract": "0c97626d3503db7632b342a234f85d229a2f7b13",
@@ -12,5 +12,14 @@
     "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/729#issuecomment-7573491469"
   },
   "supersededR19": true,
-  "plan": "Inspect exact verified #729 packed data, reuse checked existing decoder proof structure to optimize keygen/sign/verify. Focus on table codec split and non-moving edits. No duplicate active R20 builds. Check toolchain availability and save exact candidate or scoped obstruction."
+  "plan": "Inspect exact verified #729 packed data, reuse checked existing decoder proof structure to optimize keygen/sign/verify. Focus on table codec split and non-moving edits. No duplicate active R20 builds. Check toolchain availability and save exact candidate or scoped obstruction.",
+  "candidate": {
+    "S": 2760,
+    "A": 24526,
+    "C": 552000,
+    "score": 185220489166,
+    "verified": false
+  },
+  "model_passed": true,
+  "next": "Recheck verified floor; compile exact patch if still winning; audit and submit only after qualification."
 }

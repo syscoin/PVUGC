@@ -143,3 +143,8 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## R21 — byte-cursor proof bridge (partial)
 
 [Report and Lean draft](runs/20261210T0202Z-r21-proof-bridge-6e94/REPORT.md). R19 unchanged. Discovered that upstream symRun's subKey align8 obligations are false on unaligned byte cursors (245/280 and 2106/2407 byte reads). Exact ten-block replay passes and all containing aligned words stay above input frame. Draft checkedStep/checkedRun using trusted ordinaryStep and conditional overlay lifting; OverlayStepGoal, public run, suffix/certificate not kernel checked. Official #721 unchanged; #742 lower claim unscored. No verified improvement. Supported Lean runner needed; no upstream submission.
+
+
+## R22 — verified #729 supersedes R19
+
+[Report](runs/20261210T0304Z-r22-729-transfer-dcb8/REPORT.md). Verified floor S2760 A24532; R19 A27859 no longer wins. Exact R22 draft A24526 (six program bytes), finite model passed; complete Lean build, audit, policy, and official verification pending. Preserve concurrent R20 work. No upstream submission.
