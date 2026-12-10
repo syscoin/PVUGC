@@ -1,21 +1,58 @@
 {
-  "status": "active",
-  "partition": "independent review of remaining finite arithmetic and dependency risks; no shared compiler",
-  "observed_head": "4cc9983253c54efacc564419f46e578b60a376bc",
+  "status": "complete_independent_wip",
+  "observed_head": "50c56cc9409fd7dc32a422b775189891866fd5a6",
   "baseline": {
     "pr": 736,
     "S": 2760,
     "A": 23657,
     "C": 552000,
-    "score": 185220488297,
-    "contract": "8ceddce3ee176a4e2f0bfd999476b87027d0609a"
+    "score": 185220488297
   },
   "candidate": {
     "S": 2760,
     "A": 23418,
     "C": 552000,
-    "full_certificate_checked": false,
-    "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90"
+    "score": 185220488058,
+    "full_certificate_checked": false
   },
-  "plan": "Latest active owner is diagnosing PairEJ3. Avoid duplicating it; inspect sibling finite arithmetic checks for resource-bounded decomposition and independent exact arithmetic. Shared workspace not mounted. Preserve proposal with precise limitations."
+  "test": {
+    "source_pin": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+    "source_blobs": {
+      "PairEJ5": "81e19d85f568ff9951a825d9cfce9e58397cdfad",
+      "PairED": "8b4f8b95d4a7f74923a6cdea6c1e7a56e6726cda"
+    },
+    "generated_modules": 46,
+    "cells": 36,
+    "slot_comparisons": 288,
+    "boolean_aggregation_cases": 510,
+    "guard": {
+      "weights": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1434,
+        1024,
+        1024,
+        1024,
+        1434,
+        1024,
+        1024,
+        1024,
+        1434,
+        1024,
+        1024,
+        1024
+      ],
+      "sum": 17614,
+      "required_integer": "8527221209131130654241306389646206154115081496354570645059001634263886041303675795110027383411555539520666407221604101388211324023233564062344516027461664769",
+      "bit_length": 522,
+      "allowed_B560": "3773962424821541352241554580988268890916921220416440428376206300245624162392148852086126725177658767541468375030763844899770584629924792632561434251432696043649395326977",
+      "passes": true
+    },
+    "kernel_checked": false,
+    "scope": "Static source transformation and independent integer guard only; no actual cell truth checks."
+  },
+  "report": "research/yukon-stateless/runs/20261210T0555Z-r27-memory-review-9f2c/REPORT.md",
+  "next": "Use this decomposition only if unsplit PairEJ5 hits memory guard; preserve active owner."
 }
