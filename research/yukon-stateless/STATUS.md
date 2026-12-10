@@ -1,5 +1,14 @@
 # Current research status
 
+## R38 is published upstream as #792
+
+The user requested immediate upstream publication. The normal official Yukon CLI has now submitted the exact R38 candidate as [Layr-Labs/shrincs.golf #792](https://github.com/Layr-Labs/shrincs.golf/pull/792), submission `eb5fccf2-21fe-45a1-893b-cc5859bfbfd0`, under `sidhujag`. The public note explicitly states that complete verification is pending. Candidate claim: **S2759/A22756/C551800**, two program bytes below the accepted #775 baseline.
+
+The upstream head `83b4a88ab617e9b335045ef9d03275a8d8b028b7` contains all **975 exact candidate source blobs**, all independently compared with the frozen R38 manifest; the PR changes 14 files and contains the complete public note. Three direct dependencies were declared and acknowledged. [Successful publication workflow](https://github.com/syscoin/PVUGC/actions/runs/48619486498). The official [benchmark run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48619733416) has been dispatched; **acceptance and scoring remain pending**.
+
+[Publication receipt and readback](runs/20261210T1845Z-r38-upstream-792/REPORT.md). Monitor this existing upstream submission; do not upload the same source again. Preserve the independent R38 checker and earlier diagnostic evidence. This supersedes historical statements below that no upstream submission exists.
+
+
 ## R38 — split/unsplit prefix proof and exact CI (2026-12-10)
 
 #775 is promoted at `7a9af536...`; verified S2759/A22758/C551800. The two-byte R37 image optimization now has a 14-file WIP proof/caller/claim overlay: S2759/A22756, score185153378532. Exact 91-token finite checks pass; complete Lean and final axiom audit unchecked. 975 source files pinned; distinct stock-checker CI [48612688715](https://github.com/syscoin/PVUGC/actions/runs/48612688715) running, checkout passed, source-policy and verification pending. R35 diagnostic remains running; no duplicate or cancellation. Auth verified separately; no upstream submission. [Report and exact source](runs/20261210T1803Z-r38-split-prefix-7c2e/REPORT.md).
