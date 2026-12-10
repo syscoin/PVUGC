@@ -8,11 +8,11 @@ Phase: beat the live officially verified Yukon record; historical structural res
 
 Beat the live verified full-track score, even by a one-byte signature saving or a same-size program-byte tiebreak. The original <=2499-byte goal is a stretch goal. The user authorizes normal upstream submission of a qualifying, fully checked result, not merging or promotion. Prioritize proven upstream constructions and maintain all security/resource requirements. Historical notes below retain their original scope and targets.
 
-## Leading repair target
+## Historical structural repair target (stretch research)
 
 | Item | Current evidence |
 |---|---|
-| Strict goal | At most 2,499 complete signature bytes |
+| Historical stretch goal | At most 2,499 complete signature bytes |
 | Primary layout | 2,490-byte asymmetric few-time-signature format/cost model |
 | Alternate screened layout | 2,474 bytes; no security pass |
 | Structural saving | 46 few-time edge values reduced to 29; four outer layers and 36 Merkle values retained |
@@ -134,3 +134,7 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## R19 — promoted 2760-byte source, sparse-table loader
 
 [Report and executable evidence](runs/20261210T0004Z-r19-promoted-c18f/REPORT.md). Official #721 verified S=2760 A=31804 C=552000, score 185220496444 at 3b7c5ade. New loader on keygen/sign preserves exact post-entry state in isolated RV64 subset emulation, including all 16MiB memory and registers; raw 768/6160 bytes compress to 280/2407 plus 148-byte loader each. Candidate S=2760 A=27859 (3945 program-byte saving), projected score 185220492499; extra startup cycles 7489/60271. No whole-program replay, proof transport or full Lean verification, no upstream submission. #736 claims lower A but is unscored. Old 2761 candidates obsolete. Next exact cycle margin and trace preservation, supported verifier. Historical baselines untouched.
+
+## R20 — exact R19 qualification follow-up
+
+[Report, proof goals and executed trace](runs/20261210T0105Z-r20-qualification-9b27/REPORT.md). Unchanged R19 candidate; independent frame replay checks exact emitted instructions and no input access. Conditional sign termination margin 3,044,130,596 cycles. Proposed Lean suffix and arithmetic goals remain unchecked; full Steps prefix and certificate transport missing. No verified improvement or submission. Current priority is finishing qualification on a supported runner, not another unproved size variant. #739 claims smaller A but no accepting receipt at start.
