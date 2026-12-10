@@ -4,6 +4,10 @@ Updated: 2026-12-10T07:18:40.482Z
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
+## R30 exact-source CI retarget and #768 proof portability
+
+[Replay and source port](runs/20261210T0900Z-r30-768-proof-port-42ad/REPORT.md): pending #768 S2759/A23210 uses the exact #760 table/decoder. R29's six-byte patch replays the original and patched startup (2005→2020 steps), including 64 nonzero-register cases per image. Preserved #768's additional eight-word zero-memory invariant in RodInit. Conditional A23204; no kernel or official check, not selected. The verified floor remains #738 S2760/A23394 at refresh. The previously queued CI request targeted an obsolete source. The existing unchanged isolated-checker workflow has now been retargeted to exact selected 91796… A23356 ([run 48510799333](https://github.com/syscoin/PVUGC/actions/runs/48510799333), queued); normal concurrency governs superseding the old job. No result yet. [CI receipt](runs/20261210T0900Z-r30-768-proof-port-42ad/ci-retarget-receipt.json). Active local build not disturbed.
+
 ## R29 independent finite witness repair
 
 [Exact defect, corrected WIP and portability evidence](runs/20261210T0800Z-r29-portability-67bc/REPORT.md): R28's unchecked Lean offset at index 93 was incorrectly 253; correct value 250 restores strict monotonicity. Original finite checks reject words 92/93; corrected checks pass all 96, 2017 loop/2020 startup steps. No new executable change or Lean pass. The fixed profile also encodes the three changed words of pending #760 (S2759), retaining 244 physical bytes, 253 logical bytes; conditional six-byte program reduction, unqualified. Current selected accepted-738 qualification unchanged.

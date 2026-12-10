@@ -1,0 +1,36 @@
+{
+  "source_research_commit": "f37334ddd5302a9f367ee1af5ad3a4faac69ac41",
+  "ci_head": "8f8de60244132bb73be4c4bc5b3a822f00c86179",
+  "candidate_git_tree": "6e467b80405456c1f301cd0b2f0ee2b261075e74",
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "workflow_blob_unchanged": "770d391959bcdcc70d93eb882797a1575c4be055",
+  "trusted_non_submission_root_entries_identical": 18,
+  "run": {
+    "id": 48510799333,
+    "url": "https://github.com/syscoin/PVUGC/actions/runs/48510799333",
+    "head": "8f8de60244132bb73be4c4bc5b3a822f00c86179",
+    "status": "queued",
+    "conclusion": null,
+    "created_at": "2026-12-10T09:04:33Z",
+    "updated_at": "2026-12-10T09:04:34Z",
+    "jobs": [
+      {
+        "id": 149028255107,
+        "status": "queued",
+        "runner": null,
+        "steps": 0
+      }
+    ]
+  },
+  "previous": {
+    "id": 48485951887,
+    "head": "cb87105a0bf5b67c313d9c4bedc2d403a5fe8bf0",
+    "status": "completed",
+    "conclusion": "cancelled",
+    "updated_at": "2026-12-10T09:04:44Z",
+    "source": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+    "note": "Old job was queued with no steps before expected-head update, subsequently started; normal workflow concurrency governs cancellation."
+  },
+  "whole_certificate_checked": false,
+  "official_acceptance": false
+}

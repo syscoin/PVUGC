@@ -194,24 +194,47 @@
       "full_certificate": false
     },
     "CI_verification": {
-      "run_id": 48485951887,
-      "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48485951887",
-      "head_sha": "cb87105a0bf5b67c313d9c4bedc2d403a5fe8bf0",
-      "status_last_observed": "pending",
-      "observation_utc": "2026-12-10T06:20:00.656633+00:00",
-      "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
-      "covers_current_source": false,
-      "official_yukon_acceptance": false,
-      "previous_run": {
-        "workflow_run_id": 48483624266,
-        "head_sha": "94459116971c5d26b072e928fcab81a1803f4f23",
-        "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
-        "final_status": "completed",
-        "conclusion": "cancelled",
-        "reason": "Superseded through normal workflow concurrency by the new exact source request; no verifier step had run",
-        "cancelled_at_utc": "2026-12-10T06:15:57Z"
+      "source_research_commit": "f37334ddd5302a9f367ee1af5ad3a4faac69ac41",
+      "ci_head": "8f8de60244132bb73be4c4bc5b3a822f00c86179",
+      "candidate_git_tree": "6e467b80405456c1f301cd0b2f0ee2b261075e74",
+      "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+      "workflow_blob_unchanged": "770d391959bcdcc70d93eb882797a1575c4be055",
+      "trusted_non_submission_root_entries_identical": 18,
+      "run": {
+        "id": 48510799333,
+        "url": "https://github.com/syscoin/PVUGC/actions/runs/48510799333",
+        "head": "8f8de60244132bb73be4c4bc5b3a822f00c86179",
+        "status": "queued",
+        "conclusion": null,
+        "created_at": "2026-12-10T09:04:33Z",
+        "updated_at": "2026-12-10T09:04:34Z",
+        "jobs": [
+          {
+            "id": 149028255107,
+            "status": "queued",
+            "runner": null,
+            "steps": 0
+          }
+        ]
       },
-      "note": "The queued CI request still targets preserved43c6. Root will publish a new exact-source request after this source checkpoint."
+      "previous": {
+        "id": 48485951887,
+        "head": "cb87105a0bf5b67c313d9c4bedc2d403a5fe8bf0",
+        "status": "completed",
+        "conclusion": "cancelled",
+        "updated_at": "2026-12-10T09:04:44Z",
+        "source": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+        "note": "Old job was queued with no steps before expected-head update, subsequently started; normal workflow concurrency governs cancellation."
+      },
+      "whole_certificate_checked": false,
+      "official_acceptance": false,
+      "run_id": 48510799333,
+      "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48510799333",
+      "head_sha": "8f8de60244132bb73be4c4bc5b3a822f00c86179",
+      "status_last_observed": "queued",
+      "source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+      "covers_current_source": true,
+      "official_yukon_acceptance": false
     },
     "upload_readiness": "The exact composition claims a38-byte program improvement, but its complete certificate/final axiom audit are pending. Normal Yukon sign-in absent; no upstream upload.",
     "submission_checkout_staged": true,
@@ -1041,5 +1064,22 @@
     "report": "runs/20261210T0800Z-r29-portability-67bc/REPORT.md",
     "evidence_commit": "ef307df9193dd2257352a7a0d3199283c43bb45e",
     "port_commit": "e1fab4f876e4aa3625c87953997c6f1ebb88fbb1"
+  },
+  "independent_r30": {
+    "run": "runs/20261210T0900Z-r30-768-proof-port-42ad",
+    "status": "complete_wip_not_kernel_checked",
+    "proof_port_commit": "dc6312aa1c03c110f74d0bc47091f49eb7e6afb8",
+    "candidate": {
+      "S": 2759,
+      "A": 23204,
+      "C": 551800,
+      "score": 185153378980,
+      "base": "59aa8001e7dd61fcb94edbe17555b74bd15ef35e",
+      "verified": false
+    },
+    "decoder_replay_passed": true,
+    "nonzero_register_cases_per_image": 64,
+    "source_scope": "Preserved #768's lower zero-memory invariant; no Lean check; selected candidate unchanged",
+    "ci_retarget_receipt": "runs/20261210T0900Z-r30-768-proof-port-42ad/ci-retarget-receipt.json"
   }
 }
