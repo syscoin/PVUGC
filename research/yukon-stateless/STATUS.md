@@ -1,8 +1,16 @@
 # Current research status
 
-Updated: 2026-12-10T07:18:40.482Z  
+Updated: 2026-12-10T10:12:00Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
+
+## R31 — verified 2,759-byte frontier and accepted-base transfer
+
+**Official open PR #751 is now verified** at S2759/A25180/C551800, score185153380956 ([accepting receipt](https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827)). Promoted master was still #738 at refresh; #751's official receipt is the lower verified floor. The earlier selected S2760/A23356 is now overtaken. Its source and component proofs remain historical evidence, not a winning result.
+
+The previous #749 padding idea has now been adapted into an exact six-file WIP overlay on accepted #751. Candidate S2759/A25178/C551800 (score185153380954), two own program bytes saved, unchanged signature construction and instruction words. All 96 decoder finite checks on both streams and 65 paired actual startup subset replays per image passed (2026→2036 cycles, same table/registers/frame). Updated the packed and restored tail constants, logical offsets and cost theorems. Lean proofs remain uncompiled; no whole certificate or upstream submission. [R31 report](runs/20261210T1004Z-r31-verified751-transfer-21b8/REPORT.md).
+
+The independent stock-checker job has been retargeted to exact R31, pinned by all 967 Git blob IDs, retaining the identical workflow and trusted non-submission contract. [New run](https://github.com/syscoin/PVUGC/actions/runs/48522448053) is queued; no runner steps or proof result observed. The obsolete S2760 job 48510799333 was cancelled by normal concurrency. The new preparation script records SHA256 during reconstruction and requires exact base and overlay blob identities; it has not executed here. #768 is still pending; its R30 six-byte patch may be preferable once accepted. #751 and #768 differ in only one common non-Machine source, but 115 common files overall; old S2760 security source reuse requires careful dependency invalidation. No access to active shared compiler path and no new authentication established. Preserve existing artifacts and coordinate retarget; no duplicate expensive process launched.
 
 ## R30 exact-source CI retarget and #768 proof portability
 
