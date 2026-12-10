@@ -1,0 +1,18 @@
+{
+  "status": "active",
+  "observed_head": "2a1ff720694358e302f739d9c54aac179254fea7",
+  "run": "runs/20261210T1004Z-r31-verified751-transfer-21b8/",
+  "verified_floor": {
+    "pr": 751,
+    "S": 2759,
+    "A": 25180,
+    "C": 551800,
+    "score": 185153380956,
+    "head": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827"
+  },
+  "promoted": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
+  "partition": "Check actual accepted #751 source against #768 and prior #749 byte optimization; identify portable proof and exact minimal accepted-base patch, preserve attribution and common proof continuity. No duplicate build; shared workspace inaccessible.",
+  "ci": "48510799333 queued at read; S2760 obsolete for ranking",
+  "next": "Fetch exact accepted keygen and related proof modules; replay padding trim and adapt proof if compatible; compare heavy proof dependencies and preserve next qualification inputs."
+}
