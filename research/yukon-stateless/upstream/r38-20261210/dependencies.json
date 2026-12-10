@@ -1,0 +1,18 @@
+[
+  {
+    "submissionId": "cc023e19-b7c0-42d5-9637-28d2aa38ed67",
+    "rationale": "Direct source baseline for R38. The source retains this entry's signature scheme, program images, proof framework and split/unsplit startup decoder except for the frozen fourteen-file prefix-dictionary overlay.",
+    "evidence": "PR #775 by abhay, accepted source 6f452db757df27e18b3406d1329dbd1a7e881b8c, promoted source 7a9af5365f950889022925a5482258f7a521ea47. Its accepted declaration is S=2759, A=22758, C=551800. R38 changes the shared startup data and associated proof source, declaring A=22756; complete verification remains pending."
+  },
+  {
+    "submissionId": "b813b94b-eb5c-4f07-b6b6-73ca58d63d55",
+    "rationale": "Historical source used to develop the prefix-dictionary extension and startup caller proofs before porting the invariant to the current baseline.",
+    "evidence": "PR #745 at fce6f70653e4b22ac2587a5040e8b982af950bba supplied the Q-table startup representation and decoder/caller integration used by the R25 component work. R38 ports the full-table dictionary invariant to #775's split/unsplit decoder. Historical checked components are distinguished from the unverified current port in the public note."
+  },
+  {
+    "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+    "rationale": "Original TailLZ proof source used to develop the first prefix-dictionary extension.",
+    "evidence": "PR #729 at 0c97626d3503db7632b342a234f85d229a2f7b13 supplied the Q-table startup representation and TailLZ proof. It credits stepsii for the 17-word byte decoder and loop proof; those credits are retained. Our encoding extension uses the existing 824-byte prefix as a dictionary and claims only two aggregate program bytes."
+  }
+]
+
