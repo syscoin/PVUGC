@@ -1,0 +1,441 @@
+{
+  "base": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+  "candidate_research_commit": "e849928d2f1d9554aca73507e692857100fd662f",
+  "base_img_blob": "92bf021f1d89684d133c6b5eff1d430f85116199",
+  "candidate_img_blob": "946beda4adc5ce6e75d1372ecba7491372aa3d5d",
+  "proof_blob": "be8bf934acef9a898d3e107cde789bc0bd9b1511",
+  "prefix_blob": "9349b3d9e83db59bfde076c830b8ffc50980c8e1",
+  "rod_blob": "023144c99d27cb85dd7016c9f8207db95d451261",
+  "old": {
+    "physicalLength": 228,
+    "logicalLength": 250,
+    "logicalChecks": 250,
+    "steps": 2026,
+    "loads": 251,
+    "stores": 102,
+    "distinctReadBytes": 250,
+    "distinctWriteBytes": 768,
+    "firstRead": "ffff00",
+    "lastReadExclusive": "fffffa",
+    "readsFromInitialZero": 0,
+    "loadPcs": [
+      [
+        "1088",
+        1
+      ],
+      [
+        "1c24",
+        250
+      ]
+    ],
+    "finiteConditions": 96,
+    "loopCost": 2002,
+    "minGap": 1,
+    "registers": [
+      "0",
+      "0",
+      "fffd00",
+      "0",
+      "0",
+      "1000000",
+      "ffffffffffffff80",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "fffd00",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "frame": "all read and write accesses confined above 0xfffd00; initial low input not read or written; replay independent of arbitrary secret key bytes under specified initial-state convention",
+    "instructionCounts": [
+      [
+        "1000",
+        1
+      ],
+      [
+        "1ab4",
+        1
+      ],
+      [
+        "1ab8",
+        1
+      ],
+      [
+        "1abc",
+        1
+      ],
+      [
+        "1ac0",
+        1
+      ],
+      [
+        "1ac4",
+        1
+      ],
+      [
+        "1ac8",
+        1
+      ],
+      [
+        "1acc",
+        1
+      ],
+      [
+        "1ad0",
+        1
+      ],
+      [
+        "1ad4",
+        1
+      ],
+      [
+        "1ad8",
+        1
+      ],
+      [
+        "1adc",
+        1
+      ],
+      [
+        "1ae0",
+        1
+      ],
+      [
+        "1c64",
+        1
+      ],
+      [
+        "1c68",
+        1
+      ],
+      [
+        "1c6c",
+        1
+      ],
+      [
+        "1088",
+        1
+      ],
+      [
+        "108c",
+        1
+      ],
+      [
+        "1090",
+        1
+      ],
+      [
+        "1094",
+        1
+      ],
+      [
+        "1c1c",
+        1
+      ],
+      [
+        "1c20",
+        96
+      ],
+      [
+        "1c24",
+        250
+      ],
+      [
+        "1c28",
+        250
+      ],
+      [
+        "1c2c",
+        250
+      ],
+      [
+        "1c30",
+        250
+      ],
+      [
+        "1c34",
+        250
+      ],
+      [
+        "1c38",
+        96
+      ],
+      [
+        "1c3c",
+        96
+      ],
+      [
+        "1c40",
+        96
+      ],
+      [
+        "1c4c",
+        96
+      ],
+      [
+        "1c50",
+        96
+      ],
+      [
+        "1c54",
+        96
+      ],
+      [
+        "1c44",
+        40
+      ],
+      [
+        "1c48",
+        40
+      ],
+      [
+        "1c58",
+        1
+      ],
+      [
+        "1c5c",
+        1
+      ],
+      [
+        "1c60",
+        1
+      ]
+    ]
+  },
+  "new": {
+    "physicalLength": 226,
+    "logicalLength": 252,
+    "logicalChecks": 252,
+    "steps": 2036,
+    "loads": 253,
+    "stores": 102,
+    "distinctReadBytes": 252,
+    "distinctWriteBytes": 768,
+    "firstRead": "ffff00",
+    "lastReadExclusive": "fffffc",
+    "readsFromInitialZero": 2,
+    "loadPcs": [
+      [
+        "1088",
+        1
+      ],
+      [
+        "1c24",
+        252
+      ]
+    ],
+    "finiteConditions": 96,
+    "loopCost": 2012,
+    "minGap": 3,
+    "registers": [
+      "0",
+      "0",
+      "fffd00",
+      "0",
+      "0",
+      "1000000",
+      "ffffffffffffff80",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "fffd00",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "frame": "all read and write accesses confined above 0xfffd00; initial low input not read or written; replay independent of arbitrary secret key bytes under specified initial-state convention",
+    "instructionCounts": [
+      [
+        "1000",
+        1
+      ],
+      [
+        "1ab4",
+        1
+      ],
+      [
+        "1ab8",
+        1
+      ],
+      [
+        "1abc",
+        1
+      ],
+      [
+        "1ac0",
+        1
+      ],
+      [
+        "1ac4",
+        1
+      ],
+      [
+        "1ac8",
+        1
+      ],
+      [
+        "1acc",
+        1
+      ],
+      [
+        "1ad0",
+        1
+      ],
+      [
+        "1ad4",
+        1
+      ],
+      [
+        "1ad8",
+        1
+      ],
+      [
+        "1adc",
+        1
+      ],
+      [
+        "1ae0",
+        1
+      ],
+      [
+        "1c64",
+        1
+      ],
+      [
+        "1c68",
+        1
+      ],
+      [
+        "1c6c",
+        1
+      ],
+      [
+        "1088",
+        1
+      ],
+      [
+        "108c",
+        1
+      ],
+      [
+        "1090",
+        1
+      ],
+      [
+        "1094",
+        1
+      ],
+      [
+        "1c1c",
+        1
+      ],
+      [
+        "1c20",
+        96
+      ],
+      [
+        "1c24",
+        252
+      ],
+      [
+        "1c28",
+        252
+      ],
+      [
+        "1c2c",
+        252
+      ],
+      [
+        "1c30",
+        252
+      ],
+      [
+        "1c34",
+        252
+      ],
+      [
+        "1c38",
+        96
+      ],
+      [
+        "1c3c",
+        96
+      ],
+      [
+        "1c40",
+        96
+      ],
+      [
+        "1c4c",
+        96
+      ],
+      [
+        "1c50",
+        96
+      ],
+      [
+        "1c54",
+        96
+      ],
+      [
+        "1c44",
+        40
+      ],
+      [
+        "1c48",
+        40
+      ],
+      [
+        "1c58",
+        1
+      ],
+      [
+        "1c5c",
+        1
+      ],
+      [
+        "1c60",
+        1
+      ]
+    ]
+  },
+  "exactFinalRegistersEqual": true,
+  "scope": "Executed independent high-frame trace and exact Lean finite-constant check; establishes a concrete trace noninterference argument for all low secret bytes under fixed initial-state semantics, not a Lean proof or whole certificate."
+}

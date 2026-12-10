@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T07:18:40.482Z",
+  "updated_at": "2026-12-10T13:03:49.743Z",
   "run_id": "20261210T0700Z-r25-738-composition-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
-  "phase": "accepted_base_composition_full_lean_qualification",
+  "phase": "verified_2759_floor_retarget_required",
   "active_research_run": "20261210T0700Z-r25-738-composition-c9a4",
   "target": {
     "genuinely_stateless": true,
@@ -17,31 +17,35 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "8ff2aff450a5394148651e617c124ec061a68ff8",
+    "contract_commit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
     "promoted_source": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
     "verified": {
-      "pr": 738,
-      "S": 2760,
-      "A": 23394,
-      "C": 552000,
-      "score": 185220488034,
+      "pr": 751,
+      "S": 2759,
+      "A": 25180,
+      "C": 551800,
+      "score": 185153380956,
       "verified": true,
-      "head": "8ff2aff450a5394148651e617c124ec061a68ff8",
-      "contractCommit": "8ff2aff450a5394148651e617c124ec061a68ff8",
-      "promoted_revision": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885",
-      "receipt_created_utc": "2026-12-10T06:49:14Z",
-      "evidence": "Root independently fetched the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. Trace independently observed the matching official leaderboard and history. This is the latest observed verified result, not a permanent target.",
-      "recorded_utc": "2026-12-10T06:52:07.951421+00:00"
+      "head": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "contractCommit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827",
+      "evidence": "Official scored open PR receipt explicitly verified=true. Master still #738 when read."
     },
     "pending": [
       {
-        "pr": 742,
-        "S": 2760,
-        "A": 23565
+        "pr": 768,
+        "S": 2759,
+        "A": 23210,
+        "verified": false
+      },
+      {
+        "pr": 760,
+        "S": 2759,
+        "A": 23538,
+        "verified": false
       }
     ],
-    "verified_source": "8ff2aff450a5394148651e617c124ec061a68ff8",
+    "verified_source": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -82,8 +86,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "complete_exact_composed_candidate_qualification",
-    "action": "Continue genuine selected-source builds for the accepted keygen plus unchanged smaller signer/verifier. Finish bounded PairEJ2 and remaining security/runtime dependencies, compile exact Solution, audit all five exports, refresh live verified score and submit a qualifying result through the normal upstream workflow.",
+    "kind": "qualify_current_record_candidate",
+    "action": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -104,12 +108,13 @@
     "active_owner": "20261210T0700Z-r25-738-composition-c9a4",
     "completed_ranges": [],
     "next_cursor": "Rebuild affected image/startup modules; finish bounded PairEJ2 and the common graph; exact Solution and final axiom audit",
-    "heartbeat_utc": "2026-12-10T07:18:40.482Z"
+    "heartbeat_utc": "2026-12-10T07:18:40.482Z",
+    "status": "historical S2760 partition; liveness unknown in current host; no duplicate build or mutation to its local workspace"
   },
   "current_proof": {
     "candidate": "R25 accepted-738 composition",
     "run": "runs/20261210T0700Z-r25-738-composition-c9a4",
-    "status": "whole_candidate_build_in_progress",
+    "status": "overtaken_by_verified_2759",
     "source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
     "previous_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
     "claim": {
@@ -146,7 +151,7 @@
     "signer_verifier_match_preserved_r25": true,
     "own_encoding_reduction_bytes": 2,
     "nominal_reduction_from_observed_verified": 38,
-    "candidate_claim_beats_observed_verified": true,
+    "candidate_claim_beats_observed_verified": false,
     "hybrid_comparison": "runs/20261210T0700Z-r25-738-composition-c9a4/comparison/hybrid-comparison.json",
     "changed_sources_from_preserved_r25": 11,
     "accepted_keygen_replacements": 5,
@@ -231,12 +236,12 @@
       "run_id": 48510799333,
       "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48510799333",
       "head_sha": "8f8de60244132bb73be4c4bc5b3a822f00c86179",
-      "status_last_observed": "queued",
+      "status_last_observed": "cancelled",
       "source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
       "covers_current_source": true,
       "official_yukon_acceptance": false
     },
-    "upload_readiness": "The exact composition claims a38-byte program improvement, but its complete certificate/final axiom audit are pending. Normal Yukon sign-in absent; no upstream upload.",
+    "upload_readiness": "S2760 candidate is overtaken by verified #751; do not submit as winning result. Historical component evidence retained.",
     "submission_checkout_staged": true,
     "submission_checkout_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/staging-receipt.json",
     "checked_runtime_requested_targets": 11,
@@ -742,7 +747,7 @@
     "proof_status": "independent exact image frame replay passed; stronger arithmetic and suffix Lean goals written, not checked; prefix Steps and whole-program transport remain",
     "next": "Check live receipts, obtain supported pinned Lean/Yukon host and finish Steps prefix and proof replay; no new size variant until qualification or supersession."
   },
-  "latest_qualification_run": "runs/20261210T0407Z-r25-lean-745-c9a4/",
+  "latest_qualification_run": "runs/20261210T1004Z-r31-verified751-transfer-21b8/",
   "prior_R21_proof": {
     "file": "runs/20261210T0202Z-r21-proof-bridge-6e94/OrdinaryTrace.wip.lean",
     "candidate": "R19 exact unchanged",
@@ -1081,5 +1086,260 @@
     "nonzero_register_cases_per_image": 64,
     "source_scope": "Preserved #768's lower zero-memory invariant; no Lean check; selected candidate unchanged",
     "ci_retarget_receipt": "runs/20261210T0900Z-r30-768-proof-port-42ad/ci-retarget-receipt.json"
+  },
+  "r31": {
+    "status": "overtaken_by_verified_762",
+    "run": "runs/20261210T1004Z-r31-verified751-transfer-21b8/",
+    "observed_verified_floor": {
+      "pr": 751,
+      "S": 2759,
+      "A": 25180,
+      "C": 551800,
+      "score": 185153380956,
+      "verified": true,
+      "head": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "contractCommit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827",
+      "evidence": "Official scored open PR receipt explicitly verified=true. Master still #738 when read.",
+      "promoted_head": "16d5e89230821980e2097094b483845f7c6fe3c1"
+    },
+    "source_commit": "3293df3c65aec6e88bf131d07ef6ab70f682869a",
+    "manifest_commit": "77f712639451ba595dd77de17c394ab652d23602",
+    "candidate": {
+      "S": 2759,
+      "A": 25178,
+      "C": 551800,
+      "score": 185153380954,
+      "own_bytes": 2,
+      "base": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "source_files": 967,
+      "changed_files": 6,
+      "full_certificate_checked": false,
+      "officially_verified": false
+    },
+    "finite_conditions_per_image": 96,
+    "replay_cases_per_image": 65,
+    "old_startup_steps": 2026,
+    "new_startup_steps": 2036,
+    "step_margin": 7,
+    "comparison": {
+      "base749_vs751": {
+        "same": 961,
+        "changed": 4
+      },
+      "base751_vs768": {
+        "same": 849,
+        "changed": 115,
+        "only751": 1,
+        "only768": 18,
+        "changed_non_machine_sources": 1
+      },
+      "base751_vs738": {
+        "same": 699,
+        "changed": 263,
+        "changed_non_machine_sources": 141
+      },
+      "trusted_non_submission_root_entries_identical": 18
+    },
+    "ci": {
+      "head": "774b720ef2497ce80944866cb7696db7b82a2ce8",
+      "run_id": 48522448053,
+      "url": "https://github.com/syscoin/PVUGC/actions/runs/48522448053",
+      "status": "queued",
+      "jobs": [
+        {
+          "id": 149068423633,
+          "status": "queued",
+          "runner": null,
+          "steps": 0
+        }
+      ],
+      "workflow_blob_unchanged": "770d391959bcdcc70d93eb882797a1575c4be055",
+      "previous_run": 48510799333,
+      "previous_status": "cancelled",
+      "source_preparation": "exact base Git tree plus per-file Git blob IDs (967 files, six changed); source SHA256 to be recorded on CI; new preparation script not executed in this environment",
+      "officially_verified": false,
+      "last_observation": {
+        "run_id": 48522448053,
+        "url": "https://github.com/syscoin/PVUGC/actions/runs/48522448053",
+        "jobs": [
+          {
+            "id": 149068423633,
+            "status": "queued",
+            "steps": 0,
+            "conclusion": null
+          }
+        ],
+        "official_acceptance": false
+      }
+    },
+    "next": "Monitor exact R31 CI; if it produces successful full verifier artifacts, inspect candidate identity and axioms and refresh official floor before normal authenticated upload. If newer S2759 accepted, retarget only with exact checked proof closure. No duplicate run, no new unqualified candidate."
+  },
+  "r32": {
+    "run": "runs/20261210T1059Z-r32-qualification-review-a83e/",
+    "phase": "completed_independent_qualification_review",
+    "observed_research_head": "3c31584e4d7704b8aef515492b230c793afba4f9",
+    "verified_floor": {
+      "pr": 751,
+      "S": 2759,
+      "A": 25180,
+      "C": 551800,
+      "score": 185153380956,
+      "accepted_head": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "contractCommit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "promoted_head": "16d5e89230821980e2097094b483845f7c6fe3c1",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827"
+    },
+    "candidate": {
+      "S": 2759,
+      "A": 25178,
+      "C": 551800,
+      "score": 185153380954,
+      "own_program_bytes_saved": 2,
+      "full_solution_checked": false,
+      "officially_verified": false
+    },
+    "manifest_audit": {
+      "all_base_967_git_blob_ids_match": true,
+      "all_overlay_6_git_blob_ids_match": true,
+      "all_combined_967_git_blob_ids_match": true,
+      "regular_file_modes": true,
+      "entries": 978,
+      "base_source_bytes": 15164902,
+      "candidate_source_bytes": 15164900,
+      "metadata_only_not_full_policy": true,
+      "accepted_and_promoted_root_tree_equal": true
+    },
+    "trace": {
+      "commit": "3c31584e4d7704b8aef515492b230c793afba4f9",
+      "file": "runs/20261210T1059Z-r32-qualification-review-a83e/trace-audit.json",
+      "initial_read_min": "0xffff00",
+      "candidate_read_max_exclusive": "0xfffffc",
+      "write_frame_bytes": 768,
+      "reads_from_initial_zero": 2,
+      "logical_byte_checks": 252,
+      "finite_conditions": 96,
+      "exact_Lean_offsets_match": true,
+      "exact_final_registers_equal": true,
+      "steps": [
+        2026,
+        2036
+      ],
+      "scope": "concrete startup replay and all-low-secret input noninterference argument; not Lean"
+    },
+    "pending": {
+      "768": {
+        "cancelled": true,
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/768#issuecomment-7583023300"
+      },
+      "774": {
+        "claimed_score": 185153378974,
+        "A": 23198,
+        "verified": false
+      },
+      "775": {
+        "claimed_score": 185153378534,
+        "A": 22758,
+        "verified": false
+      },
+      "776": {
+        "claimed_score": 185153378814,
+        "A": 23038,
+        "verified": false
+      },
+      "portability": "All six R31 overlay paths and KeygenTop differ from #751 on #775, #776 and #774; no drop-in transfer. Do not replace the selected current candidate."
+    },
+    "ci": {
+      "run_id": 48522448053,
+      "url": "https://github.com/syscoin/PVUGC/actions/runs/48522448053",
+      "jobs": [
+        {
+          "id": 149068423633,
+          "status": "queued",
+          "steps": 0,
+          "conclusion": null
+        }
+      ],
+      "official_acceptance": false
+    },
+    "blockers": [
+      "No local shared compiler path, no Lean/Lake/Yukon on PATH, GitHub DNS unavailable from local shell",
+      "Stock CI queued, no full certificate or axiom audit",
+      "Normal Yukon authentication absent; earlier upstream direct write denied"
+    ],
+    "next": "Monitor exact R31 CI; if it produces successful full verifier artifacts, inspect candidate identity and axioms and refresh official floor before normal authenticated upload. If newer S2759 accepted, retarget only with exact checked proof closure. No duplicate run, no new unqualified candidate."
+  },
+  "r33": {
+    "run": "runs/20261210T1155Z-r33-qualification-frontier/",
+    "status": "token_screen_only",
+    "pending_base": "2fb1522c37bd8952c647a8862bb9978955849ac0",
+    "claim": {
+      "S": 2759,
+      "A": 22592,
+      "C": 551800,
+      "score": 185153378368,
+      "own_bytes": 2,
+      "full_certificate_checked": false,
+      "officially_verified": false
+    },
+    "next": "Keep exact R31 CI; if #778 accepted, port prefix invariant including split theorem and repair partial final word before full build."
+  },
+  "r34": {
+    "run": "runs/20261210T1300Z-r34-verified762-4e6c/",
+    "phase": "complete_wip_pending_qualification",
+    "observed_verified_floor": {
+      "pr": 762,
+      "S": 2759,
+      "A": 24942,
+      "C": 551800,
+      "score": 185153380718,
+      "verified": true,
+      "head": "9153b197346ecfd9a940f190fbe31301359be127",
+      "contractCommit": "9153b197346ecfd9a940f190fbe31301359be127",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/762#issuecomment-7585610020",
+      "promoted_head": "16d5e89230821980e2097094b483845f7c6fe3c1"
+    },
+    "candidate": {
+      "S": 2759,
+      "A": 24940,
+      "C": 551800,
+      "score": 185153380716,
+      "base": "9153b197346ecfd9a940f190fbe31301359be127",
+      "own_program_bytes": 2,
+      "full_certificate_checked": false,
+      "officially_verified": false
+    },
+    "source_commit": "0071482019d0ae14c60bb08991ace109eb37610f",
+    "manifest_commit": "a6b7224bf6cb161487ce0af9d0e2ad5b6ebc7008",
+    "finite_conditions_per_image": 96,
+    "restored_bytes_per_image": 768,
+    "prior_replay_same_keygen_source": true,
+    "msWords_and_msParams_identical": true,
+    "ci": {
+      "head": "75bf66f2dae6c30d02f40fe9ac846ad2f1981737",
+      "workflow_blob": "770d391959bcdcc70d93eb882797a1575c4be055",
+      "runs": [
+        {
+          "id": 48552066867,
+          "status": "queued"
+        }
+      ],
+      "previous_run": 48522448053,
+      "previous_jobs": [
+        {
+          "id": 149068423633,
+          "status": "completed",
+          "conclusion": "cancelled",
+          "steps": 0
+        }
+      ]
+    },
+    "pending785": {
+      "S": 2759,
+      "A": 22534,
+      "verified": false,
+      "no_direct_keygen_port": true
+    },
+    "next": "Inspect exact new CI execution and final certificate/axioms; recheck verified floor before authenticated normal Yukon submission. No local shared compiler path, no Lean/Lake/Yukon on PATH, DNS failure. Do not duplicate or claim acceptance."
   }
 }

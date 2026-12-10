@@ -64,12 +64,21 @@ jobs:
         with:
           path: .cache/trusted.tar.zst
           key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+      - name: Install pinned host Go toolchain
+        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with:
+          go-version: '1.26.11'
+          cache: false
+          check-latest: false
       - name: Provision the stock isolated checker
         shell: bash
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends dbus-user-session apparmor zstd golang-go
+          sudo apt-get install -y --no-install-recommends dbus-user-session apparmor zstd
+          host_go_bin="$(dirname "$(command -v go)")"
+          go version | tee evidence/go-version.txt
+          test "$(go env GOVERSION)" = go1.26.11
           sudo cp -a contract /srv/sig-benchmark
           sudo bash /srv/sig-benchmark/scripts/vm-setup.sh
           if [[ -f .cache/trusted.tar.zst ]]; then
@@ -77,7 +86,8 @@ jobs:
             sudo chown -R sig:sig /srv/sig /srv/sig-benchmark
           fi
           yukon_judge_uid="$(id -u sig)"
-          sudo -u sig -H env LEAN_NUM_THREADS=1 XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
+          sudo -u sig -H env PATH="${host_go_bin}:/srv/sig/.elan/bin:/usr/local/bin:/usr/bin:/bin" go version
+          sudo -u sig -H env PATH="${host_go_bin}:/srv/sig/.elan/bin:/usr/local/bin:/usr/bin:/bin" LEAN_NUM_THREADS=1 XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
             bash -c 'cd /srv/sig-benchmark && bash scripts/setup.sh' 2>&1 | tee evidence/setup.log
       - name: Preserve the trusted cache before candidate execution
         if: steps.cache.outputs.cache-hit != 'true'

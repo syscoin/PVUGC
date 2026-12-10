@@ -1,12 +1,12 @@
 {
-  "source_research_commit": "0071482019d0ae14c60bb08991ace109eb37610f",
-  "candidate_directory": "research/yukon-stateless/runs/20261210T1300Z-r34-verified762-4e6c",
-  "candidate_base_head": "9153b197346ecfd9a940f190fbe31301359be127",
+  "source_research_commit": "19d87caccbf99912199789e30f0268fd429fcb0a",
+  "candidate_directory": "research/yukon-stateless/runs/20261210T1402Z-r35-host-repair-760",
+  "candidate_base_head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
   "contract_head": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
   "claim": {
     "S": 2759,
-    "A": 24940,
     "C": 551800,
+    "A": 23532,
     "layout": {
       "message": 48,
       "secret_key": 0,
@@ -14,5 +14,5 @@
       "signature": 80
     }
   },
-  "purpose": "Supersede R31 after official verified open #762; unchanged exact stock verifier; WIP not prequalified or officially accepted."
+  "purpose": "Exact R35 on accepted #760, independent stock isolated checker; repair host Go provisioning only; not yet qualified or officially accepted."
 }

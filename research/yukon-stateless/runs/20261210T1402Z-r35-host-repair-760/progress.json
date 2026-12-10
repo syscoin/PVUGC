@@ -1,0 +1,16 @@
+{
+  "phase": "active",
+  "observed_head": "7ccc1a4855b9210e1572b4e955b9f77e8f6c6f53",
+  "verified_floor": {
+    "pr": 760,
+    "head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+    "S": 2759,
+    "A": 23538,
+    "C": 551800,
+    "score": 185153379314,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/760#issuecomment-7587169573"
+  },
+  "partition": "Diagnose actual R34 CI provisioning failure and repair host dependencies without modifying trusted checker; transfer existing R30 six-byte overlay to verified #760 if exact source checks permit.",
+  "old_run": 48552066867,
+  "full_certificate": false
+}
