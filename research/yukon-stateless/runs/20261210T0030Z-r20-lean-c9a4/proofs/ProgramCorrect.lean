@@ -12,6 +12,10 @@ open ShrincsGolfCandidate.S2795.Machine.Base
 open ShrincsGolfCandidate.S2795.Machine.VfCommonHelpers
 open ShrincsGolfCandidate.M167_2832.Machine.Rv
 
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
 theorem keygen_ok : ProgOkP ShrincsGolfCandidate.S2769.Machine.layout69 images .keygen := by
   intro h sk
   have ho := eval_run_output submission .keygen sk h

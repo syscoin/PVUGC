@@ -1,9 +1,9 @@
 {
   "source": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/CandidateImages.lean",
-  "source_sha256": "c73f93c33c7ce3284853377a784cc77c567355d85ba0f0b3e419314a0d74655f",
-  "started_at": "2026-12-10T02:34:19.328679+00:00",
-  "status": "running",
-  "exit_code": null,
+  "source_sha256": "75279225856e0f45e32a2d71a2c0091844be42d596e720728c1eacc7dd096dcb",
+  "started_at": "2026-12-10T03:00:17.054499+00:00",
+  "status": "finished",
+  "exit_code": 0,
   "command": [
     "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
     "-j1",
@@ -15,5 +15,8 @@
     "/workspace/scratch/208b9feaa22d/yukon-proof/integration/CandidateImages.olean",
     "/workspace/scratch/208b9feaa22d/yukon-proof/integration/CandidateImages.lean"
   ],
-  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/CandidateImages.build.log"
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/CandidateImages.build.log",
+  "pid": 72,
+  "duration_seconds": 785.922,
+  "source_unchanged": true
 }

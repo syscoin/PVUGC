@@ -24,6 +24,7 @@ sys.path.insert(0, str(VERIFIER))
 spec = importlib.util.spec_from_file_location("frozen_submission_policy", VERIFIER / "check_submission.py")
 policy = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(policy)
+CANDIDATE_OVERRIDES = {}
 
 def sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
@@ -34,6 +35,8 @@ def trusted(module: str) -> bool:
         for name in policy.ALLOWED_LIBRARIES)
 
 def source_path(module: str) -> Path:
+    if module in CANDIDATE_OVERRIDES:
+        return CANDIDATE_OVERRIDES[module]
     relative = Path(module.replace(".", "/") + ".lean")
     if module.startswith("ShrincsGolfCandidate.R19.Replay."):
         roots = [ROOT / "transport/replay"]
@@ -98,6 +101,29 @@ def split_imports(source: str) -> tuple[list[str], str]:
     pieces.append(source[start:])
     return found, "".join(pieces)
 
+def load_candidate_overrides() -> dict:
+    manifest = ROOT / "toolchain/candidate-overrides.json"
+    if not manifest.exists():
+        return {}
+    records = json.loads(manifest.read_text())["overrides"]
+    allowed_root = (ROOT / "toolchain/candidate-overrides").resolve()
+    for module, record in records.items():
+        if not module.startswith("ShrincsGolfCandidate.") or not policy.MODULE.fullmatch(module):
+            raise ValueError(f"Only candidate helper headers may be overridden: {module}")
+        path = (ROOT / record["source"]).resolve()
+        if not path.is_relative_to(allowed_root):
+            raise ValueError(f"Override outside its isolated source directory: {path}")
+        original = CHECKOUT / "submission" / (module.replace(".", "/") + ".lean")
+        old_data, new_data = original.read_bytes(), path.read_bytes()
+        if sha256(old_data) != record["original_source_sha256"] or sha256(new_data) != record["source_sha256"]:
+            raise ValueError(f"Override snapshot hash changed: {module}")
+        old_body = split_imports(old_data.decode())[1].lstrip("\r\n")
+        new_body = split_imports(new_data.decode())[1].lstrip("\r\n")
+        if old_body != new_body or sha256(old_body.encode()) != record["body_sha256"]:
+            raise ValueError(f"Header override changes an original proof body: {module}")
+        CANDIDATE_OVERRIDES[module] = path
+    return records
+
 def topological(graph: dict[str, list[str]]) -> list[str]:
     done, active, result = set(), [], []
     def visit(node: str):
@@ -119,6 +145,7 @@ def main() -> int:
     parser.add_argument("--analyze", action="store_true")
     args = parser.parse_args()
     plan = json.loads(args.plan.read_text())
+    overrides = load_candidate_overrides()
     records = OrderedDict()
     def visit(module: str):
         if trusted(module) or module in records: return
@@ -190,6 +217,7 @@ def main() -> int:
         "source_tree_sha256": fingerprint,
         "groups": {name: members for name, members in groups.items() if len(members) > 1},
         "unused_plan_members": unused_plan_members,
+        "candidate_header_overrides": overrides,
         "lean_certificate_checked": False, "official_verifier_accepted": False}
     if args.analyze:
         print(json.dumps(summary, indent=2))

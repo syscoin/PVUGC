@@ -1,9 +1,9 @@
 {
-  "submission_directory": "/workspace/scratch/208b9feaa22d/yukon-proof/staging/r19-170a14fc2e0e6b7c",
-  "manifest": "/workspace/scratch/208b9feaa22d/yukon-proof/staging/r19-170a14fc2e0e6b7c.manifest.json",
-  "source_tree_sha256": "170a14fc2e0e6b7c5ecabc98c6e4feb89761e3231f93aa92a4edb0ffab7b42c0",
+  "submission_directory": "/workspace/scratch/208b9feaa22d/yukon-proof/staging/r19-355e39e302ebfdf7",
+  "manifest": "/workspace/scratch/208b9feaa22d/yukon-proof/staging/r19-355e39e302ebfdf7.manifest.json",
+  "source_tree_sha256": "355e39e302ebfdf74a4126376691c7dcc33ea97d47c1bfffd46db1fc00b6209f",
   "policy_check": {
-    "bytes": 15713987,
+    "bytes": 15717762,
     "claim": {
       "A": 27859,
       "C": 552000,

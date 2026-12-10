@@ -7,6 +7,10 @@ open ShrincsGolf ShrincsGolf.Riscv RiscvZkvm.Rv64
 open ShrincsGolfCandidate.M167_2832.Machine.Rv
 open ShrincsGolfCandidate.S2769.Machine.R19
 
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
 theorem keygen_prefix (sk : SecretKey) :
     Steps keygenImage (initialState submission .keygen sk) 7490 7490
       (((initialState ShrincsGolfCandidate.S2769.R19Replay.Machine.submission69 .keygen sk).setReg .x15

@@ -60,11 +60,29 @@ theorem sign_loader_at :
 
 theorem keygen_entry (fallback : MachineState) :
     fetch keygenImage (Decoder.keygenInitial.toState fallback 0x1000#64) =
-      decodeInstruction 0x35c0106f#32 := rfl
+      decodeInstruction 0x35c0106f#32 := by
+  have hc : CodeAt keygenImage 0x1000#64 [0x35c0106f#32] := by
+    apply CodeAt.of_append
+      (pre := [])
+      (post := ShrincsGolfCandidate.S2769.R19Replay.Machine.keygenCode.drop 1 ++
+        ShrincsGolfCandidate.S2769.R19Replay.Machine.keygenLoader)
+    · rfl
+    · decide
+    · decide
+  exact CodeAt.fetch hc _ (SymState.toState_pc _ _ _)
 
 theorem sign_entry (fallback : MachineState) :
     fetch signImage (Decoder.signInitial.toState fallback 0x1000#64) =
-      decodeInstruction 0x0b00306f#32 := rfl
+      decodeInstruction 0x0b00306f#32 := by
+  have hc : CodeAt signImage 0x1000#64 [0x0b00306f#32] := by
+    apply CodeAt.of_append
+      (pre := [])
+      (post := ShrincsGolfCandidate.S2769.R19Replay.Machine.signCode.drop 1 ++
+        ShrincsGolfCandidate.S2769.R19Replay.Machine.signLoader)
+    · rfl
+    · decide
+    · decide
+  exact CodeAt.fetch hc _ (SymState.toState_pc _ _ _)
 
 theorem keygen_bytes : keygenImage.byteSize = 5384 := by decide +kernel
 theorem sign_bytes : signImage.byteSize = 15019 := by decide +kernel

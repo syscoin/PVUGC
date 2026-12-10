@@ -27,6 +27,10 @@ open ShrincsGolfCandidate.S2795.Machine.Base
 open ShrincsGolfCandidate.S2795.Machine.VfCommonHelpers
 open ShrincsGolfCandidate.M167_2832.Machine.Rv
 
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
 theorem keygen_sim (sk : SecretKey) : ExecSim
     (fun e pk blks _ => e.exit = .success ∧ readBuffer e.state 32 16 = pk ∧
       e.compressions = blks ∧ e.cycles < CYCLE_LIMIT)
