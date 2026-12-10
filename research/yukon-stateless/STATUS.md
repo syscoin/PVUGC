@@ -1,5 +1,9 @@
 # Current research status
 
+## R37 — verified #775 and stock isolation probe passes (2026-12-10)
+
+Verified open #775 S2759/A22758/C551800, score185153378534, supersedes #760. [Receipt](https://github.com/Layr-Labs/shrincs.golf/pull/775#issuecomment-7591593862). Exact two-byte tail-stream image-only WIP S2759/A22756, 130 paired actual 17-word startup replays pass, 3862→3866 steps, all 1424 table bytes restored. Keygen fixed-mask/bias screen finds no reduction. Full proof adaptation and checker pending; no complete candidate or submission. R35 obsolete but its stock isolation probe passed and unchanged isolated verifier is running; retain as diagnostic, no duplicate. [R37 evidence](runs/20261210T1605Z-r37-verified775-screen-9f41/REPORT.md).
+
 ## R36 — stock setup passed; isolation service diagnosis (2026-12-10)
 
 Official #760 is now promoted (master d1b79d04...), S2759/A23538/C551800. All lower open claims examined remain unscored. Exact R35 A23532 (source SHA256 6841ca4d...) passed hosted reconstruction and policy; Go 1.26.11 provisioning, 2712 trusted build jobs and cache publication succeeded. The unchanged isolated verifier failed to start the systemd transient service: Connection reset by peer. No candidate proof pass or theorem failure demonstrated. New CI commit 8a9cbc6a adds only a dedicated judge-manager restart, a harmless probe using the unchanged stock linux_command/linux_exec.py, and service/kernel diagnostics. [Retry](https://github.com/syscoin/PVUGC/actions/runs/48575103118) running, probe pending at observation. No new candidate or duplicate live job. [Report](runs/20261210T1500Z-r36-isolation-diagnostic-91c2/REPORT.md). Full certificate/audit and normal authentication remain outstanding.
