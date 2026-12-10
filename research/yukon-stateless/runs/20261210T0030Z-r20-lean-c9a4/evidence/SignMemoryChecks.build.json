@@ -1,0 +1,17 @@
+{
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/SignMemoryChecks.lean",
+  "started_at": "2026-12-10T01:29:48.485302+00:00",
+  "duration_seconds": 248.942,
+  "exit_code": 1,
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-M",
+    "5000",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration/SignMemoryChecks.olean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration/SignMemoryChecks.lean"
+  ],
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/SignMemoryChecks.build.log"
+}

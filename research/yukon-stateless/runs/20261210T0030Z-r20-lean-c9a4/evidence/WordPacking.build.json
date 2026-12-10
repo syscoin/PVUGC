@@ -1,0 +1,17 @@
+{
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordPacking.lean",
+  "started_at": "2026-12-10T01:14:18.080539+00:00",
+  "duration_seconds": 116.58,
+  "exit_code": 0,
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-M",
+    "5000",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordPacking.olean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordPacking.lean"
+  ],
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordPacking.build.log"
+}

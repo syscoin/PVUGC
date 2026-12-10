@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import subprocess
+import shutil
 import sys
 import time
 
@@ -16,6 +17,14 @@ for module in modules:
     if old.get("exit_code") == 0 and olean.exists() and olean.stat().st_mtime >= source.stat().st_mtime:
         print(f"already checked {module}", flush=True)
         continue
+    if status.exists():
+        archive = root / "attempts"
+        archive.mkdir(exist_ok=True)
+        tag = str(int(time.time()))
+        shutil.copyfile(status, archive / f"{module}-{tag}.status.json")
+        prior_log = root / f"{module}.log"
+        if prior_log.exists():
+            shutil.copyfile(prior_log, archive / f"{module}-{tag}.log")
     progress.write_text(json.dumps({"module": module, "status": "running", "updated_unix": time.time()}, indent=2)+"\n")
     with (root / f"{module}.log").open("w") as log:
         result = subprocess.run([sys.executable, str(root / "run_lean.py"), source.name], cwd=root, stdout=log, stderr=subprocess.STDOUT)
