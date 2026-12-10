@@ -14,7 +14,7 @@ permissions:
 
 concurrency:
   group: yukon-r25-verify-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   verify:

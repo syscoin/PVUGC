@@ -8,6 +8,7 @@ import fcntl
 import json
 import os
 import resource
+import shutil
 import signal
 import subprocess
 import sys
@@ -16,6 +17,7 @@ import time
 parser = argparse.ArgumentParser()
 parser.add_argument("--threads", type=int, default=2)
 parser.add_argument("--memory-floor-mib", type=int, default=1536)
+parser.add_argument("--disk-floor-mib", type=int, default=512)
 parser.add_argument("targets", nargs="*")
 args = parser.parse_args()
 if args.threads < 1:
@@ -50,6 +52,7 @@ status = {
     "affinity_cpu_count": len(os.sched_getaffinity(0)),
     "completed": False,
     "memory_floor_mib": args.memory_floor_mib,
+    "disk_floor_mib": args.disk_floor_mib,
     "mimalloc_purge_delay": env.get("MIMALLOC_PURGE_DELAY"),
     "log_offset_bytes": (toolchain / "reuse-replay-build.log").stat().st_size
         if (toolchain / "reuse-replay-build.log").exists() else 0,
@@ -163,6 +166,17 @@ try:
             status["minimum_available_memory_mib"] = min(
                 available, status.get("minimum_available_memory_mib", available)
             )
+            free_disk = shutil.disk_usage(checkout).free // (1024 * 1024)
+            status["minimum_available_disk_mib"] = min(
+                free_disk, status.get("minimum_available_disk_mib", free_disk)
+            )
+            if free_disk < args.disk_floor_mib:
+                status["stop_reason"] = "available_disk_below_floor"
+                status["stopped_available_disk_mib"] = free_disk
+                print(json.dumps({"disk_guard_stopped_build": True,
+                                  "available_mib": free_disk}), flush=True)
+                stop_build()
+                break
             if available < args.memory_floor_mib:
                 status["stop_reason"] = "available_memory_below_floor"
                 status["stopped_available_memory_mib"] = available

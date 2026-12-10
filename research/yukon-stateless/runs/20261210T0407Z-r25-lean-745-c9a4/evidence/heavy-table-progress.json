@@ -1,7 +1,7 @@
 {
-  "measured_utc": "2026-12-10T06:05:37.111400+00:00",
-  "full_closure_modules": 976,
-  "full_missing_artifact_or_trace": 549,
+  "measured_utc": "2026-12-10T06:51:53.493395+00:00",
+  "full_closure_modules": 980,
+  "full_missing_artifact_or_trace": 504,
   "closed_kernel_table_families": {
     "CodeWL": {
       "total": 39,
@@ -16,7 +16,7 @@
       "kernel_check_declarations": 160
     }
   },
-  "remaining_other_modules": 511,
+  "remaining_other_modules": 466,
   "classification_note": "Source-based rough classification, not a runtime guarantee. Other families can also contain expensive proofs.",
   "modules": [
     {

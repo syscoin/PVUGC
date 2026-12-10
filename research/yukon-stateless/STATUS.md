@@ -1,8 +1,20 @@
 # Current research status
 
-Updated: 2026-12-10T06:13:13.336Z  
+Updated: 2026-12-10T07:18:40.482Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
+
+## R30 exact-source CI retarget and #768 proof portability
+
+[Replay and source port](runs/20261210T0900Z-r30-768-proof-port-42ad/REPORT.md): pending #768 S2759/A23210 uses the exact #760 table/decoder. R29's six-byte patch replays the original and patched startup (2005→2020 steps), including 64 nonzero-register cases per image. Preserved #768's additional eight-word zero-memory invariant in RodInit. Conditional A23204; no kernel or official check, not selected. The verified floor remains #738 S2760/A23394 at refresh. The previously queued CI request targeted an obsolete source. The existing unchanged isolated-checker workflow has now been retargeted to exact selected 91796… A23356 ([run 48510799333](https://github.com/syscoin/PVUGC/actions/runs/48510799333), queued); normal concurrency governs superseding the old job. No result yet. [CI receipt](runs/20261210T0900Z-r30-768-proof-port-42ad/ci-retarget-receipt.json). Active local build not disturbed.
+
+## R29 independent finite witness repair
+
+[Exact defect, corrected WIP and portability evidence](runs/20261210T0800Z-r29-portability-67bc/REPORT.md): R28's unchecked Lean offset at index 93 was incorrectly 253; correct value 250 restores strict monotonicity. Original finite checks reject words 92/93; corrected checks pass all 96, 2017 loop/2020 startup steps. No new executable change or Lean pass. The fixed profile also encodes the three changed words of pending #760 (S2759), retaining 244 physical bytes, 253 logical bytes; conditional six-byte program reduction, unqualified. Current selected accepted-738 qualification unchanged.
+
+## R28 independent accepted-base keygen encoding
+
+[Exact replay, source and proof draft](runs/20261210T0657Z-r28-independent-keygen-79bd/REPORT.md): #738's 250-byte embedded stream becomes 244 bytes by using negative continuation digits and zero terminators, with nine implicit initial zeros (253 logical bytes). 5208 profiles tested, 29 candidate machine replays pass, including all 96 words and strict stream safety. Exact projected A23388 at unchanged S2760; six own program bytes. 2005→2020 startup steps; all code addresses unchanged. **Lean draft unchecked, no whole certificate or submission.** Preserve active proof/trace work; retarget if a lower pending claim is accepted.
 
 ## R27 independent proof-memory contingency
 
@@ -14,15 +26,19 @@ Verified #736 now leads at S2760/A23657/C552000, score185220488297 ([receipt](ht
 
 ## Current Lean qualification — R25
 
-Updated 2026-12-10T06:13:13.336Z. **The table proof that exceeded memory now passes.** Its bounded replacement checked all five modules and the original exported theorem in pinned Lean; the seven-declaration audit reports only permitted axioms. Total component checking took 294.342 seconds with a highest recorded RSS of about 4.78 GiB. These are compiler measurements. [Checked proof and evidence](runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/PROOF_REPORT.md).
+Updated 2026-12-10T07:14:33.150Z. **The selected candidate now claims S2760/A23356/C552000**, a 38-byte program improvement over accepted [#738](https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885). The complete combined certificate remains pending. [Exact source, comparison and proof status](runs/20261210T0700Z-r25-738-composition-c9a4/REPORT.md).
 
-Current source is `43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8`. It adopts only those five checked source files (one replacement plus four helpers), retaining the earlier checked PairLaw/PairEval import repairs. Exact reconstruction, source policy, staged checkout and shared overlay agree on all **982 files**, **993 entries**, **15,034,606 source bytes**, and **24 changed paths** from #745. Both final source-only preflights pass. Normal Lake rebuilding is in progress; no shadow objects or traces were copied into its cache.
+The new keygen bytes exactly match accepted #738. The signer and verifier bytes exactly match the earlier R25 candidate, including its checked prefix-dictionary encoding. Their lengths are 4,974 + 12,391 + 5,991 = 23,356 bytes. Our encoding contributes two bytes; inherited upstream changes contribute the rest. Six keygen and fifteen signer shared instruction lists, raw tables and addresses match.
 
-The candidate still claims **S2760/A23418/C552000**. The signature images and instruction addresses are unchanged by this proof repair. The original encoding saves one byte in signer and one in verifier. Relative to the latest observed verified #736 A23657, the nominal program reduction remains 239 bytes, with 237 inherited bytes and two bytes from our encoding. **The whole certificate, final axiom audit and official acceptance remain pending.**
+Current source identity is `91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c`. It has 982 regular files, 993 policy entries and 15,028,486 source bytes. It changes exactly eleven files from preserved 43c6: five accepted keygen files, four checked explicit-import repairs, the claim and final export comment/size. Fresh reconstruction and the unchanged source-policy checker pass; all four import repairs passed pinned Lean with original proof bodies. Source-only adoption checked every file and all 37 trusted files, preserving old receipts and copying no shadow artifacts or traces.
 
-The decoder and component axiom audit passed, along with all fourteen runtime prerequisites and both startup callers. Their full 52-module candidate dependency closure remains unchanged; the 402-module recovery-cache closure and 20-module checked consumer closure are also unchanged. [Source continuity](runs/20261210T0407Z-r25-lean-745-c9a4/candidate/runtime-source-continuity.json) preserves historical receipts rather than relabeling them. All 78 CodeWP table modules and CodeWPathAll passed. Continue the remaining full graph under the sole inherited build lock. [Current source and recovery](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md).
+The common security closure contains 758 modules; only one checked import header changes within it. The whole Solution closure contains 979 modules, with 174 dependencies affected by keygen/import changes. These require normal rebuilding. Earlier generic decoder, startup, CodeWP and bounded PairEJ3 receipts are preserved under their original source identities. PairEJ3 also has a genuine selected-source Lake pass. The next oversized PairEJ2 calculation is being decomposed through its common prefix; that full repair is still unproved.
 
-The independent [GitHub isolated-checker job](https://github.com/syscoin/PVUGC/actions/runs/48483624266) is still queued without an assigned runner. It targets the previous d5 source tree and does not cover this newer proof-source revision. Keep that distinction in any result. Normal Yukon sign-in remains absent; no upstream submission has occurred. The independent R27 contingency and prior experiments are preserved separately.
+The exact new-source runtime group has now passed normal pinned Lake in 186.654 seconds: three images, keygen decoder/initialization, both startup callers and four import consumers. The run retained at least 5,797 MiB available RAM. [Exact runtime receipt](runs/20261210T0700Z-r25-738-composition-c9a4/evidence/retarget738-runtime-success.json). These are genuine new-source results; the full security certificate remains pending.
+
+The separate final Solution compiler and all-five-export axiom audit are prepared for this exact source. Their source-only preflights are not compiler results. The currently queued [independent CI run](https://github.com/syscoin/PVUGC/actions/runs/48485951887) still targets the previous source and will receive a new exact request after this publication. **No full certificate result, final audit pass, upstream upload or official acceptance is claimed yet.**
+
+Independent R28's six-byte keygen proposal remains preserved and uncompiled. The current composition already has a smaller total program claim; that extra proposal may be considered after its proof and combined-byte checks, without replacing active qualification. [Earlier R25 evidence](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md) remains available.
 
 ## Previous Lean checkpoint — R24
 

@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-10T06:44:57.975748+00:00",
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+    "build",
+    "+ShrincsGolfCandidate.Match.Machine.SrTwins",
+    "+ShrincsGolfCandidate.Match.SignerRand",
+    "+ShrincsGolfCandidate.Match.UnsentProg"
+  ],
+  "lean_num_threads": 2,
+  "visible_cpu_count": 9,
+  "affinity_cpu_count": 9,
+  "completed": true,
+  "memory_floor_mib": 1536,
+  "disk_floor_mib": 512,
+  "mimalloc_purge_delay": "0",
+  "log_offset_bytes": 437913,
+  "inherited_build_lock": {
+    "descriptor": 3,
+    "verified_in_lake_child": true
+  },
+  "minimum_available_memory_mib": 6992,
+  "minimum_available_disk_mib": 963,
+  "finished_utc": "2026-12-10T06:45:50.685515+00:00",
+  "exit_code": 0,
+  "elapsed_seconds": 52.70836608699756,
+  "child_peak_rss_kib": 3931960,
+  "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "isolated_log": "toolchain/bounded-runtime-batch-success.log",
+  "isolated_log_sha256": "30c205a5948a9ea4bfa813080b6a1f9c3047a0e8fae1b1241741e3aac7eb0754"
+}

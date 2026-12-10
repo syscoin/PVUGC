@@ -1,0 +1,83 @@
+{
+  "recorded_utc": "2026-12-10T06:15:14.786504+00:00",
+  "status": "passed",
+  "build_status": {
+    "started_utc": "2026-12-10T06:07:23.010840+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.S2795.PairEJ3"
+    ],
+    "lean_num_threads": 1,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": true,
+    "memory_floor_mib": 1536,
+    "mimalloc_purge_delay": "0",
+    "log_offset_bytes": 393997,
+    "inherited_build_lock": {
+      "descriptor": 3,
+      "verified_in_lake_child": true
+    },
+    "minimum_available_memory_mib": 6578,
+    "finished_utc": "2026-12-10T06:12:33.168627+00:00",
+    "exit_code": 0,
+    "elapsed_seconds": 310.1565047559998,
+    "child_peak_rss_kib": 4896420
+  },
+  "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "all_selected_source_hashes_current": true,
+  "selected_source_files": 982,
+  "modules": [
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ3Data",
+      "source_sha256": "b92b668ac0f4e313a715019556a287781f46a2dd0bf4b7ce7e371777374885fb",
+      "artifact_sha256": {
+        ".olean": "fe93302abd1b4c451f76817f11a56b7c61b5a24cb5297ec7f376f5ebbffff54a",
+        ".ilean": "53f9dcf9ade071f237bdd2ce0d12bb2bbdc6fc926100646263fff4256f58cd06",
+        ".trace": "14b15af181fbdf5f875ca126d554e1fd85f5757ddf204245d60c28df2d82585e"
+      }
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ3Bounds",
+      "source_sha256": "a20b2ce1e63490a4d754ee3f59d5ece96e4097d94fe142c581ab240feabdfd0f",
+      "artifact_sha256": {
+        ".olean": "70bad2f679bf359376fa6e0e196135dc6f6598c5fd28da3eaf870ccfbb6e25c4",
+        ".ilean": "7ed782e154eaba8dae5af7f4d85fd53464568f312d495f9cd496577d99c54c33",
+        ".trace": "ebf171cd28759772b8b0e6f6b741f32d905cdbda651e3e8d15707ab757172538"
+      }
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ3Mapped",
+      "source_sha256": "91e21ce695817ba798bc47599c8840bec0563823622473b07b8400a5deac130e",
+      "artifact_sha256": {
+        ".olean": "9819690fcad45a727cba2092025f6d15fdf36d3c3341b2b752d63915e4e928af",
+        ".ilean": "9beb9eb47a7eb3311b6eddd6302ed4682c26c7588e4db1073e8ad83cade12ec4",
+        ".trace": "d8caa3a977e9253350d29166c750d8373125da7d867963317a004dabe3ec18ef"
+      }
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ3FinalRows",
+      "source_sha256": "82fceabc041d03eadc2444d423fd9a349666ccac4a864e0eb7ad08b8dc8618c2",
+      "artifact_sha256": {
+        ".olean": "1c2a21be6dee79ce73800d182d3869adef462f18ed0a9a7629fedcd267371a68",
+        ".ilean": "9e42d52abfcf0d9517aae383a8f9750912b5ab838f965633bf5aa4d5e52c3873",
+        ".trace": "c6ff8845b6f39f10839bf351d0464cbf40a9551f86c2dcfa7a172b24b44c7f23"
+      }
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ3",
+      "source_sha256": "62b8e63599c8cbffe8ca0bc52e7f45ac516bc7844ba1141727f8892d6bfe56e7",
+      "artifact_sha256": {
+        ".olean": "3b096cbd79a4d16c887a8978dbb58a00006f1d7061778a3aa06c1d62116200dc",
+        ".ilean": "862987df05c0b8004871a5f49c0ad41cc8fe8015f4064dbc039491c8629aa5bf",
+        ".trace": "7b4d81ab4287fbd840325387a4bc7aaef877679360eab1a1cb982f7ea59967ec"
+      }
+    }
+  ],
+  "only_genuine_lake_artifacts": true,
+  "shadow_objects_or_traces_copied": false,
+  "full_certificate_checked": false,
+  "log": "toolchain/pairej3-selected-lake-pass.log",
+  "log_sha256": "a2d09b14fb4d702dd0c31086d505664910b698c8c81928953c2aede0d825d1d4"
+}

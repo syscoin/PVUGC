@@ -1,0 +1,27 @@
+{
+  "base": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "p755": "6ec089b3aebd9aee73b252709df6d12b4571f1f4",
+  "identicalWords": true,
+  "identicalData": true,
+  "identicalFirst17CodeWords": true,
+  "comparisons": [
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/KgDec.lean",
+      "acceptedBlob": "de65b5c146fb419c88f2e2d56ed3ffa5d6686561",
+      "pendingBlob": "de65b5c146fb419c88f2e2d56ed3ffa5d6686561",
+      "identical": true
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+      "acceptedBlob": "40e33942b6523d253cb3432c7cac0c9a3f80ee93",
+      "pendingBlob": "40e33942b6523d253cb3432c7cac0c9a3f80ee93",
+      "identical": true
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/KeygenTop.lean",
+      "acceptedBlob": "69fd6142ef9fccd369db8c45a96c1b84274d464b",
+      "pendingBlob": "6ffdd534d0c63a71c1f9440a69682ec311a1941b",
+      "identical": false
+    }
+  ]
+}
