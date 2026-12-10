@@ -138,3 +138,8 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## R20 — exact R19 qualification follow-up
 
 [Report, proof goals and executed trace](runs/20261210T0105Z-r20-qualification-9b27/REPORT.md). Unchanged R19 candidate; independent frame replay checks exact emitted instructions and no input access. Conditional sign termination margin 3,044,130,596 cycles. Proposed Lean suffix and arithmetic goals remain unchecked; full Steps prefix and certificate transport missing. No verified improvement or submission. Current priority is finishing qualification on a supported runner, not another unproved size variant. #739 claims smaller A but no accepting receipt at start.
+
+
+## R21 — byte-cursor proof bridge (partial)
+
+[Report and Lean draft](runs/20261210T0202Z-r21-proof-bridge-6e94/REPORT.md). R19 unchanged. Discovered that upstream symRun's subKey align8 obligations are false on unaligned byte cursors (245/280 and 2106/2407 byte reads). Exact ten-block replay passes and all containing aligned words stay above input frame. Draft checkedStep/checkedRun using trusted ordinaryStep and conditional overlay lifting; OverlayStepGoal, public run, suffix/certificate not kernel checked. Official #721 unchanged; #742 lower claim unscored. No verified improvement. Supported Lean runner needed; no upstream submission.
