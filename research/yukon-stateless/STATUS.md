@@ -1,8 +1,12 @@
 # Current research status
 
-Updated: 2026-12-09T05:54:53Z  
+Updated: 2026-12-10T03:48:43.229110+00:00  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
+
+## Current Lean qualification — R23
+
+Updated 2026-12-10T03:48:43.229110+00:00. The new prefix-dictionary decoder's full instruction-level Lean proof and allowed-axiom audit passed. The combined #727/#729 candidate totals A24407 at S2760/C552000 and passes source policy, but its full Solution remains unchecked. Verified #732 now has A23741, so this candidate is overtaken and is not a current winning submission. Continue the reusable full security build and transfer compatible improvements to exact #732. [Source, proof receipts, reconstruction and next step](runs/20261210T0348Z-r23-lean-combined-c9a4/REPORT.md). Preserve the independent R22 stream optimization for later composition; do not duplicate the active expensive build.
 
 ## Latest user direction (2026-12-09)
 

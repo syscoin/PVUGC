@@ -1,0 +1,47 @@
+{
+  "base_head": "76fb85aa91eaba8a74a7193580a086f97002123e",
+  "base_claim": {
+    "S": 2760,
+    "A": 24468,
+    "C": 552000
+  },
+  "candidate_claim": {
+    "S": 2760,
+    "A": 24407,
+    "C": 552000
+  },
+  "image_bytes": {
+    "keygen": 5124,
+    "sign": 12888,
+    "verify": 6395
+  },
+  "status": "composed; source policy passed; full combined verification pending; overtaken by verified PR732",
+  "qualified": false,
+  "officially_verified": false,
+  "tail_lz_source_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+  "tail_lz_local_status": "full module compiled and axiom audit passed",
+  "shared_overlay_mutated_by_this_agent": false,
+  "tail_lz_local_exit_code": 0,
+  "tail_lz_allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "policy_check": {
+    "ok": true,
+    "entries": 988,
+    "bytes": 14898248,
+    "checker_sha256": "421e7333407b8298d80257d354b3d0c5b26474ee303134e71e1fc2048842636f"
+  },
+  "lowest_verified": {
+    "pr": 732,
+    "head": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
+    "S": 2760,
+    "A": 23741,
+    "C": 552000,
+    "score": 185220488381,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/732#issuecomment-7574202016"
+  },
+  "behind_lowest_verified_bytes": 666,
+  "candidate_source_tree_sha256": "665740353a4f437b0223afc9d7dc524d9382d9bccbc43c43e2d2337686861d69"
+}

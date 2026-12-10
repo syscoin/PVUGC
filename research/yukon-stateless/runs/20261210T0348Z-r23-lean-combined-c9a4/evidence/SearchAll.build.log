@@ -1,0 +1,106 @@
+import took 1.39s
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:42:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.Goodn.len`:
+  [Fintype N]
+  [DecidableEq N]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] [DecidableEq N] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:46:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.Goodn.nodup`:
+  [Fintype N]
+  [DecidableEq N]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] [DecidableEq N] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:50:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.lst_le`:
+  [Fintype N]
+  [DecidableEq N]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] [DecidableEq N] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:86:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.Fulln.card`:
+  [Fintype N]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:97:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.tree_of_mem`:
+  [Fintype N]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:133:49: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:138:40: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:143:40: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:126:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.cnd_ge`:
+  [Fintype N]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:150:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.pr_join`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+interpretation of Mathlib.Tactic.Tauto._aux_Mathlib_.olean serialization took 180ms
+Tactic_Tauto___elabRules_Mathlib_Tactic_Tauto_tauto_1._boxed took 102ms
+interpretation of Mathlib.Tactic.Tauto._aux_Mathlib_Tactic_Tauto___elabRules_Mathlib_Tactic_Tauto_tauto_1._boxed took 110ms
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:317:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.Mo_tip`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+tactic execution of Lean.Parser.Tactic.congr took 367ms
+/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/narrow/SearchAll.lean:406:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.total_moment`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 180ms
+	attribute application 0.336ms
+	blocked (unaccounted) 146ms
+	compilation (IR) 0.761ms
+	compilation (LCNF base) 8.47ms
+	compilation (LCNF impure) 3.78ms
+	compilation (LCNF mono) 7.02ms
+	congr simp thm 23.2ms
+	elaboration 355ms
+	fix level params 4.24ms
+	import 1.39s
+	initialization 34.1ms
+	instantiate metavars 13.8ms
+	interpretation 1.06s
+	let-to-have transformation 2.05ms
+	linting 96.2ms
+	module linting 0.00125ms
+	norm_num 45.4ms
+	overlappingInstancesLinter 17ms
+	parsing 43.3ms
+	process pre-definitions 150ms
+	ring 61.4ms
+	share common exprs 44.1ms
+	simp 399ms
+	tactic execution 1.24s
+	tacticAnalysis 115ms
+	type checking 310ms
+	typeclass inference 1.09s
