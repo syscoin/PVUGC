@@ -34,13 +34,13 @@
       {
         "pr": 797,
         "S": 2758,
-        "A": 21740,
+        "A": 33452,
         "verified": false
       },
       {
         "pr": 795,
         "S": 2758,
-        "A": 22544,
+        "A": 34256,
         "verified": false
       },
       {
@@ -112,7 +112,7 @@
   ],
   "next_step": {
     "kind": "qualify_current_record_candidate",
-    "action": "Independent full stock checker and final audit; refresh verified floor; no unchecked submission.",
+    "action": "Observe exact R40 verifier, R39 verifier and official #792; repair genuine diagnostics and compare live verified record before any new upstream upload.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2053,6 +2053,15 @@
     },
     "score": 185153378308,
     "status": "draft; exact finite replay and source identities only",
-    "next": "Independent full stock checker and final audit; refresh verified floor; no unchecked submission."
+    "next": "Observe exact R40 verifier, R39 verifier and official #792; repair genuine diagnostics and compare live verified record before any new upstream upload.",
+    "verification": {
+      "run": 48636222721,
+      "job": 149473188755,
+      "head": "6fc5478c8910d63eb666feeca2afe4c88354eabf",
+      "status": "queued; no executed steps",
+      "fullSolution": "pending",
+      "finalAxiomAudit": "pending",
+      "sourcePolicy": "pending"
+    }
   }
 }

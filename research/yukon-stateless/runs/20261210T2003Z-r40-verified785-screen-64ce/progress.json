@@ -1,5 +1,5 @@
 {
-  "status": "complete_draft",
+  "status": "complete_draft_qualification_queued",
   "source": "9015038bc6f1fe57e904687aabcaa091c79c6138",
   "claim": {
     "S": 2759,
@@ -12,5 +12,14 @@
       "signature": 80
     }
   },
-  "next": "Independent full stock checker and final audit; refresh verified floor; no unchecked submission."
+  "verification": {
+    "run": 48636222721,
+    "job": 149473188755,
+    "head": "6fc5478c8910d63eb666feeca2afe4c88354eabf",
+    "status": "queued; no executed steps",
+    "fullSolution": "pending",
+    "finalAxiomAudit": "pending",
+    "sourcePolicy": "pending"
+  },
+  "next": "Observe exact R40 verifier, R39 verifier and official #792; repair genuine diagnostics and compare live verified record before any new upstream upload."
 }

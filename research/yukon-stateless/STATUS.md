@@ -2,7 +2,7 @@
 
 ## R40 — #785 promoted, exact WIP transfer
 
-Verified #785 S2759/A22534/C551800, score185153378310. R40 S2759/A22532, two program bytes (not signature bytes), 14-file draft; all 1424 reconstructed table bytes and all 91 token offsets checked, 975 source blobs and 18 trusted root entries pinned. No complete kernel or source-policy check. R39 independent isolation and policy succeeded, verifier executing; R38 #792 official benchmark executing, both overtaken. [R40 report](runs/20261210T2003Z-r40-verified785-screen-64ce/REPORT.md).
+Verified #785 S2759/A22534/C551800, score185153378310. R40 S2759/A22532, two program bytes (not signature bytes), 14-file draft; all 1424 reconstructed table bytes and all 91 token offsets checked, 975 source blobs and 18 trusted root entries pinned. Independent exact R40 [run 48636222721](https://github.com/syscoin/PVUGC/actions/runs/48636222721) queued, no complete kernel or source-policy check. R39 independent isolation and policy succeeded, verifier executing; R38 #792 official benchmark executing, both overtaken. [R40 report](runs/20261210T2003Z-r40-verified785-screen-64ce/REPORT.md).
 
 ## R39 — verified #784 overtakes submitted R38
 
