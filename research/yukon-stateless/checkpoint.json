@@ -1268,5 +1268,20 @@
       "Normal Yukon authentication absent; earlier upstream direct write denied"
     ],
     "next": "Monitor exact R31 CI; if it produces successful full verifier artifacts, inspect candidate identity and axioms and refresh official floor before normal authenticated upload. If newer S2759 accepted, retarget only with exact checked proof closure. No duplicate run, no new unqualified candidate."
+  },
+  "r33": {
+    "run": "runs/20261210T1155Z-r33-qualification-frontier/",
+    "status": "token_screen_only",
+    "pending_base": "2fb1522c37bd8952c647a8862bb9978955849ac0",
+    "claim": {
+      "S": 2759,
+      "A": 22592,
+      "C": 551800,
+      "score": 185153378368,
+      "own_bytes": 2,
+      "full_certificate_checked": false,
+      "officially_verified": false
+    },
+    "next": "Keep exact R31 CI; if #778 accepted, port prefix invariant including split theorem and repair partial final word before full build."
   }
 }
