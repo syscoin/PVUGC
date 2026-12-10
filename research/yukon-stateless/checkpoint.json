@@ -900,5 +900,67 @@
       "full_certificate_checked": false
     },
     "next": "Continue active R25. Only use sharded PairEJ5 if unsplit check hits memory guard."
+  },
+  "independent_r28": {
+    "run": "runs/20261210T0657Z-r28-independent-keygen-79bd",
+    "base": "8ff2aff450a5394148651e617c124ec061a68ff8",
+    "sourceBlob": "f0ed21380220d66fcfdda2b550f09f29eb0ece3a",
+    "baseline": {
+      "pr": 738,
+      "S": 2760,
+      "A": 23394,
+      "C": 552000,
+      "score": 185220488034
+    },
+    "candidate": {
+      "S": 2760,
+      "A": 23388,
+      "C": 552000,
+      "score": 185220488028,
+      "own_bytes": 6,
+      "officially_verified": false,
+      "lean_checked": false
+    },
+    "screen": {
+      "profiles": 5208,
+      "encodable": 1332,
+      "replayed": 29,
+      "old_steps": 2005,
+      "new_steps": 2020,
+      "logical_bytes": 253,
+      "physical_bytes": 244
+    },
+    "status": "complete_concrete_replay_wip_lean",
+    "next": "Check exact new ImgKeygen, KgDec and RodInit with pinned Lean; combine compatible accepted-base changes only after coordination; full Solution/audit/policy required.",
+    "portability": [
+      {
+        "label": "#755",
+        "ref": "6ec089b3aebd9aee73b252709df6d12b4571f1f4",
+        "blob": "ffa138796ca885d672b9145ad4275777d6cbf5b9",
+        "identical": false,
+        "decoderLength": "4910"
+      },
+      {
+        "label": "#756",
+        "ref": "981cb9ed0a5085ac8c0a5cf2a335c338e979a8b6",
+        "blob": "6e42233423735df2831d28833acce7b01abe13a7",
+        "identical": false,
+        "decoderLength": "4922"
+      },
+      {
+        "label": "#749",
+        "ref": "943c543bac225a5e1a8f6c472a5406c487f87271",
+        "blob": "92bf021f1d89684d133c6b5eff1d430f85116199",
+        "identical": false,
+        "decoderLength": "5176"
+      },
+      {
+        "label": "#751",
+        "ref": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+        "blob": "92bf021f1d89684d133c6b5eff1d430f85116199",
+        "identical": false,
+        "decoderLength": "5176"
+      }
+    ]
   }
 }

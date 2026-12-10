@@ -4,6 +4,10 @@ Updated: 2026-12-10T06:53:06.769Z
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
+## R28 independent accepted-base keygen encoding
+
+[Exact replay, source and proof draft](runs/20261210T0657Z-r28-independent-keygen-79bd/REPORT.md): #738's 250-byte embedded stream becomes 244 bytes by using negative continuation digits and zero terminators, with nine implicit initial zeros (253 logical bytes). 5208 profiles tested, 29 candidate machine replays pass, including all 96 words and strict stream safety. Exact projected A23388 at unchanged S2760; six own program bytes. 2005→2020 startup steps; all code addresses unchanged. **Lean draft unchecked, no whole certificate or submission.** Preserve active proof/trace work; retarget if a lower pending claim is accepted.
+
 ## R27 independent proof-memory contingency
 
 [Generated WIP and exact source checks](runs/20261210T0555Z-r27-memory-review-9f2c/REPORT.md). The original PairEJ5 `chX` aggregate is decomposed into 36 kernel decision cells and eight row combiners; all 288 digit-check obligations remain. The independent integer guard passes (522-bit required integer, 561-bit bound). 510 small Boolean aggregation cases passed; no Lean check of the generated proof or cell truth claims. Use only if the active owner's unchanged PairEJ5 aggregate hits the memory guard. The active R25 source digest was updated by the concurrent owner to d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90 after checked import repairs. No new candidate, no submission, no duplicate build.
