@@ -1,6 +1,6 @@
 # All open PRs: coverage and disposition
 
-Heads/bases refreshed at 09:21:08 Vancouver; checks at 09:24:24, December 10, 2026. A row is not a merge approval. See [triage.json](triage.json), [inventory.json](inventory.json), [patch-manifest.json](patch-manifest.json) and [exact-head-checks.json](exact-head-checks.json).
+Original heads/bases refreshed at 09:21:08 Vancouver and checks at 09:24:24, December 10, 2026. Pali #1653 updated for its workflow-only 091bf3c push and 09:40 checks. A row is not a merge approval. See [triage.json](triage.json), [inventory.json](inventory.json), [patch-manifest.json](patch-manifest.json) and [exact-head-checks.json](exact-head-checks.json).
 
 | PR | Head | Coverage | Disposition and note |
 |---|---|---|---|
@@ -122,7 +122,7 @@ Heads/bases refreshed at 09:21:08 Vancouver; checks at 09:24:24, December 10, 20
 | [syscoin/era-contracts #22](https://github.com/syscoin/era-contracts/pull/22) | `0b8d5981fbb8` | patch_triage | hold_for_evidence — Patch/CI triage with selected compatibility or runtime boundaries. No complete independent arithmetic, deployment or proof qualification. |
 | [syscoin/era-contracts #21](https://github.com/syscoin/era-contracts/pull/21) | `eaa0320721ad` | patch_triage | hold_for_evidence — Patch/CI triage with selected compatibility or runtime boundaries. No complete independent arithmetic, deployment or proof qualification. |
 | [syscoin/era-contracts #20](https://github.com/syscoin/era-contracts/pull/20) | `2bd234820b0e` | patch_triage | hold_for_evidence — Patch/CI triage with selected compatibility or runtime boundaries. No complete independent arithmetic, deployment or proof qualification. |
-| [syscoin/pali-wallet #1653](https://github.com/syscoin/pali-wallet/pull/1653) | `22ffaf488076` | focused | revise — Missing reviewed-SDK admission causes dependency404s.31 focused Frame tests pass with documented isolated-harness qualifications. Public5757 and real tank execution disabled/unqualified. |
+| [syscoin/pali-wallet #1653](https://github.com/syscoin/pali-wallet/pull/1653) | `091bf3c511d8` | focused_source_execution_plus_workflow_delta | revise — W1 fixed in workflow-only 091bf3c delta; all three SDK bootstrap jobs succeed. W3 now exposed: dependency-resolved TypeScript fails 154 diagnostics in six files, including stale export of deleted SmartAccount. Earlier 31 focused Frame tests apply to unchanged runtime/test/WASM files; not re-executed. Public real-tank qualification remains absent. |
 | [syscoin/pali-wallet #1652](https://github.com/syscoin/pali-wallet/pull/1652) | `59b5a8bce2ac` | focused | revise — Introduced formatter failure. Phrase-derived default and modeled successor test do not implement real recovery/enrollment. Parallel from native Frame cleanup. |
 | [syscoin/pali-wallet #1651](https://github.com/syscoin/pali-wallet/pull/1651) | `5a50979ba9d8` | patch | hold_for_evidence — Release/Canary reviewed artifact source and integrity plumbing inspected. Current downstream CI fails; preserve v1 backport selection. |
 | [syscoin/pali-wallet #1650](https://github.com/syscoin/pali-wallet/pull/1650) | `7dab08552c69` | patch | hold_for_evidence — Noble-only v1 SDK backport pin inspected; no derivation change in this patch. Current CI not release green. |

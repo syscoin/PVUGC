@@ -1813,14 +1813,16 @@
       "number": 1653,
       "title": "Consolidate Pali signing and fees on native Frames",
       "url": "https://github.com/syscoin/pali-wallet/pull/1653",
-      "head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+      "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
       "branch": "codex/v33-frame-account-cleanup-review",
       "base": "codex/shrincs-wasm-prefix-cache",
       "base_sha": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
       "draft": true,
       "created_at": "2026-12-10T16:47:10Z",
       "updated_at": "2026-12-10T16:51:27Z",
-      "user": "sidhujag"
+      "user": "sidhujag",
+      "previous_reviewed_head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+      "head_rechecked_at_utc": "2026-12-10 17:40:00 UTC"
     },
     {
       "repository": "syscoin/pali-wallet",
@@ -2791,7 +2793,7 @@
     {
       "repository": "sidhujag/sysweb3",
       "number": 132,
-      "title": "Backport Noble PQ 0.8 onto Pali’s reviewed v1 SDK",
+      "title": "Backport Noble PQ 0.8 onto Pali\u2019s reviewed v1 SDK",
       "url": "https://github.com/sidhujag/sysweb3/pull/132",
       "head": "df73d3245f055b6c1be3398c92fe09bcc9f2d9cc",
       "branch": "codex/noble-pq-080-pali-v1-backport",
@@ -3292,5 +3294,7 @@
       "updated_at": "2025-02-04T10:24:28Z",
       "user": "letmeexplainAI"
     }
-  ]
+  ],
+  "follow_up_note": "Original 224-PR review scope; excludes the research checkpoint PR #3 created by this review. Pali1653 head updated after final publication recheck; all other product heads unchanged at 17:37:52 UTC.",
+  "follow_up_at_utc": "2026-12-10 17:40:00 UTC"
 }

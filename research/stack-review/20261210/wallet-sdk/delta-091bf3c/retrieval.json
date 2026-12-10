@@ -1,0 +1,151 @@
+{
+  "compare": {
+    "repository_full_name": "syscoin/pali-wallet",
+    "base": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+    "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+    "status": "ahead",
+    "ahead_by": 1,
+    "behind_by": 0,
+    "total_commits": 1,
+    "too_large": null,
+    "base_commit": {
+      "sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+      "url": "https://api.github.com/repos/syscoin/pali-wallet/commits/22ffaf4880767484026ab55ca3bb4492e04cbec8",
+      "html_url": "https://github.com/syscoin/pali-wallet/commit/22ffaf4880767484026ab55ca3bb4492e04cbec8"
+    },
+    "merge_base_commit": {
+      "sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+      "url": "https://api.github.com/repos/syscoin/pali-wallet/commits/22ffaf4880767484026ab55ca3bb4492e04cbec8",
+      "html_url": "https://github.com/syscoin/pali-wallet/commit/22ffaf4880767484026ab55ca3bb4492e04cbec8"
+    },
+    "files": [
+      {
+        "filename": ".github/workflows/main.yml",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1,
+        "changes": 3,
+        "previous_filename": null
+      },
+      {
+        "filename": ".github/workflows/mobile-native-qualification.yml",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1,
+        "changes": 3,
+        "previous_filename": null
+      },
+      {
+        "filename": ".github/workflows/mobile.yml",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1,
+        "changes": 3,
+        "previous_filename": null
+      }
+    ]
+  },
+  "commit": {
+    "commit": {
+      "sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+      "message": "ci(wallet): stage reviewed SDK for the V33 Frame cleanup draft\n\nKeep the same-repository gate and existing SDK pin. Enable the locked artifact path for this review branch in extension and mobile CI.",
+      "url": "https://api.github.com/repos/syscoin/pali-wallet/commits/091bf3c511d8e87abcf203b63d5ebede55eb5363",
+      "html_url": "https://github.com/syscoin/pali-wallet/commit/091bf3c511d8e87abcf203b63d5ebede55eb5363",
+      "diff": "@@ -15,7 +15,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read\n@@ -102,7 +102,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read\n@@ -83,7 +83,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read",
+      "files": [
+        {
+          "filename": ".github/workflows/main.yml",
+          "patch": "@@ -15,7 +15,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read"
+        },
+        {
+          "filename": ".github/workflows/mobile-native-qualification.yml",
+          "patch": "@@ -102,7 +102,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read"
+        },
+        {
+          "filename": ".github/workflows/mobile.yml",
+          "patch": "@@ -83,7 +83,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read"
+        }
+      ],
+      "repository_full_name": "syscoin/pali-wallet",
+      "comments": null,
+      "author": {
+        "login": "sidhujag",
+        "name": null,
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/6238042?v=4",
+        "id": 6238042
+      },
+      "committer": {
+        "login": "sidhujag",
+        "name": null,
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/6238042?v=4",
+        "id": 6238042
+      },
+      "created_at": "2026-12-10T17:24:59Z",
+      "git_author_email": null,
+      "display_url": "https://github.com/syscoin/pali-wallet/commit/091bf3c511d8e87abcf203b63d5ebede55eb5363",
+      "display_title": "ci(wallet): stage reviewed SDK for the V33 Frame cleanup draft"
+    },
+    "url": "https://github.com/syscoin/pali-wallet/commit/091bf3c511d8e87abcf203b63d5ebede55eb5363",
+    "title": "ci(wallet): stage reviewed SDK for the V33 Frame cleanup draft\n\nKeep the same-repository gate and existing SDK pin. Enable the locked artifact path for this review branch in extension and mobile CI.",
+    "diff": "@@ -15,7 +15,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read\n@@ -102,7 +102,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read\n@@ -83,7 +83,8 @@ jobs:\n          github.head_ref == 'codex/private-frame-exact-retry' ||\n          github.head_ref == 'codex/v33-5757-frame-vector' ||\n          github.head_ref == 'codex/frame-key-slots-replacements' ||\n-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))\n+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||\n+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))\n     uses: ./.github/workflows/reviewed-sdk.yml\n     permissions:\n       contents: read",
+    "display_url": "https://github.com/syscoin/pali-wallet/commit/091bf3c511d8e87abcf203b63d5ebede55eb5363",
+    "display_title": "ci(wallet): stage reviewed SDK for the V33 Frame cleanup draft\n\nKeep the same-repository gate and existing SDK pin. Enable the locked artifact path for this review branch in extension and mobile CI."
+  },
+  "pr": {
+    "url": "https://github.com/syscoin/pali-wallet/pull/1653",
+    "number": 1653,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "draft": true,
+    "body": "## Scope\n- Review native Frame intent and token transfers without conflating prepaid gas with a token transfer (`20c67c6`).\n- Display verified exact paid fees (`2c92731`); isolate private Frame custody and exact no-slot retries (`80de9df`).\n- Retire the unreleased ERC-4337 routes and submission/prefund engine (`5f1b3f5`, `e1804d4`), preserving native Frame Guardian and normal reads/history.\n- Stack on #1647; reproduce the exact reviewed local e1804d4 tree.\n\n## Validation and limits\n- 31 Frame wire tests, 130 WalletConnect tests, and 13 focused extension tests passed on the final slice. Earlier milestones include affirmative paid-fee and signed-frame checks.\n- Full dependency-resolved controller tests, hosted CI, physical-device UI, and approved public 5757 signing/receipts remain unverified. Do not merge or deploy this draft as a release.",
+    "title": "Consolidate Pali signing and fees on native Frames",
+    "base": "codex/shrincs-wasm-prefix-cache",
+    "base_sha": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
+    "head": "codex/v33-frame-account-cleanup-review",
+    "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+    "head_repo_id": 350340084,
+    "head_repo_full_name": "syscoin/pali-wallet",
+    "merge_commit_sha": "e6298dd69098b12de542bd21e295b2c15b4fd5d2",
+    "user": {
+      "login": "sidhujag",
+      "name": "sidhujag",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/6238042?v=4",
+      "id": 6238042
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-10T16:47:10Z",
+    "updated_at": "2026-12-10T17:25:54Z",
+    "closed_at": null,
+    "merged_at": null,
+    "commits": 2,
+    "changed_files": 124,
+    "additions": 2475,
+    "deletions": 24683,
+    "display_url": "https://github.com/syscoin/pali-wallet/pull/1653",
+    "display_title": "Consolidate Pali signing and fees on native Frames"
+  },
+  "sources": [
+    {
+      "path": ".github/workflows/main.yml",
+      "sha": "dda7338b6499d848a05ddbafb6f8c599dd05df1b",
+      "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/wallet-sdk/delta-091bf3c/sources/.github/workflows/main.yml"
+    },
+    {
+      "path": ".github/workflows/mobile.yml",
+      "sha": "0e3de5214bd1dc5b0d6572909f7034f45de5d185",
+      "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/wallet-sdk/delta-091bf3c/sources/.github/workflows/mobile.yml"
+    },
+    {
+      "path": ".github/workflows/mobile-native-qualification.yml",
+      "sha": "232948aa9c42175b3c95eec5d6d1578df88b9286",
+      "local_path": "/workspace/scratch/31fac76ec1a4/stack-review-20261210/wallet-sdk/delta-091bf3c/sources/.github/workflows/mobile-native-qualification.yml"
+    }
+  ]
+}

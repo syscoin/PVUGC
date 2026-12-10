@@ -31500,256 +31500,247 @@
     {
       "repository": "syscoin/pali-wallet",
       "number": 1653,
-      "head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-      "total_count": 24,
-      "returned": 24,
+      "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+      "total_count": 23,
+      "returned": 23,
       "counts": {
-        "success": 2,
-        "failure": 19,
-        "skipped": 3
+        "failure": 12,
+        "success": 10,
+        "in_progress": 1
       },
       "checks": [
         {
-          "id": 149335866500,
+          "id": 149365483592,
+          "name": "Mobile types, behavior and bundles",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149365483592",
+          "started_at": "2026-12-10T17:36:05Z",
+          "completed_at": "2026-12-10T17:36:08Z"
+        },
+        {
+          "id": 149360888064,
+          "name": "visual regression suite",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149360888064",
+          "started_at": "2026-12-10T17:29:57Z",
+          "completed_at": "2026-12-10T17:30:00Z"
+        },
+        {
+          "id": 149358352775,
+          "name": "visual regression shard 3/4",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352775",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:29:29Z"
+        },
+        {
+          "id": 149358352705,
+          "name": "test dapp conformance",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352705",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:30:47Z"
+        },
+        {
+          "id": 149358352585,
+          "name": "visual regression shard 4/4",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352585",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:29:21Z"
+        },
+        {
+          "id": 149358352490,
+          "name": "visual regression shard 1/4",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352490",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:29:37Z"
+        },
+        {
+          "id": 149358352425,
+          "name": "Create env file with gh secrets",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352425",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:27:44Z"
+        },
+        {
+          "id": 149358352391,
+          "name": "visual regression shard 2/4",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352391",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:29:55Z"
+        },
+        {
+          "id": 149358352354,
+          "name": "yarn test-all",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352354",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:28:28Z"
+        },
+        {
+          "id": 149358352252,
+          "name": "Pali recovery enrollment interoperability",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352252",
+          "started_at": "2026-12-10T17:26:35Z",
+          "completed_at": "2026-12-10T17:29:06Z"
+        },
+        {
+          "id": 149358142766,
+          "name": "Build iOS qualification app",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "in_progress",
+          "conclusion": null,
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909274/job/149358142766",
+          "started_at": "2026-12-10T17:26:22Z",
+          "completed_at": null
+        },
+        {
+          "id": 149358142715,
+          "name": "Android native custody and cold restart",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909274/job/149358142715",
+          "started_at": "2026-12-10T17:26:19Z",
+          "completed_at": "2026-12-10T17:29:14Z"
+        },
+        {
+          "id": 149358125809,
+          "name": "Mobile browser (activity)",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149358125809",
+          "started_at": "2026-12-10T17:26:17Z",
+          "completed_at": "2026-12-10T17:30:16Z"
+        },
+        {
+          "id": 149358125704,
+          "name": "Mobile browser (faucet)",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149358125704",
+          "started_at": "2026-12-10T17:26:18Z",
+          "completed_at": "2026-12-10T17:28:20Z"
+        },
+        {
+          "id": 149358125700,
+          "name": "Mobile browser (watch)",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149358125700",
+          "started_at": "2026-12-10T17:26:18Z",
+          "completed_at": "2026-12-10T17:36:02Z"
+        },
+        {
+          "id": 149358125691,
+          "name": "Mobile browser (recovery)",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149358125691",
+          "started_at": "2026-12-10T17:26:18Z",
+          "completed_at": "2026-12-10T17:28:22Z"
+        },
+        {
+          "id": 149358125666,
+          "name": "Mobile browser (preview)",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149358125666",
+          "started_at": "2026-12-10T17:26:18Z",
+          "completed_at": "2026-12-10T17:34:58Z"
+        },
+        {
+          "id": 149358125461,
+          "name": "Mobile types, behavior and native bundles",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "failure",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149358125461",
+          "started_at": "2026-12-10T17:26:18Z",
+          "completed_at": "2026-12-10T17:27:19Z"
+        },
+        {
+          "id": 149357871752,
           "name": "Vercel Preview Comments",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
           "status": "completed",
           "conclusion": "success",
           "details_url": "https://vercel.com/github",
-          "started_at": "2026-12-10T16:51:27Z",
-          "completed_at": "2026-12-10T16:51:27Z"
+          "started_at": "2026-12-10T17:25:55Z",
+          "completed_at": "2026-12-10T17:25:55Z"
         },
         {
-          "id": 149333509316,
-          "name": "iOS Simulator HTTP, crypto and protected-storage refusal",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102964/job/149333509316",
-          "started_at": "2026-12-10T16:48:25Z",
-          "completed_at": "2026-12-10T16:49:24Z"
-        },
-        {
-          "id": 149333344359,
-          "name": "Mobile types, behavior and bundles",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149333344359",
-          "started_at": "2026-12-10T16:48:11Z",
-          "completed_at": "2026-12-10T16:48:14Z"
-        },
-        {
-          "id": 149333240437,
-          "name": "visual regression suite",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149333240437",
-          "started_at": "2026-12-10T16:48:03Z",
-          "completed_at": "2026-12-10T16:48:06Z"
-        },
-        {
-          "id": 149332675749,
-          "name": "reviewed-sdk",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "skipped",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332675749",
-          "started_at": "2026-12-10T16:47:17Z",
-          "completed_at": "2026-12-10T16:47:16Z"
-        },
-        {
-          "id": 149332675446,
-          "name": "reviewed-sdk",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "skipped",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102964/job/149332675446",
-          "started_at": "2026-12-10T16:47:17Z",
-          "completed_at": "2026-12-10T16:47:16Z"
-        },
-        {
-          "id": 149332675177,
-          "name": "reviewed-sdk",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "skipped",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332675177",
-          "started_at": "2026-12-10T16:47:17Z",
-          "completed_at": "2026-12-10T16:47:16Z"
-        },
-        {
-          "id": 149332673274,
-          "name": "visual regression shard 4/4",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332673274",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:47:59Z"
-        },
-        {
-          "id": 149332673259,
-          "name": "Create env file with gh secrets",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332673259",
-          "started_at": "2026-12-10T16:47:20Z",
-          "completed_at": "2026-12-10T16:47:55Z"
-        },
-        {
-          "id": 149332673246,
-          "name": "Build iOS qualification app",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102964/job/149332673246",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:22Z"
-        },
-        {
-          "id": 149332673182,
-          "name": "Mobile browser (watch)",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332673182",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:03Z"
-        },
-        {
-          "id": 149332673172,
-          "name": "Mobile browser (activity)",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332673172",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:09Z"
-        },
-        {
-          "id": 149332673078,
-          "name": "visual regression shard 3/4",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332673078",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:47:59Z"
-        },
-        {
-          "id": 149332673065,
-          "name": "visual regression shard 1/4",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332673065",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:47:55Z"
-        },
-        {
-          "id": 149332672994,
-          "name": "yarn test-all",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332672994",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:04Z"
-        },
-        {
-          "id": 149332672971,
-          "name": "test dapp conformance",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332672971",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:01Z"
-        },
-        {
-          "id": 149332672948,
-          "name": "Mobile types, behavior and native bundles",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332672948",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:03Z"
-        },
-        {
-          "id": 149332672821,
-          "name": "visual regression shard 2/4",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332672821",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:01Z"
-        },
-        {
-          "id": 149332672784,
-          "name": "Mobile browser (preview)",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332672784",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:05Z"
-        },
-        {
-          "id": 149332672764,
-          "name": "Mobile browser (faucet)",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332672764",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:08Z"
-        },
-        {
-          "id": 149332672506,
-          "name": "Pali recovery enrollment interoperability",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332672506",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:47:59Z"
-        },
-        {
-          "id": 149332672343,
-          "name": "Android native custody and cold restart",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102964/job/149332672343",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:15Z"
-        },
-        {
-          "id": 149332672179,
-          "name": "Mobile browser (recovery)",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-          "status": "completed",
-          "conclusion": "failure",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332672179",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:48:03Z"
-        },
-        {
-          "id": 149332670679,
-          "name": "pre-commit",
-          "head_sha": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+          "id": 149357363570,
+          "name": "reviewed-sdk / Build locked SDK packages for the P2MR PR",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
           "status": "completed",
           "conclusion": "success",
-          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48597102802/job/149332670679",
-          "started_at": "2026-12-10T16:47:19Z",
-          "completed_at": "2026-12-10T16:47:36Z"
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909006/job/149357363570",
+          "started_at": "2026-12-10T17:25:19Z",
+          "completed_at": "2026-12-10T17:26:15Z"
+        },
+        {
+          "id": 149357363523,
+          "name": "reviewed-sdk / Build locked SDK packages for the P2MR PR",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149357363523",
+          "started_at": "2026-12-10T17:25:20Z",
+          "completed_at": "2026-12-10T17:26:33Z"
+        },
+        {
+          "id": 149357363450,
+          "name": "reviewed-sdk / Build locked SDK packages for the P2MR PR",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909274/job/149357363450",
+          "started_at": "2026-12-10T17:25:20Z",
+          "completed_at": "2026-12-10T17:26:16Z"
+        },
+        {
+          "id": 149357363052,
+          "name": "pre-commit",
+          "head_sha": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+          "status": "completed",
+          "conclusion": "success",
+          "details_url": "https://github.com/syscoin/pali-wallet/actions/runs/48603909209/job/149357363052",
+          "started_at": "2026-12-10T17:25:20Z",
+          "completed_at": "2026-12-10T17:25:35Z"
         }
-      ]
+      ],
+      "captured_at": "2026-12-10 17:40:00 UTC"
     },
     {
       "repository": "syscoin/pali-wallet",
@@ -39622,5 +39613,6 @@
       "counts": {},
       "checks": []
     }
-  ]
+  ],
+  "follow_up_note": "Pali1653 record superseded by 091bf3c exact-head observation at 17:40 UTC; other records retain original capture time."
 }

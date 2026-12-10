@@ -6,4 +6,6 @@ Start with [REPORT.md](REPORT.md), [TRIAGE.md](TRIAGE.md), and [RESTART.md](REST
 
 This checkpoint contains research reports and evidence only. No reviewed product branch was changed or merged and no release/deployment pins were changed. The existing hourly signature research branch was not rewritten.
 
-GitHub branch-reference updates and draft-PR creation returned connector errors in this session. New branches and commits succeeded and were read back. The durable review therefore uses separate checkpoint branches; immutable commit identity remains the source for resuming work.
+The review is published in [PVUGC #3](https://github.com/syscoin/PVUGC/pull/3). Earlier connector failures required separate checkpoint branches; the draft PR subsequently succeeded, and the published report and manifest were read back exactly.
+
+A final head check caught Pali #1653 moving to `091bf3c511d8e87abcf203b63d5ebede55eb5363`. The [delta review](wallet-sdk/DELTA-091bf3c.md) supersedes W1's original status: SDK admission is fixed and its three bootstrap jobs pass, while the unblocked TypeScript compilation exposes W3. The root report and current per-PR assessment include this update; original snapshots remain historical evidence.

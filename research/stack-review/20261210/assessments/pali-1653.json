@@ -4,8 +4,11 @@
     "repository": "syscoin/pali-wallet",
     "sourceType": "pull_request_diff",
     "base": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
-    "head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+    "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
     "changedFiles": [
+      ".github/workflows/main.yml",
+      ".github/workflows/mobile-native-qualification.yml",
+      ".github/workflows/mobile.yml",
       "apps/mobile/src/connections/controller.ts",
       "apps/mobile/src/connections/host.ts",
       "apps/mobile/src/connections/smartPreparationRequests.ts",
@@ -128,21 +131,21 @@
       "source/wallet/usePrivateZksysProfile.replacement.spec.ts",
       "source/wallet/usePrivateZksysProfile.ts"
     ],
-    "sha256": "753716c0601d55e5493ca09e6b7632a81b07e411d18adbf10ddb0dc3df41c3bf"
+    "sha256": "26afe6f0405672f3e832b78101fb18da195d1ebf09dca3c32528b6627767ebaf"
   },
   "recommendation": "revise",
   "workflowLabel": "revise",
   "impact": {
     "rating": "moderate",
-    "rationale": "Consumers of unpublished reviewed SDK packages must receive their admitted SDK artifact."
+    "rationale": "The extension must type-check against its reviewed SDK after retired routes/modules are removed."
   },
   "regressionLikelihood": {
     "rating": "high",
-    "rationale": "New head/base branches miss the three reviewed-SDK allowlists; producer skips and consumers fail registry 404."
+    "rationale": "Current exact-head TypeScript job fails with 154 diagnostics across six files. source/pages/index.ts still exports the deleted SmartAccount module."
   },
   "regressionProtection": {
     "rating": "partial",
-    "rationale": "Immediate #1647 parent runs SDK bootstrap successfully; 31 focused Frame tests pass but do not repair dependency admission.",
+    "rationale": "SDK admission is fixed and three current bootstrap jobs succeed. Compiler catches application cleanup defects; narrow Frame tests cover identical runtime files but not all app/controller code.",
     "exactHeadChecksPassed": false
   },
   "recoverability": {
@@ -151,7 +154,7 @@
   },
   "confidence": {
     "rating": "high",
-    "rationale": "Immutable source and controls establish this bounded defect; execution and deployment limits are explicit."
+    "rationale": "Immutable source confirms the stale export, module absence was listed at the new head, and exact-head compiler log reproduces TS2307. Other failures are not counted as independent vulnerabilities."
   },
   "applicability": {
     "status": "confirmed",
@@ -167,50 +170,58 @@
     "other"
   ],
   "affectedRuntimeRoots": [
-    ".github/workflows/main.yml",
-    ".github/workflows/mobile.yml",
-    ".github/workflows/mobile-native-qualification.yml"
+    "source/pages/index.ts",
+    "source/scripts/Background/controllers/MainController.ts",
+    "source/pages/Settings/PrivateZksysProfile.tsx"
   ],
   "materialBoundaries": [
     {
-      "id": "candidate_invariant",
-      "invariant": "Consumers of unpublished reviewed SDK packages must receive their admitted SDK artifact.",
+      "id": "sdk_admission",
+      "invariant": "Same-repository reviewed branch receives its pinned SDK artifact.",
       "runtimeRoot": ".github/workflows/main.yml",
-      "counterexample": "New head/base branches miss the three reviewed-SDK allowlists; producer skips and consumers fail registry 404.",
-      "legitimateControl": "Immediate #1647 parent runs SDK bootstrap successfully; 31 focused Frame tests pass but do not repair dependency admission.",
+      "counterexample": "Previously missing branch skipped SDK build and forced registry lookup.",
+      "legitimateControl": "New branch added inside same-repository gate; all three current SDK bootstrap jobs succeed.",
+      "result": "supported"
+    },
+    {
+      "id": "application_build",
+      "invariant": "Retired modules leave no unresolved exports or incompatible controller/type references.",
+      "runtimeRoot": "source/pages/index.ts",
+      "counterexample": "Barrel still exports deleted SmartAccount module and exact compiler raises TS2307.",
+      "legitimateControl": "Removal of the stale reference and integration-consistent types should allow actual compiler/type tests to proceed while preserving public signing restrictions.",
       "result": "contradicted"
     }
   ],
   "validation": [
     {
-      "name": "Three workflow predicates and exact-head job logs",
+      "name": "Three current reviewed-SDK bootstrap jobs",
       "status": "passed",
-      "protects": "Connects skipped SDK generation with failed dependency installs."
+      "protects": "Establishes repaired workflow selection and reviewed artifact availability."
     },
     {
-      "name": "Focused Frame execution",
-      "status": "passed",
-      "protects": "Bounded signing/journal/retry behavior with documented harness substitutions and mocked tank observations."
-    },
-    {
-      "name": "Hosted integrated consumer qualification",
+      "name": "Exact-head dependency-resolved TypeScript job",
       "status": "failed",
-      "protects": "Actual extension/mobile consumer execution cannot complete with missing SDK artifacts."
+      "protects": "Catches incomplete application/controller cleanup before downstream unit execution."
+    },
+    {
+      "name": "Earlier 31-case Frame suite on unchanged runtime/test/WASM files",
+      "status": "passed",
+      "protects": "Inherited evidence only; no new execution, full app build, device or real tank validation claimed."
     }
   ],
   "unknowns": [
     {
-      "summary": "Physical devices and actual public gas-tank execution remain unqualified.",
+      "summary": "Remaining browser/visual failures are not all diagnosed. Physical devices/public tank execution remain unqualified.",
       "decisionCritical": true
     }
   ],
   "evidencePlan": [
     {
-      "question": "Has the established defect been repaired on the intended composed head?",
-      "action": "Apply the stated narrow repair and run the matching positive/negative controls and relevant exact-head jobs. Preserve current runtime guards.",
+      "question": "Does the intended current app compile and pass integration after cleanup?",
+      "action": "Remove stale retired-module references, repair actual controller/preview type mismatches and rerun dependency-resolved type/build/tests while retaining public signing gates.",
       "outcomes": {
-        "defect persists": "revise",
-        "bounded repair passes but full release qualification is outstanding": "hold_for_evidence"
+        "compiler or app tests still fail": "revise",
+        "build and scoped integration pass but release/device qualification incomplete": "hold_for_evidence"
       }
     }
   ]

@@ -3103,11 +3103,14 @@
     "repository": "syscoin/pali-wallet",
     "number": 1653,
     "base": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
-    "head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
-    "artifact_path": "wallet-sdk/patches/pali-1653.json",
-    "artifact_sha256": "753716c0601d55e5493ca09e6b7632a81b07e411d18adbf10ddb0dc3df41c3bf",
+    "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+    "artifact_path": "wallet-sdk/delta-091bf3c/pr-patch.json",
+    "artifact_sha256": "26afe6f0405672f3e832b78101fb18da195d1ebf09dca3c32528b6627767ebaf",
     "representation": "connector per-file patch JSON; not full raw git diff",
     "changed_files": [
+      ".github/workflows/main.yml",
+      ".github/workflows/mobile-native-qualification.yml",
+      ".github/workflows/mobile.yml",
       "apps/mobile/src/connections/controller.ts",
       "apps/mobile/src/connections/host.ts",
       "apps/mobile/src/connections/smartPreparationRequests.ts",
@@ -3246,10 +3249,7 @@
       "source/scripts/Background/controllers/message-handler/method-handlers.ts",
       "source/scripts/Background/controllers/message-handler/method-registry.retired-smart-account.spec.ts",
       "source/scripts/Background/controllers/message-handler/method-registry.ts",
-      "source/scripts/Background/controllers/message-handler/popup-promise.security.spec.ts",
-      "source/scripts/Background/controllers/message-handler/popup-promise.ts",
-      "source/scripts/Background/controllers/message-handler/request-pipeline.smart-account-modules.spec.ts",
-      "source/scripts/Background/controllers/message-handler/request-pipeline.ts"
+      "source/scripts/Background/controllers/message-handler/popup-promise.security.spec.ts"
     ]
   },
   {

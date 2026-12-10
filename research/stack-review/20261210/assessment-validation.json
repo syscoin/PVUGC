@@ -5,7 +5,9 @@
   "schema_validated": [
     "assessments/legacy-era-28.json",
     "assessments/os-28.json",
+    "assessments/pali-1653-at-22ffaf4.json",
     "assessments/pali-1653.json"
   ],
-  "semantic_validator": "unavailable: patch-risk-validation command absent; no semantic-validator pass claimed"
+  "semantic_validator": "unavailable: patch-risk-validation command absent; no semantic-validator pass claimed",
+  "note": "Three current assessments plus historical Pali22ffaf4 finding, superseded by current Pali091bf3c assessment."
 }

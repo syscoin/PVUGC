@@ -1,35 +1,35 @@
 {
-  "note": "Hashes cover the published packet excluding this self-referential manifest. Some source mirrors/raw logs are intentionally not published.",
+  "note": "Published packet hashes excluding this manifest. Pali091bf3c follow-up included; large raw CI logs and most source mirrors are omitted.",
   "artifacts": [
     {
       "path": "METHOD.md",
-      "bytes": 4915,
-      "sha256": "405e234d3412a93cae30c47715200006824c4180babea2465ae2be1d77641293"
+      "bytes": 4985,
+      "sha256": "3c2635d89e8ffc44e822a7cc201d54f1db93279b99ff167c0069e112f0945658"
     },
     {
       "path": "REPORT.md",
-      "bytes": 30146,
-      "sha256": "816788c45d1bd42922f391d9d237f2bfb268ad6fe1fdb15c3713c01289e9a8a7"
+      "bytes": 32460,
+      "sha256": "8c8f109b46fe62d7f0c38ce26b89bb72b485f4b09ddd57935134c9677a4dc087"
     },
     {
       "path": "RESTART.md",
-      "bytes": 3702,
-      "sha256": "04447e54406931758b869c14e8e71a3e3c0c8d0284e5eabcafcf46bc3ed1faf7"
+      "bytes": 4174,
+      "sha256": "6a629d6acbbf6d85a0dca992376d3825e2f0d3b5fc37b2d54b9dce2b2d23caec"
     },
     {
       "path": "STATUS.md",
-      "bytes": 1148,
-      "sha256": "c765d7451279c3db6b79a29c84331d92748b5241cf2ca723aa332d175f4cebc0"
+      "bytes": 1513,
+      "sha256": "c5ae6151ce2ed774c60dea8c800a8e1658d35c6854ab9900dc46f917ddac8771"
     },
     {
       "path": "TRIAGE.md",
-      "bytes": 65092,
-      "sha256": "51f387bf3f6d601688a8d858698b85fe44f279e6162ae145b40869bee20df50b"
+      "bytes": 65375,
+      "sha256": "ea88399fce71e0cc25af67b6108a3dc822046d4c678e1de524cafef11b275aee"
     },
     {
       "path": "assessment-validation.json",
-      "bytes": 436,
-      "sha256": "e96bbb015e250bd22e9629cbd1055209a18f7ec210a57eee0553d8329b6c68c7"
+      "bytes": 603,
+      "sha256": "5b0e65e19e1dfe73bd81f542506633be523f7c23d55fa135e7f0a40ac4296888"
     },
     {
       "path": "assessments/legacy-era-28.json",
@@ -42,9 +42,14 @@
       "sha256": "f911a4171aed199bd8ddce8e5894084c9a240e45e28a8132d368519e59da1606"
     },
     {
-      "path": "assessments/pali-1653.json",
+      "path": "assessments/pali-1653-at-22ffaf4.json",
       "bytes": 11025,
       "sha256": "8a117a3fccb4ff9b35de268bd85d5a9dbd2eeaa33de2d40d468de321733982da"
+    },
+    {
+      "path": "assessments/pali-1653.json",
+      "bytes": 11952,
+      "sha256": "bf7da29fd190fb2e8811c9be72b075cab0be3421844afbebdde2b5d5b055272e"
     },
     {
       "path": "core-bridge/REVIEW.md",
@@ -283,13 +288,13 @@
     },
     {
       "path": "exact-head-checks.json",
-      "bytes": 1663831,
-      "sha256": "6214db99b2917356af649364f773a942b5c787a8e6bee9242fd1d1cc8c7ef71a"
+      "bytes": 1663668,
+      "sha256": "78fbbb53472b33950c75bf8d0509a145b2ff483476267a4d3a1d900d092f6300"
     },
     {
       "path": "inventory.json",
-      "bytes": 130321,
-      "sha256": "36b22533646abfba3e855707da6eec1a6cd6629d8f20ff8e4caeaf273a121517"
+      "bytes": 130729,
+      "sha256": "f5eb7c7192ce0f65a5cafa9a3c26cb0c74eb9c0949673f5c4fd58dff51155211"
     },
     {
       "path": "legacy-era-sync-validation.json",
@@ -338,8 +343,8 @@
     },
     {
       "path": "patch-manifest.json",
-      "bytes": 270028,
-      "sha256": "ea3ad75a4a9127479ce7a6a0d1e58648937b89dce2d29a1943ab786d7acefa32"
+      "bytes": 269893,
+      "sha256": "4d3ee4916cbc76933f74515b70b15051ab8384e915570d9647bce9a79d9b0374"
     },
     {
       "path": "prover/expected-vector-validation.txt",
@@ -358,23 +363,108 @@
     },
     {
       "path": "triage.csv",
-      "bytes": 98216,
-      "sha256": "e72a55172d4240e576f54211b0e1ad8b599ca04bb1996fd1b4d548b3c7317cce"
+      "bytes": 98422,
+      "sha256": "4f49c9c7d40a52a6bdd27d0a498b5b886b16fec080a9c913aeaf1175d4cfef52"
     },
     {
       "path": "triage.json",
-      "bytes": 235865,
-      "sha256": "9b77edba7d5c7274ff213a97ed502950e71d9f7874f65c806fbaf4caddb2fd2a"
+      "bytes": 236150,
+      "sha256": "87cba4225ba5b24005c11d982d30777ea929ce9274d00ff0f9304eb6167e883c"
+    },
+    {
+      "path": "wallet-sdk/DELTA-091bf3c.md",
+      "bytes": 7278,
+      "sha256": "59b1019288de532a34a3f778017013516660ac3fb1e36bafa3fafacf1b2383ed"
     },
     {
       "path": "wallet-sdk/REVIEW.md",
-      "bytes": 19488,
-      "sha256": "d6c2e18b728df3f3980ec451375f29ba761874898978d6e9af590e2572d62126"
+      "bytes": 19740,
+      "sha256": "069d1dac6840d4c2276696ce3ddea5395840334e284c7b9dba7f146f391ce4b3"
     },
     {
       "path": "wallet-sdk/VALIDATION.md",
       "bytes": 2571,
       "sha256": "5e59b77f1e05e35e802557f72ec4d2f41ae15a54b503443db32fe07f82d44073"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/checks-initial.json",
+      "bytes": 117124,
+      "sha256": "7b69fa2c366f95dec82f1b67defd8709010437ac639c86bd8562a33550bd3db3"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/final-recheck.json",
+      "bytes": 143109,
+      "sha256": "a30acf5b821479048b7bb95a58054c364235d85ece87eef8df9adaaab3917126"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/logs/149357363523.excerpt.txt",
+      "bytes": 1173,
+      "sha256": "95296246d4414b4ee4e44b87b3cfd716a85afc34288ed42b15bfa14279105da9"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/logs/149358125461.excerpt.txt",
+      "bytes": 867,
+      "sha256": "6dfc342b4f4792bd320167a59ab315e9d611e69c629c88516e037a564b08859b"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/logs/149358142715.excerpt.txt",
+      "bytes": 2464,
+      "sha256": "9b72c29094acfc155f5d414d58f39b6bea1bd9ada4a561321ce9280f511d5f13"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/logs/149358352354.excerpt.txt",
+      "bytes": 1760,
+      "sha256": "9087b68cb4ec5870c33c2a398536c5a76304037fed970cb7bb4ad37754961111"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/pr-patch.json",
+      "bytes": 990977,
+      "sha256": "26afe6f0405672f3e832b78101fb18da195d1ebf09dca3c32528b6627767ebaf"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/prior-checks-summary.json",
+      "bytes": 9763,
+      "sha256": "19df641e93ec1f9251ec95a513b5a89c878d4ddd3bb98cccf85ee3bf7d34d3e8"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/prior-patch-manifest.json",
+      "bytes": 8847,
+      "sha256": "25603292a77cf3155c805243b9fd71136d95ee118ff4b47105b351054e82f2e1"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/provenance.json",
+      "bytes": 3739,
+      "sha256": "bd62f870144f7a84f7c98d97f80633ef4f6fb69313cc430a66a932c7bfb76e48"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/retrieval.json",
+      "bytes": 11569,
+      "sha256": "b34dcd8a3aaf58a422566f02ce474e43cedfb3774d44ec931b4e41ee1c5b8018"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/sources/.github/workflows/main.yml",
+      "bytes": 24743,
+      "sha256": "62871ed632a32c14ff452e8e54716bdf9429205fae5178c116c88454b557bcd0"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/sources/.github/workflows/mobile-native-qualification.yml",
+      "bytes": 23662,
+      "sha256": "822fd25803933c0f767a9557d639017bd95545083965bf1273a11992c07fb8f1"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/sources/.github/workflows/mobile.yml",
+      "bytes": 10698,
+      "sha256": "61b87f5321e508d44004b8d9e3619bd9926353268c58f3557273ca2773de86bd"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/sources/source/pages/index.ts",
+      "bytes": 336,
+      "sha256": "1e2d2e402c3ad6dfa9fde2692ca54374a0b33b8db0a9780e2690c07b3f0e4506"
+    },
+    {
+      "path": "wallet-sdk/delta-091bf3c/verified-workflow-delta.patch",
+      "bytes": 1774,
+      "sha256": "d634b31d0305913f91757000a8759037c86ec30eeecc6830ca6afc08495270d7"
     },
     {
       "path": "wallet-sdk/findings.json",

@@ -8,9 +8,11 @@ The current Airbender push fixes both BLAKE selector problems from the preceding
 
 The user requested this review and authorized durable GitHub research checkpoints. Product code was reviewed without merging, repinning, deploying, signing live transactions, or changing product branches.
 
+**Publication follow-up:** the final head check caught Pali #1653 moving to `091bf3c511d8e87abcf203b63d5ebede55eb5363`. The one-commit delta changes only three workflow allowlists. It fixes W1, and all three reviewed-SDK bootstrap jobs now pass. The unblocked compiler exposes W3 below. Runtime/WASM/test sources are unchanged, so the earlier 31-case result is inherited evidence, not a newly executed run. The other product heads were unchanged at the publication recheck. See the [Pali delta review](wallet-sdk/DELTA-091bf3c.md).
+
 ## Scope and freshness
 
-The inventory queried **38 stack repositories**, finding **224 open PRs in 25 repositories**: 205 code/application/dependency changes, two research PRs and 17 documentation PRs. Every open head/base pair was refreshed at **09:21:08 Vancouver / 17:21:08 UTC** and remained unchanged. Exact-head check-runs for all 224 were refreshed at **09:24:24 Vancouver / 17:24:24 UTC**. [Inventory](inventory.json), [per-PR triage](triage.json), [check snapshot](exact-head-checks.json).
+The inventory queried **38 stack repositories**, finding **224 open PRs in 25 repositories**: 205 code/application/dependency changes, two research PRs and 17 documentation PRs. Every open head/base pair was refreshed at **09:21:08 Vancouver / 17:21:08 UTC** and remained unchanged. Exact-head check-runs for all 224 were refreshed at **09:24:24 Vancouver / 17:24:24 UTC**. The Pali record is updated separately for the 09:40 publication follow-up, with its prior head preserved. [Inventory](inventory.json), [per-PR triage](triage.json), [check snapshot](exact-head-checks.json).
 
 The depth differs by PR. Native fee accounting, wallet durability, current verifier lanes, selected Core authority transitions, settlement finality, publication and proof receipts received source/caller review. Smaller changes received patch triage; large foundations received selected-boundary coverage. **Core #609 changes 1,934 files and its complete patch transport failed.** Its file inventory and selected descendant sources were available, which is insufficient for a complete consensus-replacement audit. Geth #42 and bridge #112 are other explicit broad-coverage limits. A row in the inventory is not a merge recommendation.
 
@@ -52,11 +54,17 @@ Exact-head CI shows two configuration assertions, an MSan read through the unini
 
 **Action:** initialize and populate all relevant fixture fields, update expected preparation starts, and establish the intended schedule at first startup. Preserve the production schedule pin. The examined causes do not explain every failed Core job; remaining failures still need disposition.
 
-### W1 — Pali #1653 skips the reviewed SDK that its consumers require
+### W1 — Pali #1653 SDK admission: fixed during this review
 
 At [Pali #1653](https://github.com/syscoin/pali-wallet/pull/1653), head `22ffaf4880767484026ab55ca3bb4492e04cbec8`, the new branch is absent from all three reviewed-SDK workflow admission lists. The SDK jobs skip, while consumers continue and try to install unpublished registry packages. Exact-head logs fail with 404s for `@sidhujag/sysweb3-keyring` 2.1.25 and `@sidhujag/sysweb3-utils` 1.1.284. Its immediate #1647 parent passes those SDK bootstrap jobs. [Extension failure](https://github.com/syscoin/pali-wallet/actions/runs/48597103035/job/149332672994), [mobile failure](https://github.com/syscoin/pali-wallet/actions/runs/48597102944/job/149332672948).
 
-**Action:** admit the intended branch/composition in the three workflow conditions while retaining the reviewed artifact checks, then rerun dependency-resolved consumers. The 19 failed checks are largely a fan-out of integration problems, not 19 independent wallet vulnerabilities.
+The later `091bf3c511d8e87abcf203b63d5ebede55eb5363` commit adds the intended branch to all three conditions while retaining the same-repository gate and reviewed artifact pin. All three SDK bootstrap jobs now succeed. **W1 is closed at the new head.** The older 19 failed checks were largely a fan-out of integration problems, not 19 independent wallet vulnerabilities. [Fix](https://github.com/syscoin/pali-wallet/commit/091bf3c511d8e87abcf203b63d5ebede55eb5363), [successful bootstrap](https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149357363523).
+
+### W3 — Pali's unblocked application build still fails after the cleanup
+
+At the new head, dependency installation succeeds and `yarn test-all` reaches TypeScript, which reports **154 errors in six files**. One direct source defect is `source/pages/index.ts:9` exporting `./SmartAccount` after that module was deleted. Other compiler failures include the `Summary`/numeric `signatureBytes` mismatch and stale controller/SmartAccount references. These are cleanup/build defects already present before the workflow-only fix, newly observable once SDK installation succeeds; they are not 154 independently established vulnerabilities. [Stale export](https://github.com/syscoin/pali-wallet/blob/091bf3c511d8e87abcf203b63d5ebede55eb5363/source/pages/index.ts#L9), [exact-head compiler job](https://github.com/syscoin/pali-wallet/actions/runs/48603908858/job/149358352354).
+
+**Action:** complete the deleted-route/export/controller/type cleanup and rerun dependency-resolved builds and tests. Keep the draft unpromoted. The narrow Frame tests do not compile every extension/controller path. Mobile audit remains failed, and the observed Android qualification reaches passing host tests before a Gradle plugin-resolution failure; neither is evidence of a completed native custody/device run. [Delta evidence](wallet-sdk/DELTA-091bf3c.md).
 
 ### Smaller concrete qualification defects
 
@@ -170,7 +178,7 @@ See [wallet validation](wallet-sdk/VALIDATION.md), [Core validation](core-bridge
 
 ## 7. Recommended sequence
 
-1. **Repair established defects and compose the intended source.** Fix OS #28's capacity; carry current Core #636 into descendants; update Core/Sysnode fixtures without weakening their guards; restore Pali's reviewed SDK workflow; fix formatting and the older sync workflow; include the relevant dependency repairs. The intended release heads must include these changes together.
+1. **Repair established defects and compose the intended source.** Fix OS #28's capacity; carry current Core #636 into descendants; update Core/Sysnode fixtures without weakening their guards; complete Pali's now-visible application/type cleanup while retaining its repaired SDK admission; fix formatting and the older sync workflow; include the relevant dependency repairs. The intended release heads must include these changes together.
 2. **Qualify one shared native-payment fixture.** Pin wallet/SDK, Server, OS, account/tank/token runtimes and roles. Exercise correctly budgeted zero-SYS payment, native value, source fallback, sponsor separation, payer=coinbase, tip/refund, APP revert, application fund/withdraw/burn, replacement, restart and exact receipt persistence. Check host/guest agreement and actual admission/pool behavior.
 3. **Qualify the chosen proof profile and release composition.** Regenerate the matching BLAKE setup/ELFs/caps/fixtures, complete a matched proof and settlement run, then execute the composed Core/Sentry/bridge paths on the exact release pins. Keep dormant authority changes and experiment profiles gated until their caller/activation contract is tested.
 

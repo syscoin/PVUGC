@@ -1,0 +1,15 @@
+2026-12-10T17:26:26.4331915Z 
+2026-12-10T17:26:26.4332181Z HEAD is now at e6298dd Merge 091bf3c511d8e87abcf203b63d5ebede55eb5363 into b49bf5b3671ed27ec41b5d88e14ce0f417ad8242
+2026-12-10T17:26:26.4345950Z ##[endgroup]
+2026-12-10T17:26:26.4391255Z [command]/usr/bin/git log -1 --format=%H
+2026-12-10T17:26:26.4415444Z e6298dd69098b12de542bd21e295b2c15b4fd5d2
+2026-12-10T17:27:05.8332633Z 
+2026-12-10T17:27:05.8333259Z 8 vulnerabilities (4 low, 4 moderate)
+2026-12-10T17:27:05.8333555Z 
+2026-12-10T17:27:05.8333829Z To address issues that do not require attention, run:
+2026-12-10T17:27:05.8334296Z   npm audit fix
+2026-12-10T17:27:17.1264990Z 
+2026-12-10T17:27:17.1265116Z 8 vulnerabilities (4 low, 4 moderate)
+2026-12-10T17:27:17.1265445Z 
+2026-12-10T17:27:17.1265703Z To address issues that do not require attention, run:
+2026-12-10T17:27:17.1266123Z   npm audit fix

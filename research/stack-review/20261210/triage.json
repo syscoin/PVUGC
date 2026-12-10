@@ -3043,25 +3043,26 @@
     "number": 1653,
     "title": "Consolidate Pali signing and fees on native Frames",
     "url": "https://github.com/syscoin/pali-wallet/pull/1653",
-    "head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+    "head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
     "base_sha": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
     "branch": "codex/v33-frame-account-cleanup-review",
     "base": "codex/shrincs-wasm-prefix-cache",
     "draft": true,
-    "coverage": "focused",
+    "coverage": "focused_source_execution_plus_workflow_delta",
     "recommendation": "revise",
-    "note": "Missing reviewed-SDK admission causes dependency404s.31 focused Frame tests pass with documented isolated-harness qualifications. Public5757 and real tank execution disabled/unqualified.",
-    "component_report": "wallet-sdk/REVIEW.md",
-    "patch_artifact_sha256": "753716c0601d55e5493ca09e6b7632a81b07e411d18adbf10ddb0dc3df41c3bf",
-    "changed_file_count": 121,
-    "missing_patch_field_count": 19,
+    "note": "W1 fixed in workflow-only 091bf3c delta; all three SDK bootstrap jobs succeed. W3 now exposed: dependency-resolved TypeScript fails 154 diagnostics in six files, including stale export of deleted SmartAccount. Earlier 31 focused Frame tests apply to unchanged runtime/test/WASM files; not re-executed. Public real-tank qualification remains absent.",
+    "component_report": "wallet-sdk/DELTA-091bf3c.md",
+    "patch_artifact_sha256": "26afe6f0405672f3e832b78101fb18da195d1ebf09dca3c32528b6627767ebaf",
+    "changed_file_count": 124,
+    "missing_patch_field_count": 16,
     "exact_head_check_counts": {
-      "success": 2,
-      "failure": 19,
-      "skipped": 3
+      "failure": 12,
+      "success": 10,
+      "in_progress": 1
     },
-    "exact_head_check_count": 24,
-    "check_snapshot_utc": "2026-12-10 17:24:24 UTC"
+    "exact_head_check_count": 23,
+    "check_snapshot_utc": "2026-12-10 17:40:00 UTC",
+    "previous_reviewed_head": "22ffaf4880767484026ab55ca3bb4492e04cbec8"
   },
   {
     "repository": "syscoin/pali-wallet",

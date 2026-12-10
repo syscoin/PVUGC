@@ -10,11 +10,12 @@
 - Recorded concrete SDK/workflow/fixture defects and the independently reproduced legacy Era sync inversion.
 - Applied the independent reviewer correction that Server #438's full native replay comparison is for direct V33 batches; pre-V33 has the explicit legacy check.
 - Validated three structured assessment files against the installed JSON schema. The referenced semantic validator was unavailable; do not claim it ran.
+- Publication recheck caught Pali #1653 at `091bf3c511d8e87abcf203b63d5ebede55eb5363`. Its workflow-only delta fixes W1 with three successful SDK bootstraps. The newly unblocked compiler exposes W3: incomplete cleanup with 154 TypeScript diagnostics across six files. Read `wallet-sdk/DELTA-091bf3c.md`; the original 22ffaf4 assessment is historical. No runtime-test rerun was necessary for unchanged runtime/WASM/test blobs.
 
 ## Next review should start with deltas
 
 1. Read inventory.json and the relevant component report. Re-read current PR head/base identities. If a head changed, review only its delta first, then re-run the meaningful affected control. Do not silently carry a result to a different revision.
-2. Check the established defect fixes: OS #28 bounded capacity; current Core #636 carried to descendants; initialized schedule fixtures; Pali #1653 reviewed SDK admission; Sysnode chain-bound browser fixtures; formatter failures; Era #28 ancestry logic. Preserve the underlying security guards while repairing fixtures.
+2. Check the established defect fixes: OS #28 bounded capacity; current Core #636 carried to descendants; initialized schedule fixtures; Pali #1653 application/type cleanup (SDK admission is already fixed at 091bf3c); Sysnode chain-bound browser fixtures; formatter failures; Era #28 ancestry logic. Preserve the underlying security guards while repairing fixtures.
 3. Choose one coherent native-payment/proof composition. Current OS31/Server445 do not contain all later sibling dependency/performance work, and the public tank path is still disabled. Obtain the real budgeted signed fixture and the exact deployment/profile identities before describing it as public-send qualified.
 4. Keep Airbender #20's selector findings closed at 02a4060ea2752cdf1d82e18c4b7e48f6385546aa unless a new delta reintroduces them. The remaining evidence is matched ten-round setup/ELFs/caps/fixtures, runtime tracing where applicable, and end-to-end proof settlement.
 

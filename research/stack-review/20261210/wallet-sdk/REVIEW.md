@@ -1,5 +1,7 @@
 # Wallet and SDK stack review — 10 December 2026
 
+> Follow-up: Pali #1653 moved to `091bf3c511d8e87abcf203b63d5ebede55eb5363`. W1 is fixed, and the unblocked compiler exposes W3. Read [DELTA-091bf3c.md](DELTA-091bf3c.md) for the current status; this original report records the earlier reviewed head.
+
 ## Decision
 
 **Revise Pali #1653 before treating hosted qualification as available.** Its new branch is missing from all three reviewed-SDK admission lists, so the SDK bootstrap skips and clean jobs fall through to unpublished registry packages. Exact-head Actions logs confirm dependency installation fails before the relevant wallet code runs. The focused Frame implementation passed 31 local tests, with the execution qualifications below; those tests do not cure the build integration defect or qualify public zero-SYS payments.
