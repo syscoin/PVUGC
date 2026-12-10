@@ -1,5 +1,5 @@
 {
-  "workflow_sha256": "3678b5dd96a4632d0201ed03d027a4bbb4d8859edb023e6b437092a9959e9f32",
+  "workflow_sha256": "255fd9ff7da4ca3ec2709f4c89ecefe27ff7a25fc0f070a7b235dc6212bb0355",
   "yaml_syntax": "pass",
   "trigger_and_secret_scope": "pass",
   "embedded_python_syntax": "pass",
@@ -19,5 +19,7 @@
   ],
   "executed_authentication": false,
   "published_to_github": false,
-  "stage": "local pre-publication validation"
+  "stage": "local pre-publication validation",
+  "github_context_scope": "runner.temp is used only in step env; job env contains only the constant API URL",
+  "corrected_after": "GitHub run48607927186 rejected job-level runner context before allocating any runner"
 }

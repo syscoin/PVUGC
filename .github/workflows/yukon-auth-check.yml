@@ -21,11 +21,12 @@ jobs:
     timeout-minutes: 10
     env:
       YUKON_API_URL: https://api.yukon.org
-      YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}
-      YUKON_CONFIG_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}/config
     steps:
       - name: Download and verify the pinned official executables
         shell: bash
+        env:
+          YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}
+          YUKON_CONFIG_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}/config
         run: |
           set -euo pipefail
           set +x
@@ -73,6 +74,8 @@ jobs:
         shell: bash
         env:
           YUKON_API_TOKEN: ${{ secrets.YUKON_API_TOKEN }}
+          YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}
+          YUKON_CONFIG_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}/config
         run: |
           set -euo pipefail
           set +x
@@ -129,6 +132,8 @@ jobs:
       - name: Remove temporary application files
         if: always()
         shell: bash
+        env:
+          YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-auth-check-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           set -euo pipefail
           set +x
