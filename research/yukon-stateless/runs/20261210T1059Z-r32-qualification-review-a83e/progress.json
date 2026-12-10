@@ -1,0 +1,15 @@
+{
+  "run": "20261210T1059Z-r32-qualification-review-a83e",
+  "observed_head": "e849928d2f1d9554aca73507e692857100fd662f",
+  "verified": {
+    "pr": 751,
+    "S": 2759,
+    "A": 25180,
+    "C": 551800,
+    "contract": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+    "promoted": "16d5e89230821980e2097094b483845f7c6fe3c1"
+  },
+  "phase": "Independent exact R31 proof and preflight review; leave queued CI untouched; inspect newer pending lineage without replacing selected exact candidate",
+  "status": "active",
+  "local_compiler_path_available": false
+}
