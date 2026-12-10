@@ -1,0 +1,10 @@
+'ShrincsGolfCandidate.R19.execute_eq_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShrincsGolfCandidate.R19.execute_eq_of_fetch_eq_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShrincsGolfCandidate.R19.execute_eq_of_patched_image_reachable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.R19.Steps.transport' depends on axioms: [propext, Quot.sound]
+'ShrincsGolfCandidate.R19.execute_prefix_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShrincsGolfCandidate.R19.Relocation.Steps.relocate' depends on axioms: [propext, Quot.sound]
+'ShrincsGolfCandidate.R19.ContinuationCode.piece' depends on axioms: [propext, Quot.sound]
+'ShrincsGolfCandidate.R19.ContinuationCode.fetch_at' depends on axioms: [propext, Quot.sound]

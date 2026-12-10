@@ -1,13 +1,27 @@
-# R20 Lean qualification checkpoint
+# R20 Lean proof work: keygen decoder checked
 
-This is active proof work, not a qualified submission. No new Yukon record or official verification is claimed.
+This checkpoint contains compiled Lean proofs. It is not a complete contest certificate and makes no official record claim.
 
-The official Lean 4.33.1 toolchain is installed and verified. Its compiler commit is `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`; official archive SHA-256 is `890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235`. All manifest-pinned dependencies were fetched. `lake build ShrincsGolf` completed successfully (2712 jobs). Project toolchain and manifest pins remain unchanged.
+## Verified locally
 
-`TraceTransport.lean` compiled against the actual pinned `ShrincsGolf.Riscv` semantics. It proves equality of full `OracleComp` executions for all fuel and all hash answers when every reachable instruction fetch agrees between the two images. This is a reusable theorem with an explicit premise, not proof that R19 itself meets that premise.
+The official Lean 4.33.1 compiler and pinned dependencies are installed; the trusted contract library build completed successfully (2712 jobs).
 
-`FiniteMemory.lean` compiled under the pinned compiler. It proves that checking equality on a finite union of touched memory addresses establishes equality of complete memory overlays, leaving all other addresses arbitrary.
+`DecoderTrace.lean` proves all 7489 ordinary instructions of R19's appended keygen decoder using the actual contest `Steps` relation and upstream kernel-checked symbolic executor. It restores the declared registers and complete memory overlay, including zeroed scratch, while untouched memory remains arbitrary. The additional entry jump and concrete loaded input connection are separate integration steps.
 
-The concrete decoder traces, input-loading bridge, and changed-image program integration remain in progress. The existing program bounds have enough arithmetic margin for R19's 7489/60271 extra cycles; the numeric budget module still needs compilation with the reused candidate imports.
+`FiniteMemory.lean` and `MemoryBridge.lean` connect finite checks to equality of actual complete machine memory/state. `LoadingBridge.lean` proves that actual `writeBytesAsWords` and `initialState` correspond to finite word overlays for every declared input, including partial final words. `ConcreteLoading.lean` checks packed/raw lengths and proves input memory and support properties for arbitrary secret keys/messages.
 
-R19's experimental dimensions remain S=2760, A=27859, C=552000. They are unqualified until the complete certificate builds with the permitted axiom set and the project's official verification succeeds.
+The five transport/relocation modules in `proofs/ShrincsGolfCandidate/R19/` compiled. The transport axiom audit contains only permitted `propext`, `Classical.choice`, and `Quot.sound` dependencies.
+
+## Active work
+
+The 60271-step signing decoder is being checked in bounded chunks. Concrete loading, decoder entry and return connections remain to be completed. `generate_replay.py` reproduces 101 image-dependent proof modules in a new namespace while preserving the original sources. Their first instruction is handled by the decoder; the continuation starts at 0x1004. The replay endpoints are being built; generated code is not yet verified.
+
+A complete `Solution` certificate and its axiom audit are still required before upstream submission. R19's experimental S=2760, A=27859, C=552000 dimensions remain unqualified.
+
+## Provenance
+
+Candidate bytes: syscoin/PVUGC `7e2fd1b4e5203ae1da925af2038356bd8a3f541e`, run `20261210T0004Z-r19-promoted-c18f`.
+
+Upstream source: Layr-Labs/shrincs.golf `3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2`.
+
+Lean 4.33.1 compiler commit: `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`. Environment evidence includes archive hash, manifest revisions, and successful build-log hashes. Project pins and trusted files remain unchanged.
