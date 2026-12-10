@@ -1,0 +1,122 @@
+name: Verify exact Yukon R25 candidate
+
+on:
+  push:
+    branches:
+      - ci/yukon-r25-verify-20261210
+    paths:
+      - .github/workflows/yukon-r25-verify.yml
+      - research/yukon-stateless/ci/r25/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yukon-r25-verify-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 360
+    steps:
+      - name: Check out the recorded research snapshot
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: research-checkout
+          persist-credentials: false
+      - name: Check out the exact trusted contract
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2
+          path: contract
+          persist-credentials: false
+      - name: Record runner resources and prepare disk space
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p evidence .cache
+          uname -a | tee evidence/host.txt
+          systemctl --version | tee -a evidence/host.txt
+          cat /sys/kernel/security/lsm | tee -a evidence/host.txt
+          free -m | tee -a evidence/host.txt
+          df -h / | tee -a evidence/host.txt
+          # These SDKs are unused on this disposable GitHub-hosted runner.
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache/CodeQL
+          test "$(df --output=avail -B1 / | tail -n1)" -ge 34359738368
+          df -h / | tee -a evidence/host.txt
+      - name: Reconstruct and validate the exact candidate source
+        run: |
+          python3 research-checkout/research/yukon-stateless/ci/r25/prepare_candidate.py \
+            --research-root research-checkout \
+            --contract contract \
+            --request research-checkout/research/yukon-stateless/ci/r25/request.json \
+            --staging r25-stage
+          rm -rf contract/submission
+          cp -a r25-stage/submission contract/submission
+          git -C contract diff --exit-code HEAD -- . ':!submission'
+      - name: Restore the pinned trusted dependency cache
+        id: cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/trusted.tar.zst
+          key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+      - name: Provision the stock isolated checker
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends dbus-user-session apparmor zstd golang-go
+          sudo cp -a contract /srv/sig-benchmark
+          sudo bash /srv/sig-benchmark/scripts/vm-setup.sh
+          if [[ -f .cache/trusted.tar.zst ]]; then
+            sudo tar --zstd -xf .cache/trusted.tar.zst -C /srv
+            sudo chown -R sig:sig /srv/sig /srv/sig-benchmark
+          fi
+          yukon_judge_uid="$(id -u sig)"
+          sudo -u sig -H env LEAN_NUM_THREADS=1 XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
+            bash -c 'cd /srv/sig-benchmark && bash scripts/setup.sh' 2>&1 | tee evidence/setup.log
+      - name: Preserve the trusted cache before candidate execution
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo tar --zstd -C /srv -cf - sig/.elan sig-benchmark/.lake sig-benchmark/verifier/.tools > .cache/trusted.tar.zst
+      - name: Save the trusted dependency cache
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/trusted.tar.zst
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+      - name: Run the unchanged isolated verifier on one CPU
+        shell: bash
+        run: |
+          set -euo pipefail
+          yukon_judge_uid="$(id -u sig)"
+          yukon_cpu="$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')"
+          sudo -u sig -H env PATH=/srv/sig/.elan/bin:/usr/local/bin:/usr/bin:/bin \
+            XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
+            taskset -c "${yukon_cpu}" bash -c \
+            'cd /srv/sig-benchmark && python3 scripts/run.py' 2>&1 | tee evidence/verifier.stdout.log
+      - name: Collect score, proof logs and exact source receipts
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p evidence
+          cp -a r25-stage/source-* evidence/ 2>/dev/null || true
+          if sudo test -d /srv/sig-benchmark; then
+            sudo find /srv/sig-benchmark/.work -type f -name verify.log -exec cp --parents '{}' evidence/ \; 2>/dev/null || true
+            if sudo test -f /srv/sig-benchmark/scripts/score.json; then
+              sudo cp /srv/sig-benchmark/scripts/score.json evidence/score.json
+            fi
+            sudo chown -R "$(id -u):$(id -g)" evidence
+          fi
+      - name: Publish verification evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: yukon-r25-verification-evidence
+          path: evidence
+          include-hidden-files: true
+          if-no-files-found: error
