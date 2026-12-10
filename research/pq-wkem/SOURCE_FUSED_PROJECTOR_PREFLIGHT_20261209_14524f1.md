@@ -79,6 +79,7 @@ def randmat(n):
         a=[[rng.randrange(256) for _ in range(n)] for _ in range(n)]
         try:return a,inverse(a)
         except ValueError:pass
+
 def bits(i):return [(i>>(N-1-v))&1 for v in range(N)]
 B=[bits(i) for i in range(D)]
 def index(b,block):return reduce(lambda x,y:(x<<1)|b[y],block,0)
