@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-10T04:59:10.215808+00:00",
+  "updated_utc": "2026-12-10T05:12:29.245024+00:00",
   "build_pid": 5,
   "lean_num_threads": 1,
   "processes": [
@@ -7,15 +7,15 @@
       "pid": 5,
       "program": "lake",
       "module": null,
-      "cpu_seconds": 7.94,
-      "rss_bytes": 386162688
+      "cpu_seconds": 12.37,
+      "rss_bytes": 307609600
     },
     {
-      "pid": 209,
+      "pid": 462,
       "program": "lean",
-      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP25a0.lean",
-      "cpu_seconds": 28.35,
-      "rss_bytes": 6428798976
+      "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP27a0.lean",
+      "cpu_seconds": 20.3,
+      "rss_bytes": 7265636352
     }
   ]
 }

@@ -6,11 +6,14 @@ or Lake process. The normal mode runs a diagnostic, never a dependency build.
 """
 import argparse
 import datetime
+import fcntl
 import hashlib
 import json
 import os
 from pathlib import Path
 import re
+import resource
+import signal
 import subprocess
 import time
 
@@ -24,6 +27,7 @@ BIN = ROOT / "toolchain/lean-4.33.1-linux/bin"
 LIB = CHECKOUT / ".lake/build/lib/lean"
 LOG = SOURCE.with_suffix(".build.log")
 RECEIPT = SOURCE.with_suffix(".build.json")
+BUILD_LOCK = ROOT / "toolchain/shared-build.lock"
 
 if not __debug__:
     raise RuntimeError("Run this checker with Python assertions enabled, without -O")
@@ -31,6 +35,53 @@ if not __debug__:
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def utc():
+    return datetime.datetime.now(datetime.timezone.utc).isoformat()
+
+
+def save_record(record):
+    temporary = RECEIPT.with_suffix(RECEIPT.suffix + ".tmp")
+    temporary.write_text(json.dumps(record, indent=2) + "\n")
+    temporary.replace(RECEIPT)
+
+
+def available_memory_mib():
+    return next(int(line.split()[1]) // 1024
+                for line in Path("/proc/meminfo").read_text().splitlines()
+                if line.startswith("MemAvailable:"))
+
+
+def inherited_lock(lock, child):
+    try:
+        expected = os.fstat(lock.fileno())
+        actual = (Path("/proc") / str(child.pid) / "fd" / str(lock.fileno())).stat()
+        return {"descriptor": lock.fileno(),
+                "verified_in_lean_child": (actual.st_dev, actual.st_ino) ==
+                                          (expected.st_dev, expected.st_ino)}
+    except OSError as error:
+        return {"descriptor": lock.fileno(), "verified_in_lean_child": False,
+                "error": type(error).__name__}
+
+
+def stop(child):
+    """Stop only this audit's new process group, including its descendants."""
+    for sig, timeout in ((signal.SIGINT, 5), (signal.SIGTERM, 2)):
+        try:
+            os.killpg(child.pid, sig)
+        except ProcessLookupError:
+            break
+        try:
+            child.wait(timeout=timeout)
+            break
+        except subprocess.TimeoutExpired:
+            pass
+    try:
+        os.killpg(child.pid, signal.SIGKILL)
+    except ProcessLookupError:
+        pass
+    child.wait()
 
 
 def preflight():
@@ -110,19 +161,37 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--preflight", action="store_true")
     parser.add_argument("--memory", type=int, default=6500)
+    parser.add_argument("--memory-floor-mib", type=int, default=1536)
     parser.add_argument("--solution-build-receipt", type=Path,
                         help="Genuine successful direct-compile receipt with source, tree, artifact and log hashes")
     args = parser.parse_args()
+    if args.memory < 1 or args.memory_floor_mib < 1536:
+        parser.error("memory must be positive and memory floor must be at least 1536 MiB")
     pins, fingerprint = preflight()
     if args.preflight:
         print(json.dumps({"status": "prepared_only", "audit_executed": False,
                           "source_tree_sha256": fingerprint,
                           "solution_olean_present": (LIB / "Solution.olean").is_file(),
                           "lake_trace_required": False,
+                          "shared_build_lock": str(BUILD_LOCK),
+                          "memory_floor_mib": args.memory_floor_mib,
                           "required_exports": pins["required_exports"]}, indent=2))
         return 0
     if args.solution_build_receipt is None:
         parser.error("--solution-build-receipt is required unless --preflight is selected")
+    lock = BUILD_LOCK.open("a+")
+    try:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print(json.dumps({"audit_executed": False, "compiler_started": False,
+                          "reason": "another live build holds the inherited lock"}), flush=True)
+        return 75
+    initial_available = available_memory_mib()
+    if initial_available < args.memory_floor_mib:
+        print(json.dumps({"audit_executed": False, "compiler_started": False,
+                          "reason": "available_memory_below_floor_before_start",
+                          "available_memory_mib": initial_available}), flush=True)
+        return 75
     build_receipt = args.solution_build_receipt.resolve()
     solution_evidence = solution_build(build_receipt, pins, fingerprint)
     env = dict(os.environ)
@@ -132,7 +201,7 @@ def main():
     env["LEAN_NUM_THREADS"] = "1"
     raw_path = subprocess.check_output(
         [str(BIN / "lake"), "env", "printenv", "LEAN_PATH"],
-        cwd=CHECKOUT, env=env, text=True,
+        cwd=CHECKOUT, env=env, text=True, pass_fds=(lock.fileno(),),
     ).strip()
     search_path = [LIB]
     for item in raw_path.split(os.pathsep):
@@ -154,35 +223,67 @@ def main():
               "required_exports": pins["required_exports"],
               "permitted_axioms": pins["permitted_axioms"],
               "command": command, "lean_path": list(map(str, search_path)),
-              "started_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "started_utc": utc(), "audit_executed": False,
               "exit_code": None, "log": str(LOG),
+              "shared_build_lock": str(BUILD_LOCK),
+              "memory_floor_mib": args.memory_floor_mib,
+              "lean_memory_limit_mib": args.memory,
+              "minimum_available_memory_mib": initial_available,
               "precondition": "Toolchain owner must first complete the exact direct pinned-Lean Solution compilation after its dependency endpoints; this diagnostic does not build dependencies."}
-    RECEIPT.write_text(json.dumps(record, indent=2) + "\n")
+    save_record(record)
     started = time.monotonic()
-    with LOG.open("w") as output:
-        process = subprocess.Popen(command, cwd=CHECKOUT, env=env,
-                                   stdout=output, stderr=subprocess.STDOUT)
-        record["pid"] = process.pid
-        RECEIPT.write_text(json.dumps(record, indent=2) + "\n")
-        while True:
-            try:
-                exit_code = process.wait(timeout=20)
-                break
-            except subprocess.TimeoutExpired:
-                print(json.dumps({"status": "running", "pid": process.pid,
-                                  "elapsed_seconds": round(time.monotonic() - started, 1)}), flush=True)
-    record.update(exit_code=exit_code, elapsed_seconds=round(time.monotonic() - started, 3),
-                  finished_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                  log_sha256=sha(LOG.read_bytes()))
+    exit_code = 130
+    process = None
     try:
-        assert exit_code == 0, ("Lean failed", exit_code)
+        with LOG.open("w") as output:
+            process = subprocess.Popen(command, cwd=CHECKOUT, env=env,
+                                       stdout=output, stderr=subprocess.STDOUT,
+                                       start_new_session=True, pass_fds=(lock.fileno(),))
+            record.update(pid=process.pid, audit_executed=True,
+                          inherited_build_lock=inherited_lock(lock, process))
+            save_record(record)
+            next_report = 0
+            while process.poll() is None:
+                available = available_memory_mib()
+                record["minimum_available_memory_mib"] = min(
+                    available, record["minimum_available_memory_mib"])
+                if available < args.memory_floor_mib:
+                    record.update(stop_reason="available_memory_below_floor",
+                                  stopped_available_memory_mib=available)
+                    stop(process)
+                    break
+                if time.monotonic() >= next_report:
+                    record["updated_utc"] = utc()
+                    save_record(record)
+                    print(json.dumps({"status": "running", "pid": process.pid,
+                                      "elapsed_seconds": round(time.monotonic() - started, 1),
+                                      "available_memory_mib": available}), flush=True)
+                    next_report = time.monotonic() + 20
+                time.sleep(0.5)
+            if "stop_reason" not in record:
+                exit_code = process.returncode
+    except KeyboardInterrupt:
+        record["stop_reason"] = "operator_interrupt"
+        if process is not None:
+            stop(process)
+    except (OSError, ValueError, StopIteration) as error:
+        record.update(stop_reason="audit_runner_error", runner_error=str(error))
+        if process is not None:
+            stop(process)
+    finally:
+        record.update(exit_code=exit_code, elapsed_seconds=round(time.monotonic() - started, 3),
+                      finished_utc=utc(),
+                      child_peak_rss_kib=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss,
+                      log_sha256=sha(LOG.read_bytes()) if LOG.is_file() else None)
+    try:
+        assert exit_code == 0 and not record.get("stop_reason"), ("Lean did not pass", exit_code)
         assert preflight()[1] == fingerprint, "source/configuration changed during audit"
         assert solution_build(build_receipt, pins, fingerprint) == solution_evidence, "Solution build evidence changed during audit"
         record["exports_axioms"] = read_axioms(LOG.read_text(), pins["required_exports"], pins["permitted_axioms"])
         record.update(status="passed", audit_passed=True, source_unchanged=True)
     except (AssertionError, OSError, ValueError) as error:
         record.update(status="failed", failure=str(error))
-    RECEIPT.write_text(json.dumps(record, indent=2) + "\n")
+    save_record(record)
     print(json.dumps(record, indent=2))
     return 0 if record["audit_passed"] else 1
 

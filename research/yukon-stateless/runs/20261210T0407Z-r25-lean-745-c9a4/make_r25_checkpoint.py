@@ -39,6 +39,9 @@ for source, destination in [
     ("decoder/Retarget745FinalAxioms.prepared.json", "audit/Retarget745FinalAxioms.prepared.json"),
     ("transport/pr749/PORTABILITY.md", "comparison-pr749/PORTABILITY.md"),
     ("transport/pr749/portability-report.json", "comparison-pr749/portability-report.json"),
+    ("transport/pr749/BYTE_ONLY_PROPOSAL.md", "comparison-pr749/BYTE_ONLY_PROPOSAL.md"),
+    ("transport/pr749/byte_only_scan.py", "comparison-pr749/byte_only_scan.py"),
+    ("transport/pr749/byte-only-scan-results.json", "comparison-pr749/byte-only-scan-results.json"),
     ("r25-checkpoint-packets/automation-runtime-update.json", "evidence/automation-runtime-update.json"),
     ("toolchain/reuse-replay-status.json", "evidence/shared-build-status.json"),
     ("toolchain/shared-build-processes.json", "evidence/shared-build-processes.json"),
@@ -46,11 +49,17 @@ for source, destination in [
     ("toolchain/agent-state.json", "evidence/build-owner-state.json"),
     ("toolchain/environment-evidence.json", "evidence/environment-evidence.json"),
     ("toolchain/run_shared_build.py", "build-tools/run_shared_build.py"),
+    ("toolchain/build_final_solution.py", "build-tools/build_final_solution.py"),
     ("make_r25_checkpoint.py", "make_r25_checkpoint.py")
 ]:
     add(source, destination)
 
 status = json.loads((root / "retarget745/status.json").read_text())
+baseline = json.loads((root / "retarget745/verified-baseline.json").read_text())
+assert baseline["verified"] is True
+same_signature_size = baseline["S"] == status["draft_claim"]["S"]
+record_delta = baseline["A"] - status["draft_claim"]["A"] if same_signature_size else None
+candidate_score = (status["draft_claim"]["S"] << 26) | status["draft_claim"]["A"]
 runtime = json.loads((root / "toolchain/retarget745-runtime-success.json").read_text())
 assert runtime["source_tree_sha256"] == status["candidate_source_tree_sha256"]
 for module in runtime["checked_modules"]:
@@ -68,14 +77,9 @@ status.update({
     "runtime_caller_proofs_checked_in_this_environment": True,
     "checked_runtime_modules": len(runtime["checked_modules"]),
     "runtime_receipt": "evidence/retarget745-runtime-success.json",
-    "latest_observed_verified": {
-        "pr": 732, "S": 2760, "A": 23741, "C": 552000,
-        "score": 185220488381, "verified": True,
-        "head": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
-        "contractCommit": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
-        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/732#issuecomment-7574202016"
-    },
-    "nominal_reduction_from_observed_verified": 323,
+    "latest_observed_verified": baseline,
+    "nominal_reduction_from_observed_verified": record_delta,
+    "candidate_claim_beats_observed_verified": candidate_score < baseline["score"],
     "own_stream_reduction_from_pending_base": 2,
     "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
     "build_strategy": "One worker for the remaining heavy arithmetic after the continuous 1.5GiB available-memory floor guard stopped a two-worker overlap. Successful artifacts are retained. Reuse all 754 unchanged common security sources.",
@@ -84,11 +88,18 @@ status.update({
     "restartable": True,
     "previous_run": "runs/20261210T0355Z-r24-lean-732-c9a4"
 })
-report = """# R25: selected #745-based candidate; full Lean qualification underway
+record_comparison = (
+    f"The nominal program-size difference from the latest observed verified #{baseline['pr']} "
+    f"result (S={baseline['S']}, A={baseline['A']}) is {record_delta} bytes at the same signature size."
+    if same_signature_size else
+    f"The latest observed verified #{baseline['pr']} has S={baseline['S']}, A={baseline['A']}; "
+    f"signature sizes differ, so compare the exact scores. Candidate claim wins: {candidate_score < baseline['score']}."
+)
+report = f"""# R25: selected #745-based candidate; full Lean qualification underway
 
 **S = 2,760; A = 23,418; C = 552,000. The full certificate and official result are pending.**
 
-The selected candidate uses the exact pending #745 source and the already checked 119-byte prefix-dictionary stream. It saves one byte in each of the two images that embed that stream, without changing any instruction word or code address. This is a two-byte improvement over #745's claimed 23,420 bytes and a nominal 323-byte improvement over the latest observed verified #732 result of 23,741 bytes. The larger inherited savings belong to the upstream authors; our new encoding saves two bytes in this combined package.
+The selected candidate uses the exact pending #745 source and the already checked 119-byte prefix-dictionary stream. It saves one byte in each of the two images that embed that stream, without changing any instruction word or code address. This is a two-byte improvement over #745's claimed 23,420 bytes. {record_comparison} The larger inherited savings belong to the upstream authors; our new encoding saves two bytes in this combined package.
 
 Keygen is 5,036 bytes; signing is 12,391; verification is 5,991. The generic decoder has passed pinned Lean and an allowed-axiom audit. Both changed callers received independent source review and now PASS Lean against the exact selected source: VfBoot in 9.3 seconds, SignBoot in 14 seconds, and the rebuilt TailLZ in 84 seconds. All fourteen runtime prerequisite modules passed. The complete certificate and its final axiom audit remain pending. Source policy and fresh exact reconstruction pass. See candidate/README.md and evidence/retarget745-runtime-success.json for source hashes, commands, byte accounting, cycle calculations and recovery commands.
 

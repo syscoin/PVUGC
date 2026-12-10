@@ -73,7 +73,7 @@
     "whole_certificate_checked": false
   },
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
-  "updated_at": "2026-12-10T04:59:11.231855+00:00",
+  "updated_at": "2026-12-10T05:12:31.582792+00:00",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_partition": "Complete pinned Lean qualification and upstream submission",
   "candidate_claim": {
@@ -86,17 +86,20 @@
   "checked_runtime_modules": 14,
   "runtime_receipt": "evidence/retarget745-runtime-success.json",
   "latest_observed_verified": {
-    "pr": 732,
+    "pr": 736,
     "S": 2760,
-    "A": 23741,
+    "A": 23657,
     "C": 552000,
-    "score": 185220488381,
+    "score": 185220488297,
     "verified": true,
-    "head": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
-    "contractCommit": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
-    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/732#issuecomment-7574202016"
+    "head": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+    "contractCommit": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381",
+    "receipt_created_utc": "2026-12-10T04:46:42Z",
+    "evidence": "Root independently read the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. This is the latest observed verified result, not a permanent target."
   },
-  "nominal_reduction_from_observed_verified": 323,
+  "nominal_reduction_from_observed_verified": 239,
+  "candidate_claim_beats_observed_verified": true,
   "own_stream_reduction_from_pending_base": 2,
   "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
   "build_strategy": "One worker for the remaining heavy arithmetic after the continuous 1.5GiB available-memory floor guard stopped a two-worker overlap. Successful artifacts are retained. Reuse all 754 unchanged common security sources.",

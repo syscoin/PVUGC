@@ -110,6 +110,11 @@
     "bytes": 22859
   },
   {
+    "path": "candidate/verified-baseline.json",
+    "sha256": "24bab93f887e68bf76e211d0d79ff77f49ed7bdb51e0bf7fa917567ab07e997d",
+    "bytes": 574
+  },
+  {
     "path": "candidate/inputs/ShrincsGolfCandidate/Match/Machine/Img.lean",
     "sha256": "f1b9acc9e2504d94be7ab2494bc31eec62b0cae4e9a7841bc84cf30f7d4fde6f",
     "bytes": 52858
@@ -261,18 +266,18 @@
   },
   {
     "path": "audit/run_final_axiom_audit.py",
-    "sha256": "cb4fb2c0ac92ca28b0030b55348edd46710d7a38bc3db1a4d48aced956056075",
-    "bytes": 10020
+    "sha256": "e1c89ec609c62dd580be4027daa47c2d8f7a7c8e175227c6c5b4cda933741fa3",
+    "bytes": 14272
   },
   {
     "path": "audit/FINAL_CERTIFICATE_AUDIT.md",
-    "sha256": "2878f48952ae89bde46669006646724dafbc0fc543d04170a30cf646dc180211",
-    "bytes": 5147
+    "sha256": "8000e9af9ca0710180cf140d1d6a1fe945b2d50a4e3ac4f66baae95f1151d1d0",
+    "bytes": 5966
   },
   {
     "path": "audit/Retarget745FinalAxioms.prepared.json",
-    "sha256": "69b8a6deb8aa9e2f53dd15c8082282c593284f43f27e5021fa1d4b5303c25f96",
-    "bytes": 2614
+    "sha256": "3e0e1a44271ce1733eb8462505c4f96d3e0ab16aa4a8dca93386255887904cd1",
+    "bytes": 2935
   },
   {
     "path": "comparison-pr749/PORTABILITY.md",
@@ -283,6 +288,21 @@
     "path": "comparison-pr749/portability-report.json",
     "sha256": "abfbab1fabde9e105b6ec1f08ef00eaa86137c594f727ca516f1032b59a447aa",
     "bytes": 4961
+  },
+  {
+    "path": "comparison-pr749/BYTE_ONLY_PROPOSAL.md",
+    "sha256": "a0f1dd07a22fe62ff3432cae30d08044f5f66787285fe2a4059d653f271ed5f6",
+    "bytes": 9334
+  },
+  {
+    "path": "comparison-pr749/byte_only_scan.py",
+    "sha256": "7536789a3168053ba63d64eaf2065c5eac6473d3a9cbf966fd927d03768cacc9",
+    "bytes": 12044
+  },
+  {
+    "path": "comparison-pr749/byte-only-scan-results.json",
+    "sha256": "f7f970755966a26e2a41a8ccd0b6df4e1e6a9bf993b233894e7da29a38bea8bc",
+    "bytes": 20342
   },
   {
     "path": "evidence/automation-runtime-update.json",
@@ -296,7 +316,7 @@
   },
   {
     "path": "evidence/shared-build-processes.json",
-    "sha256": "b0210216e8ac1af909da0eaa4272c3af916012849895b9dbce89753ab19543f8",
+    "sha256": "d3bcbd0793d4c08200cc8b88ff9e7f0c1a9a712d46a1c9771a171d0b468ba29d",
     "bytes": 481
   },
   {
@@ -306,8 +326,8 @@
   },
   {
     "path": "evidence/build-owner-state.json",
-    "sha256": "7eecb7aaf7e6eeb0d567f2ba4b65213696ed9aaecf100ca34ad4c6ff8135058d",
-    "bytes": 2871
+    "sha256": "92cd8c3d97d0adddb343c0bdf0c209ed10a3f6089d505fe4b37f90a082176740",
+    "bytes": 4034
   },
   {
     "path": "evidence/environment-evidence.json",
@@ -320,8 +340,13 @@
     "bytes": 7249
   },
   {
+    "path": "build-tools/build_final_solution.py",
+    "sha256": "6aff0139c3c08094948183e5e80596fc95f394831f11ba1ad6485fbbe3de624e",
+    "bytes": 13165
+  },
+  {
     "path": "make_r25_checkpoint.py",
-    "sha256": "ba913921d5e9a222bce9f9e6740911a0940bc4a2eb9e97c107918a07c580441f",
-    "bytes": 9939
+    "sha256": "2f54039a81dc3c01ac339777b2ddee811f1f27ce76b08580e10a6a9e69b50004",
+    "bytes": 10811
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "prepared_utc": "2026-12-10T04:40:57.292114+00:00",
+  "prepared_utc": "2026-12-10T05:09:35.588151+00:00",
   "status": "prepared_only",
   "audit_executed": false,
   "audit_passed": false,
@@ -8,8 +8,8 @@
   "solution_source_sha256": "7c6fd75ea6b6abfc9097f063c3d12d654583674618d85e2578952eb706739e1c",
   "prepared_files_sha256": {
     "decoder/Retarget745FinalAxioms.lean": "38c55946b42fc4d49dede1f2444055684920afc4a6282c3895012d9cdbceff02",
-    "decoder/run_final_axiom_audit.py": "cb4fb2c0ac92ca28b0030b55348edd46710d7a38bc3db1a4d48aced956056075",
-    "decoder/FINAL_CERTIFICATE_AUDIT.md": "2878f48952ae89bde46669006646724dafbc0fc543d04170a30cf646dc180211"
+    "decoder/run_final_axiom_audit.py": "e1c89ec609c62dd580be4027daa47c2d8f7a7c8e175227c6c5b4cda933741fa3",
+    "decoder/FINAL_CERTIFICATE_AUDIT.md": "8000e9af9ca0710180cf140d1d6a1fe945b2d50a4e3ac4f66baae95f1151d1d0"
   },
   "trusted_files_sha256": {
     "verifier/comparator.json": "7730dff5cda8ac04e438ac0f258bca5a08c83e261079798030966bab308ac53a",
@@ -33,7 +33,7 @@
   "required_fresh_build": "Successful direct pinned-Lean compilation of checkout/Solution.lean to checkout/.lake/build/lib/lean/Solution.olean after exact dependency endpoints, with genuine recorded source/tree/output/log evidence",
   "official_acceptance": false,
   "refresh_rule": "Regenerate the prepared hashes and source-specific type assertions after any selected source or claim change; rerun the audit only after the complete new Solution builds.",
-  "preparation_revision": "direct_compile_receipt_v2",
+  "preparation_revision": "direct_compile_receipt_v3_inherited_build_guard",
   "solution_build_receipt": "toolchain/final-solution-build.json",
   "solution_build_receipt_required_fields": [
     "status",
@@ -52,5 +52,13 @@
     "dependency_build_receipt_sha256"
   ],
   "lake_solution_target_required": false,
-  "lake_solution_trace_required": false
+  "lake_solution_trace_required": false,
+  "execution_guards": {
+    "shared_lock": "toolchain/shared-build.lock",
+    "nonblocking_exclusive_flock": true,
+    "descriptor_inherited_by_lean_child": true,
+    "memory_floor_mib": 1536,
+    "memory_poll_seconds": 0.5,
+    "guard_execution_status": "prepared_only_not_exercised_by_audit"
+  }
 }

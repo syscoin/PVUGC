@@ -64,6 +64,14 @@ tree digest. Refresh those pins after any deliberate source change.
    explicitly. The runner does not include
    older integration, transport, or decoder object directories in the import
    path. It runs only the audit module, without launching dependency builds.
+   It first takes the same nonblocking exclusive
+   `toolchain/shared-build.lock` used by the shared and direct-build runners.
+   The Lean child inherits the locked descriptor, so a surviving compiler keeps
+   ownership even if its parent process or session is interrupted. A conflicting
+   live build causes exit 75 without starting Lean or Lake. Normal audit
+   execution also checks host `MemAvailable` every 0.5 seconds and stops only its
+   own process group if availability falls below 1536 MiB. The floor may be
+   raised with `--memory-floor-mib`, but cannot be lowered below 1536.
 
 3. Inspect `Retarget745FinalAxioms.build.log` and `.build.json`. Success requires
    both process exit 0 and `audit_passed: true`. All five unique export reports
@@ -82,6 +90,9 @@ exports, mismatched statement types, compiler failure/resource exhaustion,
 incomplete/duplicate axiom reports, or any unpermitted axiom (including
 `sorryAx` or native-evaluation axioms) block a passing audit result. A nonzero
 exit or an interrupted run must not be described as a proof success.
+Lock refusal and insufficient memory before startup are explicitly not audit
+executions. A memory-floor stop, operator interruption, or runner failure after
+startup records a failed audit and cannot produce `audit_passed: true`.
 
 This audit is a local diagnostic on the successfully built exact certificate.
 It does not replace trusted challenge-definition comparison, independent kernel

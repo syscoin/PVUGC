@@ -1,0 +1,13 @@
+{
+  "pr": 736,
+  "S": 2760,
+  "A": 23657,
+  "C": 552000,
+  "score": 185220488297,
+  "verified": true,
+  "head": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+  "contractCommit": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+  "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381",
+  "receipt_created_utc": "2026-12-10T04:46:42Z",
+  "evidence": "Root independently read the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. This is the latest observed verified result, not a permanent target."
+}
