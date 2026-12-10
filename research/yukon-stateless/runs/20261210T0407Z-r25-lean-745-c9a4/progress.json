@@ -1,0 +1,97 @@
+{
+  "base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "base_officially_verified": false,
+  "draft_officially_verified": false,
+  "full_certificate_checked": false,
+  "status": "selected by root for next runtime qualification; adopted after exact source and754-module equality guard; full certificate and official verification pending",
+  "base_claim": {
+    "S": 2760,
+    "A": 23420,
+    "C": 552000
+  },
+  "draft_claim": {
+    "S": 2760,
+    "A": 23418,
+    "C": 552000
+  },
+  "image_bytes": {
+    "keygen": 5036,
+    "sign": 12391,
+    "verify": 5991
+  },
+  "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "same_code_and_addresses_as_pending_base": true,
+  "active_732_sources_unchanged": true,
+  "common_security_closure": 754,
+  "all_common_security_sources_match_shared_after_four_headers": true,
+  "tail_lz_source_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+  "tail_lz_component_prior_kernel_and_axiom_audit_passed": true,
+  "verifier_boot_steps": 7290,
+  "verifier_proof_cycle_bound": 551379,
+  "verifier_cycle_headroom": 621,
+  "sign_boot_fixed_steps_and_cycles": 7332,
+  "sign_boot_max_steps": 11607,
+  "sign_boot_max_cycles": 11957,
+  "sign_boot_12000_cycle_margin": 43,
+  "runtime_caller_proofs_checked_in_this_environment": false,
+  "policy_check": {
+    "ok": true,
+    "entries": 989,
+    "bytes": 15021604
+  },
+  "latest_pending_receipt_check_utc": "2026-12-10 04:04:52 UTC",
+  "independent_changed_caller_review": {
+    "reviewer": "yukon_candidate_review",
+    "scope": [
+      "VfBoot prefix through setPC",
+      "whole178-word endpoint",
+      "frame below0xfffa70",
+      "7290-step verifier composition",
+      "SignBoot prefix through pure jump",
+      "11607-step and11957-cycle signer bounds"
+    ],
+    "result": "no concrete source error found",
+    "kernel_compilation_performed": false
+  },
+  "selected_for_next_runtime_qualification": true,
+  "selection_authorized_by": "root",
+  "selection_direction_utc": "2026-12-10 04:02 UTC",
+  "shared_overlay_adopted": true,
+  "shared_overlay_adoption_guard": {
+    "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+    "common_security_sources_compared": 754,
+    "all_common_sources_byte_identical": true
+  },
+  "runtime_build_schedule": "full runtime qualification at next safe boundary of the healthy common security build",
+  "candidate_officially_verified": false,
+  "run_id": "20261210T0407Z-r25-lean-745-c9a4",
+  "updated_at": "2026-12-10T04:08:15.827807+00:00",
+  "phase": "selected_candidate_full_lean_build_in_progress",
+  "active_partition": "Complete pinned Lean qualification and upstream submission",
+  "candidate_claim": {
+    "S": 2760,
+    "A": 23418,
+    "C": 552000
+  },
+  "full_solution_checked": false,
+  "officially_verified": false,
+  "latest_observed_verified": {
+    "pr": 732,
+    "S": 2760,
+    "A": 23741,
+    "C": 552000,
+    "score": 185220488381,
+    "verified": true,
+    "head": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
+    "contractCommit": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/732#issuecomment-7574202016"
+  },
+  "nominal_reduction_from_observed_verified": 323,
+  "own_stream_reduction_from_pending_base": 2,
+  "next_step": "Finish exact VfBoot, SignBoot, SkelSolution and USearch builds; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
+  "build_strategy": "Two workers with a continuous 1.5GiB available-memory floor; reduce concurrency for heavy modules. Reuse all 754 unchanged common security sources.",
+  "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in requested from user; authentication success not yet observed. Do not preserve session credentials or device code in research artifacts.",
+  "local_root": "/workspace/scratch/208b9feaa22d/yukon-proof",
+  "restartable": true,
+  "previous_run": "runs/20261210T0355Z-r24-lean-732-c9a4"
+}

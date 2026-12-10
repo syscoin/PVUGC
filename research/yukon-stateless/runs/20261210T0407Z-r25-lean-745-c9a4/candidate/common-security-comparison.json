@@ -1,0 +1,42 @@
+{
+  "pending_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "common_security_closure_count": 754,
+  "machine_modules_in_common_security_closure": [],
+  "different_common_security_modules": [
+    {
+      "module": "ShrincsGolfCandidate.Match.SearchAll",
+      "pending_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+      "shared_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "current732_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "shared_matches_current732": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SearchChernoff",
+      "pending_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
+      "shared_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "current732_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "shared_matches_current732": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SearchNode",
+      "pending_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+      "shared_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "current732_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "shared_matches_current732": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SearchProb",
+      "pending_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
+      "shared_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "current732_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "shared_matches_current732": true
+    }
+  ],
+  "all_non_machine_differences_from_current732": [
+    "ShrincsGolfCandidate.Match.SearchChernoff",
+    "ShrincsGolfCandidate.Match.SearchProb",
+    "ShrincsGolfCandidate.Match.SearchNode",
+    "ShrincsGolfCandidate.Match.SearchAll"
+  ],
+  "after_four_checked_header_overrides_all_754_match_shared": true
+}

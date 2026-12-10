@@ -1,10 +1,14 @@
 # Current research status
 
-Updated: 2026-12-10T03:57:00.212340+00:00  
+Updated: 2026-12-10T04:08:15.827807+00:00  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
-## Current Lean qualification — R24
+## Current Lean qualification — R25
+
+Updated 2026-12-10T04:08:15.827807+00:00. Selected source targets S2760/A23418/C552000 using pending #745 plus the checked prefix-dictionary stream. The new stream saves one byte in each of signer and verifier; all instruction words and code addresses match that pending base. This is a nominal 323-byte reduction from the latest observed verified #732 A23741, with 321 bytes inherited from the upstream composition and two from our new encoding. The full generic decoder and its axiom audit passed; both callers received independent source review. The exact whole-program Lean build is running, with no full-certificate or official acceptance claim. [Pinned source, reconstruction, checked evidence and next step](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md). Continue this active build; refresh official receipts before submission.
+
+## Previous Lean checkpoint — R24
 
 Updated 2026-12-10T03:57:00.212340+00:00. The exact #732-based candidate is now assembled at S2760/A23676/C552000, a nominal65-byte reduction from verified A23741. Its keygen/sign images are unchanged. The generic decoder proof and axiom audit passed; source policy and independent reconstruction passed. The relocated verifier caller and complete Solution still require Lean checking. The reusable common security build continues. [Exact source, proof receipts and recovery](runs/20261210T0355Z-r24-lean-732-c9a4/REPORT.md). This is not an official verified result. Refresh the live accepted floor before submission; preserve compatible work if pending submissions overtake it.
 

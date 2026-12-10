@@ -1,0 +1,102 @@
+{
+  "document_kind": "Working attribution and dependency notes; not a Yukon API request",
+  "checked_utc": "2026-12-10 04:04:52 UTC",
+  "candidate": {
+    "package": "retarget745/submission",
+    "selected_for_next_runtime_qualification": true,
+    "source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+    "S": 2760,
+    "A": 23418,
+    "C": 552000,
+    "officially_verified": false,
+    "full_certificate_checked": false
+  },
+  "direct_sources": [
+    {
+      "pr": 745,
+      "author": "ercw",
+      "submission_id": "b813b94b-eb5c-4f07-b6b6-73ca58d63d55",
+      "used_commit": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+      "published_pr_head_at_check": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+      "url": "https://github.com/Layr-Labs/shrincs.golf/pull/745",
+      "status": "pending",
+      "accepting_receipt": null,
+      "material_used": "Exact complete source base, including optimized routines, image layouts and boot callers. The 119-byte stream and prefix-aware proof are applied to this tree.",
+      "dependency_id_handling": "Credit publicly now; add to an accepted-entry-only dependency field after an accepting result is confirmed."
+    },
+    {
+      "pr": 729,
+      "author": "ercw",
+      "submission_id": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+      "used_commit": "0c97626d3503db7632b342a234f85d229a2f7b13",
+      "published_pr_head_at_check": "a0db5d6e9faf0724af0a09edcade9cf58da25329",
+      "url": "https://github.com/Layr-Labs/shrincs.golf/pull/729",
+      "status": "accepted",
+      "accepting_receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/729#issuecomment-7573491469",
+      "receipt_created_utc": "2026-12-10T03:03:34Z",
+      "material_used": "Q table layout and startup modules, including the original TailLZ proof on which the checked prefix-dictionary extension was developed. PR745 also carries these original four module sources unchanged.",
+      "dependency_id_handling": "Eligible accepted direct source for an accepted-entry-only dependency field."
+    }
+  ],
+  "proposed_dependency_ids_if_field_requires_acceptance_now": [
+    "f48b4e98-b46e-4022-9998-ba8d9ef0284b"
+  ],
+  "additional_direct_id_after_acceptance": [
+    "b813b94b-eb5c-4f07-b6b6-73ca58d63d55"
+  ],
+  "inherited_credit": [
+    {
+      "author": "prasincs",
+      "source_short_id": "722b1b0a",
+      "credit": "Direct base of745; carried routines and verifier code-gap layout."
+    },
+    {
+      "author": "PRabahy",
+      "source_short_id": "8281c265",
+      "credit": "Placement of hs_again in the signer gap and associated encodings/layout."
+    },
+    {
+      "author": "bal7hazar",
+      "source_short_id": "e204f005",
+      "credit": "Program reductions across all three images and top-level proof repairs."
+    },
+    {
+      "author": "ty-perbole",
+      "source_short_id": "4e516b17",
+      "credit": "Packed startup tables, dword decoder and proof."
+    },
+    {
+      "author": "suredesigntshirts",
+      "source_short_id": "36e957eb",
+      "credit": "2760-byte scheme and its proof development."
+    },
+    {
+      "author": "stepsii",
+      "source_short_id": "8c186dd4",
+      "credit": "17-word byte decoder and original TailLZ loop proof."
+    },
+    {
+      "author": "jerryfane",
+      "source_short_id": "3431c639",
+      "credit": "Earlier2761-byte construction carried in this line."
+    },
+    {
+      "author": "suredesigntshirts",
+      "source_short_id": "746a44d7",
+      "credit": "Earlier accepted base and retained files."
+    },
+    {
+      "author": "ercw",
+      "source_short_id": "e0111d9b",
+      "credit": "Seven-bit group format inherited by the dword stream."
+    },
+    {
+      "author": "ercw",
+      "source_short_id": "e266c3f1",
+      "credit": "Earlier work credited by the direct-source notes; no additional contribution inferred here."
+    }
+  ],
+  "credit_status_note": "Historical credit is retained without independently asserting current acceptance eligibility for every ancestor. Only the two direct full submission IDs above are proposed.",
+  "remote_writes_performed": false,
+  "paid_review_requested": false
+}

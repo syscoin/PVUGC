@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "files": 989,
+  "bytes": 15021604,
+  "claim": {
+    "S": 2760,
+    "C": 552000,
+    "A": 23418,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "errors": [],
+  "command": "python3 checkout/verifier/check_submission.py retarget745/submission",
+  "official_acceptance": false
+}

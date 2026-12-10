@@ -1,0 +1,157 @@
+{
+  "base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "base_submission_git_tree": "7909c4e2cc393667a4c8e348dee395268837c67e",
+  "base_officially_verified": false,
+  "overrides": [
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "snapshot_sha256": "f1b9acc9e2504d94be7ab2494bc31eec62b0cae4e9a7841bc84cf30f7d4fde6f",
+      "base_sha256": "bc293db905eea17cce25ecc9563729eb43588cddf37a7fc6aeeca88e37f6b99f",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "source_sha256": "f1b9acc9e2504d94be7ab2494bc31eec62b0cae4e9a7841bc84cf30f7d4fde6f",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/ImgSign.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/ImgSign.lean",
+      "snapshot_sha256": "1f2355aa60c8d125ba0de922c7af7665372ca7a96262bcd46feb5bb58f505ced",
+      "base_sha256": "9f679680c203839fac3087be5c3fff0c10b29013676e9064a9e0fd35f5493c7d",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/ImgSign.lean",
+      "source_sha256": "1f2355aa60c8d125ba0de922c7af7665372ca7a96262bcd46feb5bb58f505ced",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+      "snapshot_sha256": "3f41ffc7abdf55a47b1306de583686680c7492e0c5c02f682eed8dba113f134c",
+      "base_sha256": "54e5073418a7e68e873306c9ab542a5d2054afaa14527d927c434c7bee372b0f",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+      "source_sha256": "3f41ffc7abdf55a47b1306de583686680c7492e0c5c02f682eed8dba113f134c",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/RestoreSign.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/RestoreSign.lean",
+      "snapshot_sha256": "e1e39871ad433dd2c0a6e04d65d65688120dc5d25fa39157a4c5b9c892eea831",
+      "base_sha256": "5962531991e252e32838e889e142489e00ab127dfdf5fecdf25b3d619768a9a2",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/RestoreSign.lean",
+      "source_sha256": "e1e39871ad433dd2c0a6e04d65d65688120dc5d25fa39157a4c5b9c892eea831",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "snapshot_sha256": "3ea6e15da24f2ad1eebe6fcbd3f312a3be3ead0d316c52608514edf2b8d53e45",
+      "base_sha256": "ad710147cf87b88a945b475d122885a6eecb939a2a9f911f426562a34894c237",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "source_sha256": "3ea6e15da24f2ad1eebe6fcbd3f312a3be3ead0d316c52608514edf2b8d53e45",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/SgGen.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/SgGen.lean",
+      "snapshot_sha256": "96323b0b13ef393cdab8a3c778d5c5270f0928dda1536dbc352d43bc706e05ea",
+      "base_sha256": "ff13e982248b9f48c4f5eb5f18330ac3a763862309f4c702738b53a0f2d947d2",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/SgGen.lean",
+      "source_sha256": "96323b0b13ef393cdab8a3c778d5c5270f0928dda1536dbc352d43bc706e05ea",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/SignBoot.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/SignBoot.lean",
+      "snapshot_sha256": "0a10c76b24bf961907330ad14c3f366b2a1100b3aae59d21b5b0563b658c1be7",
+      "base_sha256": "7af83b1929a1f0a8b51511f53cbbb01e49445c0c0750e27a3064bab55b0ab627",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/SignBoot.lean",
+      "source_sha256": "0a10c76b24bf961907330ad14c3f366b2a1100b3aae59d21b5b0563b658c1be7",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "snapshot_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+      "base_sha256": "b6f40731da74f57a6b2c642b435b146afc5a5b017b1208eccee034f6a084d906",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "source_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+      "snapshot_sha256": "bffe527152436fa9e3b965c28943cff16327812fdee1b9a71f715b11d6ee75b6",
+      "base_sha256": "312744eec62b24fffac496f16baad84edcdc5eba40e63d919811ad5d54c5b2ba",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+      "source_sha256": "bffe527152436fa9e3b965c28943cff16327812fdee1b9a71f715b11d6ee75b6",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+      "snapshot_sha256": "85059650eb33a3dbac9cb3a8f0da5a86663871b12406279c637412ebf8b02e9b",
+      "base_sha256": "a8f28f801dc8045e741e05c8b60c42b1a9fece31b0822c0df142287a96b6fa9b",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+      "source_sha256": "85059650eb33a3dbac9cb3a8f0da5a86663871b12406279c637412ebf8b02e9b",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+      "snapshot_sha256": "cefa26e1b3d1189ecdc804fc12e730cd97d5094c016b1074f39178af67e3d5b4",
+      "base_sha256": "808fcb7f1c13d77bcaaa82c223ac687432d2c5fe01689e81c535d421d0de5330",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+      "source_sha256": "cefa26e1b3d1189ecdc804fc12e730cd97d5094c016b1074f39178af67e3d5b4",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/SearchAll.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchAll.lean",
+      "snapshot_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "base_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/SearchAll.lean",
+      "source_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/SearchChernoff.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchChernoff.lean",
+      "snapshot_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "base_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/SearchChernoff.lean",
+      "source_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/SearchNode.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchNode.lean",
+      "snapshot_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "base_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/SearchNode.lean",
+      "source_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    },
+    {
+      "target": "ShrincsGolfCandidate/Match/SearchProb.lean",
+      "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchProb.lean",
+      "snapshot_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "base_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
+      "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/Match/SearchProb.lean",
+      "source_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "transform": "Known119-byte prefix-dictionary forward port; see prepare_draft.py.",
+      "status": "draft not compiled in pending745 environment"
+    }
+  ]
+}
