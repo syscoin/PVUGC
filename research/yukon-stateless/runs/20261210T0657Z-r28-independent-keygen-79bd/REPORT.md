@@ -35,3 +35,11 @@ Portability comparison (not tested beyond source identity):
 - #751: 75d1ad5f7c1189541c68a53e76bd88da4ad885ae, keygen blob 92bf021f1d89684d133c6b5eff1d430f85116199, identical to #738: false, keygen byte size 5176.
 
 Next: transfer to accepted source only if still competitive, or combine with trace owner's independently checked decoder work. If pending lower S/A wins, recheck keygen table and code identity and retarget. Normal Yukon authentication remains absent; prior connected upstream write returned HTTP403. R28 is not a submission. No other repo or source changed.
+
+## Portability follow-up (exact source read)
+
+Pending #755 has identical 96 target words, the identical 250-byte data stream, and identical first 17 instructions to #738. Its overall keygen file differs because of other code changes. The R28 decoder patch is directly applicable at the image/constant level, pending full caller qualification. If #755 is accepted, the same six-byte saving would make A22976 (not qualified). #756 has identical words/data but a relocated entry; #749 and #751 have a changed 96-word table and relocated decoder, requiring fresh encoding and proof work. The #755 keygen proof file comparison is:
+- KgDec.lean: identical (de65b5c146fb419c88f2e2d56ed3ffa5d6686561 / de65b5c146fb419c88f2e2d56ed3ffa5d6686561)
+- RodInit.lean: identical (40e33942b6523d253cb3432c7cac0c9a3f80ee93 / 40e33942b6523d253cb3432c7cac0c9a3f80ee93)
+- KeygenTop.lean: different (69fd6142ef9fccd369db8c45a96c1b84274d464b / 6ffdd534d0c63a71c1f9440a69682ec311a1941b)
+This is source-identity evidence only, not a Lean run or proof of a new exact candidate. Do not divert the active build to another pending-source variant.

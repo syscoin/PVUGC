@@ -931,7 +931,7 @@
       "physical_bytes": 244
     },
     "status": "complete_concrete_replay_wip_lean",
-    "next": "Check exact new ImgKeygen, KgDec and RodInit with pinned Lean; combine compatible accepted-base changes only after coordination; full Solution/audit/policy required.",
+    "next": "Prioritize the R28 exact 6-byte keygen overlay on the verified floor, or if #755 becomes verified transfer identical decoder words/table/stream and recheck changed callers. Coordinate with the active owner. Do not claim full certificate or submit unqualified code.",
     "portability": [
       {
         "label": "#755",
@@ -960,6 +960,27 @@
         "blob": "92bf021f1d89684d133c6b5eff1d430f85116199",
         "identical": false,
         "decoderLength": "5176"
+      }
+    ],
+    "pending_755_compatible_decoder": true,
+    "pending_755_comparison": [
+      {
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/KgDec.lean",
+        "acceptedBlob": "de65b5c146fb419c88f2e2d56ed3ffa5d6686561",
+        "pendingBlob": "de65b5c146fb419c88f2e2d56ed3ffa5d6686561",
+        "identical": true
+      },
+      {
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+        "acceptedBlob": "40e33942b6523d253cb3432c7cac0c9a3f80ee93",
+        "pendingBlob": "40e33942b6523d253cb3432c7cac0c9a3f80ee93",
+        "identical": true
+      },
+      {
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/KeygenTop.lean",
+        "acceptedBlob": "69fd6142ef9fccd369db8c45a96c1b84274d464b",
+        "pendingBlob": "6ffdd534d0c63a71c1f9440a69682ec311a1941b",
+        "identical": false
       }
     ]
   }
