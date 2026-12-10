@@ -1,0 +1,18 @@
+{
+  "run": "r26-independent-audit-7e2b",
+  "observed_head": "df183ec72728b8b6d91427b4dee1961f0468d7f1",
+  "verified_floor": {
+    "S": 2760,
+    "A": 23657,
+    "C": 552000,
+    "score": 185220488297,
+    "contract": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+    "promoted": "23d9989d50adc39d05c9a577c79597e69f78adb3",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381"
+  },
+  "candidate": "R25 frozen",
+  "partition": "independent audit-runner regression and provenance review; no duplicate Lean build",
+  "environment": "shared workspace absent from this container, GitHub DNS unavailable in local shell; connector works",
+  "status": "active",
+  "next": "exercise existing audit receipt and axiom parsing checks with synthetic fixtures; compare exact trusted contract blobs; preserve findings without editing active build"
+}
