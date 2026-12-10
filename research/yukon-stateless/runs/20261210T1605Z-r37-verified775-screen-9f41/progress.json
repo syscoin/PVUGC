@@ -1,0 +1,16 @@
+{
+  "run": "research/yukon-stateless/runs/20261210T1605Z-r37-verified775-screen-9f41",
+  "source_head": "4881a082fbc419faa000e60cf741bdecd73cbed9",
+  "phase": "active",
+  "verified_base": {
+    "pr": 775,
+    "head": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
+    "S": 2759,
+    "A": 22758,
+    "C": 551800,
+    "score": 185153378534,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/775#issuecomment-7591593862"
+  },
+  "promoted": "d1b79d04f7030e280e96cb451761beb80041c663",
+  "plan": "Screen exact verified #775 startup compression, compare against prior prefix-dictionary result. Preserve active R35 stock isolated verifier as a diagnostic; no duplicate expensive job. Save executed finite results and precise qualification boundary."
+}
