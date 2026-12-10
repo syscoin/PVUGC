@@ -1,0 +1,17 @@
+{
+  "status": "active",
+  "sourceHead": "503b70ba83f5bd0375ae489412f8cc10a100437d",
+  "contract": "6f452db757df27e18b3406d1329dbd1a7e881b8c",
+  "promoted": "7a9af5365f950889022925a5482258f7a521ea47",
+  "verified": {
+    "pr": 775,
+    "S": 2759,
+    "A": 22758
+  },
+  "candidate": {
+    "id": "R37",
+    "S": 2759,
+    "A": 22756
+  },
+  "plan": "Port full-table absolute coordinate invariant from R25 into accepted split TailLZ; retain frame below tail start and original output theorem. Generate exact finite offsets from changed stream; adapt callers if possible. No duplicate R35 verifier; local compiler absent. Authenticated CI route ready only after full proof gates."
+}
