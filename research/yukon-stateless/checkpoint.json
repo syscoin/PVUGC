@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:08:15.827807+00:00",
+  "updated_at": "2026-12-10T04:28:02.781Z",
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "1c3a54d8a6172065d8f368b25347124d00d794e0",
+  "source_base_commit": "521f7ab5a2ddaed80d3baa1a9c702e66281a3680",
   "phase": "selected_candidate_full_lean_build_in_progress",
   "active_research_run": "20261210T0407Z-r25-lean-745-c9a4",
   "target": {
@@ -83,7 +83,7 @@
   ],
   "next_step": {
     "kind": "complete_selected_candidate_qualification",
-    "action": "Finish exact VfBoot, SignBoot, SkelSolution and USearch builds; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
+    "action": "Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit for hosted verification after the complete Lean and source-policy gates pass. VfBoot, SignBoot and all fourteen runtime prerequisites already passed.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -103,7 +103,8 @@
     "partition": "Finish full security and runtime qualification of selected R25",
     "active_owner": "20261210T0407Z-r25-lean-745-c9a4",
     "completed_ranges": [],
-    "next_cursor": "VfBoot and SignBoot, full SkelSolution/USearch, Solution and certificate audit"
+    "next_cursor": "Full SkelSolution/USearch, exact Solution and final certificate axiom audit",
+    "heartbeat_utc": "2026-12-10T04:28:02.781Z"
   },
   "current_proof": {
     "candidate": "R25",
@@ -118,7 +119,14 @@
     "base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
     "base_officially_verified": false,
     "full_solution_checked": false,
-    "officially_verified": false
+    "officially_verified": false,
+    "runtime_caller_proofs_checked": true,
+    "checked_runtime_modules": 14,
+    "runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
+    "submission_checkout_staged": true,
+    "final_certificate_axiom_audit": false,
+    "heartbeat_utc": "2026-12-10T04:28:02.781Z",
+    "build_concurrency": 1
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,

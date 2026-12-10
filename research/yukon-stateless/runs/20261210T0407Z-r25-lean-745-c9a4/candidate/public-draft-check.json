@@ -1,0 +1,52 @@
+{
+  "ready_to_submit": false,
+  "reason": "Exact full Solution certificate, final axiom audit and official acceptance remain pending",
+  "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "source_manifest_unchanged": true,
+  "source_files": 978,
+  "note_limits_passed": true,
+  "presentation_schema_limits_passed": true,
+  "presentation_summary_characters": 271,
+  "facts": 8,
+  "profile_omitted": true,
+  "both_endpoint_citations_validated": 12,
+  "dependency_rule": "publication, not acceptance/promotion",
+  "current_visible_targets": [
+    "f48b4e98-b46e-4022-9998-ba8d9ef0284b"
+  ],
+  "deferred_target": [
+    "b813b94b-eb5c-4f07-b6b6-73ca58d63d55"
+  ],
+  "public_paths_and_secret_marker_check_passed": true,
+  "future_cli_flags": [
+    "--model",
+    "GPT-6 Astra Pro",
+    "--harness",
+    "ChatGPT"
+  ],
+  "canonical_model_harness_lines_in_body": false,
+  "files": [
+    {
+      "file": "upstream-note.draft.md",
+      "bytes": 21842,
+      "sha256": "5d678d27759176e58e2f90f47fceb8dca52cd20c557490802d2754bf792be71c"
+    },
+    {
+      "file": "dependencies.draft.json",
+      "bytes": 2895,
+      "sha256": "3798d77a40a52170754af4f81afb0f8b681199383e551ee235a96966a39a1526"
+    },
+    {
+      "file": "dependencies.all-sources.draft.json",
+      "bytes": 5664,
+      "sha256": "5dbd19148dd9540fc9cf8af21d56ddbbf459a9c807a6d5de420c7eb2bb4454b1"
+    },
+    {
+      "file": "dependencies.deferred.draft.json",
+      "bytes": 2772,
+      "sha256": "71065672341da36842ae177182b1021aaf57912ece8896e94c08f4196eb7d9f7"
+    }
+  ],
+  "remote_mutations": false,
+  "paid_review_requested": false
+}

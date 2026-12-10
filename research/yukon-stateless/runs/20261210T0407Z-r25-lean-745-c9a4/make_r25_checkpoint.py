@@ -26,6 +26,10 @@ for source, destination in [
     ("retarget729/optimize_tail.py", "derivation/optimize_tail.py"),
     ("retarget729/tail-optimization.json", "derivation/tail-optimization.json"),
     ("toolchain/retarget729-taillz-success.json", "evidence/taillz-success.json"),
+    ("toolchain/retarget745-runtime-success.json", "evidence/retarget745-runtime-success.json"),
+    ("submit745-staging-receipt.json", "evidence/submit745-staging-receipt.json"),
+    ("toolchain/combined-two-worker-memory-stop.json", "evidence/combined-two-worker-memory-stop.json"),
+    ("toolchain/download-archive-prune-receipt.json", "evidence/download-archive-prune-receipt.json"),
     ("decoder/RetargetTailAxioms.lean", "evidence/RetargetTailAxioms.lean"),
     ("decoder/RetargetTailAxioms.build.json", "evidence/RetargetTailAxioms.build.json"),
     ("decoder/RetargetTailAxioms.build.log", "evidence/RetargetTailAxioms.build.log"),
@@ -37,6 +41,12 @@ for source, destination in [
     add(source, destination)
 
 status = json.loads((root / "retarget745/status.json").read_text())
+runtime = json.loads((root / "toolchain/retarget745-runtime-success.json").read_text())
+assert runtime["source_tree_sha256"] == status["candidate_source_tree_sha256"]
+for module in runtime["checked_modules"]:
+    path = root / "retarget745/submission" / (module["module"].replace(".", "/") + ".lean")
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == module["source_sha256"], str(path)
+assert {"ShrincsGolfCandidate.Match.Machine.VfBoot", "ShrincsGolfCandidate.Match.Machine.SignBoot"} <= {m["module"] for m in runtime["checked_modules"]}
 status.update({
     "run_id": run.rsplit("/", 1)[-1],
     "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
@@ -45,6 +55,9 @@ status.update({
     "candidate_claim": status["draft_claim"],
     "full_solution_checked": False,
     "officially_verified": False,
+    "runtime_caller_proofs_checked_in_this_environment": True,
+    "checked_runtime_modules": len(runtime["checked_modules"]),
+    "runtime_receipt": "evidence/retarget745-runtime-success.json",
     "latest_observed_verified": {
         "pr": 732, "S": 2760, "A": 23741, "C": 552000,
         "score": 185220488381, "verified": True,
@@ -54,9 +67,9 @@ status.update({
     },
     "nominal_reduction_from_observed_verified": 323,
     "own_stream_reduction_from_pending_base": 2,
-    "next_step": "Finish exact VfBoot, SignBoot, SkelSolution and USearch builds; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
-    "build_strategy": "Two workers with a continuous 1.5GiB available-memory floor; reduce concurrency for heavy modules. Reuse all 754 unchanged common security sources.",
-    "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in requested from user; authentication success not yet observed. Do not preserve session credentials or device code in research artifacts.",
+    "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
+    "build_strategy": "One worker for the remaining heavy arithmetic after the continuous 1.5GiB available-memory floor guard stopped a two-worker overlap. Successful artifacts are retained. Reuse all 754 unchanged common security sources.",
+    "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in expired without approval; there is no authenticated session. A fresh sign-in will be required for submission. Do not preserve session credentials or device codes in research artifacts.",
     "local_root": str(root),
     "restartable": True,
     "previous_run": "runs/20261210T0355Z-r24-lean-732-c9a4"
@@ -67,13 +80,15 @@ report = """# R25: selected #745-based candidate; full Lean qualification underw
 
 The selected candidate uses the exact pending #745 source and the already checked 119-byte prefix-dictionary stream. It saves one byte in each of the two images that embed that stream, without changing any instruction word or code address. This is a two-byte improvement over #745's claimed 23,420 bytes and a nominal 323-byte improvement over the latest observed verified #732 result of 23,741 bytes. The larger inherited savings belong to the upstream authors; our new encoding saves two bytes in this combined package.
 
-Keygen is 5,036 bytes; signing is 12,391; verification is 5,991. The generic decoder has passed pinned Lean and an allowed-axiom audit. Both changed callers received independent source review; the full caller and certificate builds are now selected and running, not yet passed. Source policy and fresh exact reconstruction pass. See candidate/README.md for the detailed byte accounting, exact pins, source hashes, cycle calculations, provenance and recovery commands.
+Keygen is 5,036 bytes; signing is 12,391; verification is 5,991. The generic decoder has passed pinned Lean and an allowed-axiom audit. Both changed callers received independent source review and now PASS Lean against the exact selected source: VfBoot in 9.3 seconds, SignBoot in 14 seconds, and the rebuilt TailLZ in 84 seconds. All fourteen runtime prerequisite modules passed. The complete certificate and its final axiom audit remain pending. Source policy and fresh exact reconstruction pass. See candidate/README.md and evidence/retarget745-runtime-success.json for source hashes, commands, byte accounting, cycle calculations and recovery commands.
 
 The pending upstream base combines the code savings from #732, #736, #742 and #729. It has not yet received an accepting receipt at this snapshot. Selecting it for our own complete verification avoids repeatedly rebuilding older runtime layouts as queued results arrive; it does not treat another author's claim as an accepted result. All 754 common security-source hashes match the ongoing build after the same four narrow import headers. No security argument, instruction semantics, contract, checker or dependency pin is changed.
 
-The prior heavy CodeWMeanLawO and CodeWMeanG checks passed without source changes. The full graph now uses two workers with a continuously monitored memory floor. Exact runtime and certificate results must still be recorded before submission. No complete-Solution success or official acceptance is claimed here.
+The prior heavy CodeWMeanLawO and CodeWMeanG checks passed without source changes. The full graph now uses one worker for the remaining heavy arithmetic, after the continuous 1.5GiB available-memory guard stopped a two-worker overlap. Successful artifacts were retained; this resource stop was not a theorem failure. The exact runtime startup results are recorded; the complete certificate and final axiom audit must still finish before submission. No complete-Solution success or official acceptance is claimed here.
 
-The existing hourly task follows the latest live verified record and the current remote checkpoint. Preserve the active full-build partition, avoid duplicate expensive jobs, and use expected-head Git updates. Normal Yukon device authentication has been requested while the build continues; its credentials and codes are deliberately excluded from this public evidence.
+An isolated upstream submission checkout has also been prepared. Its 978 candidate files match the frozen source digest, its 37 tracked files outside submission match the trusted base, and its source policy and git diff whitespace check pass. The staging receipt is preserved with this checkpoint. No upstream upload has occurred.
+
+The existing hourly task follows the latest live verified record and the current remote checkpoint. Preserve the active full-build partition, avoid duplicate expensive jobs, and use expected-head Git updates. Normal Yukon device authentication expired without approval while the build continued; a fresh sign-in is required for submission. Credentials and device codes are excluded from this public evidence.
 """
 for name, text in [("REPORT.md", report), ("progress.json", json.dumps(status, indent=2)+"\n"), ("SOURCE-MANIFEST.json", json.dumps(manifest, indent=2)+"\n")]:
     items.append({"path": run + "/" + name, "mode": "100644", "type": "blob", "content": text})

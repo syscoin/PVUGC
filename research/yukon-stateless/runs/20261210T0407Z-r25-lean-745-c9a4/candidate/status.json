@@ -3,7 +3,7 @@
   "base_officially_verified": false,
   "draft_officially_verified": false,
   "full_certificate_checked": false,
-  "status": "selected by root for next runtime qualification; adopted after exact source and754-module equality guard; full certificate and official verification pending",
+  "status": "selected for whole-candidate qualification; all 14 runtime prerequisite modules including both adapted startup proofs passed on exact source hashes; full certificate and official verification pending",
   "base_claim": {
     "S": 2760,
     "A": 23420,
@@ -33,7 +33,7 @@
   "sign_boot_max_steps": 11607,
   "sign_boot_max_cycles": 11957,
   "sign_boot_12000_cycle_margin": 43,
-  "runtime_caller_proofs_checked_in_this_environment": false,
+  "runtime_caller_proofs_checked_in_this_environment": true,
   "policy_check": {
     "ok": true,
     "entries": 989,
@@ -44,11 +44,11 @@
     "reviewer": "yukon_candidate_review",
     "scope": [
       "VfBoot prefix through setPC",
-      "whole178-word endpoint",
-      "frame below0xfffa70",
+      "whole 178-word endpoint",
+      "frame below 0xfffa70",
       "7290-step verifier composition",
       "SignBoot prefix through pure jump",
-      "11607-step and11957-cycle signer bounds"
+      "11607-step and 11957-cycle signer bounds"
     ],
     "result": "no concrete source error found",
     "kernel_compilation_performed": false
@@ -62,6 +62,14 @@
     "common_security_sources_compared": 754,
     "all_common_sources_byte_identical": true
   },
-  "runtime_build_schedule": "full runtime qualification at next safe boundary of the healthy common security build",
-  "candidate_officially_verified": false
+  "runtime_build_schedule": "runtime prerequisite milestone completed; whole-candidate qualification and final certificate audit continue",
+  "candidate_officially_verified": false,
+  "runtime_prerequisites_checked": {
+    "modules": 14,
+    "recorded_utc": "2026-12-10T04:16:40.468062+00:00",
+    "receipt": "retarget745-runtime-success.json",
+    "all_source_hashes_match_selected_candidate": true,
+    "selected_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+    "whole_certificate_checked": false
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "document_kind": "Working attribution and dependency notes; not a Yukon API request",
+  "document_kind": "Publication eligibility and direct-source notes; actual JSON-array payloads are in dependencies*.draft.json",
   "checked_utc": "2026-12-10 04:04:52 UTC",
   "candidate": {
     "package": "retarget745/submission",
@@ -22,7 +22,8 @@
       "status": "pending",
       "accepting_receipt": null,
       "material_used": "Exact complete source base, including optimized routines, image layouts and boot callers. The 119-byte stream and prefix-aware proof are applied to this tree.",
-      "dependency_id_handling": "Credit publicly now; add to an accepted-entry-only dependency field after an accepting result is confirmed."
+      "dependency_id_handling": "Publicly credit now. Both public attribution endpoints returned 404; retain the exact prepared declaration and include it once publication eligibility is confirmed, regardless of acceptance/promotion. If still unpublished when our archive is submitted, add it by correction after both archives are published.",
+      "publication_status": "Not visible as a published target in the public attribution service at the recorded check; GitHub source and public validating submission metadata are available."
     },
     {
       "pr": 729,
@@ -35,20 +36,15 @@
       "accepting_receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/729#issuecomment-7573491469",
       "receipt_created_utc": "2026-12-10T03:03:34Z",
       "material_used": "Q table layout and startup modules, including the original TailLZ proof on which the checked prefix-dictionary extension was developed. PR745 also carries these original four module sources unchanged.",
-      "dependency_id_handling": "Eligible accepted direct source for an accepted-entry-only dependency field."
+      "dependency_id_handling": "Declare now: public attribution endpoint returned 200. Eligibility is publication, not its accepted score.",
+      "publication_status": "Visible in public attribution service"
     }
-  ],
-  "proposed_dependency_ids_if_field_requires_acceptance_now": [
-    "f48b4e98-b46e-4022-9998-ba8d9ef0284b"
-  ],
-  "additional_direct_id_after_acceptance": [
-    "b813b94b-eb5c-4f07-b6b6-73ca58d63d55"
   ],
   "inherited_credit": [
     {
       "author": "prasincs",
       "source_short_id": "722b1b0a",
-      "credit": "Direct base of745; carried routines and verifier code-gap layout."
+      "credit": "Direct base of #745; carried routines and verifier code-gap layout."
     },
     {
       "author": "PRabahy",
@@ -78,7 +74,7 @@
     {
       "author": "jerryfane",
       "source_short_id": "3431c639",
-      "credit": "Earlier2761-byte construction carried in this line."
+      "credit": "Earlier 2761-byte construction carried in this line."
     },
     {
       "author": "suredesigntshirts",
@@ -96,7 +92,20 @@
       "credit": "Earlier work credited by the direct-source notes; no additional contribution inferred here."
     }
   ],
-  "credit_status_note": "Historical credit is retained without independently asserting current acceptance eligibility for every ancestor. Only the two direct full submission IDs above are proposed.",
+  "credit_status_note": "Historical credit is retained without certifying every ancestor relationship. Both actually used direct sources are prepared; #745 is temporarily deferred only because its publication eligibility is not yet visible. Current and intended payloads are explicit.",
   "remote_writes_performed": false,
-  "paid_review_requested": false
+  "paid_review_requested": false,
+  "eligibility_rule": "Candidate publication, not acceptance, promotion or leaderboard position",
+  "currently_visible_dependency_ids": [
+    "f48b4e98-b46e-4022-9998-ba8d9ef0284b"
+  ],
+  "deferred_until_publication_visible": [
+    "b813b94b-eb5c-4f07-b6b6-73ca58d63d55"
+  ],
+  "intended_direct_ids": [
+    "b813b94b-eb5c-4f07-b6b6-73ca58d63d55",
+    "f48b4e98-b46e-4022-9998-ba8d9ef0284b"
+  ],
+  "publication_evidence_file": "dependency-public-attribution-check.json",
+  "corrects_prior_acceptance_gating": true
 }

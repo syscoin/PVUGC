@@ -16,11 +16,15 @@ The UUIDs were read from the respective published PR bodies. The source commits
 identify the material used; a promoted PR's current head can differ from its
 accepted input commit.
 
-For a dependency field restricted to accepted entries, the currently eligible
-direct ID is `f48b4e98-b46e-4022-9998-ba8d9ef0284b`. Add
-`b813b94b-eb5c-4f07-b6b6-73ca58d63d55` when an accepting result is confirmed.
-Credit for the pending source belongs in the public note regardless of that
-field's eligibility rules. No additional full dependency IDs are proposed.
+Yukon dependency eligibility is **publication**, not acceptance or promotion.
+The public attribution endpoint for #729 returned HTTP 200. Both attribution
+endpoints for #745 returned HTTP 404, although its GitHub source and public
+submission metadata were available. The current payload declares #729; the
+complete intended payload and separate deferred declaration preserve #745.
+Recheck publication before submission and include both as soon as #745 is
+eligible, even if its evaluation remains pending. If it remains unpublished,
+retain this public credit and add the exact declaration by correction after
+both archives are published. This corrects the earlier acceptance-based wording.
 
 ## Proposed attribution text
 
@@ -53,6 +57,8 @@ attribution comment in `Solution.lean` remains intact.
 ## Validation wording for the current checkpoint
 
 The generic prefix-aware TailLZ component compiled and passed an axiom audit.
+All 14 selected runtime prerequisite modules, including `VfBoot` and
+`SignBoot`, subsequently passed on the exact selected source hashes.
 The complete selected package passes source policy and exact reconstruction
 checks, and its common security sources match the ongoing build. Its full
 certificate and official verification are still pending. No accepting-run

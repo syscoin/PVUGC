@@ -1,11 +1,12 @@
 # PR #745-based prefix dictionary: selected qualification candidate
 
-**Selected for the next runtime qualification; the full certificate and official
-verification remain pending.** Root selected this exact package in the
+**Selected for whole-candidate qualification; all 14 runtime prerequisite modules
+passed, while the full certificate and official verification remain pending.** Root selected this exact package in the
 2026-12-10 04:02 UTC direction. Toolchain adopted it after checking the frozen
 source-tree hash and byte equality of all 754 common security modules. The
-healthy common security build continues; full runtime qualification is scheduled
-at its next safe module boundary. The earlier #732 package is preserved unchanged.
+common security build continues. The exact selected `VfBoot` and `SignBoot`
+proofs now passed, together with twelve other runtime prerequisite modules. The
+earlier #732 package is preserved unchanged.
 
 The upstream #745 source is also still pending: at 2026-12-10 04:04:52 UTC its
 published discussion contained only the workflow-dispatch comment, with no
@@ -14,7 +15,8 @@ accepting result. Selection and source adoption do not certify this candidate.
 The candidate applies the already checked 119-byte tail stream to both packed images
 in exact pending commit `fce6f70653e4b22ac2587a5040e8b982af950bba`.
 It claims S = 2760, A = 23418, C = 552000, two bytes below that pending source's
-claimed A = 23420. Its full certificate and the adapted callers remain unchecked.
+claimed A = 23420. Its adapted startup callers are now checked; its full
+certificate and final axiom audit remain pending.
 
 | Image | Pending base | Candidate | Change |
 |---|---:|---:|---:|
@@ -103,6 +105,10 @@ and the corresponding proof arguments, bounds, and byte counts.
   `Solution.lean`, and `claim.json`; no additions or deletions.
 - The unchanged policy checker passes: 15,021,604 bytes and no errors.
 - Fresh reconstruction matches every materialized draft file exactly.
+- All 14 runtime prerequisites passed on the exact selected source hashes,
+  recorded at 2026-12-10 04:16:40 UTC in `retarget745-runtime-success.json`.
+  The rebuilt `TailLZ` took 84 seconds, `VfBoot` 9.3 seconds, and `SignBoot`
+  14 seconds; these are compiler times, not measured verification timings.
 - Every source in the preserved #732 package hash manifest was checked and still matches.
 
 `prepare_draft.py` records the guarded source transformation. `inputs/` freezes
@@ -118,3 +124,25 @@ python3 reconstruct.py --checkout ../checkout --output /absolute/new/directory/s
 `image-comparison.json`, `common-security-comparison.json`, and
 `pending-receipts.json` preserve the distinction between checked components,
 source analysis, and the still-unverified combined candidate.
+
+## Public note and dependency drafts
+
+`upstream-note.draft.md` is the complete public note. It remains marked
+**NOT READY TO SUBMIT** until the exact `Solution.lean` certificate and its
+final axiom audit pass; official acceptance remains a separate pending gate.
+
+Yukon dependency eligibility is publication, not acceptance or promotion.
+At the recorded public check, #729 was visible to the attribution service;
+#745 was publicly visible on GitHub and in submission metadata, but both
+attribution endpoints returned HTTP 404. `dependencies.draft.json` therefore
+contains the currently available #729 target.
+`dependencies.all-sources.draft.json` contains both intended direct sources,
+and `dependencies.deferred.draft.json` preserves the exact #745 declaration.
+Recheck #745 publication before submission and include it as soon as eligible,
+even if evaluation is still pending. If it remains unavailable, retain its
+public credit and submit the recorded correction after both archives are
+published. No acceptance or promotion wait is required.
+
+These JSON arrays were produced by the CLI's offline `attribution prepare`
+command, including both-endpoint file hashes and inclusive LF line ranges.
+No public submission or paid attribution review was requested.

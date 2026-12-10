@@ -1,13 +1,13 @@
 [
   {
     "path": "candidate/README.md",
-    "sha256": "72b6b3ab20d54f4d8d4baec3a6715b03bac0868fa7d8c06bb783f19bd9077b8f",
-    "bytes": 6296
+    "sha256": "a26816d3821a24d2628a49b6558b23d1028a34e8bc1ee67fe7fbfce29f387eca",
+    "bytes": 7988
   },
   {
     "path": "candidate/UPSTREAM_ATTRIBUTION_DRAFT.md",
-    "sha256": "d99756afd4e3d3a16fd211540dbaaa754faafff485c7b8fb0e67ec190edc4f39",
-    "bytes": 3548
+    "sha256": "f86a5befdf44da0367da54df4d76f325037733b973f4c07c4b7cae4d8c339e32",
+    "bytes": 4011
   },
   {
     "path": "candidate/all-source-hashes.json",
@@ -23,6 +23,31 @@
     "path": "candidate/common-security-comparison.json",
     "sha256": "d2d5f69bdf2d6ed0ca1d7c16c65404836ea638b4aab5a4f1b0270d60c551f13c",
     "bytes": 2063
+  },
+  {
+    "path": "candidate/dependencies.all-sources.draft.json",
+    "sha256": "5dbd19148dd9540fc9cf8af21d56ddbbf459a9c807a6d5de420c7eb2bb4454b1",
+    "bytes": 5664
+  },
+  {
+    "path": "candidate/dependencies.deferred.draft.json",
+    "sha256": "71065672341da36842ae177182b1021aaf57912ece8896e94c08f4196eb7d9f7",
+    "bytes": 2772
+  },
+  {
+    "path": "candidate/dependencies.draft.json",
+    "sha256": "3798d77a40a52170754af4f81afb0f8b681199383e551ee235a96966a39a1526",
+    "bytes": 2895
+  },
+  {
+    "path": "candidate/dependency-public-attribution-check.json",
+    "sha256": "6291c3eb2069d143ba96895a58b314b4b5d982f1e74f9382ad0d59d11eef3c11",
+    "bytes": 6246
+  },
+  {
+    "path": "candidate/dependency-publication-check.json",
+    "sha256": "b7cc12fed4fe4dbceff744314115658dd87a74ea95f5a7a6dee0e422bab2dd6b",
+    "bytes": 1402
   },
   {
     "path": "candidate/image-comparison.json",
@@ -50,6 +75,11 @@
     "bytes": 6591
   },
   {
+    "path": "candidate/public-draft-check.json",
+    "sha256": "ea4948faf0d1a06edc43da5dc44b9a65153680aa4791d0eb32969d82110be2e1",
+    "bytes": 1647
+  },
+  {
     "path": "candidate/reconstruct.py",
     "sha256": "57a5844470130e313a26cfc3a2166e753a10f9cee6b4bc6600fd88086e529b31",
     "bytes": 5788
@@ -61,13 +91,18 @@
   },
   {
     "path": "candidate/status.json",
-    "sha256": "e6dae57d0cdb1f28c946b3b892c17244b3474800e04ed11104037038dd33ff7d",
-    "bytes": 2489
+    "sha256": "518d0a6f34ddd292218fe320054ff233f05c6a1bafc007afd41f43846b8f2256",
+    "bytes": 2923
   },
   {
     "path": "candidate/upstream-dependencies-draft.json",
-    "sha256": "3dc5443fba32552b3c6697adc4990d9ceac27d257615ca33e8a610fdce567ce9",
-    "bytes": 4131
+    "sha256": "913ee4777d8e1975cbe8174a5dd17fe0ef04080d2820d4d1fd4ee425ad3448f1",
+    "bytes": 5065
+  },
+  {
+    "path": "candidate/upstream-note.draft.md",
+    "sha256": "5d678d27759176e58e2f90f47fceb8dca52cd20c557490802d2754bf792be71c",
+    "bytes": 21842
   },
   {
     "path": "candidate/inputs/ShrincsGolfCandidate/Match/Machine/Img.lean",
@@ -180,6 +215,26 @@
     "bytes": 723
   },
   {
+    "path": "evidence/retarget745-runtime-success.json",
+    "sha256": "1bc3a375ff4a0e144953ff1b1c13bc740171a111089d6b784a18f77e440512c6",
+    "bytes": 4238
+  },
+  {
+    "path": "evidence/submit745-staging-receipt.json",
+    "sha256": "2dbdec4aa56931f5b3f599390a83f875d27c7333f54622629c55799601947d4c",
+    "bytes": 4472
+  },
+  {
+    "path": "evidence/combined-two-worker-memory-stop.json",
+    "sha256": "861ff93ce011ed4333d649e07a744b25d7531e16d17e654df6becb11538ca268",
+    "bytes": 1689
+  },
+  {
+    "path": "evidence/download-archive-prune-receipt.json",
+    "sha256": "b2ede3bb667eec3a0a68b8c3d4c794b0272adcd08f786abe1d42963b3080f353",
+    "bytes": 1921
+  },
+  {
     "path": "evidence/RetargetTailAxioms.lean",
     "sha256": "e8480e2382b86e4cc0b225394c99db50b3a25ba2edd08a77234d00bb44a8b810",
     "bytes": 249
@@ -196,7 +251,7 @@
   },
   {
     "path": "evidence/shared-build-status.json",
-    "sha256": "228c80f8f2b5d075347e408238829370d89c7659a95db47c2dec3fdf69930431",
+    "sha256": "a7f3ba955eb31d592ec0159c3456088420c5d88321e06b99cd0e0f973381ff12",
     "bytes": 619
   },
   {
@@ -211,7 +266,7 @@
   },
   {
     "path": "make_r25_checkpoint.py",
-    "sha256": "e75b9384fda58a0ae7b6490568b1047c410a10570412b424d132938a28a4b7c8",
-    "bytes": 7021
+    "sha256": "b7435c1acd20f8ac46cf225ad4819d638d2e64e53177c359dd172140098988d1",
+    "bytes": 9046
   }
 ]
