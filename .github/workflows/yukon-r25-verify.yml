@@ -99,6 +99,45 @@ jobs:
         with:
           path: .cache/trusted.tar.zst
           key: ${{ steps.cache.outputs.cache-primary-key }}
+      - name: Restart dedicated judge user manager and probe stock isolation
+        shell: bash
+        run: |
+          set -euo pipefail
+          yukon_judge_uid="$(id -u sig)"
+          yukon_cpu="$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')"
+          # Only the fresh disposable judge account; no candidate has executed.
+          sudo systemctl restart "user@${yukon_judge_uid}.service"
+          sudo systemctl is-active "user@${yukon_judge_uid}.service"
+          sudo -u sig -H env XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
+            systemctl --user is-system-running --wait || true
+          # Exercise the exact trusted linux_command and linux_exec.py with a
+          # harmless command, no candidate code. The stock launcher must
+          # actually enforce all namespace/network/read-only checks.
+          sudo -u sig -H env PATH=/srv/sig/.elan/bin:/usr/local/bin:/usr/bin:/bin \
+            XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
+            taskset -c "${yukon_cpu}" python3 - <<'PY' 2>&1 | tee evidence/isolation-probe.log
+          import os, subprocess, sys, tempfile
+          from pathlib import Path
+          trusted = Path("/srv/sig-benchmark")
+          os.chdir(trusted)
+          sys.path.insert(0, str(trusted / "verifier"))
+          from verify import linux_command, linux_preflight, tools_env
+          env = tools_env(trusted)
+          linux_preflight(env)
+          work = trusted / ".work"
+          work.mkdir(exist_ok=True)
+          with tempfile.TemporaryDirectory(prefix="host-probe-", dir=work) as d:
+              p = Path(d)
+              project = p / "project"
+              project.mkdir()
+              (project / ".lake").mkdir()
+              source = p / "source"
+              source.mkdir()
+              cmd, bus = linux_command(["/usr/bin/true"], project, env, [source])
+              print("Stock isolation probe; no candidate source or Lean execution", flush=True)
+              subprocess.run(cmd, cwd=project, env=bus, timeout=120, check=True)
+              print("Stock launcher isolation probe passed", flush=True)
+          PY
       - name: Run the unchanged isolated verifier on one CPU
         shell: bash
         run: |
@@ -109,6 +148,21 @@ jobs:
             XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
             taskset -c "${yukon_cpu}" bash -c \
             'cd /srv/sig-benchmark && python3 scripts/run.py' 2>&1 | tee evidence/verifier.stdout.log
+      - name: Preserve judge service and kernel diagnostics
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p evidence
+          if id sig >/dev/null 2>&1; then
+            uid="$(id -u sig)"
+            sudo systemctl status "user@${uid}.service" --no-pager > evidence/judge-manager.txt 2>&1 || true
+            sudo journalctl -b -u "user@${uid}.service" --no-pager -n 300 > evidence/judge-manager-journal.txt 2>&1 || true
+            sudo journalctl -b "_UID=${uid}" --no-pager -n 300 > evidence/judge-user-journal.txt 2>&1 || true
+            sudo -u sig -H env XDG_RUNTIME_DIR="/run/user/${uid}" systemctl --user list-units --failed --no-pager > evidence/judge-failed-units.txt 2>&1 || true
+          fi
+          sudo journalctl -k -b --no-pager -n 500 > evidence/kernel-journal.txt 2>&1 || true
+          free -m > evidence/host-final.txt
+          df -h / >> evidence/host-final.txt
       - name: Collect score, proof logs and exact source receipts
         if: always()
         shell: bash
