@@ -1,0 +1,20 @@
+{
+  "phase": "active",
+  "observed_head": "3cc58461d44b6eb588a251cf096db3ff521a3ce6",
+  "verified_floor": {
+    "pr": 760,
+    "S": 2759,
+    "A": 23538,
+    "C": 551800,
+    "score": 185153379314,
+    "head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+    "promoted": "d1b79d04f7030e280e96cb451761beb80041c663"
+  },
+  "candidate": {
+    "S": 2759,
+    "A": 23532,
+    "source_tree_sha256": "6841ca4dfb0a3de4afaaee07ce4682f29f1edc56e2f7346629de7db2602b9d83"
+  },
+  "plan": "Preserve R35, diagnose actual transient systemd service start failure in completed job 149214457928. Add fail-closed host diagnostics and exact isolation-property harmless probe, no checker changes. Retry once on refreshed host if appropriate; preserve all evidence. No duplicate compiler.",
+  "full_certificate_checked": false
+}
