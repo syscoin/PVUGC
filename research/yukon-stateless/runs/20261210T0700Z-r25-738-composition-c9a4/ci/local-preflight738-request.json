@@ -1,0 +1,12 @@
+{
+  "candidate_directory": "retarget738",
+  "candidate_base_head": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "contract_head": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "claim": {
+    "S": 2760,
+    "A": 23356,
+    "C": 552000
+  },
+  "purpose": "Source-only CI integration preflight for the accepted-738 composition; no compiler result or official verification implied"
+}

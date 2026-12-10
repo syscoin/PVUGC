@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:53:06.769Z",
-  "run_id": "20261210T0407Z-r25-lean-745-c9a4",
+  "updated_at": "2026-12-10T07:14:33.150Z",
+  "run_id": "20261210T0700Z-r25-738-composition-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
-  "phase": "candidate_overtaken_preserve_reusable_proof_and_check_transfer",
-  "active_research_run": "20261210T0407Z-r25-lean-745-c9a4",
+  "phase": "accepted_base_composition_full_lean_qualification",
+  "active_research_run": "20261210T0700Z-r25-738-composition-c9a4",
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
@@ -82,8 +82,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "complete_selected_candidate_qualification",
-    "action": "Accepted #738 now beats R25 by 24 program bytes. Preserve the checked common proof, compare exact accepted 8ff2aff source and transfer a concrete encoding improvement if compatible. Finish the new winning source's full certificate and five-export audit, refresh the live verified floor, then use normal upstream submission.",
+    "kind": "complete_exact_composed_candidate_qualification",
+    "action": "Continue genuine selected-source builds for the accepted keygen plus unchanged smaller signer/verifier. Finish bounded PairEJ2 and remaining security/runtime dependencies, compile exact Solution, audit all five exports, refresh live verified score and submit a qualifying result through the normal upstream workflow.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -100,65 +100,91 @@
     ]
   },
   "current_search": {
-    "partition": "Preserve reusable Lean proofs and transfer savings to newly accepted #738",
-    "active_owner": "20261210T0407Z-r25-lean-745-c9a4",
+    "partition": "Complete Lean qualification of the exact accepted-738 keygen composition",
+    "active_owner": "20261210T0700Z-r25-738-composition-c9a4",
     "completed_ranges": [],
-    "next_cursor": "Exact accepted-base comparison plus isolated bounded PairEJ2 proof",
-    "heartbeat_utc": "2026-12-10T06:53:06.769Z"
+    "next_cursor": "Rebuild affected image/startup modules; finish bounded PairEJ2 and the common graph; exact Solution and final axiom audit",
+    "heartbeat_utc": "2026-12-10T07:14:33.150Z"
   },
   "current_proof": {
-    "candidate": "R25",
-    "run": "runs/20261210T0407Z-r25-lean-745-c9a4",
-    "status": "overtaken_candidate_reusable_proof_continues",
+    "candidate": "R25 accepted-738 composition",
+    "run": "runs/20261210T0700Z-r25-738-composition-c9a4",
+    "status": "whole_candidate_build_in_progress",
+    "source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+    "previous_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
     "claim": {
       "S": 2760,
-      "A": 23418,
-      "C": 552000
+      "C": 552000,
+      "A": 23356,
+      "layout": {
+        "message": 48,
+        "secret_key": 0,
+        "public_key": 32,
+        "signature": 80
+      }
     },
-    "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
-    "base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
-    "base_officially_verified": false,
+    "claimed_packed_score": 185220487996,
+    "base_head": "8ff2aff450a5394148651e617c124ec061a68ff8",
+    "base_officially_verified": true,
     "full_solution_checked": false,
     "officially_verified": false,
-    "runtime_caller_proofs_checked": true,
-    "checked_runtime_modules": 14,
-    "runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
-    "submission_checkout_staged": true,
     "final_certificate_axiom_audit": false,
-    "heartbeat_utc": "2026-12-10T06:53:06.769Z",
-    "build_concurrency": 1,
-    "final_audit_prepared": true,
-    "final_audit_procedure": "runs/20261210T0407Z-r25-lean-745-c9a4/audit/FINAL_CERTIFICATE_AUDIT.md",
-    "public_note": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/upstream-note.draft.md",
-    "upload_readiness": "Current A23418 no longer beats accepted #738 A23394. Full certificate/final audit remain pending. Normal Yukon sign-in absent; no upstream upload.",
-    "build_ownership_lock": "toolchain/shared-build.lock",
-    "last_observed_live_compiler": {
-      "observed_utc": "2026-12-10T06:11:43.981619+00:00",
-      "modules": [
-        "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean"
-      ]
+    "source_file_count": 982,
+    "source_policy_entries": 993,
+    "source_bytes": 15028486,
+    "source_policy_passed": true,
+    "exact_reconstruction_passed": true,
+    "shared_checkout_adopted": true,
+    "adoption_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/evidence/retarget738-overlay-copy.json",
+    "image_bytes": {
+      "keygen": 4974,
+      "sign": 12391,
+      "verify": 5991
     },
-    "last_interruption": {
-      "receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/serial-build-interruption-20261210T0447Z.json",
-      "exit_status": "unknown",
-      "resumed_utc": "2026-12-10T04:49:12.800786+00:00",
-      "candidate_source_unchanged": true
-    },
-    "nominal_reduction_from_observed_verified": -24,
-    "previous_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
-    "source_continuity": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/runtime-source-continuity.json",
+    "machine_byte_composition_checked": true,
+    "keygen_matches_accepted_738": true,
+    "signer_verifier_match_preserved_r25": true,
+    "own_encoding_reduction_bytes": 2,
+    "nominal_reduction_from_observed_verified": 38,
+    "candidate_claim_beats_observed_verified": true,
+    "hybrid_comparison": "runs/20261210T0700Z-r25-738-composition-c9a4/comparison/hybrid-comparison.json",
+    "changed_sources_from_preserved_r25": 11,
+    "accepted_keygen_replacements": 5,
+    "additional_checked_GetD_import_repairs": 4,
+    "security_closure_modules": 758,
+    "whole_solution_closure_modules": 979,
+    "affected_candidate_dependency_modules": 174,
+    "source_continuity": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/source-continuity.json",
+    "runtime_caller_proofs_checked": false,
+    "hybrid_runtime_full_group_checked": false,
+    "historical_startup_runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
+    "historical_receipts_not_relabelled": true,
+    "normal_dependency_rebuild_required": true,
+    "PairEJ3_bounded_proof_checked": true,
+    "PairEJ3_component_axiom_audit_checked": true,
+    "PairEJ3_selected_Lake_pass": true,
+    "PairEJ3_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/pairej3-selected-lake-pass.json",
     "checked_CodeWP_table_modules": 78,
     "CodeWPathAll_passed": true,
-    "bounded_light_batch_passed": true,
-    "bounded_light_batch_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/bounded-light-batch-success.json",
-    "import_repairs": {
-      "files": [
-        "ShrincsGolfCandidate/Match/PairLaw.lean",
-        "ShrincsGolfCandidate/Match/PairEval.lean"
-      ],
-      "proof_bodies_unchanged": true,
-      "actual_Lean_passes": true
+    "common_symbolic_batch_passed": true,
+    "common_symbolic_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/evidence/common-symbolic-batch-success.json",
+    "memory_blocker": {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ2",
+      "logical_error": false,
+      "repair": "Staged common KJ/projection prefix and exact owner checks prepared separately; complete kernel check pending",
+      "selected_source_mutated_for_repair": false
     },
+    "final_audit_prepared": true,
+    "final_audit_source_only_preflight_passed": true,
+    "final_audit_procedure": "runs/20261210T0700Z-r25-738-composition-c9a4/audit/RETARGET738_FINAL_CERTIFICATE_AUDIT.md",
+    "final_solution_runner": "runs/20261210T0700Z-r25-738-composition-c9a4/build-tools/build_final_solution738.py",
+    "public_note": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/upstream-note.draft.md",
+    "heartbeat_utc": "2026-12-10T07:14:33.150Z",
+    "build_ownership_lock": "toolchain/shared-build.lock",
+    "heavy_build_concurrency": 1,
+    "continuous_available_memory_floor_mib": 1536,
+    "continuous_free_disk_floor_mib": 512,
+    "restore_static_libraries_before_native_linking": true,
     "partial_compiled_cache": {
       "completed_modules": 402,
       "archive_bytes": 415798003,
@@ -167,27 +193,6 @@
       "public_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/cache-recovery/PUBLIC-CACHE-RECEIPT.json",
       "full_certificate": false
     },
-    "memory_blocker": {
-      "module": "ShrincsGolfCandidate.S2795.PairEJ2",
-      "available_mib": 1471,
-      "exit_code": 130,
-      "theorem_error": false,
-      "receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/serial-post-pairej3-memory-stop.json",
-      "repair": "Isolated bounded proof in preparation; selected source unchanged"
-    },
-    "last_compiler_observation_is_historical": true,
-    "source_file_count": 982,
-    "source_policy_entries": 993,
-    "changed_paths_vs_base": 24,
-    "PairEJ3_bounded_proof_checked": true,
-    "PairEJ3_component_axiom_audit_checked": true,
-    "PairEJ3_bounded_proof_report": "runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/PROOF_REPORT.md",
-    "PairEJ3_bounded_proof_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/adoption-receipt.json",
-    "PairEJ3_bounded_modules": 5,
-    "PairEJ3_component_elapsed_seconds": 294.342,
-    "PairEJ3_component_peak_rss_kib": 5015824,
-    "PairEJ3_compiler_measurements_not_signature_runtime": true,
-    "previous_memory_blocker_resolved": true,
     "CI_verification": {
       "run_id": 48485951887,
       "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48485951887",
@@ -195,7 +200,7 @@
       "status_last_observed": "pending",
       "observation_utc": "2026-12-10T06:20:00.656633+00:00",
       "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
-      "covers_current_source": true,
+      "covers_current_source": false,
       "official_yukon_acceptance": false,
       "previous_run": {
         "workflow_run_id": 48483624266,
@@ -205,32 +210,12 @@
         "conclusion": "cancelled",
         "reason": "Superseded through normal workflow concurrency by the new exact source request; no verifier step had run",
         "cancelled_at_utc": "2026-12-10T06:15:57Z"
-      }
+      },
+      "note": "The queued CI request still targets preserved43c6. Root will publish a new exact-source request after this source checkpoint."
     },
-    "candidate_claim_beats_observed_verified": false,
-    "latest_verified_record": {
-      "pr": 738,
-      "S": 2760,
-      "A": 23394,
-      "C": 552000,
-      "score": 185220488034,
-      "verified": true,
-      "head": "8ff2aff450a5394148651e617c124ec061a68ff8",
-      "contractCommit": "8ff2aff450a5394148651e617c124ec061a68ff8",
-      "promoted_revision": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885",
-      "receipt_created_utc": "2026-12-10T06:49:14Z",
-      "evidence": "Root independently fetched the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. Trace independently observed the matching official leaderboard and history. This is the latest observed verified result, not a permanent target.",
-      "recorded_utc": "2026-12-10T06:52:07.951421+00:00"
-    },
-    "PairEJ3_selected_Lake_pass": true,
-    "PairEJ3_selected_Lake_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/pairej3-selected-lake-pass.json",
-    "bounded_runtime_batch_passed": true,
-    "bounded_runtime_batch_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/bounded-runtime-batch-success.json",
-    "pending_import_repairs": "USearch exposed List.GetD imports missing from consumer headers; proposals remain separate until the accepted-base comparison",
-    "static_linker_recovery_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/cache-recovery/lean4331-static-linker-inputs.receipt.json",
-    "static_linker_retirement": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/static-linker-retirement.json",
-    "restore_static_libraries_before_native_linking": true
+    "upload_readiness": "The exact composition claims a38-byte program improvement, but its complete certificate/final axiom audit are pending. Normal Yukon sign-in absent; no upstream upload.",
+    "submission_checkout_staged": true,
+    "submission_checkout_receipt": "runs/20261210T0700Z-r25-738-composition-c9a4/candidate/staging-receipt.json"
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -982,6 +967,18 @@
         "pendingBlob": "6ffdd534d0c63a71c1f9440a69682ec311a1941b",
         "identical": false
       }
-    ]
+    ],
+    "coordination_with_current_owner": "Preserve the uncompiled six-byte keygen proposal. Current R25 composition is claimed23356, smaller than standalone R28 claimed23388; a later checked composition may save six further bytes. Do not replace the active whole-certificate build with the uncompiled proposal."
+  },
+  "previous_selected_candidate": {
+    "run": "runs/20261210T0407Z-r25-lean-745-c9a4",
+    "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+    "claim": {
+      "S": 2760,
+      "A": 23418,
+      "C": 552000
+    },
+    "status": "overtaken_by_verified_738",
+    "preserved_checkpoint": "2e0c6b37d4ed67e84a8eca5398874f144f180e82"
   }
 }
