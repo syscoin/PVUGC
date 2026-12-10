@@ -52,6 +52,24 @@ for source, destination in [
     ("toolchain/paireval-header-fix.json", "evidence/paireval-header-fix.json"),
     ("toolchain/paireval-header-pass.json", "evidence/paireval-header-pass.json"),
     ("toolchain/pairej3-bounded-adoption.json", "evidence/pairej3-bounded-adoption.json"),
+    ("toolchain/pairej3-selected-lake-pass.json", "evidence/pairej3-selected-lake-pass.json"),
+    ("toolchain/pairej3-selected-lake-pass.log", "evidence/pairej3-selected-lake-pass.log"),
+    ("toolchain/inactive-nonproof-prune.json", "evidence/inactive-nonproof-prune.json"),
+    ("toolchain/shadow-output-retirement.json", "evidence/shadow-output-retirement.json"),
+    ("toolchain/serial-post-pairej3-memory-stop.json", "evidence/serial-post-pairej3-memory-stop.json"),
+    ("toolchain/serial-post-pairej3-memory-stop.log", "evidence/serial-post-pairej3-memory-stop.log"),
+    ("toolchain/bounded-runtime-batch-success.json", "evidence/bounded-runtime-batch-success.json"),
+    ("toolchain/bounded-runtime-batch-success.log", "evidence/bounded-runtime-batch-success.log"),
+    ("toolchain/static-linker-retirement.json", "evidence/static-linker-retirement.json"),
+    ("toolchain/static-linker-archive-inventory.json", "evidence/static-linker-archive-inventory.json"),
+    ("toolchain/native-link-source-closure-summary.json", "evidence/native-link-source-closure-summary.json"),
+    ("cache-checkpoints/lean4331-static-linker-inputs-20261210T064448Z.receipt.json", "cache-recovery/lean4331-static-linker-inputs.receipt.json"),
+    ("cache-checkpoints/lean4331-static-linker-inputs-20261210T064448Z.manifest.json", "cache-recovery/lean4331-static-linker-inputs.manifest.json"),
+    ("cache-checkpoints/lean4331-static-linker-inputs-20261210T064448Z.RECOVERY.md", "cache-recovery/lean4331-static-linker-inputs.RECOVERY.md"),
+    ("cache-checkpoints/pairej3-shadow-outputs-20261210T063404Z.receipt.json", "cache-recovery/pairej3-shadow-outputs.receipt.json"),
+    ("cache-checkpoints/pairej3-shadow-outputs-20261210T063404Z.manifest.json", "cache-recovery/pairej3-shadow-outputs.manifest.json"),
+    ("cache-checkpoints/pairej3-shadow-outputs-20261210T063404Z.RECOVERY.md", "cache-recovery/pairej3-shadow-outputs.RECOVERY.md"),
+    ("transport/live-refresh-20261210T0611Z.json", "evidence/live-refresh-20261210T0611Z.json"),
     ("toolchain/check_pairej3_direct.py", "build-tools/check_pairej3_direct.py"),
     ("toolchain/isolated/PairEJ3-direct.build.json", "evidence/PairEJ3-direct.build.json"),
     ("toolchain/isolated/PairEJ3-direct.build.log", "evidence/PairEJ3-direct.build.log"),
@@ -78,11 +96,13 @@ for directory in [shadow, shadow / "ShrincsGolfCandidate/S2795"]:
     for p in sorted(directory.iterdir()):
         if p.is_file() and p.suffix in [".lean", ".py", ".json", ".md", ".log", ".sha256"]:
             add(p.relative_to(root), "bounded-pairej3/" + str(p.relative_to(shadow)))
-for name in ["prepare_candidate.py", "yukon-r25-verify.yml", "README.md", "request.json", "local-preflight-receipt.json", "github-ci-push-receipt.json", "workflow-observation.json"]:
+for name in ["prepare_candidate.py", "yukon-r25-verify.yml", "README.md", "request.json", "local-preflight-receipt.json", "github-ci-push-receipt.json", "bounded-github-ci-push-receipt.json", "workflow-observation.json"]:
     add("ci-r25/" + name, "ci-prepared/" + name)
 
 status = json.loads((root / "retarget745/status.json").read_text())
 source_report = json.loads((root / "retarget745/changed-files.json").read_text())
+ci = json.loads((root / "ci-r25/workflow-observation.json").read_text())
+ci_matches_source = ci["exact_candidate_source_tree_sha256"] == status["candidate_source_tree_sha256"]
 baseline = json.loads((root / "retarget745/verified-baseline.json").read_text())
 assert baseline["verified"] is True
 same_signature_size = baseline["S"] == status["draft_claim"]["S"]
@@ -103,7 +123,7 @@ assert {"ShrincsGolfCandidate.Match.Machine.VfBoot", "ShrincsGolfCandidate.Match
 status.update({
     "run_id": run.rsplit("/", 1)[-1],
     "updated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-    "phase": "selected_candidate_full_lean_build_in_progress",
+    "phase": "selected_candidate_full_lean_build_in_progress" if candidate_score < baseline["score"] else "candidate_overtaken_preserve_reusable_proof_and_check_transfer",
     "active_partition": "Complete pinned Lean qualification and upstream submission",
     "candidate_claim": status["draft_claim"],
     "full_solution_checked": False,
@@ -115,16 +135,18 @@ status.update({
     "nominal_reduction_from_observed_verified": record_delta,
     "candidate_claim_beats_observed_verified": candidate_score < baseline["score"],
     "own_stream_reduction_from_pending_base": 2,
-    "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes.",
-    "build_strategy": "Keep one worker for heavy finite checks and the continuous 1536MiB available-memory guard. All 78 CodeWP table modules and CodeWPathAll passed. A bounded seven-root light batch passed after two explicit consumer import repairs. The bounded replacement for PairEJ3 passed all five modules and its seven-declaration axiom audit, then was adopted source-only. Obtain genuine Lake outputs for the new modules and resume the remaining full graph. Completed artifacts are retained.",
+    "next_step": "The exact VfBoot and SignBoot now pass. Finish SkelSolution and USearch; compile exact Solution and audit its permitted axioms; refresh the live verified record; submit only after the full qualification gate passes." if candidate_score < baseline["score"] else "The live verified record has overtaken this candidate. Preserve reusable checked proofs, compare the exact newly accepted source, and transfer a concrete improvement before completing its full certificate and normal submission.",
+    "build_strategy": "Keep one worker for heavy finite checks, the continuous 1536MiB available-memory guard and 512MiB free-disk guard. All 78 CodeWP modules and CodeWPathAll passed. PairEJ3's bounded replacement passed isolated Lean and its allowed-axiom audit, then the selected-source Lake build produced genuine artifacts. Subsequent large tables through PairET3 passed. The next actual RAM stop was PairEJ2; prepare a bounded shadow proof instead of repeating its oversized calculation. The disjoint SrTwins/SignerRand/UnsentProg batch passed. The compiler owner continues independent USearch prerequisites while the repair is prepared. Preserve historical receipts and freeze any source changes coherently.",
     "publication_access": "Normal Yukon CLI is installed, trace/telemetry disabled in isolated configuration. Device sign-in expired without approval; there is no authenticated session. A fresh sign-in will be required for submission. Do not preserve session credentials or device codes in research artifacts.",
     "local_root": str(root),
     "restartable": True,
     "previous_run": "runs/20261210T0355Z-r24-lean-732-c9a4"
 })
 record_comparison = (
-    f"The nominal program-size difference from the latest observed verified #{baseline['pr']} "
-    f"result (S={baseline['S']}, A={baseline['A']}) is {record_delta} bytes at the same signature size."
+    (f"The nominal program-size improvement over the latest observed verified #{baseline['pr']} "
+     f"result (S={baseline['S']}, A={baseline['A']}) is {record_delta} bytes at the same signature size."
+     if record_delta is not None and record_delta > 0 else
+     f"The latest observed verified #{baseline['pr']} has S={baseline['S']}, A={baseline['A']}. This candidate is {-record_delta} program bytes larger and no longer improves the verified record.")
     if same_signature_size else
     f"The latest observed verified #{baseline['pr']} has S={baseline['S']}, A={baseline['A']}; "
     f"signature sizes differ, so compare the exact scores. Candidate claim wins: {candidate_score < baseline['score']}."
@@ -141,13 +163,17 @@ The pending upstream base combines the code savings from #732, #736, #742 and #7
 
 All 78 classified CodeWP finite-table modules and the combining CodeWPathAll theorem passed. A subsequent serial PairEJ3 calculation reached the continuous 1536MiB available-memory floor, without emitting a logical error. The bounded seven-root light batch then found missing imports in PairLaw and PairEval; their local header repairs passed, and the complete batch exited 0. One exact-source PairEJ3 diagnostic also reached the memory guard.
 
-The large table equality has now been proved through smaller checked stages. All five replacement/helper modules and the external seven-declaration axiom audit passed pinned Lean in 294.342 seconds total, with highest sampled RSS about 4.78 GiB. The original exported theorem type, literal calculations, machine images and claim are unchanged. Its final theorem uses only propext, Classical.choice and Quot.sound. The five checked source files were adopted; shadow objects and traces were not copied into the shared cache. See bounded-pairej3/PROOF_REPORT.md and its hash-linked receipts. These are compiler measurements, not signature-runtime benchmarks. The complete certificate and final axiom audit must still finish before submission.
+The large table equality has now been proved through smaller checked stages. All five replacement/helper modules and the external seven-declaration axiom audit passed pinned Lean in 294.342 seconds total, with highest sampled RSS about 4.78 GiB. The original exported theorem type, literal calculations, machine images and claim are unchanged. Its final theorem uses only propext, Classical.choice and Quot.sound. The five checked source files were adopted; shadow objects and traces were not copied into the shared cache. The normal selected-source Lake build then independently passed in 310.16 seconds and produced genuine artifacts/traces. See bounded-pairej3/PROOF_REPORT.md and evidence/pairej3-selected-lake-pass.json. These are compiler measurements, not signature-runtime benchmarks. The complete certificate and final axiom audit must still finish before submission.
+
+The subsequent serial build passed additional large finite calculations through PairET3, then stopped cleanly at the RAM guard inside PairEJ2 (1471 MiB available, exit 130; no logical error). A bounded replacement is being prepared separately. The disjoint SrTwins, SignerRand and UnsentProg batch passed eleven actual module builds in 52.708 seconds. Independent USearch prerequisites remain active; two observed consumer import regressions in SrBatch and SrCall will receive explicit Mathlib.Data.List.GetD imports with their proof bodies unchanged. These proposed repairs are not yet part of this frozen source.
 
 A dependency-closed partial cache of 402 completed candidate modules has been preserved for recovery: 415798003 bytes, SHA256 4e49a7315d914d0342402e9a5f34534d0d1ef919b162ef2ff691f29430207873. Every one of its 2817 archive members was checked by size and SHA256. It contains the earlier source snapshot's genuine completed artifacts, including CodeWPathAll and both startup modules, and excludes the unfinished certificate. Public recovery metadata is in cache-recovery; private transfer locations are deliberately omitted. This is a partial development cache, not a verification certificate.
 
+The original isolated PairEJ3 outputs have also been preserved in a verified recovery archive before retiring those inactive local copies; the genuine selected-source Lake artifacts remain. Twenty inactive static linker libraries were separately archived and verified before local retirement. Their recovery archive is 68576151 bytes with SHA256 e6041e1c0b7f52c799779a311d83f3a4e37fa3f7442e1fed07e32942aabbea02. They must be restored before any future native executable, cache-helper or other linking build. The current selected Lean module/final-audit closure does not link them. The exact inventory, source-specific analysis, integrity receipts and recovery instructions are preserved; shared proof objects, dynamic libraries, compiler binaries and sources remain intact.
+
 An isolated upstream submission checkout has also been prepared. Its {source_report['candidate_files']} candidate files match the frozen source digest, its 37 tracked files outside submission match the trusted base, and its source policy and git diff whitespace check pass. The staging receipt is preserved with this checkpoint. No upstream upload has occurred.
 
-An independent stock-checker CI job is queued at https://github.com/syscoin/PVUGC/actions/runs/48483624266 on the separate ci/yukon-r25-verify-20261210 branch. That job pins the preceding d5e6 source tree and does not cover this newer bounded-proof revision. The workflow and current observation are preserved in ci-prepared/. It is not a Yukon submission or acceptance; monitor its actual outcome and keep source identities distinct.
+The independent stock-checker CI job is {ci['status']} at {ci['run_url']} on the separate ci/yukon-r25-verify-20261210 branch. Its recorded source hash is {ci['exact_candidate_source_tree_sha256']}; exact match to this current candidate: {ci_matches_source}. The older d5 job was cancelled through normal branch concurrency before running when the current request superseded it. The workflow, observed status and history are preserved in ci-prepared/. This is not a Yukon submission or acceptance; monitor its actual outcome and keep source identities distinct.
 
 The existing hourly task follows the latest live verified record and the current remote checkpoint. Preserve the active full-build partition, avoid duplicate expensive jobs, and use expected-head Git updates. Normal Yukon device authentication expired without approval while the build continued; a fresh sign-in is required for submission. Credentials and device codes are excluded from this public evidence.
 """

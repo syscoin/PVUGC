@@ -1,6 +1,6 @@
 # Current research status
 
-Updated: 2026-12-10T06:13:13.336Z  
+Updated: 2026-12-10T06:53:06.769Z  
 Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
 Phase: beat the live officially verified Yukon record; historical structural research retained.
 
@@ -14,15 +14,15 @@ Verified #736 now leads at S2760/A23657/C552000, score185220488297 ([receipt](ht
 
 ## Current Lean qualification — R25
 
-Updated 2026-12-10T06:13:13.336Z. **The table proof that exceeded memory now passes.** Its bounded replacement checked all five modules and the original exported theorem in pinned Lean; the seven-declaration audit reports only permitted axioms. Total component checking took 294.342 seconds with a highest recorded RSS of about 4.78 GiB. These are compiler measurements. [Checked proof and evidence](runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/PROOF_REPORT.md).
+Updated 2026-12-10T06:53:06.769Z. **The verified record has advanced to [#738](https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885), S2760/A23394/C552000.** Its official score is 185220488034. The preserved R25 claim A23418 is 24 program bytes larger, so it no longer qualifies as a record. The exact accepted source 8ff2aff is being compared for a transfer of the checked encoding savings. The active work continues on reusable proofs.
 
-Current source is `43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8`. It adopts only those five checked source files (one replacement plus four helpers), retaining the earlier checked PairLaw/PairEval import repairs. Exact reconstruction, source policy, staged checkout and shared overlay agree on all **982 files**, **993 entries**, **15,034,606 source bytes**, and **24 changed paths** from #745. Both final source-only preflights pass. Normal Lake rebuilding is in progress; no shadow objects or traces were copied into its cache.
+The bounded PairEJ3 proof passed all five modules and the external seven-declaration allowed-axiom audit, then the normal selected-source Lake rebuild passed independently in 310.16 seconds. [Proof and evidence](runs/20261210T0407Z-r25-lean-745-c9a4/bounded-pairej3/PROOF_REPORT.md). Further large tables through PairET3 passed. PairEJ2 then reached the continuous RAM floor (1,471 MiB available; exit 130; no theorem error); its smaller proof stages are being prepared in isolation. The disjoint SrTwins/SignerRand/UnsentProg batch passed eleven actual module builds. USearch exposed additional missing explicit List.GetD imports; proposed repairs have not been mixed into this frozen source.
 
-The candidate still claims **S2760/A23418/C552000**. The signature images and instruction addresses are unchanged by this proof repair. The original encoding saves one byte in signer and one in verifier. Relative to the latest observed verified #736 A23657, the nominal program reduction remains 239 bytes, with 237 inherited bytes and two bytes from our encoding. **The whole certificate, final axiom audit and official acceptance remain pending.**
+The preserved source is 43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8: 982 files, 993 policy entries, 15,034,606 source bytes and 24 changed paths versus #745. Its machine images remain keygen 5,036 / sign 12,391 / verify 5,991 bytes. The encoding saves one byte in signer and one in verifier relative to pending #745. **The complete certificate, final axiom audit and official acceptance remain pending.** [Source, exact receipts and recovery](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md).
 
-The decoder and component axiom audit passed, along with all fourteen runtime prerequisites and both startup callers. Their full 52-module candidate dependency closure remains unchanged; the 402-module recovery-cache closure and 20-module checked consumer closure are also unchanged. [Source continuity](runs/20261210T0407Z-r25-lean-745-c9a4/candidate/runtime-source-continuity.json) preserves historical receipts rather than relabeling them. All 78 CodeWP table modules and CodeWPathAll passed. Continue the remaining full graph under the sole inherited build lock. [Current source and recovery](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md).
+All fourteen startup/runtime prerequisites, the generic decoder, component axiom audit, all 78 CodeWP modules and CodeWPathAll passed. Historical pass receipts retain their source identities. Completed shared artifacts are preserved. Original inactive shadow outputs and static-linker archives were durably backed up and checked before local retirement; static libraries must be restored before future native executable/cache-helper linking.
 
-The independent [GitHub isolated-checker job](https://github.com/syscoin/PVUGC/actions/runs/48483624266) is still queued without an assigned runner. It targets the previous d5 source tree and does not cover this newer proof-source revision. Keep that distinction in any result. Normal Yukon sign-in remains absent; no upstream submission has occurred. The independent R27 contingency and prior experiments are preserved separately.
+The separate [stock isolated-checker workflow](https://github.com/syscoin/PVUGC/actions/runs/48485951887) targets this exact 43c6 source. It was last observed pending, with no accepted result. The older d5 request was superseded before any verifier step ran. This is separate from Yukon submission and acceptance. Normal Yukon authentication remains absent; no upstream upload has occurred. Independent R26/R27 work and all historical results remain preserved.
 
 ## Previous Lean checkpoint — R24
 

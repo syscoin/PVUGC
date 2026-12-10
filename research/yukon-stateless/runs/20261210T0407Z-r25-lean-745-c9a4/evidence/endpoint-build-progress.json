@@ -1,12 +1,12 @@
 {
-  "measured_utc": "2026-12-10T06:05:37.111400+00:00",
+  "measured_utc": "2026-12-10T06:51:53.493395+00:00",
   "note": "Timestamp estimates are conservative; Lake compares hashes. Only the completed exact endpoint build establishes the complete result.",
   "endpoints": {
     "ShrincsGolfCandidate.Match.TopP": {
       "closure_modules": 757,
-      "artifact_and_trace_present": 388,
-      "missing_artifact_or_trace": 369,
-      "conservative_transitive_timestamp_current": 383,
+      "artifact_and_trace_present": 410,
+      "missing_artifact_or_trace": 347,
+      "conservative_transitive_timestamp_current": 410,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SkelTop",
@@ -17,9 +17,9 @@
     },
     "ShrincsGolfCandidate.Match.SearchP6": {
       "closure_modules": 758,
-      "artifact_and_trace_present": 388,
-      "missing_artifact_or_trace": 370,
-      "conservative_transitive_timestamp_current": 383,
+      "artifact_and_trace_present": 410,
+      "missing_artifact_or_trace": 348,
+      "conservative_transitive_timestamp_current": 410,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SearchP5",
@@ -28,9 +28,9 @@
     },
     "ShrincsGolfCandidate.Match.Machine.KeygenTopOk": {
       "closure_modules": 863,
-      "artifact_and_trace_present": 409,
-      "missing_artifact_or_trace": 454,
-      "conservative_transitive_timestamp_current": 402,
+      "artifact_and_trace_present": 447,
+      "missing_artifact_or_trace": 416,
+      "conservative_transitive_timestamp_current": 447,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.KeygenTop",
@@ -41,9 +41,9 @@
     },
     "ShrincsGolfCandidate.Match.Machine.SignAll": {
       "closure_modules": 930,
-      "artifact_and_trace_present": 430,
-      "missing_artifact_or_trace": 500,
-      "conservative_transitive_timestamp_current": 418,
+      "artifact_and_trace_present": 475,
+      "missing_artifact_or_trace": 455,
+      "conservative_transitive_timestamp_current": 471,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.SignTop",
@@ -57,9 +57,9 @@
     },
     "ShrincsGolfCandidate.Match.Machine.VerifyOk": {
       "closure_modules": 801,
-      "artifact_and_trace_present": 420,
-      "missing_artifact_or_trace": 381,
-      "conservative_transitive_timestamp_current": 412,
+      "artifact_and_trace_present": 445,
+      "missing_artifact_or_trace": 356,
+      "conservative_transitive_timestamp_current": 441,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.VerifyDone",
@@ -68,9 +68,9 @@
     },
     "ShrincsGolfCandidate.Match.SkelSolution": {
       "closure_modules": 979,
-      "artifact_and_trace_present": 431,
-      "missing_artifact_or_trace": 548,
-      "conservative_transitive_timestamp_current": 419,
+      "artifact_and_trace_present": 476,
+      "missing_artifact_or_trace": 503,
+      "conservative_transitive_timestamp_current": 472,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SearchP6",
@@ -86,9 +86,9 @@
     },
     "ShrincsGolfCandidate.Match.Machine.USearch": {
       "closure_modules": 129,
-      "artifact_and_trace_present": 59,
-      "missing_artifact_or_trace": 70,
-      "conservative_transitive_timestamp_current": 51,
+      "artifact_and_trace_present": 81,
+      "missing_artifact_or_trace": 48,
+      "conservative_transitive_timestamp_current": 81,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.Machine.UJoin",
@@ -98,9 +98,9 @@
     },
     "Solution": {
       "closure_modules": 980,
-      "artifact_and_trace_present": 431,
-      "missing_artifact_or_trace": 549,
-      "conservative_transitive_timestamp_current": 419,
+      "artifact_and_trace_present": 476,
+      "missing_artifact_or_trace": 504,
+      "conservative_transitive_timestamp_current": 472,
       "endpoint_artifact_present": false,
       "direct_candidate_imports": [
         "ShrincsGolfCandidate.Match.SkelSolution",

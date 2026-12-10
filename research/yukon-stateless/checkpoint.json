@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:13:13.336Z",
+  "updated_at": "2026-12-10T06:53:06.769Z",
   "run_id": "20261210T0407Z-r25-lean-745-c9a4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
-  "phase": "selected_candidate_full_lean_build_in_progress",
+  "phase": "candidate_overtaken_preserve_reusable_proof_and_check_transfer",
   "active_research_run": "20261210T0407Z-r25-lean-745-c9a4",
   "target": {
     "genuinely_stateless": true,
@@ -17,20 +17,22 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
-    "promoted_source": "23d9989d50adc39d05c9a577c79597e69f78adb3",
+    "contract_commit": "8ff2aff450a5394148651e617c124ec061a68ff8",
+    "promoted_source": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
     "verified": {
-      "pr": 736,
+      "pr": 738,
       "S": 2760,
-      "A": 23657,
+      "A": 23394,
       "C": 552000,
-      "score": 185220488297,
+      "score": 185220488034,
       "verified": true,
-      "head": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
-      "contractCommit": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381",
-      "receipt_created_utc": "2026-12-10T04:46:42Z",
-      "evidence": "Root independently read the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. This is the latest observed verified result, not a permanent target."
+      "head": "8ff2aff450a5394148651e617c124ec061a68ff8",
+      "contractCommit": "8ff2aff450a5394148651e617c124ec061a68ff8",
+      "promoted_revision": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885",
+      "receipt_created_utc": "2026-12-10T06:49:14Z",
+      "evidence": "Root independently fetched the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. Trace independently observed the matching official leaderboard and history. This is the latest observed verified result, not a permanent target.",
+      "recorded_utc": "2026-12-10T06:52:07.951421+00:00"
     },
     "pending": [
       {
@@ -39,7 +41,7 @@
         "A": 23565
       }
     ],
-    "verified_source": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+    "verified_source": "8ff2aff450a5394148651e617c124ec061a68ff8",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -81,7 +83,7 @@
   ],
   "next_step": {
     "kind": "complete_selected_candidate_qualification",
-    "action": "Finish genuine Lake builds for the checked bounded PairEJ3 replacement, resume SkelSolution/USearch and remaining dependencies, compile exact Solution and audit all five exports, then refresh the verified floor and submit the qualifying candidate through the normal upstream process. Preserve the queued independent CI source identity; it targets the preceding d5 source.",
+    "action": "Accepted #738 now beats R25 by 24 program bytes. Preserve the checked common proof, compare exact accepted 8ff2aff source and transfer a concrete encoding improvement if compatible. Finish the new winning source's full certificate and five-export audit, refresh the live verified floor, then use normal upstream submission.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -98,16 +100,16 @@
     ]
   },
   "current_search": {
-    "partition": "Finish full security and runtime qualification of selected R25",
+    "partition": "Preserve reusable Lean proofs and transfer savings to newly accepted #738",
     "active_owner": "20261210T0407Z-r25-lean-745-c9a4",
     "completed_ranges": [],
-    "next_cursor": "Full SkelSolution/USearch, exact Solution and final certificate axiom audit",
-    "heartbeat_utc": "2026-12-10T05:13:04.830Z"
+    "next_cursor": "Exact accepted-base comparison plus isolated bounded PairEJ2 proof",
+    "heartbeat_utc": "2026-12-10T06:53:06.769Z"
   },
   "current_proof": {
     "candidate": "R25",
     "run": "runs/20261210T0407Z-r25-lean-745-c9a4",
-    "status": "whole_candidate_build_in_progress",
+    "status": "overtaken_candidate_reusable_proof_continues",
     "claim": {
       "S": 2760,
       "A": 23418,
@@ -123,12 +125,12 @@
     "runtime_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/retarget745-runtime-success.json",
     "submission_checkout_staged": true,
     "final_certificate_axiom_audit": false,
-    "heartbeat_utc": "2026-12-10T06:13:13.336Z",
+    "heartbeat_utc": "2026-12-10T06:53:06.769Z",
     "build_concurrency": 1,
     "final_audit_prepared": true,
     "final_audit_procedure": "runs/20261210T0407Z-r25-lean-745-c9a4/audit/FINAL_CERTIFICATE_AUDIT.md",
     "public_note": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/upstream-note.draft.md",
-    "upload_readiness": "Full certificate/final audit still pending. Normal Yukon device sign-in is absent. No upstream upload.",
+    "upload_readiness": "Current A23418 no longer beats accepted #738 A23394. Full certificate/final audit remain pending. Normal Yukon sign-in absent; no upstream upload.",
     "build_ownership_lock": "toolchain/shared-build.lock",
     "last_observed_live_compiler": {
       "observed_utc": "2026-12-10T06:11:43.981619+00:00",
@@ -142,7 +144,7 @@
       "resumed_utc": "2026-12-10T04:49:12.800786+00:00",
       "candidate_source_unchanged": true
     },
-    "nominal_reduction_from_observed_verified": 239,
+    "nominal_reduction_from_observed_verified": -24,
     "previous_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
     "source_continuity": "runs/20261210T0407Z-r25-lean-745-c9a4/candidate/runtime-source-continuity.json",
     "checked_CodeWP_table_modules": 78,
@@ -165,8 +167,14 @@
       "public_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/cache-recovery/PUBLIC-CACHE-RECEIPT.json",
       "full_certificate": false
     },
-    "memory_blocker": null,
-    "CI_preparation": "A separate standard-runner workflow is prepared for the exact pinned isolated verifier; no hosted run or acceptance claimed.",
+    "memory_blocker": {
+      "module": "ShrincsGolfCandidate.S2795.PairEJ2",
+      "available_mib": 1471,
+      "exit_code": 130,
+      "theorem_error": false,
+      "receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/serial-post-pairej3-memory-stop.json",
+      "repair": "Isolated bounded proof in preparation; selected source unchanged"
+    },
     "last_compiler_observation_is_historical": true,
     "source_file_count": 982,
     "source_policy_entries": 993,
@@ -181,14 +189,48 @@
     "PairEJ3_compiler_measurements_not_signature_runtime": true,
     "previous_memory_blocker_resolved": true,
     "CI_verification": {
-      "run_id": 48483624266,
-      "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48483624266",
-      "head_sha": "94459116971c5d26b072e928fcab81a1803f4f23",
-      "status_last_observed": "queued",
-      "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
-      "covers_current_source": false,
-      "official_yukon_acceptance": false
-    }
+      "run_id": 48485951887,
+      "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48485951887",
+      "head_sha": "cb87105a0bf5b67c313d9c4bedc2d403a5fe8bf0",
+      "status_last_observed": "pending",
+      "observation_utc": "2026-12-10T06:20:00.656633+00:00",
+      "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+      "covers_current_source": true,
+      "official_yukon_acceptance": false,
+      "previous_run": {
+        "workflow_run_id": 48483624266,
+        "head_sha": "94459116971c5d26b072e928fcab81a1803f4f23",
+        "source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+        "final_status": "completed",
+        "conclusion": "cancelled",
+        "reason": "Superseded through normal workflow concurrency by the new exact source request; no verifier step had run",
+        "cancelled_at_utc": "2026-12-10T06:15:57Z"
+      }
+    },
+    "candidate_claim_beats_observed_verified": false,
+    "latest_verified_record": {
+      "pr": 738,
+      "S": 2760,
+      "A": 23394,
+      "C": 552000,
+      "score": 185220488034,
+      "verified": true,
+      "head": "8ff2aff450a5394148651e617c124ec061a68ff8",
+      "contractCommit": "8ff2aff450a5394148651e617c124ec061a68ff8",
+      "promoted_revision": "1e5f5e8f3eac62d4918bf671e7ca9849e4ca808e",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885",
+      "receipt_created_utc": "2026-12-10T06:49:14Z",
+      "evidence": "Root independently fetched the official GitHub receipt, which explicitly reports verified=true with these S/A/C and score values. Trace independently observed the matching official leaderboard and history. This is the latest observed verified result, not a permanent target.",
+      "recorded_utc": "2026-12-10T06:52:07.951421+00:00"
+    },
+    "PairEJ3_selected_Lake_pass": true,
+    "PairEJ3_selected_Lake_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/pairej3-selected-lake-pass.json",
+    "bounded_runtime_batch_passed": true,
+    "bounded_runtime_batch_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/bounded-runtime-batch-success.json",
+    "pending_import_repairs": "USearch exposed List.GetD imports missing from consumer headers; proposals remain separate until the accepted-base comparison",
+    "static_linker_recovery_receipt": "runs/20261210T0407Z-r25-lean-745-c9a4/cache-recovery/lean4331-static-linker-inputs.receipt.json",
+    "static_linker_retirement": "runs/20261210T0407Z-r25-lean-745-c9a4/evidence/static-linker-retirement.json",
+    "restore_static_libraries_before_native_linking": true
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,

@@ -43,3 +43,9 @@ The standard hosted job has a 360-minute total limit, including setup and cache
 handling. The pinned checker permits up to 600 minutes, so a cold single-CPU
 run can time out before its own budget expires. Such a timeout is an incomplete
 run, not a failed theorem or a verification pass.
+
+The current request includes the checked bounded PairEJ3 proof at source tree
+`43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8`.
+An earlier job for the d5 source remained queued without an assigned runner when
+this request was prepared. Branch concurrency now supersedes the older job when
+a new exact source request is pushed, while preserving its run history.
