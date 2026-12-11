@@ -1,0 +1,13 @@
+function run(){
+const layers=[[21,54,444,"3932138059078085353945536883126920","3904133796984096631450854097079323"],[22,43,400,"3375594372784055822939621682083396","3329878497838854655930207939266466"],[21,54,444,"3932138059078085353945536883126920","3904133796984096631450854097079323"],[22,43,399,"3314937321959258818499682779276580","3269656894528854493300944412468903"]];
+const lg=x=>x===0n?-Infinity:Math.log2(Number(x));
+function conv(a,b){let c=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)if(a[i])for(let j=0;j<b.length;j++)if(b[j])c[i+j]+=a[i]*b[j];return c}
+function pow(a,n){let c=[1n];for(let i=0;i<n;i++)c=conv(c,a);return c}
+function dist(L,W,k,e){let single=Array(W).fill(1n), pair=conv(single,single);let all=pow(single,L), no=pair.slice();no[2*e]-=1n;let bad=conv(pow(no,k),pow(single,L-2*k));return {all,eligible:all.map((x,i)=>x-bad[i])}}
+function arbitrary(L,W,e){let a=Array.from({length:W},(_,i)=>i===e?0n:1n),b=pow(a,L),c=pow(a,L-1),all=pow(Array(W).fill(1n),L);return all.map((x,i)=>x-(b[i]||0n)-BigInt(L)*(c[i-e]||0n))}
+const result=[];let profiles=0;
+for(let l=0;l<4;l++){let [L,W,V,N,skip]=layers[l];N=BigInt(N);skip=BigInt(skip);let all=pow(Array(W).fill(1n),L);if(all[V]!==N)throw Error("baseline coefficient mismatch "+l);let ends=[];for(let e of [0,W-1]){let entries=[];for(let k=1;k<=Math.floor(L/2);k++){let {eligible}=dist(L,W,k,e);let first=eligible.findIndex(x=>x>=skip);let best=0n,bestV=0;for(let v=0;v<=V;v++){profiles++;if(eligible[v]>best){best=eligible[v];bestV=v}}entries.push({k,atV:eligible[V].toString(),log2Fraction:lg(eligible[V])-lg(N),firstVReachingSkip:first,bestAtOrBelowV:best.toString(),bestV,log2BestVsSkip:lg(best)-lg(skip)})}let arb=arbitrary(L,W,e);ends.push({extreme:e,entries,arbitraryAtV:arb[V].toString(),arbitraryLog2Fraction:lg(arb[V])-lg(N),arbitraryFirstVReachingSkip:arb.findIndex(x=>x>=skip)})}result.push({l,L,W,V,N:N.toString(),skip:skip.toString(),ends})}
+let tiny=0;for(let L=2;L<=6;L++)for(let W=2;W<=4;W++)for(let k=1;k<=L/2;k++)for(let e of [0,W-1]){let z=dist(L,W,k,e),br=Array(z.all.length).fill(0n),ar=Array(z.all.length).fill(0n);for(let i=0;i<W**L;i++){let x=i,ds=[];for(let j=0;j<L;j++){ds.push(x%W);x=Math.floor(x/W)}let s=ds.reduce((a,b)=>a+b,0);if(ds.some((d,j)=>j%2===0&&j<2*k&&d===e&&ds[j+1]===e))br[s]++;if(ds.filter(d=>d===e).length>=2)ar[s]++}if(br.some((x,i)=>x!==z.eligible[i]))throw Error("tiny pair");if(ar.some((x,i)=>x!==arbitrary(L,W,e)[i]))throw Error("tiny arbitrary");tiny++}
+return {profiles,tiny,result,verify:{baseline:Math.floor(4121*2758/5024),target2742:Math.floor(4121*2742/5024)}}}
+if(typeof module!=="undefined")module.exports=run;
+if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
