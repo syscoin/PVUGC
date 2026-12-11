@@ -1,5 +1,9 @@
 # Current research status
 
+## R55 — exact owner-width/nonmerging floor (completed)
+
+#804 still promoted S2758/A20140/C551600. #809/#813 dispatch-only; R50 ownership retained. 42 exact q2 profiles and all six width-9 reference fractions reproduce R54. Even the unbounded nonmerging prefix tree with 14 rounds is 119.76–166.96 times worse on iid q2 direct coverage than the original 15-round width9 graph at matched U. Prefix-to-owner coupling gives a topology-independent lower bound for fixed local codebooks/arities, not full-game security. No new qualifying size, Lean or upload. Pivot to changed local disclosure/ranks/depth or position charging; [report](runs/20261211T0858Z-r55-width-screen-8d21/REPORT.md).
+
 ## R54 — owner-transition exact two-disclosure screen (negative)
 
 #804 promoted S2758/A20140/C551600; #813 and #809 pending. 42 exact direct-coverage graph profiles and 16 local enumeration comparisons. All six alternate retention schedules worse than baseline; round deletion loses about 8.01 bits in this iid two-disclosure mean. Not full security; no new qualified result. R42 failed, R43 cancelled; R50 active ownership retained. [Report](runs/20261211T0801Z-r54-owner-transfer-a6f2/REPORT.md).
