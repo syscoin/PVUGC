@@ -1,0 +1,18 @@
+{
+  "phase": "initial",
+  "base": "0d1aeb6180ef32d68c8b6a9628af68a36f5c9fa1",
+  "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+  "candidate": "R68 S2742 conditional",
+  "verified": {
+    "pr": 818,
+    "S": 2758,
+    "A": 18970
+  },
+  "pending": {
+    "pr": 826,
+    "S": 2757,
+    "A": 18802,
+    "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a"
+  },
+  "next": "Exact direct coverage for one coupled route bit at arbitrary position; compare fixed/balanced partitions and q1..6; analyze peer #821 salt/doubled leaves arithmetic. No duplicate proof job."
+}
