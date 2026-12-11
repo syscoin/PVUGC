@@ -4,14 +4,15 @@ const T=108200n, BASE=39n*135n*255n**3n,MID=255n**6n,Q1=pow(50)/BASE,Q2=pow(62)/
 if(K!==3998n||num*T>den)throw Error("baseline cardinality mismatch");
 const R=pow(97), cap=pow(26), high=[],low=[],stride=[], b0=54100n;
 const rad=[11n,10n,10n,12n,114n,2624n,194n,167n,194n,164n,32n,512n,143n,...Array(168).fill(135n)];
-const old=pow(20810)*prod(rad), M=135n*pow(120), Ts=[45635n,53159n,45635n,54132n], rmax=[194n,167n,194n,164n].map(x=>x*pow(104));
+const old=pow(120*133+4120+4*104+80+88+128)*prod(rad), M=135n*pow(120), Ts=[45635n,53159n,45635n,54132n], rmax=[194n,167n,194n,164n].map(x=>x*pow(104));
 const exact=ceil(M/pow(19),T), oldTop=2624n*pow(80), exactRs=Ts.map(t=>ceil(M,t));let tightN=exact*prod(exactRs),tightD=oldTop*prod(rmax);
 if(tightN>tightD||exact>oldTop||exactRs.some((x,i)=>x>rmax[i]))throw Error("invalid packing ranges");
+if(Math.ceil(log2(old)/8)!==2758)throw Error('baseline wire mismatch');
 const limit=Number(4121n*2758n/5024n), capEarly=pow(31)+pow(20);
 for(let b=1;b<=32;b++){
 let h=pow(b),valid=R/h,starts=valid+cap-1n,n=ceil(cap,h),blocks=ceil(n,b0);
 high.push({b,startHitUpperNumerator:starts.toString(),denominator:R.toString(),hitProbabilityUpper:Number(starts)/Number(R)});
-low.push({b,offeredTrialsUpper:n.toString(),failureLowerExponent:Number(blocks),simultaneousFailureViolates:Number(blocks)<=383,optimisticFailureLog2:Number(n)*Math.log1p(-Number(num)/Number(den))/Math.LN2});
+low.push({b,offeredTrialsUpper:n.toString(),failureLowerExponent:Number(blocks),simultaneousFailureViolates:Number(blocks)<=382,optimisticFailureLog2:Number(n)*Math.log1p(-Number(num)/Number(den))/Math.LN2});
 let mu=pow(31+b);stride.push({b,effectiveSaltBits:97-b,inheritedWorstCaseEarlyMeanUpper:mu.toString(),oldEarlyCap:capEarly.toString(),maxQForOldMean:pow(127-b).toString(),tailExponentBound:Math.min(0,Number(mu)/2048-(Number(capEarly)+1)*(1/2048-1/(2*2048**2))),signatureBytesIfOnlySaltOmitted:Math.ceil((log2(old)-b)/8),verifyCompsMustRemove:limit-Math.floor(4121*Math.ceil((log2(old)-b)/8)/5024)});
 }
 // exhaustive toy ring cross-check for high interval and low residue counts, including wrap
