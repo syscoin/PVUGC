@@ -7,7 +7,7 @@
   "research_root": "research/yukon-stateless",
   "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
   "phase": "qualify_current_record_candidate",
-  "active_research_run": "20261210T2157Z-r42-798-proof-port-38be",
+  "active_research_run": "20261211T0004Z-r44-composition-3bd1",
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
@@ -17,17 +17,17 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "23a80a91db187131d5a95b63583e04085ba92afd",
-    "promoted_source": "69a27e9978b06affdb1f857c0321a3c78dba5f3b",
+    "contract_commit": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+    "promoted_source": "248bc2094066e6566975fd8dfd486af571b9af6d",
     "verified": {
-      "pr": 785,
+      "pr": 787,
       "S": 2759,
-      "A": 22534,
+      "A": 22109,
       "C": 551800,
-      "score": 185153378310,
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/785#issuecomment-7598217489",
-      "head": "23a80a91db187131d5a95b63583e04085ba92afd",
-      "contractCommit": "23a80a91db187131d5a95b63583e04085ba92afd",
+      "score": 185153377885,
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/787#issuecomment-7602135252",
+      "head": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+      "contractCommit": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
       "verified": true
     },
     "pending": [
@@ -76,7 +76,7 @@
         "verified": false
       }
     ],
-    "verified_source": "23a80a91db187131d5a95b63583e04085ba92afd",
+    "verified_source": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -2165,5 +2165,52 @@
       "official": "not submitted"
     },
     "next": "Inspect R43 exact verifier and R42/R39/#792, repair genuine diagnostics, complete exact five-export axiom audit, source policy and full certificate; refresh live floor before authenticated Yukon submission."
+  },
+  "r44": {
+    "status": "source_composition_complete_unqualified",
+    "base": {
+      "pr": 800,
+      "head": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+      "S": 2758,
+      "A": 25114,
+      "verified": false
+    },
+    "claim": {
+      "S": 2758,
+      "A": 25112,
+      "C": 551600,
+      "score": 185086272024
+    },
+    "ownProgramBytesSaved": 2,
+    "source": "20c7f0491630d4bf6e5fb799f0733187af4a4477",
+    "manifest": "2b805d4d4bfbe72542b2c6652ff8bd0ddc74f543",
+    "verifiedFloor": {
+      "pr": 787,
+      "S": 2759,
+      "A": 22109,
+      "C": 551800,
+      "score": 185153377885,
+      "contract": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+      "promoted": "248bc2094066e6566975fd8dfd486af571b9af6d"
+    },
+    "checks": {
+      "finiteTokens": 94,
+      "rawBytes": 1424,
+      "sourceFiles": 985,
+      "overlayFiles": 13,
+      "policyEntriesCounted": 996,
+      "fullLean": "pending",
+      "policy": "pending",
+      "axioms": "pending"
+    },
+    "jobs": {
+      "r38": "Solution build completed, comparator rejected",
+      "r35": "KgDec build failed",
+      "r39": "in_progress",
+      "r42": "queued",
+      "r43": "queued",
+      "official792": "in_progress"
+    },
+    "next": "Inspect full R38/R35 verify.log artifacts, retain exact R44 draft, avoid duplicate jobs; refresh live baseline before qualification and upload."
   }
 }

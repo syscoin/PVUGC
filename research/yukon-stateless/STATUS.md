@@ -1,5 +1,9 @@
 # Current research status
 
+## R44 — exact conditional #800 composition and completed CI failures
+
+#787 remains verified S2759/A22109. Pending #800 S2758/A25114, R44 draft S2758/A25112, two own program bytes; 94 finite tokens and all 1424 bytes replayed, 13 source overlays, 985 candidate blobs pinned. R38 independent full Solution build succeeded (9786 jobs) but stock verifier rejected; R35 failed KgDec. R39 executing; R42/R43 queued; official #792 executing. No new submission. [Report](runs/20261211T0004Z-r44-composition-3bd1/REPORT.md).
+
 ## R43 — verified #787, exact draft prefix port
 
 #787 verified and promoted S2759/A22109/C551800, score185153377885. R43 draft S2759/A22107, two own program bytes; 1,045,047 DP transitions, exact 1424-byte replay, 12 source overlays, 977 source files pinned. R43 verifier [48669512933](https://github.com/syscoin/PVUGC/actions/runs/48669512933) queued; complete Lean/policy/axioms pending. Superseded queued R40 branch retargeted, R42/R39/#792 preserved. No new upstream submission. [R43 report](runs/20261210T2300Z-r43-verified787-screen-c6d1/REPORT.md).
