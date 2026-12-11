@@ -7,7 +7,7 @@ proof acceptance. The real downloader, NativeRun package constructor, and
 return-validator package loader execute unchanged. No token is read.
 """
 from pathlib import Path
-import argparse, hashlib, importlib.util, json, shutil, sys, tempfile, time
+import argparse, hashlib, importlib.util, json, os, shutil, subprocess, sys, tempfile, time
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -30,11 +30,151 @@ def need(value, message):
         raise RuntimeError(message)
 
 
+def actual_prepare(a, tests):
+    """Run the unchanged prepare control flow, stopping at its first compiler boundary."""
+    trusted = a.trusted_source.resolve()
+    public = a.public_repository.resolve()
+    toolchain = a.toolchain.resolve()
+    need(sha(toolchain / 'bin/lean') == V.LEAN and sha(toolchain / 'bin/lake') == V.LAKE,
+         'Actual local pinned compiler binaries differ')
+    need(int(next(l.split()[1] for l in Path('/proc/meminfo').read_text().splitlines()
+                  if l.startswith('MemAvailable:'))) >= 2560 * 1024,
+         'Insufficient memory reserve for isolated source staging')
+    platform = Path('/srv/sig')
+    need(not platform.exists(), 'Do not alter an existing platform toolchain directory')
+    original_popen = subprocess.Popen
+    commands = []
+    boundary = {}
+
+    class BeforeExternalCompiler(Exception):
+        pass
+
+    def forbid_network(*args, **kwargs):
+        raise RuntimeError('Network attempted in actual preparation check')
+
+    with tempfile.TemporaryDirectory(prefix='native-actual-prepare-', dir='/tmp') as raw:
+        temp = Path(raw)
+        q, pub, evidence = temp / 'project', temp / 'public809', temp / 'evidence'
+        evidence.mkdir()
+
+        def restricted_popen(command, *args, **kwargs):
+            need(isinstance(command, list), 'Unexpected command form')
+            allowed = command in [
+                ['git', 'clone', '--shared', '--quiet', str(trusted), str(q)],
+                ['git', 'clone', '--shared', '--quiet', str(public), str(pub)],
+                ['git', 'rev-parse', 'HEAD'], ['git', 'diff', '--exit-code', 'HEAD'],
+                ['/usr/bin/python3', str(q / 'verifier/check_submission.py'),
+                 str(evidence / 'selected-policy-source')]]
+            need(allowed, 'Unexpected subprocess during preparation check: ' + repr(command))
+            commands.append(command)
+            return original_popen(command, *args, **kwargs)
+
+        try:
+            bins = platform / '.elan/toolchains/isolated-preparation-fixture/bin'
+            bins.parent.mkdir(parents=True)
+            bins.symlink_to(toolchain / 'bin', target_is_directory=True)
+            with patch('socket.socket', forbid_network), \
+                 patch('urllib.request.OpenerDirector.open', forbid_network), \
+                 patch('subprocess.Popen', restricted_popen), \
+                 patch.dict(os.environ, {'GIT_OPTIONAL_LOCKS': '0', 'GITHUB_RUN_ID': '1',
+                     'GITHUB_RUN_ATTEMPT': '1', 'GITHUB_SHA': '1' * 40}):
+                subprocess.run(['git', 'clone', '--shared', '--quiet', str(trusted), str(q)], check=True)
+                subprocess.run(['git', 'clone', '--shared', '--quiet', str(public), str(pub)], check=True)
+                packages = q / '.lake/packages'
+                packages.mkdir(parents=True)
+                for name in json.loads((P / 'TRUSTED-MANIFEST.json').read_text())['dependencies']['packages']:
+                    directory = 'riscv-zkvm' if name['name'] == '«riscv-zkvm»' else name['name']
+                    (packages / directory).symlink_to(trusted / '.lake/packages' / directory,
+                                                     target_is_directory=True)
+                observation = dict(repository='syscoin/PVUGC', run_id=1,
+                                   workflow_head='1' * 40, run_attempt=1)
+                (evidence / 'native-run-observation.json').write_text(json.dumps(observation))
+                args = SimpleNamespace(package=P, project=q, evidence=evidence,
+                                       common_package=a.common_package.resolve(), public_source=pub)
+
+                if a.previous_package:
+                    spec = importlib.util.spec_from_file_location('previous_native_prepare',
+                        a.previous_package.resolve() / 'run_native_proofs.py')
+                    old = importlib.util.module_from_spec(spec)
+                    spec.loader.exec_module(old)
+                    previous = old.NativeRun(args)
+                    try:
+                        previous.prepare()
+                    except R.V.Rejected as error:
+                        need(str(error) == 'SHA256 mismatch: ' + str(P / 'native-source-overlay.tar.zst'),
+                             'Previous actual prepare failed for a different reason')
+                        tests.append(dict(test='Previous actual prepare rejects current overlay against old seed-time overlay pin', passed=True))
+                    else:
+                        raise RuntimeError('Previous prepare unexpectedly crossed its mismatched overlay gate')
+
+                run = R.NativeRun(args)
+
+                def stop_before_external(state):
+                    boundary.update(state)
+                    raise BeforeExternalCompiler()
+
+                # The sole replaced operation is the first external-compiler boundary.
+                # All preceding production prepare code, source checks and policy execute.
+                run.compile_external = stop_before_external
+                try:
+                    run.prepare()
+                except BeforeExternalCompiler:
+                    pass
+                else:
+                    raise RuntimeError('Actual prepare did not reach the explicit compiler boundary')
+                need(boundary and not boundary['completed'] and
+                     boundary['seed_normal_lake_validated'] is False,
+                     'Boundary scope was not pre-compilation')
+                policy = json.loads((evidence / 'source-policy.json').read_text())
+                need(policy['exit_code'] == 0 and
+                     policy['source_manifest_sha256'] == V.SOURCE_SHA and
+                     policy['log_sha256'] == sha(evidence / 'source-policy.log'),
+                     'Actual source-policy gate did not pass')
+                for row in run.M.values():
+                    need(sha(q / row['path']) == row['sha256'], 'Actual staged module differs')
+                tests.append(dict(test='Actual NativeRun.prepare stages all978 source modules and passes official policy before explicit compiler boundary', passed=True))
+                a.receipt.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(evidence / 'source-policy.log', a.receipt.parent / 'ACTUAL-PREPARE-source-policy.log')
+                shutil.copyfile(evidence / 'source-policy.json', a.receipt.parent / 'ACTUAL-PREPARE-source-policy.json')
+        finally:
+            if platform.exists():
+                expected = platform / '.elan/toolchains/isolated-preparation-fixture/bin'
+                need(expected.is_symlink() and expected.resolve() == toolchain / 'bin',
+                     'Owned temporary platform fixture changed')
+                expected.unlink()
+                for path in [expected.parent, expected.parent.parent, expected.parent.parent.parent, platform]:
+                    path.rmdir()
+
+    seed, index = S.validate_guest_seed(P, a.guest_seed.resolve())
+    for row in seed['configs']:
+        source = trusted / Path(row['path']).name
+        need(sha(source) == row['sha256'], 'Original guest seed config differs from trusted project')
+    tests.append(dict(test='Actual immutable guest97 archive and every recorded config/source/import/artifact/trace pass unchanged validation', passed=True))
+    common = json.loads((a.common_package / 'CLOSURE-809.json').read_text())
+    public_seed = json.loads((a.common_package / 'SEED-MANIFEST.json').read_text())
+    public_rows = R.V.validate_seed(a.common_package.resolve(), common, public_seed)
+    need(len(public_rows) == 150, 'Original public seed150 scope differs')
+    tests.append(dict(test='Actual immutable public150 seed passes unchanged validation', passed=True))
+    return dict(actual_prepare_executed=True, isolated_source_modules=978,
+                source_policy_exit_code=0, external_compiler_boundary_reached=True,
+                only_replaced_operation='compile_external: explicit boundary stop',
+                temporary_platform_locator_removed=not platform.exists(),
+                dependency_repositories_read_only=True, subprocess_commands=commands,
+                guest_seed_members=len(index), guest_seed_modules=len(seed['modules']),
+                public_seed_modules=len(public_rows), compiler_started=False,
+                cache_installation_started=False, normal_Lake_started=False,
+                full_certificate=False)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--common-package', type=Path, required=True)
     ap.add_argument('--artifact-directory', type=Path, required=True)
     ap.add_argument('--previous-package', type=Path)
+    ap.add_argument('--trusted-source', type=Path, required=True)
+    ap.add_argument('--public-repository', type=Path, required=True)
+    ap.add_argument('--toolchain', type=Path, required=True)
+    ap.add_argument('--guest-seed', type=Path, required=True)
     ap.add_argument('--receipt', type=Path, required=True)
     a = ap.parse_args()
     cp = a.common_package.resolve()
@@ -170,6 +310,7 @@ def main():
                      evidence=temp / 'negative-seed-runner', common_package=cp, public_source=None)),
                  R.V.Rejected)
 
+    preparation = actual_prepare(a, tests)
     after = {str(q): (q.stat().st_size, q.stat().st_mtime_ns, sha(q))
              for q in (zip_path, metadata_path)}
     need(before == after, 'Original artifact bytes or timestamps changed')
@@ -185,6 +326,7 @@ def main():
         original_zip=dict(path=str(zip_path), bytes=zip_path.stat().st_size, sha256=sha(zip_path)),
         tests=tests, count=len(tests), network_used=False, credential_read=False,
         compiler_started=False, active_cache_read_or_mutated=False,
+        actual_preparation=preparation,
         fixture_api_metadata=True, actual_run_status_claimed=False,
         full_certificate=False)
     a.receipt.parent.mkdir(parents=True, exist_ok=True)

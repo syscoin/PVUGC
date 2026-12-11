@@ -207,8 +207,8 @@
       "sha256": "5d9e8ea97725041bb2faa6a143c83e5723bfba87362d29a23c3f673e3acce249"
     },
     "run_native_proofs.py": {
-      "bytes": 25586,
-      "sha256": "4c2548c5fb3b7cfc87dafb1cc3b8d1af9f49b18a143473da9fe257e0264bc389"
+      "bytes": 25630,
+      "sha256": "a09620ed41328c947d4bffeda6ab4889fe6377dc3475565770549953a68c5c64"
     },
     "fetch_common_inputs.py": {
       "bytes": 18739,
@@ -235,8 +235,8 @@
       "sha256": "0792e7c24c18fe3edb310de688b4cd7045cccf3590ec1832576169210a89d8c9"
     },
     "check_preparation_consistency.py": {
-      "bytes": 9893,
-      "sha256": "cd0afcdab3ed7d28aed1f82283876329214f05f2ea81f751ddf08e83e2b21c5a"
+      "bytes": 18698,
+      "sha256": "19e122ae0ee50a0f7d822ddb2a28133d1a043d51d324c2a81f6a258cecd6ae85"
     },
     "native-source-overlay.tar.zst": {
       "bytes": 375611,
@@ -256,7 +256,7 @@
     },
     "freeze_native_request.py": {
       "bytes": 5347,
-      "sha256": "d52796a4704ba50c60ee31355f8f3d87042dbfac715873ec48501ae9405affe6"
+      "sha256": "242f14471969c75b294cd594cedf16b394d08f5219bf1c43593c0085356001d3"
     }
   },
   "acceptance_scope": "Genuine component source/artifact receipts only; normal owner adoption and final full certificate remain separate."

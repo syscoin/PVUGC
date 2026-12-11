@@ -163,7 +163,7 @@ class NativeRun:
         observation=V.read_json(self.E/'native-run-observation.json')
         V.need(observation['repository']=='syscoin/PVUGC' and observation['run_id']==int(os.environ['GITHUB_RUN_ID']) and observation['workflow_head']==os.environ['GITHUB_SHA'] and observation['run_attempt']==int(os.environ['GITHUB_RUN_ATTEMPT']),'Native run observation differs')
         overlay=V.read_json(self.P/'SOURCE-OVERLAY.json');oa=self.P/'native-source-overlay.tar.zst'
-        V.check_file(oa,self.seed_receipt['overlay_archive']['sha256'],self.seed_receipt['overlay_archive']['bytes'])
+        V.check_file(oa,self.request['file_pins']['native-source-overlay.tar.zst']['sha256'],self.request['file_pins']['native-source-overlay.tar.zst']['bytes'])
         ix,_=V.tar_index(oa,max_bytes=8*1024**2);V.need(set(ix)=={r['path'] for r in overlay['files']},'Overlay scope differs')
         stage=self.E/'overlay-source';stage.mkdir();V.tar_index(oa,stage,max_bytes=8*1024**2)
         for row in overlay['files']:V.check_file(stage/row['path'],row['sha256'],row['bytes'])
