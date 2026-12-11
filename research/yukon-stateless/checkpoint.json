@@ -2365,7 +2365,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "active",
+    "status": "active_exact_program_qualification_native_job_running_and_common_artifacts_adopted",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2379,8 +2379,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T12:11:19Z",
-    "progress": "Exact VM2 component export and fresh-kernel replay passed with permitted axioms, alongside all four early keygen diagnostics. Full original TopP/KeygenTop, final full-keygen leaves, native sign/verify, bundled Solution and five-export audit remain pending. Official813 is now S2758/A19332; unchanged R50 A19300 is32 bytes lower, while its own contribution remains516 versus809. Strict derivative native107 return/downloader preparation completed offline; no native CI dispatch or upstream upload is claimed. Public common stage11 has275 new modules plus150 seeds ready; owner adoption/replay is active.",
+    "heartbeat_utc": "2026-12-11T12:29:20Z",
+    "progress": "Native107 job published and running; public common through12 has487 ready after normal-Lake adoption; frozen A19300 full certificate and upstream upload remain pending.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2708,11 +2708,11 @@
       "whole_certificate": false,
       "no_yukon_secret_or_private_engine": true,
       "artifact_validator_sha256": "c82eec33e94faba5b7959153996bcb6936e6a519ddc03b288fc84b78f40dfe12",
-      "ready_delta_modules": 224,
+      "ready_delta_modules": 337,
       "ready_seed_modules": 150,
       "blocked_delta_modules": 0,
-      "remaining_modules": 400,
-      "adopted": false,
+      "remaining_modules": 287,
+      "adopted": true,
       "checkpoint_artifacts": [
         16503334698,
         16504604349,
@@ -2723,7 +2723,7 @@
         16511297819,
         16511454699
       ],
-      "latest_staged_manifest_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5",
+      "latest_staged_manifest_sha256": "daad03dfcbfb7cc452416a48bd7d2afcb2b267e7643d17e88b84edd9263524c0",
       "last_observed_utc": "2026-12-11T11:30:09Z",
       "successful_preserved_batches": 13
     },
@@ -2848,21 +2848,14 @@
     "public_common_checkpoint": {
       "run_id": 48750398977,
       "workflow_commit": "ff3563d3fddf2fe77517b14acccb3917fb824921",
-      "delta_modules": 275,
+      "delta_modules": 337,
       "seed_modules": 150,
-      "remaining_modules": 349,
-      "latest_validated_artifact": 16514921353,
+      "remaining_modules": 287,
+      "latest_validated_artifact": 16517101417,
       "stage05_sha256": "08519b92b3ddea451e5da1fc8e85f04aa0eda4d3eca7aeb8516bc4cf6fab078f",
-      "adopted": false,
+      "adopted": true,
       "stage06_sha256": "ebddf9f26aeb7c3a9cd7821e3679dcb996ea30f73685e0b79f021d174aa399fd",
       "uploaded_not_staged": [
-        {
-          "checkpoint": 12,
-          "artifact_id": 16517101417,
-          "bytes": 23997845,
-          "sha256": "2bc3f2580486ad5360447104dda0cf26a67e20957fb59779096bbe570bb6fde0",
-          "strict_staging_pending": true
-        },
         {
           "checkpoint": 13,
           "artifact_id": 16516123583,
@@ -2877,8 +2870,12 @@
       "stage08_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5",
       "observed_utc": "2026-12-11T11:30:09Z",
       "stage11_sha256": "14b5fab73a17d406902b69b2fb42ba5a946a70cbbfccbf56b60e84f6ef6d16ea",
-      "latest_stage_owner_adoption_pending": true,
-      "owner_boundary_state": "09\u201311 source/artifact move and normal-Lake validation active; no pass assumed before its receipt."
+      "latest_stage_owner_adoption_pending": false,
+      "owner_boundary_state": "Through12 normal-Lake adoption actually passed; later checkpoint strict staging is separate.",
+      "stage12_sha256": "daad03dfcbfb7cc452416a48bd7d2afcb2b267e7643d17e88b84edd9263524c0",
+      "owner_handoff12_sha256": "8db1758bba28e59cde9a882b53a9bb41c8336358b10b48dbc0d32b56afb8a16b",
+      "owner_normal_lake12_receipt_sha256": "a838a4df47daf63598a218aa07a03390f3081662080f9e5e60972351deb00821",
+      "owner_normal_lake12_seconds": 20.069
     },
     "live_frontier_checked_utc": "2026-12-11T11:56Z",
     "vm2_boot": {
@@ -2948,10 +2945,10 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "96000cf6580a8038762c0bd96d839d26c20110e0",
+      "fresh_parent": "83fc2ca3ef7fbbf901c5ce4bc54cd928ebe99f48",
       "all_non_r50_top_level_values_preserved": true,
       "other_status_sections_preserved": true,
-      "concurrent_R58_files_preserved": true,
+      "all_other_files_preserved": true,
       "expected_head_required": true,
       "force": false
     },
@@ -2993,7 +2990,7 @@
       "root_recipe_review_sha256": "f639287cb298d519df768d6a395bb7a2f54309a15bcf99ff92d638253a821873"
     },
     "next_native_queues": {
-      "status": "107_disjoint_native_targets_selected_for_hosted_preparation_not_dispatched",
+      "status": "107_disjoint_native_targets_hosted_job_running",
       "phase1_native_modules": 62,
       "public_unlockers": 6,
       "public_unlocker_candidate_closure": 83,
@@ -3002,13 +2999,15 @@
       "phase2_native_modules": 45,
       "final_remaining_modules": 6,
       "source_repin_required_after_cost_repair": false,
-      "no_additional_ci_dispatch": true,
+      "no_additional_ci_dispatch": false,
       "actual_package_attached": true,
       "phase1_request_sha256": "347e5349cf5c100b01c7b0fa3ee46cb31ee39dc8dd3d6912e5c5c6472965a097",
       "phase2_request_sha256": "c7e7a5824c4f551f8120edde6b091e10aadc1444e854c8b2a8bfef55a3e58563",
       "hosted_native_modules": 107,
-      "hosted_dispatched": false,
-      "local_next": "Compatible09\u201311 public-artifact move/replay is active. Early four diagnostics and exact VM2 export/replay completed; full TopP/KeygenTop and107 native targets remain prerequisites to final integration."
+      "hosted_dispatched": true,
+      "local_next": "Continue mandatory full common TopP/KeygenTop and native hosted gates, then final leaves/bundle/Solution and exact five-export audit; no new local native duplication.",
+      "actual_run_id": 48782402666,
+      "actual_workflow_head": "24063e7b36b2edab2a5926830f6d849ed40a166f"
     },
     "vm2_image_link": {
       "status": "genuine_component_pass",
@@ -3086,7 +3085,7 @@
       "report_sha256": "37c24469b5eb4290591af8d0e63724692e95ac0d51a10432d6204019ec6640b0",
       "traces_sha256": "63fe576785318cc6fbb1b2b0c3874f012feda9079575c9de9111048b62145ab1",
       "ledger_sha256": "2cef8c024e3d51939c1934d3e13c5b5de060d22182e396415fac7d335c637afe",
-      "next": "Resume isolated complete assembly of120-byte native helper profile after bounded native-CI preparation, including every gateway/PC map/handler/boot/padding byte.",
+      "next": "Continue isolated complete gateway/PC-map/handler assembly. The exact direct-table Huffman startup alternative has been rejected by a775-byte lower-bound loss before engine costs.",
       "implementation_checkpoint_sha256": "8fda6e1159097112705e048beb4f211507c8a92491a9f5df92fa6f1ab4419e57"
     },
     "previous_verified_floor_809": {
@@ -3161,14 +3160,14 @@
       "whole_Solution_or_official_comparator": false
     },
     "native_ci_return_preparation": {
-      "status": "source_prepared_offline_tested_no_native_run_or_delta",
+      "status": "published_exact_native_job_return_validation_pending",
       "source_modules": 978,
       "native_build_targets": 107,
       "guest_seed": 97,
       "trusted_external_imports": 102,
       "public_unlockers_never_built_in_native_lane": 6,
       "source_provenance": "Attributed derivative of809/811 and R50 native proof adaptations; not pristine809.",
-      "validator_sha256": "2855efa8d01b205d5165e69076e92bf8b28b2b6f35b534108fda2206ff48ce66",
+      "validator_sha256": "21722bc8bc0607d16d4c7b1dcaa60396a2357b555d004b86d832fc5c49856c51",
       "validator_tests": 44,
       "validator_test_receipt_sha256": "d8f1e7cf1f6d213a27a78708001ee3243333eeffdb7256a267fe2c8c024d678e",
       "source_seed_environment_preflight_status": "PREFLIGHT_VALIDATED_NO_RUN_AUTHORIZATION",
@@ -3180,10 +3179,99 @@
       "downloader_test_receipt_sha256": "b806f8bcf68f60c68f40a42715dc2de10abb390a6188a4006257d2530ad42998",
       "real_artifact01_reuse_test_passed": true,
       "network_or_real_credentials_used_in_preparation": false,
-      "native_ci_dispatched": false,
+      "native_ci_dispatched": true,
       "native_artifacts_received": false,
       "cache_adopted": false,
-      "future_actual_run_head_authorization_required": true
+      "future_actual_run_head_authorization_required": true,
+      "fatal_latch_tests": 10,
+      "actual_run_id": 48782402666,
+      "actual_workflow_head": "24063e7b36b2edab2a5926830f6d849ed40a166f",
+      "actual_run_attempt": 1,
+      "root_return_authorization_sha256": "49b0c95cbd55b51de71ff916610aacb31e3b5c0e261aeae95b911d8bf29cb879"
+    },
+    "native_ci_launch": {
+      "observed_utc": "2026-12-11T12:29:20Z",
+      "status": "PUBLIC_NATIVE_PROOF_JOB_RUNNING_NOT_A_SUBMISSION_OR_CERTIFICATE",
+      "native_job": {
+        "id": 48782402666,
+        "head_sha": "24063e7b36b2edab2a5926830f6d849ed40a166f",
+        "head_branch": "ci/yukon-r42-verify-20261210",
+        "event": "push",
+        "path": ".github/workflows/yukon-native-components.yml",
+        "workflow_id": 449778059,
+        "run_attempt": 1,
+        "status": "in_progress",
+        "conclusion": null,
+        "created_at": "2026-12-11T12:26:36Z",
+        "updated_at": "2026-12-11T12:26:40Z",
+        "html_url": "https://github.com/syscoin/PVUGC/actions/runs/48782402666",
+        "repository": "syscoin/PVUGC"
+      },
+      "native_job_id": 149973944728,
+      "root_return_authorization_sha256": "49b0c95cbd55b51de71ff916610aacb31e3b5c0e261aeae95b911d8bf29cb879",
+      "request_sha256": "d052d8c78d16bbd601164af9d09f77ceb727626c68ef5736e99dc362d91014f4",
+      "source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c",
+      "native_targets": 107,
+      "public_unlockers_remain_common_owned": 6,
+      "private_engine_or_yukon_credentials_in_job": false,
+      "native_return_validator_sha256": "21722bc8bc0607d16d4c7b1dcaa60396a2357b555d004b86d832fc5c49856c51",
+      "fatal_latch_pure_tests": 10,
+      "fatal_latch_test_receipt_sha256": "0c992d6a07f5de9be1722ab1f9610b142e5fb4130dfb521df19c9f69574143db",
+      "native_artifact_received": false,
+      "public_common": {
+        "run_id": 48750398977,
+        "workflow_head": "ff3563d3fddf2fe77517b14acccb3917fb824921",
+        "through_checkpoint": 12,
+        "ready_delta_modules": 337,
+        "ready_seed_modules": 150,
+        "total_ready_modules": 487,
+        "remaining_common_modules": 287,
+        "blocked_modules": 0,
+        "latest_62_modules_adopted_with_normal_lake": true,
+        "handoff_sha256": "8db1758bba28e59cde9a882b53a9bb41c8336358b10b48dbc0d32b56afb8a16b",
+        "stage_manifest_sha256": "daad03dfcbfb7cc452416a48bd7d2afcb2b267e7643d17e88b84edd9263524c0",
+        "normal_lake_receipt_sha256": "a838a4df47daf63598a218aa07a03390f3081662080f9e5e60972351deb00821",
+        "normal_lake_seconds": 20.069,
+        "normal_lake_exit_code": 0,
+        "normal_lake_log_sha256": "0b1a296e255a6ad022d603a2caa455ec896c4ac7c268e74e61521d6604b758ad",
+        "source_and_original_artifact_bytes_changed": false,
+        "later_downloads_are_not_counted_as_staged_or_adopted": true
+      },
+      "full_solution": false,
+      "final_five_export_audit": false,
+      "upstream_submission": false,
+      "official_acceptance": false
+    },
+    "hybrid_constant_startup_screen": {
+      "observed_utc": "2026-12-11T12:22:12.446181+00:00",
+      "scope": "Exact deterministic startup and lossless Huffman size experiment; no new executable image or Lean certificate",
+      "original_sign_bytes": 10912,
+      "source_code_sha256": "ab6c0ec482965899cd0bd42b314450d66223e190973e43c105c5a14b5b711c8d",
+      "source_data_sha256": "0a62bab0e3a6e2c37259f7c40e87875700c86eb0b99c7903b4dd13e4ace1fcd1",
+      "actual_boot_steps": 17184,
+      "actual_boot_cycles": 17328,
+      "actual_boot_queries": 0,
+      "decoded_table_bytes": 6928,
+      "decoded_table_sha256": "88ff25a51edbea0721cbab221e557c9c986c2784d407bb5b91c98d5ed595624a",
+      "direct_huffman_table_bytes_including_book": 3228,
+      "table_exact_roundtrip": true,
+      "native_kernel_bytes": 6080,
+      "cold_without_boot_container_and_metadata_bytes": 2379,
+      "minimum_full_image_with_engine_gateway_setup_map_padding_free": 11687,
+      "minimum_growth_over_original_signer": 775,
+      "full_table_route_rejected_even_with_free_engine": true,
+      "original_688_data_huffman_bytes": 814,
+      "partial_phase_optimistic_additional_savings": {
+        "descriptor_generation": -848,
+        "prefix_tables": -887,
+        "word_dictionary": -176,
+        "tail_lz": -73
+      },
+      "raw_result_sha256": "2dcb6245f25ec4701e697c24c89b4655f2cab07b8fe71bedb20c5ccdc744c161",
+      "experiment_script_sha256": "c78e26583e74af8f8ccf55eac306518a1aac4126ffbf0c20e80db11e8bae3fc7",
+      "selected_images_changed": false,
+      "new_Lean_checked": false,
+      "next_experiment": "Continue isolated assembly of complete hybrid gateways, return maps, added handlers and padding; no net saving is asserted until complete byte accounting."
     }
   },
   "historical_active_fields_before_r50": {
