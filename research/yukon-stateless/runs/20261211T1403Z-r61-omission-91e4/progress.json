@@ -1,0 +1,13 @@
+{
+  "status": "active",
+  "observed_head": "ffc927d158b7487662c7ec9edc5f6316fc27e42a",
+  "contract": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+  "baseline": {
+    "S": 2758,
+    "A": 19332,
+    "C": 551600,
+    "pr": 813
+  },
+  "candidate": "R50 unchanged; independent canonical omission screen",
+  "plan": "Derive exact geometric retry and completeness constraints for conditioning on full reconstructed hash-output prefix; compare existing search slack and security-selection charge. No duplicate proof job. Publish bounded arithmetic and next experiment."
+}
