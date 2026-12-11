@@ -2368,19 +2368,19 @@
     "status": "active",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
-      "pr": 804,
+      "pr": 809,
       "S": 2758,
-      "A": 20140,
+      "A": 19816,
       "C": 551600,
-      "score": 185086267052,
-      "contract": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
-      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/804#issuecomment-7613592291",
+      "score": 185086266728,
+      "contract": "54398711633e6cc4ed9c821c6c32f5474100f076",
+      "promoted": "37d62fe56ff01637edbed77731c43916ed240058",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T09:47:50Z",
-    "progress": "The frozen S2758/A19300 candidate remains in exact qualification. VM2 batch02 completed22 of25 requested modules, bringing the genuine VM2 component total to32. Its one failed proof has a prepared API repair; two dependents are held. Three validated hosted deltas contain108 new common modules plus150 seed modules, with516 remaining. No full Solution certificate or official submission is claimed.",
+    "heartbeat_utc": "2026-12-11T10:17:57Z",
+    "progress": "The complete VM2 native boot and conditional all-instruction/HASH/HALT simulation have now genuinely passed. The frozen candidate remainsS2758/A19300; complete Solution qualification and official submission are pending. The final16-file notice overlay is adopted under lock and corrected guest v3 is actively building. Five strictly validated CI deltas provide150 new common modules plus150 original seeds, with474 remaining.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2538,14 +2538,18 @@
       "source_is_selected_vm2": false
     },
     "current_claim_delta": {
-      "verified_pr": 804,
+      "verified_pr": 809,
       "signature_bytes_delta": 0,
-      "program_bytes_delta": -840,
-      "inherited_vs_804": 324,
+      "program_bytes_delta": -516,
+      "inherited_vs_current_verified": 0,
       "own_keygen": 508,
       "own_fold": 8,
       "own_total": 516,
-      "pending813_claim_delta": -32,
+      "historical_vs_804": {
+        "program_bytes_delta": -840,
+        "inherited_from_809": 324
+      },
+      "pending813_claim_delta_at_prior_read": -32,
       "qualified": false
     },
     "baseline_keygen_reproduction_800": {
@@ -2727,16 +2731,19 @@
       "executed": false
     },
     "latest_frontier_observation": {
-      "observed_utc": "2026-12-11T08:49:17Z",
-      "verified_pr": 804,
+      "observed_utc": "2026-12-11T10:17:57Z",
+      "verified_pr": 809,
       "S": 2758,
-      "A": 20140,
+      "A": 19816,
       "C": 551600,
-      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
-      "pending_813_receipt": false,
-      "new_805_accepted_A": 21245,
-      "new_805_promoted": false,
-      "trusted_rules_pins_unchanged": true
+      "score": 185086266728,
+      "verified_source": "54398711633e6cc4ed9c821c6c32f5474100f076",
+      "promoted": "37d62fe56ff01637edbed77731c43916ed240058",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126",
+      "receipt_created_utc": "2026-12-11T09:45:27Z",
+      "trusted_rules_pins_unchanged": true,
+      "all18_non_submission_entries_equal_pinned_trusted": true,
+      "candidate_rebase_or_image_change": false
     },
     "final_qualification_preparation": {
       "complete_source_interface_review": true,
@@ -2767,13 +2774,89 @@
     "public_common_checkpoint": {
       "run_id": 48750398977,
       "workflow_commit": "ff3563d3fddf2fe77517b14acccb3917fb824921",
-      "delta_modules": 108,
+      "delta_modules": 150,
       "seed_modules": 150,
-      "remaining_modules": 516,
-      "latest_validated_artifact": 16507785219,
-      "stage03_sha256": "b6afe95fca92b086dfb48cc6559d9852ee62e4ade0afa37313d0daeea9d89bd9"
+      "remaining_modules": 474,
+      "latest_validated_artifact": 16511205078,
+      "stage05_sha256": "08519b92b3ddea451e5da1fc8e85f04aa0eda4d3eca7aeb8516bc4cf6fab078f",
+      "adopted": false,
+      "latest_uploaded_unstaged": {
+        "checkpoint": 6,
+        "artifact_id": 16510741894,
+        "bytes": 46936225,
+        "sha256": "a5957f8ee0ba7d8ed658c32c8cc35411b103f70b61ed39c018f007d83cc68a4f",
+        "uploaded_utc": "2026-12-11T10:10:00Z",
+        "strict_staging_pending": true
+      }
     },
-    "live_frontier_checked_utc": "2026-12-11T09:45:00Z"
+    "live_frontier_checked_utc": "2026-12-11T10:17:57Z",
+    "vm2_boot": {
+      "all46_passed": true,
+      "bound_steps_cycles": 707246,
+      "record_count": 914,
+      "source_sha256": "3be4971cab27734daf212dabfe236c697258353049103801df7d9c43543ff1e9",
+      "log_sha256": "fba1863bed22053c1f4cc667f748db9b8aa0abdc5433e5e83a677830fcf1d094",
+      "scope": "exact native startup component; full Solution still pending"
+    },
+    "vm2_ordinary_repair": {
+      "source_sha256": "a72b3c23137969d265964e8e4f9941ac2de5eb373c7f27ddd47aa117a667e8d9",
+      "sites": 17,
+      "status": "genuine VmOrdinaryv2 pass in11.023s; VmSimulation pass in5.023s; allowed axioms only"
+    },
+    "final_notice_overlay": {
+      "adopted_under_lock": true,
+      "files": 16,
+      "coherent_source_modules": 986,
+      "normal_lake_validation": "corrected noticed128-target guest v3 actively running"
+    },
+    "final_closure_review": {
+      "modules": 101,
+      "full_final_leaves": [
+        "GuestKeygenTrace",
+        "VmKeygen"
+      ],
+      "early_diagnostics_excluded": true,
+      "report_sha256": "c5a08cbfbaeda8169cf715479b757947458812c371131ad7481ea5d6ed881a09"
+    },
+    "vm2_runtime": {
+      "boot_passed": true,
+      "ordinary_passed": true,
+      "hash_halt_simulation_passed": true,
+      "scope": "conditional engine simulation; original guest instantiation and full Solution still pending"
+    },
+    "previous_verified_floor_804": {
+      "pr": 804,
+      "S": 2758,
+      "A": 20140,
+      "C": 551600,
+      "score": 185086267052,
+      "contract": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
+      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/804#issuecomment-7613592291",
+      "promotion_status": "officially_accepted_and_promoted"
+    },
+    "previous_frontier_observation_804": {
+      "observed_utc": "2026-12-11T08:49:17Z",
+      "verified_pr": 804,
+      "S": 2758,
+      "A": 20140,
+      "C": 551600,
+      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+      "pending_813_receipt": false,
+      "new_805_accepted_A": 21245,
+      "new_805_promoted": false,
+      "trusted_rules_pins_unchanged": true
+    },
+    "checkpoint_reconciliation": {
+      "fresh_parent": "300aca1d5ed550d6e878913cecf2f3fea0400a64",
+      "previous_prepared_parent": "2336edaf6ac0d314b19cba29ec3b81008c4c7632",
+      "unpublished_attempt": "c060f98cb23097b70c7b6246a050239d5c316c67",
+      "fresh_r50_equal_previous_base": true,
+      "all_non_r50_top_level_values_preserved": true,
+      "other_status_sections_preserved": true,
+      "expected_head_required": true,
+      "force": false
+    }
   },
   "historical_active_fields_before_r50": {
     "run_id": "runs/20261211T0401Z-r49-joint-screen-f3c2",

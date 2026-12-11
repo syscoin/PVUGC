@@ -22,7 +22,7 @@ Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 
 
 ## R50 — active exact-program qualification
 
-The frozen S2758/A19300 candidate remains in exact qualification. VM2 batch02 completed22 of25 requested modules, bringing the genuine VM2 component total to32. Its one failed proof has a prepared API repair; two dependents are held. Three validated hosted deltas contain108 new common modules plus150 seed modules, with516 remaining. No full Solution certificate or official submission is claimed. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-0947.md).
+The complete VM2 native boot and conditional all-instruction/HASH/HALT simulation have now genuinely passed. The frozen candidate remainsS2758/A19300/C551600,516 own program bytes below newly verified/promoted#809 (A19816); complete Solution qualification and official submission are pending. The improvement consists of508 keygen bytes plus8 native fold bytes, with no rebase or executable change. The final16-file notice overlay is adopted under lock and corrected guest v3 is actively building. Five strictly validated CI deltas provide150 new common modules plus150 original seeds, with474 remaining. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1003.md).
 
 ## R51 — independent native program fallback (scoped screen complete)
 
@@ -322,5 +322,6 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## Independent R24 — keygen stream screen and portability triage
 
 [Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
+
 
 
