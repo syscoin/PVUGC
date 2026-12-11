@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:08:27Z",
+  "updated_at": "2026-12-11T09:37:13Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T09:08:27Z"
+    "heartbeat_utc": "2026-12-11T09:37:13Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -2386,15 +2386,16 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T09:08:27Z",
-    "progress": "Frozen S2758/A19300 remains under qualification: no full Solution or official acceptance. Hosted run48750398977 has passed retirement metadata, unchanged source policy, missing pinned external-dependency preparation, exact seed hashes and normal-Lake no-build validation. Public common-proof batch01 is now running. The local guest worker continues a long execution lemma with resource heartbeats and no new proof error; its97-module durable snapshot and separate25-target VM2/46-target boot queues are intact. No image rebase was made.",
+    "heartbeat_utc": "2026-12-11T09:37:13Z",
+    "progress": "The original guest batch finished with 112/128 objects and two expected stale proof-literal failures. Its failed receipt is preserved. The three reviewed proof-only repairs were adopted and the 986-module coherent guest-source audit passed. VM2 batch02 has five new genuine passes, including its cycle-budget inequality and repaired memory normalization. Public CI has 87 validated new modules plus 150 recovered modules ready, zero blocked and 537 remaining. Frozen S2758/A19300 remains unchanged and unqualified.",
     "private_checkpoint": {
-      "filename": "yukon-r50-private-milestone7.zip",
-      "bytes": 61376581,
-      "sha256": "5e30d7ec73ea7db49ea962b19b2512f3c38c05d9ce81194f2f261c4813d4482a",
+      "filename": "yukon-r50-private-milestone8.zip",
+      "bytes": 62599573,
+      "sha256": "9445c5100a3f66fc3785d0a0860d39c0c1cfb023cee672830ea162b56201f987",
       "saved": true,
       "matching_compiled_components": 135,
-      "whole_certificate": false
+      "whole_certificate": false,
+      "entries": 4277
     },
     "component_memory_diagnostic": {
       "status": "passed",
@@ -2477,7 +2478,7 @@
       "axiom_free_declarations": 11
     },
     "guest_core": {
-      "status": "partial_real_passes_then_exact_proof_literal_failure",
+      "status": "original_batch_completed_expected_failures_repairs_adopted",
       "completed_new_modules": 97,
       "three_source_only_relocations": [
         {
@@ -2494,7 +2495,18 @@
         }
       ],
       "instruction_bytes_changed": false,
-      "whole_gate_passed": false
+      "whole_gate_passed": false,
+      "v1_seconds": 7762.406,
+      "v1_min_available_mib": 6298,
+      "objects_present": 112,
+      "total_dependencies": 128,
+      "actual_failed_modules": [
+        "TreeLeafFieldPoly",
+        "SrFrameSG"
+      ],
+      "repairs_adopted": true,
+      "coherent_guest_source_audit_modules": 986,
+      "repaired_retry_missing": 16
     },
     "vm2_compiled_recovery": {
       "filename": "vm2-component-cache-20261211T072442Z.tar.zst",
@@ -2507,11 +2519,11 @@
       "whole_certificate": false
     },
     "guest_compiled_recovery": {
-      "filename": "peer-partial-normal-cache-20261211T084545Z.tar.zst",
-      "bytes": 61056603,
-      "sha256": "32faac590f04ca3704b33739f19e110f5181c4babf9bc6f03547387e678b02ef",
-      "completed_modules": 97,
-      "members_verified": 783,
+      "filename": "peer-partial-normal-cache-20261211T092841Z.tar.zst",
+      "bytes": 77593988,
+      "sha256": "07ce49e2802b2d5b576df0a61c4ec7c8aa7c53ec3853b527cc5220f71fbf4aa2",
+      "completed_modules": 111,
+      "members_verified": 895,
       "genuine_normal_lake_traces": true,
       "source_object_import_stability_checked": true,
       "saved": true,
@@ -2574,7 +2586,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "hosted_preparation_passed_common_batch01_running",
+      "status": "batch03_running_two_deltas_validated",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2644,7 +2656,17 @@
       "full624_complete": false,
       "whole_certificate": false,
       "no_yukon_secret_or_private_engine": true,
-      "artifact_validator_sha256": "c82eec33e94faba5b7959153996bcb6936e6a519ddc03b288fc84b78f40dfe12"
+      "artifact_validator_sha256": "c82eec33e94faba5b7959153996bcb6936e6a519ddc03b288fc84b78f40dfe12",
+      "ready_delta_modules": 87,
+      "ready_seed_modules": 150,
+      "blocked_delta_modules": 0,
+      "remaining_modules": 537,
+      "adopted": false,
+      "checkpoint_artifacts": [
+        16503334698,
+        16504604349
+      ],
+      "latest_staged_manifest_sha256": "e91fa02a2fe98b64be757554ed1f8b61e6d1035f4e92ef44a4e80533f7e0806a"
     },
     "baseline_keygen_reproduction_804": {
       "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
@@ -2731,6 +2753,19 @@
       "executed_full_solution": false,
       "executed_final_axiom_audit": false,
       "qualification_file_created": false
+    },
+    "vm2_batch02": {
+      "status": "running",
+      "first_five_modules_passed": [
+        "VmCycleBudget",
+        "NormalizerMemory",
+        "VmMemoryRelation",
+        "VmInvariant",
+        "VmFetchBoundsDiagnostic"
+      ],
+      "cycle_gate_seconds": 91.886,
+      "normalizer_memory_v2_seconds": 11.563,
+      "full_certificate": false
     }
   },
   "historical_active_fields_before_r50": {
