@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:37:00Z",
+  "updated_at": "2026-12-11T07:54:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T07:37:00Z"
+    "heartbeat_utc": "2026-12-11T07:54:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -27,18 +27,18 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
-    "promoted_source": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+    "contract_commit": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+    "promoted_source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
     "verified": {
-      "pr": 800,
+      "pr": 804,
       "S": 2758,
-      "A": 25114,
+      "A": 20140,
       "C": 551600,
-      "score": 185086272026,
-      "contract": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
-      "promoted": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/800#issuecomment-7612066814",
-      "promotion_status": "promoted"
+      "score": 185086267052,
+      "contract": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
+      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/804#issuecomment-7613592291",
+      "promotion_status": "officially_accepted_and_promoted"
     },
     "pending": [
       {
@@ -64,14 +64,15 @@
         "verified": false
       }
     ],
-    "verified_source": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+    "verified_source": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
       "run": 48715158710,
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
-    }
+    },
+    "accepted_submission_commit": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e"
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
@@ -2372,19 +2373,19 @@
     "status": "active",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
-      "pr": 800,
+      "pr": 804,
       "S": 2758,
-      "A": 25114,
+      "A": 20140,
       "C": 551600,
-      "score": 185086272026,
-      "contract": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
-      "promoted": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/800#issuecomment-7612066814",
+      "score": 185086267052,
+      "contract": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
+      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/804#issuecomment-7613592291",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T07:37:00Z",
-    "progress": "The selected VM2 image and first10 isolated proof modules passed105 allowed-axiom audits; its normalization memory-frame repair is queued. The original guest build completed52 modules, then found3 stale peer-to-selected JAL proof offsets (112-byte displacement). Exact native decoding confirms intended targets; source-only fixes5960/6176/8744 preserve every executable byte. The full guest gate is pending, not passed. VM1 complete boot/simulation already passed fresh-kernel replay; finalA19300 certificate remains unqualified. An older R42 job completed: Solution built, but official comparator was OOM-killed at14.9GiB; no accepting score or reusable candidate cache. No rerun or new upload.",
+    "heartbeat_utc": "2026-12-11T07:54:00Z",
+    "progress": "Live #804 is now accepted/promoted at S2758/A20140; the frozen A19300 claim remains840 bytes smaller (324 inherited from809 and516 ours). Exact VM2 proof work continues without rebasing. The first10 VM2 modules/105 axiom checks passed; three source-only guest JAL proof-literal corrections are staged while the owned worker finishes independent tree/search modules. The current accepted800 keygen was empirically reproduced against guest andVM2; it is now a historical baseline receipt. Complete final qualification and upload remain pending.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone6.zip",
       "sha256": "60463fdf881a675440f27631032f5009736d6e11f956d6786dfb860b832ab777",
@@ -2501,11 +2502,11 @@
       "whole_certificate": false
     },
     "guest_compiled_recovery": {
-      "filename": "peer-partial-normal-cache-20261211T073230Z.tar.zst",
-      "sha256": "d28f427c1b1f975a8097fbc78f2a8c59309f0403bacdeeba6292fc73b335d4bb",
-      "bytes": 38470121,
-      "completed_modules": 52,
-      "members_verified": 423,
+      "filename": "peer-partial-normal-cache-20261211T074252Z.tar.zst",
+      "sha256": "d27b130dfea73155529647957609a275e7ffb23693a3b9ccdc419192dce44ae2",
+      "bytes": 39522258,
+      "completed_modules": 55,
+      "members_verified": 447,
       "genuine_normal_lake_traces": true,
       "source_object_import_stability_checked": true,
       "saved": true,
@@ -2525,6 +2526,59 @@
       "candidate_objects_or_traces": false,
       "rerun": false,
       "source_is_selected_vm2": false
+    },
+    "current_claim_delta": {
+      "verified_pr": 804,
+      "signature_bytes_delta": 0,
+      "program_bytes_delta": -840,
+      "inherited_vs_804": 324,
+      "own_keygen": 508,
+      "own_fold": 8,
+      "own_total": 516,
+      "pending813_claim_delta": -32,
+      "qualified": false
+    },
+    "baseline_keygen_reproduction_800": {
+      "source": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+      "oracle": "sha256",
+      "seed": 50,
+      "queries": 394241,
+      "hash_compressions": 394241,
+      "public_key": "b09f5816327980f9a42c3b1f02021f58",
+      "baseline_cycles": 74906291,
+      "guest_cycles": 74066565,
+      "vm2_cycles": 548676261,
+      "ordered_queries_and_public_output_equal": true,
+      "scope": "actual independent empirical replay; not full certificate rebuild or official verification"
+    },
+    "comparator_environment": {
+      "accepted_800_run": 48673775473,
+      "accepted_800_job": 149606359491,
+      "accepted_host_total_kib": 33553888,
+      "unchanged_checker_memory_max_gib": 24,
+      "r42_host_approx_gib": 16,
+      "r42_failure": "global_host_OOM_at14.9GiB_below_checker_cap",
+      "accepted_800_comparator_peak_available": false,
+      "export_sizes_available": false,
+      "local_full_comparator_success_required_before_authorized_hosted_submission": false,
+      "required_gates_preserved": [
+        "exact_full_Solution_build",
+        "allowed_axiom_audit",
+        "source_policy",
+        "live_verified_score_comparison"
+      ]
+    },
+    "public_common_prebuild": {
+      "status": "planning_and_overlap_audit_only_no_job_dispatched",
+      "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
+      "target": "ShrincsGolfCandidate.Match.TopP",
+      "candidate_closure_modules": 774,
+      "overlap_with_local_guest_closure": 27,
+      "guest_only_modules_excluded": 101,
+      "local_source_matching_objects": 150,
+      "absent_modules": 624,
+      "active_r43_comparison_pending": true,
+      "no_secrets_or_private_engine": true
     }
   },
   "historical_active_fields_before_r50": {
