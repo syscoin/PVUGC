@@ -10,8 +10,8 @@
     "p": 0.000009240710777559659
   },
   "packing": {
-    "oldBits": 22081.8846659507,
-    "exactTightenedBits": 22081.868842337826,
+    "oldBits": 22063.8846659507,
+    "exactTightenedBits": 22063.868842337826,
     "savingBits": 0.01582361287569256,
     "exactTopRadix": "3163268595763603866951107814",
     "exactCarryRadices": [
@@ -451,8 +451,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "85070591730234615865843651857942052864",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2761,
-      "verifyCompsMustRemove": -2
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 2,
@@ -461,8 +461,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "42535295865117307932921825928971026432",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 3,
@@ -471,8 +471,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "21267647932558653966460912964485513216",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 4,
@@ -481,8 +481,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "10633823966279326983230456482242756608",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 5,
@@ -491,8 +491,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "5316911983139663491615228241121378304",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 6,
@@ -501,8 +501,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "2658455991569831745807614120560689152",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 7,
@@ -511,8 +511,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "1329227995784915872903807060280344576",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
     },
     {
       "b": 8,
@@ -521,8 +521,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "664613997892457936451903530140172288",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 9,
@@ -531,8 +531,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "332306998946228968225951765070086144",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2760,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 10,
@@ -541,8 +541,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "166153499473114484112975882535043072",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 11,
@@ -551,8 +551,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "83076749736557242056487941267521536",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 12,
@@ -561,8 +561,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "41538374868278621028243970633760768",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 13,
@@ -571,8 +571,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "20769187434139310514121985316880384",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 14,
@@ -581,8 +581,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "10384593717069655257060992658440192",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 15,
@@ -591,8 +591,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "5192296858534827628530496329220096",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
     },
     {
       "b": 16,
@@ -601,8 +601,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "2596148429267413814265248164610048",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 17,
@@ -611,8 +611,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "1298074214633706907132624082305024",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2759,
-      "verifyCompsMustRemove": -1
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 18,
@@ -621,8 +621,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "649037107316853453566312041152512",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 19,
@@ -631,8 +631,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "324518553658426726783156020576256",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 20,
@@ -641,8 +641,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "162259276829213363391578010288128",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 21,
@@ -651,8 +651,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "81129638414606681695789005144064",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 22,
@@ -661,8 +661,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "40564819207303340847894502572032",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 23,
@@ -671,8 +671,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "20282409603651670423947251286016",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
     },
     {
       "b": 24,
@@ -681,8 +681,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "10141204801825835211973625643008",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 25,
@@ -691,8 +691,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "5070602400912917605986812821504",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2758,
-      "verifyCompsMustRemove": 0
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 26,
@@ -701,8 +701,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "2535301200456458802993406410752",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 27,
@@ -711,8 +711,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "1267650600228229401496703205376",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 28,
@@ -721,8 +721,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "633825300114114700748351602688",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 29,
@@ -731,8 +731,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "316912650057057350374175801344",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 30,
@@ -741,8 +741,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "158456325028528675187087900672",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 31,
@@ -751,8 +751,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "79228162514264337593543950336",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
     },
     {
       "b": 32,
@@ -761,8 +761,8 @@
       "oldEarlyCap": "2148532224",
       "maxQForOldMean": "39614081257132168796771975168",
       "tailExponentBound": 0,
-      "signatureBytesIfOnlySaltOmitted": 2757,
-      "verifyCompsMustRemove": 1
+      "signatureBytesIfOnlySaltOmitted": 2754,
+      "verifyCompsMustRemove": 3
     }
   ],
   "fresh": [
