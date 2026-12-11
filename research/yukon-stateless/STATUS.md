@@ -1,5 +1,9 @@
 # Current research status
 
+## R59 — canonical seed-cut screen and native path diagnosis (completed)
+
+#813 verified/promoted S2758/A19332/C551600; R50 A19300 is32 bytes lower, own516 vs #809; #814/#815 pending A19034/A19030. Forty exact profiles,131884 cut checks,127780 seed-order checks: maximum one-disclosure antichain widths2/4/12/40 for2/3/4/5 fields, below47 existing middle ranks even with five fields. Exact seed availability improves q2 in five and q3 in seven profiles over leaf union; no qualifying reduction. R50 common CI18 preserved batches,19 active; native run48782402666 failed before compilation on missing pinned workflow file in staging path. Identical actual workflow Git blob located, pin-preserving copy repair documented for owner. No duplicate or upstream submission. [Report](runs/20261211T1230Z-r59-seed-cut-7c81/REPORT.md).
+
 ## R57 — paired correlated rank screen (completed, negative)
 
 #809 still verified S2758/A19816; new #814 A19034 dispatch-only, ahead of unqualified R50 A19300 by266 bytes. Exact class-conditioned block kernels across2048 profiles: no improvement over deleted-round iid reference, and best costs7.925 additional rank bits. R50 common CI batch11 active, no duplicate. [Report](runs/20261211T1058Z-r57-correlated-ranks-b9d2/REPORT.md). No new certificate or submission.
