@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T14:31:27Z",
+  "updated_at": "2026-12-11T14:54:40Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "active_exact_ae01_hosted_full_Solution_step_running_workspace_offline",
+  "phase": "active_ae01_final_proof_normalization_repair_workspace_offline",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T14:31:27Z"
+    "heartbeat_utc": "2026-12-11T14:54:40Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -46,30 +46,55 @@
         "S": 2758,
         "A": 19034,
         "C": 551600,
-        "verified": false,
         "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
         "dispatch_comment": 7617389451,
-        "observed_at": "2026-12-11T14:04:02Z"
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
       },
       {
         "pr": 815,
         "S": 2758,
         "A": 19030,
         "C": 551600,
-        "verified": false,
         "source": "9b239789fd90ddce6308da8ccabe72149211d764",
         "dispatch_comment": 7619592935,
-        "observed_at": "2026-12-11T14:04:02Z"
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
       },
       {
         "pr": 816,
         "S": 2758,
         "A": 19320,
         "C": 551600,
-        "verified": false,
         "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
         "dispatch_comment": 7620917904,
-        "observed_at": "2026-12-11T14:04:02Z"
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      },
+      {
+        "pr": 817,
+        "S": 2758,
+        "A": 18990,
+        "C": 551600,
+        "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
+        "dispatch_comment": 7623111372,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      },
+      {
+        "pr": 818,
+        "S": 2758,
+        "A": 18970,
+        "C": 551600,
+        "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+        "dispatch_comment": 7623459818,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
       }
     ],
     "verified_source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
@@ -82,8 +107,106 @@
     },
     "accepted_submission_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
-    "last_live_master_read": "2026-12-11T14:04:02Z",
-    "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97"
+    "last_live_master_read": "2026-12-11T14:54:40Z",
+    "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
+    "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
+    "latest_open_entry_scan": {
+      "observed_utc": "2026-12-11T14:54:40Z",
+      "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+      "verified": {
+        "pr": 813,
+        "S": 2758,
+        "A": 19332,
+        "C": 551600,
+        "score": 185086266244,
+        "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679"
+      },
+      "rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
+      "agents_sha256": "03e8a9ee12fe3cb2cd435795706c89836d99f8dd85348e4384589240732f5f14",
+      "README_sha256": "02df77e2a839d19bdc5ad410a69f4163102f4b78d2ef4b5c15ef9cf46c508e58",
+      "open_entry_numbers": [
+        818,
+        817,
+        816,
+        815,
+        814,
+        756,
+        51
+      ],
+      "open_non_entry_numbers": [
+        26,
+        25
+      ],
+      "other_scored_open": [
+        {
+          "pr": 51,
+          "S": 5776,
+          "A": 7212,
+          "C": 1155200,
+          "score": 387620805676,
+          "accepting_comment": 7391587747
+        }
+      ],
+      "manual756_scored_receipt_visible": false,
+      "pending_forecasts": [
+        {
+          "pr": 814,
+          "S": 2758,
+          "A": 19034,
+          "C": 551600,
+          "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+          "dispatch_comment": 7617389451,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        },
+        {
+          "pr": 815,
+          "S": 2758,
+          "A": 19030,
+          "C": 551600,
+          "source": "9b239789fd90ddce6308da8ccabe72149211d764",
+          "dispatch_comment": 7619592935,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        },
+        {
+          "pr": 816,
+          "S": 2758,
+          "A": 19320,
+          "C": 551600,
+          "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
+          "dispatch_comment": 7620917904,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        },
+        {
+          "pr": 817,
+          "S": 2758,
+          "A": 18990,
+          "C": 551600,
+          "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
+          "dispatch_comment": 7623111372,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        },
+        {
+          "pr": 818,
+          "S": 2758,
+          "A": 18970,
+          "C": 551600,
+          "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+          "dispatch_comment": 7623459818,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        }
+      ]
+    }
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
@@ -97,7 +220,7 @@
     "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
-    "scope": "Exact selected VM2 candidate and noticed guest components; final whole Solution remains pending",
+    "scope": "Exact selected components and982 hosted input reuse passed; actual full Solution attempt failed at keygen_ok normalization.",
     "source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
     "image_sizes": {
       "keygen": 3346,
@@ -124,9 +247,9 @@
       "head": "186e08ba244379c10a282231c2f0d5b4ac2f4a2a",
       "branch": "ci/yukon-r42-verify-20261210",
       "request_sha256": "bdb664597b9dd819fb788395ac1ab7c0f2645956d97ba4c41879fb35a9aed071",
-      "status": "in_progress",
+      "status": "completed",
       "downloaded_original_input_ZIPs": 32,
-      "current_phase": "Actual full Solution and five-export audit workflow step running; no full pass yet",
+      "current_phase": "Failed full Solution; narrow source-only proof normalization correction pending",
       "source_input_driver_bytes_changed": false,
       "prior_jobs_restarted": false,
       "proof_only": true,
@@ -136,7 +259,24 @@
       "exact_ae01_reconstructed_utc": "2026-12-11T14:28:34Z",
       "unchanged_driver_configuration_utc": "2026-12-11T14:28:36Z",
       "full_Solution_and_five_export_workflow_step_started_utc": "2026-12-11T14:28:36Z",
-      "latest_job_observation_utc": "2026-12-11T14:28:44Z"
+      "latest_job_observation_utc": "2026-12-11T14:28:44Z",
+      "conclusion": "failure",
+      "failed_utc": "2026-12-11T14:41:55Z",
+      "exit_code": 1,
+      "seconds": 797.397,
+      "minimum_available_memory_mib": 12578,
+      "resource_guard_triggered": false,
+      "actual_failure": "R50Vm.keygen_ok line15840: goal retains an if True branch versus the congrArg some output; narrow tactic normalization correction is being prepared.",
+      "failed_proof_placeholder_sorryAx_is_not_allowed_audit_pass": true,
+      "full_Solution_pass": false,
+      "final_five_export_audit_pass": false,
+      "official_submission": false,
+      "artifact_id": 16534347027,
+      "artifact_bytes": 24166974,
+      "artifact_sha256": "39c51eee522af68a8c13385881c50ef5c82355e080c0c80d582f6dbd040a7fad",
+      "log_sha256": "203cae79bd65eec0b796e3ade08d8568b20325fc997038fe3a1b1b970a442cc0",
+      "input_reuse982_and_ae01_reconstruction_passed": true,
+      "corrective_run_or_new_source_pass_observed": false
     }
   },
   "completed": [
@@ -151,14 +291,15 @@
     "Constructed non-reconvergent fixed-root forest wire/cost model and exact 192-profile/6384-row conditional coverage screen with 6 exhaustive small cross-checks. Optimistic exponent upper bound 107.375 over scanned family; independent digest-gate repair contradicts completeness in this model."
   ],
   "unresolved": [
-    "Finish the active full GuestKeygenTrace/VmKeygen, bundled R50Vm and exact Solution build",
-    "Check five exact export types and allowed axioms, repeat exact source policy and fresh live score comparison",
-    "Submit through the authorized protected official Yukon CLI route; official comparator and isolation verification occur after hosted submission",
-    "Reconnect the local workspace and preserve completed half-top research source/results/logs; its six-load inherited-bill floor, changed whole-game security and cost/completeness proofs remain open"
+    "Apply and check the narrow exact keygen_ok tactic normalization correction; retain the actual ae01 full-build failure and every compatible genuine component",
+    "Rebuild the exact final source/bundle and whole Solution, then check all five exact export types and allowed axioms",
+    "Repeat exact source policy and fresh live verified-score comparison before the authorized official Yukon submission",
+    "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
+    "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
   "next_step": {
     "kind": "material_candidate_qualification",
-    "action": "Follow the already running exact hosted full Solution and five-export audit step, repeat source policy and refresh the live verified score, then submit via the authorized official CLI when all qualification gates pass. Reconnect and preserve the completed half-top screen without inventing its unexecuted six-load floor.",
+    "action": "Finish the observed keygen_ok normalization correction and genuine final Solution/axiom/policy/live-comparison gates. Preserve the completed U8 control floor and failed hosted receipt; do not rebase on pending entries or treat this arithmetic screen as a security attack.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -178,18 +319,18 @@
     "partition": "Frozen516-byte own program reduction qualification plus new16-byte signature topology evaluated against whole security bill",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Follow the already running exact hosted full Solution and five-export audit step, repeat source policy and refresh the live verified score, then submit via the authorized official CLI when all qualification gates pass. Reconnect and preserve the completed half-top screen without inventing its unexecuted six-load floor."
+    "next_cursor": "Finish the observed keygen_ok normalization correction and genuine final Solution/axiom/policy/live-comparison gates. Preserve the completed U8 control floor and failed hosted receipt; do not rebase on pending entries or treat this arithmetic screen as a security attack."
   },
   "current_proof": {
     "id": "R50",
-    "status": "component_closures_and982_input_reuse_passed_hosted_full_Solution_step_running",
+    "status": "actual_full_Solution_failed_keygen_ok_normalization_repair_pending",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
     "finalAxiomAudit": false,
     "officialSubmission": false,
     "officialAcceptance": false,
-    "initial_relation": "Exact VM2 boot/runtime/simulation and guest v4 component proofs passed; common774 and native107 strictly complete, with982 hosted composed inputs strictly reused and ae01 reconstructed. Full KeygenTop-based final composition, bundle/Solution and final audit are running/pending, without a pass yet.",
+    "initial_relation": "Exact982 hosted component reuse and ae01 reconstruction passed. The full Solution attempt then failed only at the recorded keygen_ok normalization goal; no final certificate exists.",
     "source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926"
   },
   "checkpoint_policy": {
@@ -199,7 +340,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "b66052e32d7d71080e3450fc0b1ed7dcd838a1cd",
+  "previous_verified_checkpoint": "7b27b5e53024580a11dc92f0eb46dbcb768742ab",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -2424,7 +2565,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "active_ae01_hosted_full_Solution_step_running_local_workspace_offline",
+    "status": "active_ae01_final_proof_normalization_repair_workspace_offline",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2438,8 +2579,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T14:31:27Z",
-    "progress": "Both component jobs and all774 common plus107 native strict returns completed successfully. Corrected hosted final run48801388926 strictly reused982 inputs, reconstructed exactae01 and started the full Solution/five-export audit workflow step at14:28:36UTC. Its first attempt failed before compilation because the trusted cache was scoped to another branch. Local workspace is offline; remote proof continues. Images unchanged; no final Solution/audit pass or submission yet.",
+    "heartbeat_utc": "2026-12-11T14:54:40Z",
+    "progress": "Common774 and native107 strict component closure remain complete. Hosted run48801388926 reused982 inputs and reconstructed ae01, then genuinely failed full Solution at keygen_ok normalization after797.397s with no resource stop. Narrow source-only correction pending; no final audit or upload. New exact U8 control q15–20 inherited-bill floor1.26931118369 is complete and publicly reproducible. Local workspace remains offline.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2863,14 +3004,17 @@
       "accepting_comment": 7619525679,
       "master_claim_rechecked": true,
       "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
-      "rules_byte_identical_to_pinned_trusted_copy": true
+      "rules_byte_identical_to_pinned_trusted_copy": true,
+      "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
+      "observed_utc": "2026-12-11T14:54:40Z"
     },
     "final_qualification_preparation": {
       "complete_source_interface_review": true,
       "producer_consumer_schema_agrees": true,
       "exact_source_hash_implementations_agree": true,
       "actual_expected_trusted_tree_checked": true,
-      "executed_full_solution": false,
+      "executed_full_solution": true,
       "executed_final_axiom_audit": false,
       "qualification_file_created": false,
       "fresh_bundle_modules": 101,
@@ -2883,8 +3027,9 @@
       "active_helper_sources_exact": 986,
       "final_bundle_build_pending": true,
       "previous_source_snapshot_record_commit": "b66052e32d7d71080e3450fc0b1ed7dcd838a1cd",
-      "hosted_final_in_progress": true,
-      "hosted_final_run": 48801388926
+      "hosted_final_in_progress": false,
+      "hosted_final_run": 48801388926,
+      "executed_full_solution_status": "failed_at_keygen_ok_normalization_no_full_pass"
     },
     "vm2_batch02": {
       "status": "actual_requested_engine_components_passed",
@@ -2951,7 +3096,7 @@
       "owner_normal_lake23_seconds": 18.034,
       "stage28_sha256": "212b7aea9b276e8164d9ed9e7b21ef771b4996fa19cb29f69b5ee8fc0ebaf471"
     },
-    "live_frontier_checked_utc": "2026-12-11T14:04:02Z",
+    "live_frontier_checked_utc": "2026-12-11T14:54:40Z",
     "vm2_boot": {
       "all46_passed": true,
       "bound_steps_cycles": 707246,
@@ -4008,7 +4153,7 @@
       "extension_script_sha256": "6b4f25d18f3921a77e0bf01ecc68fde056a73a429e679e167ba838194e184b37"
     },
     "latest_component_milestone": {
-      "observed_utc": "2026-12-11T14:31:27Z",
+      "observed_utc": "2026-12-11T14:54:40Z",
       "live_verified": {
         "pr": 813,
         "S": 2758,
@@ -4020,26 +4165,66 @@
         "accepting_comment": 7619525679,
         "master_claim_rechecked": true,
         "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
-        "rules_byte_identical_to_pinned_trusted_copy": true
+        "rules_byte_identical_to_pinned_trusted_copy": true,
+        "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
+        "observed_utc": "2026-12-11T14:54:40Z"
       },
       "pending_forecasts": [
         {
           "pr": 814,
+          "S": 2758,
           "A": 19034,
+          "C": 551600,
           "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
-          "only_dispatch_comment": 7617389451
+          "dispatch_comment": 7617389451,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
         },
         {
           "pr": 815,
+          "S": 2758,
           "A": 19030,
+          "C": 551600,
           "source": "9b239789fd90ddce6308da8ccabe72149211d764",
-          "only_dispatch_comment": 7619592935
+          "dispatch_comment": 7619592935,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
         },
         {
           "pr": 816,
+          "S": 2758,
           "A": 19320,
+          "C": 551600,
           "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
-          "only_dispatch_comment": 7620917904
+          "dispatch_comment": 7620917904,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        },
+        {
+          "pr": 817,
+          "S": 2758,
+          "A": 18990,
+          "C": 551600,
+          "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
+          "dispatch_comment": 7623111372,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
+        },
+        {
+          "pr": 818,
+          "S": 2758,
+          "A": 18970,
+          "C": 551600,
+          "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+          "dispatch_comment": 7623459818,
+          "verified": false,
+          "observation": "dispatch_only_no_accepting_receipt",
+          "observed_at": "2026-12-11T14:54:40Z"
         }
       ],
       "candidate": {
@@ -4537,9 +4722,9 @@
           "head": "186e08ba244379c10a282231c2f0d5b4ac2f4a2a",
           "branch": "ci/yukon-r42-verify-20261210",
           "request_sha256": "bdb664597b9dd819fb788395ac1ab7c0f2645956d97ba4c41879fb35a9aed071",
-          "status": "in_progress",
+          "status": "completed",
           "downloaded_original_input_ZIPs": 32,
-          "current_phase": "Actual full Solution and five-export audit workflow step running; no full pass yet",
+          "current_phase": "Full Solution failed; narrow proof normalization correction pending",
           "source_input_driver_bytes_changed": false,
           "prior_jobs_restarted": false,
           "proof_only": true,
@@ -4549,7 +4734,24 @@
           "exact_ae01_reconstructed_utc": "2026-12-11T14:28:34Z",
           "unchanged_driver_configuration_utc": "2026-12-11T14:28:36Z",
           "full_Solution_and_five_export_workflow_step_started_utc": "2026-12-11T14:28:36Z",
-          "latest_job_observation_utc": "2026-12-11T14:28:44Z"
+          "latest_job_observation_utc": "2026-12-11T14:28:44Z",
+          "conclusion": "failure",
+          "failed_utc": "2026-12-11T14:41:55Z",
+          "exit_code": 1,
+          "seconds": 797.397,
+          "minimum_available_memory_mib": 12578,
+          "resource_guard_triggered": false,
+          "actual_failure": "R50Vm.keygen_ok line15840: goal retains an if True branch versus the congrArg some output; narrow tactic normalization correction is being prepared.",
+          "failed_proof_placeholder_sorryAx_is_not_allowed_audit_pass": true,
+          "full_Solution_pass": false,
+          "final_five_export_audit_pass": false,
+          "official_submission": false,
+          "artifact_id": 16534347027,
+          "artifact_bytes": 24166974,
+          "artifact_sha256": "39c51eee522af68a8c13385881c50ef5c82355e080c0c80d582f6dbd040a7fad",
+          "log_sha256": "203cae79bd65eec0b796e3ade08d8568b20325fc997038fe3a1b1b970a442cc0",
+          "input_reuse982_and_ae01_reconstruction_passed": true,
+          "corrective_run_or_new_source_pass_observed": false
         },
         "local_workspace": {
           "status": "offline",
@@ -4561,7 +4763,31 @@
         "five_export_type_and_axiom_audit_pass": false,
         "official_submission": false,
         "official_acceptance": false,
-        "observation_scope": "Actual job and strict-return milestones reported by the root and artifact owner; this checkpoint does not invent unavailable local logs."
+        "observation_scope": "Actual job and strict-return milestones reported by the root and artifact owner; this checkpoint does not invent unavailable local logs.",
+        "normalization_failure": {
+          "run_id": 48801388926,
+          "attempt": 1,
+          "job_id": 150040038773,
+          "head": "186e08ba244379c10a282231c2f0d5b4ac2f4a2a",
+          "status": "completed",
+          "conclusion": "failure",
+          "failed_utc": "2026-12-11T14:41:55Z",
+          "exit_code": 1,
+          "seconds": 797.397,
+          "minimum_available_memory_mib": 12578,
+          "resource_guard_triggered": false,
+          "actual_failure": "R50Vm.keygen_ok line15840: goal retains an if True branch versus the congrArg some output; narrow tactic normalization correction is being prepared.",
+          "failed_proof_placeholder_sorryAx_is_not_allowed_audit_pass": true,
+          "full_Solution_pass": false,
+          "final_five_export_audit_pass": false,
+          "official_submission": false,
+          "artifact_id": 16534347027,
+          "artifact_bytes": 24166974,
+          "artifact_sha256": "39c51eee522af68a8c13385881c50ef5c82355e080c0c80d582f6dbd040a7fad",
+          "log_sha256": "203cae79bd65eec0b796e3ade08d8568b20325fc997038fe3a1b1b970a442cc0",
+          "input_reuse982_and_ae01_reconstruction_passed": true,
+          "corrective_run_or_new_source_pass_observed": false
+        }
       }
     },
     "pending816_forecast": {
@@ -5016,6 +5242,37 @@
           "competition_submission": "NOT_STARTED"
         },
         "record_scope": "Summary of previously completed local computations retained through conversation recovery; original raw source/result/log files are not re-created in this checkpoint and await workspace reconnection."
+      },
+      "half_top_owner_control_floor": {
+        "status": "exact_unchanged_book_U8_control_floor_exceeds_one_under_inherited_weights",
+        "public_package": "runs/20261211T0426Z-r50-continuous-6f3d/half-top-owner-offline-20261211",
+        "source_script_sha256": "031bcdb33360f3184a81d9943b1628cdc4bc65848cdba3dac1dc0899d50cdc13",
+        "public_inputs_sha256": "92fd04a2c102e6e73412a4ce4c65f3a54a050d3df5cf8afd18b48829544e44bd",
+        "result_sha256": "6474dbe00d57d05d9ac597da1297ea23f5e0792bf9068cfa674bb060c26cbfe8",
+        "lower": "1.269311183693985260356825021974150489679646",
+        "upper": "1.269311183693985260356825021974150489679646",
+        "loads": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "fixed_point_bits": 256,
+        "new_books_ported": false,
+        "complete_changed_bill": false,
+        "Lean_checked": false,
+        "acceptance_sensitivity": {
+          "necessary_ratio_at_most": "0.787828873523174792742210773011501681052735",
+          "existing_fuel_minimum_ratio": "0.674792555263545333035211868913891187061921",
+          "floor_at_existing_fuel_minimum": "0.856521737069459690600472502814867967923038",
+          "fuel_alone_rejects": false,
+          "floor_at_old_fixed_cost_moment_ratio_3976_3998": "1.262326479831737217403385764724667920701919",
+          "changed_topology_cost_envelope_evaluated": false
+        },
+        "scope": "Finite recurrence and inherited coefficient arithmetic only. Excludes the unchanged-books half-owner control under the retained position/load/digest weights from this certificate formula; not an actual adversarial probability lower bound, Lean result, or general impossibility.",
+        "selected_candidate_changed": false
       }
     },
     "concurrent_R61_review": {
@@ -5064,9 +5321,9 @@
         "head": "186e08ba244379c10a282231c2f0d5b4ac2f4a2a",
         "branch": "ci/yukon-r42-verify-20261210",
         "request_sha256": "bdb664597b9dd819fb788395ac1ab7c0f2645956d97ba4c41879fb35a9aed071",
-        "status": "in_progress",
+        "status": "completed",
         "downloaded_original_input_ZIPs": 32,
-        "current_phase": "Actual full Solution and five-export audit workflow step running; no full pass yet",
+        "current_phase": "Full Solution failed; narrow proof normalization correction pending",
         "source_input_driver_bytes_changed": false,
         "prior_jobs_restarted": false,
         "proof_only": true,
@@ -5076,7 +5333,24 @@
         "exact_ae01_reconstructed_utc": "2026-12-11T14:28:34Z",
         "unchanged_driver_configuration_utc": "2026-12-11T14:28:36Z",
         "full_Solution_and_five_export_workflow_step_started_utc": "2026-12-11T14:28:36Z",
-        "latest_job_observation_utc": "2026-12-11T14:28:44Z"
+        "latest_job_observation_utc": "2026-12-11T14:28:44Z",
+        "conclusion": "failure",
+        "failed_utc": "2026-12-11T14:41:55Z",
+        "exit_code": 1,
+        "seconds": 797.397,
+        "minimum_available_memory_mib": 12578,
+        "resource_guard_triggered": false,
+        "actual_failure": "R50Vm.keygen_ok line15840: goal retains an if True branch versus the congrArg some output; narrow tactic normalization correction is being prepared.",
+        "failed_proof_placeholder_sorryAx_is_not_allowed_audit_pass": true,
+        "full_Solution_pass": false,
+        "final_five_export_audit_pass": false,
+        "official_submission": false,
+        "artifact_id": 16534347027,
+        "artifact_bytes": 24166974,
+        "artifact_sha256": "39c51eee522af68a8c13385881c50ef5c82355e080c0c80d582f6dbd040a7fad",
+        "log_sha256": "203cae79bd65eec0b796e3ade08d8568b20325fc997038fe3a1b1b970a442cc0",
+        "input_reuse982_and_ae01_reconstruction_passed": true,
+        "corrective_run_or_new_source_pass_observed": false
       },
       "local_workspace": {
         "status": "offline",
@@ -5088,7 +5362,31 @@
       "five_export_type_and_axiom_audit_pass": false,
       "official_submission": false,
       "official_acceptance": false,
-      "observation_scope": "Actual job and strict-return milestones reported by the root and artifact owner; this checkpoint does not invent unavailable local logs."
+      "observation_scope": "Actual job and strict-return milestones reported by the root and artifact owner; this checkpoint does not invent unavailable local logs.",
+      "normalization_failure": {
+        "run_id": 48801388926,
+        "attempt": 1,
+        "job_id": 150040038773,
+        "head": "186e08ba244379c10a282231c2f0d5b4ac2f4a2a",
+        "status": "completed",
+        "conclusion": "failure",
+        "failed_utc": "2026-12-11T14:41:55Z",
+        "exit_code": 1,
+        "seconds": 797.397,
+        "minimum_available_memory_mib": 12578,
+        "resource_guard_triggered": false,
+        "actual_failure": "R50Vm.keygen_ok line15840: goal retains an if True branch versus the congrArg some output; narrow tactic normalization correction is being prepared.",
+        "failed_proof_placeholder_sorryAx_is_not_allowed_audit_pass": true,
+        "full_Solution_pass": false,
+        "final_five_export_audit_pass": false,
+        "official_submission": false,
+        "artifact_id": 16534347027,
+        "artifact_bytes": 24166974,
+        "artifact_sha256": "39c51eee522af68a8c13385881c50ef5c82355e080c0c80d582f6dbd040a7fad",
+        "log_sha256": "203cae79bd65eec0b796e3ade08d8568b20325fc997038fe3a1b1b970a442cc0",
+        "input_reuse982_and_ae01_reconstruction_passed": true,
+        "corrective_run_or_new_source_pass_observed": false
+      }
     },
     "half_top_owner_screen": {
       "kind": "OFFLINE_RECOVERY_NOTE_ONLY",
@@ -5163,7 +5461,7 @@
         "baseline_domination_is_admission_gate": false
       },
       "pending": {
-        "six_load_inherited_bill_floor": "NOT_EXECUTED",
+        "six_load_inherited_bill_floor": "Completed separately for unchanged-book U8 control by the public BigInt port; original Python calculation remains unexecuted and changed books were not ported.",
         "complete_security_bound": "OPEN",
         "keygen_signing_moments": "OPEN",
         "canonical_wire_proof": "OPEN",
@@ -5171,6 +5469,53 @@
         "competition_submission": "NOT_STARTED"
       },
       "record_scope": "Summary of previously completed local computations retained through conversation recovery; original raw source/result/log files are not re-created in this checkpoint and await workspace reconnection."
+    },
+    "half_top_owner_control_floor": {
+      "status": "exact_unchanged_book_U8_control_floor_exceeds_one_under_inherited_weights",
+      "public_package": "runs/20261211T0426Z-r50-continuous-6f3d/half-top-owner-offline-20261211",
+      "source_script_sha256": "031bcdb33360f3184a81d9943b1628cdc4bc65848cdba3dac1dc0899d50cdc13",
+      "public_inputs_sha256": "92fd04a2c102e6e73412a4ce4c65f3a54a050d3df5cf8afd18b48829544e44bd",
+      "result_sha256": "6474dbe00d57d05d9ac597da1297ea23f5e0792bf9068cfa674bb060c26cbfe8",
+      "lower": "1.269311183693985260356825021974150489679646",
+      "upper": "1.269311183693985260356825021974150489679646",
+      "loads": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "fixed_point_bits": 256,
+      "new_books_ported": false,
+      "complete_changed_bill": false,
+      "Lean_checked": false,
+      "acceptance_sensitivity": {
+        "necessary_ratio_at_most": "0.787828873523174792742210773011501681052735",
+        "existing_fuel_minimum_ratio": "0.674792555263545333035211868913891187061921",
+        "floor_at_existing_fuel_minimum": "0.856521737069459690600472502814867967923038",
+        "fuel_alone_rejects": false,
+        "floor_at_old_fixed_cost_moment_ratio_3976_3998": "1.262326479831737217403385764724667920701919",
+        "changed_topology_cost_envelope_evaluated": false
+      },
+      "scope": "Finite recurrence and inherited coefficient arithmetic only. Excludes the unchanged-books half-owner control under the retained position/load/digest weights from this certificate formula; not an actual adversarial probability lower bound, Lean result, or general impossibility.",
+      "selected_candidate_changed": false
+    },
+    "argument_specialization_screen": {
+      "status": "completed_bounded_negative_material_screen",
+      "path": "runs/20261211T0426Z-r50-continuous-6f3d/argument-specialization-20261211",
+      "source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+      "original_keygen_bytes": 3346,
+      "optimistic_unassembled_keygen_bytes": 3266,
+      "gross_projected_saving": 80,
+      "deleted_words": 34,
+      "rewrites": 10,
+      "relocations": 51,
+      "caller_invariants_proved": false,
+      "assembled": false,
+      "Lean_checked": false,
+      "selected_images_changed": false,
+      "source_handoff_git_blob": "8e319f6ea4711c44064d9b27569022c8357278ab"
     }
   },
   "historical_active_fields_before_r50": {
