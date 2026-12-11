@@ -1,18 +1,63 @@
 {
-  "phase": "initial",
-  "base": "0d1aeb6180ef32d68c8b6a9628af68a36f5c9fa1",
-  "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
-  "candidate": "R68 S2742 conditional",
-  "verified": {
+  "phase": "complete",
+  "source_base": "0d1aeb6180ef32d68c8b6a9628af68a36f5c9fa1",
+  "observed": "2026-12-11T23:00:40Z",
+  "baseline": {
     "pr": 818,
     "S": 2758,
-    "A": 18970
+    "A": 18970,
+    "C": 551600,
+    "score": 185086265882,
+    "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+    "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/818#issuecomment-7636291540"
   },
-  "pending": {
-    "pr": 826,
-    "S": 2757,
-    "A": 18802,
-    "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a"
+  "our_verified": {
+    "pr": 820,
+    "S": 2758,
+    "A": 19300,
+    "C": 551600,
+    "score": 185086266212,
+    "source": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
+    "verified": true,
+    "promoted": false,
+    "closed": true,
+    "delta_to_live": 330,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
+    "run_id": 48821545734,
+    "job_id": 150111459585
   },
-  "next": "Exact direct coverage for one coupled route bit at arbitrary position; compare fixed/balanced partitions and q1..6; analyze peer #821 salt/doubled leaves arithmetic. No duplicate proof job."
+  "peer_forecast": [
+    {
+      "pr": 821,
+      "S": 2757,
+      "A": 38388,
+      "C": 551400,
+      "source": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+      "verified": false
+    },
+    {
+      "pr": 826,
+      "S": 2757,
+      "A": 18802,
+      "C": 551400,
+      "score": 185019156850,
+      "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+      "verified": false
+    }
+  ],
+  "experiment": {
+    "main_profiles": 51,
+    "tiny_profiles": 18,
+    "old_reference_profiles": 1,
+    "cross_checks": 36,
+    "pair_masks": 9834782,
+    "passing_profiles": 0,
+    "route_specific_cap30_q1_floor": 8.771182716348056,
+    "cap33_floor": 2.6853675325839412,
+    "cap34_floor": 0.9826323409412567,
+    "cap_tests": 31,
+    "small_pair_checks": 1560
+  },
+  "next": "Test prefix-dependent weighted rank maps with per-word multiplicity >=34, including new path/load costs; abandon unchanged five-coordinate profile if no full-game margin. Independently audit #821 window survival/leaf expansion and quantify a genuinely new larger signature reduction. #820 closed verified; no repeat upload."
 }

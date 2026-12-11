@@ -1,5 +1,9 @@
 # Current research status
 
+## R70 — #820 officially verified, not promoted; prefix/rank screens
+
+Official #820 benchmark passed S2758/A19300/C551600, score185086266212, 330 bytes behind live #818 (S2758/A18970). Closed, not promoted. [Official receipt](https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599). Pending #821 and #826 claim S2757; #826 A18802, unverified. 51 coupling profiles plus old/tiny checks, no q1..6 matching old. Arbitrary route-specific cap30 rank weights still incur >=8.77118x q1; cap<=33 excluded at uniform routes in fixed book. No new candidate, Lean or upload. [Report](runs/20261211T2256Z-r70-prefix-screen-9d73/REPORT.md).
+
 ## R69 — exact last-leaf coupling floor (completed, unqualified)
 
 #818 verified/promoted S2758/A18970/C551600, score185086265882; #820 remains in benchmark 330 bytes behind; #825 A18598 dispatch-only. 9834757 word-pair masks, 18 exhaustive tiny checks, five balanced coordinate cuts and 112 exact cut-improving swaps. New pointwise inclusion lemma: with unchanged word/first-four-prefix tuples, fixed fifth route bit minimizes all direct union coverage over arbitrary last-bit assignments. Exact q1/q2/q3/q6 floors versus old =0.3674/2.2493/2.5846/2.3790; no last-bit-only coupling can restore old q2..6 at this distribution. Fixed bit loses one independent route bit; no whole-game or executable proof. Next: prefix/rank coupling or alternate primitive. [Report](runs/20261211T2204Z-r69-prefix-coupling-4f26/REPORT.md).
