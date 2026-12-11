@@ -1,0 +1,54 @@
+{
+  "run_id": "20261211T0426Z-r50-continuous-6f3d",
+  "status": "active",
+  "owner": "/root",
+  "heartbeat_utc": "2026-12-11T06:01:15Z",
+  "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
+  "verified_floor": {
+    "pr": 798,
+    "S": 2758,
+    "A": 25874,
+    "C": 551600,
+    "score": 185086272786,
+    "contract": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+    "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
+  },
+  "private_recovery": {
+    "r49_sha256": "21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8",
+    "r48_sha256": "f118e1ae099c2b4b3fdb40effb9f6656d0ceeb41362fd964c25d41c955581f8d",
+    "recovered": true
+  },
+  "partitions": [
+    "construction/security",
+    "concrete implementation",
+    "proof environment",
+    "live qualification receipts"
+  ],
+  "new_expensive_jobs": [],
+  "new_submission": false,
+  "next": "Continue recovered candidate and concrete qualification path; do not repeat completed exploratory ranges.",
+  "progress": {
+    "trusted_core": "passed",
+    "experimental_execution": "passed independent full-program checks; not official verification",
+    "component_Lean": "all native arithmetic/memory/control blocks, fetch/writeback frame, complete native Huffman symbol loop and scoped-reader composition passed",
+    "whole_candidate": "not qualified",
+    "existing_R42": "in progress at last check",
+    "concurrency": "R51 negative screens preserved; R52 independent codec plan preserved",
+    "memory_footprint": "original keygen decoder full two-loop footprint and repeated-chain counter loop passed; complete keygen closure remains",
+    "comparator": {
+      "status": "passed",
+      "scope": "development component closure only; not isolated full comparison",
+      "audited_declarations": 108,
+      "components": 13,
+      "export_bytes": 30629152,
+      "export_sha256": "65c8bdb2bf9650651525c15d767b79b91e7cdc66e2779b1cbf5f528aacfa2516",
+      "export_peak_rss_kib": 3347328,
+      "replay_peak_rss_kib": 1984612,
+      "replay_seconds": 20.089,
+      "full_solution": false,
+      "official_acceptance": false
+    },
+    "resource_repair": "bounded Word-model smoke passed; guarded full-image smoke stopped on recursion depth only, bounded retry pending"
+  }
+}

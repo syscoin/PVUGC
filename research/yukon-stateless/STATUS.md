@@ -2,7 +2,7 @@
 
 ## R50 — active exact-program qualification
 
-Material proof work remains active. Exact native and decoder/record components passed; complete symbolic intermediate-access recorder and first query-bearing original routine passed. Pinned development export/axiom/fresh-kernel replay passed for 108 audited declarations across 13 components. Full native boot, full original keygen access invariant, composed Solution and official verification remain unfinished. The replay peak was about 1.9 GiB and export peak about 3.3 GiB; this is a component resource result, not an accepted contest result. #798 remains the verified floor S2758/A25874. Existing R42/R43 verifiers are still running; no duplicate job or new upload was launched. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
+Material qualification remains active. Every native arithmetic, memory and control block, dynamic fetch and writeback frame passed. The complete native Huffman symbol loop and scoped-reader composition passed. The original keygen startup decoder now has an every-access proof, and its repeated-chain counter loop passed. Three bounded Word-model chunks passed; the guarded full-image variant needs a recursion-depth adjustment, with no memory failure. Full native boot, whole keygen access invariant, composed Solution and official verification remain unfinished. The pinned development component replay remains a component resource result, not contest acceptance. #798 remains the verified floor S2758/A25874 at the last live check. No duplicate qualification job or new upload was launched. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
 
 ## R51 — independent native program fallback (scoped screen complete)
 
