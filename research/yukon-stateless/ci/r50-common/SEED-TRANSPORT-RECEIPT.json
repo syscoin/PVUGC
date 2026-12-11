@@ -1,0 +1,34 @@
+{
+  "status": "DETACHED_BLOBS_COMPLETE",
+  "created_utc": "2026-12-11T08:25:25.100429+00:00",
+  "repository": "syscoin/PVUGC",
+  "manifest": "SEED-CHUNKS.json",
+  "manifest_sha256": "c1cb0121f3d9337f8e99c6de724accbcc034a86a9324efa56d74c7eb1f595bcb",
+  "archive_name": "public809-topP-seed150.tar.zst",
+  "archive_bytes": 61018803,
+  "archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
+  "chunks": 117,
+  "standard_chunk_bytes": 524288,
+  "last_chunk_bytes": 201395,
+  "all_returned_git_blob_ids_match_local_git_hash": true,
+  "all_piece_sha256_checked_before_upload": true,
+  "archive_identity_checked_before_and_after": true,
+  "source_archive_stat_stable_each_piece": true,
+  "initial_one_mib_test": {
+    "binary_bytes": 1048576,
+    "returned_output_chars": 1048606,
+    "status": "truncated JSON; no upload"
+  },
+  "working_test": {
+    "binary_bytes": 524288,
+    "base64_chars": 699052,
+    "output_chars": 699250,
+    "truncated": false
+  },
+  "refs_created": 0,
+  "refs_updated": 0,
+  "commits_created": 0,
+  "credentials_retrieved": false,
+  "public_frozen_archive_only": true,
+  "not_a_Yukon_submission_or_new_Lean_result": true
+}

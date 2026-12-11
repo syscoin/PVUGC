@@ -1,0 +1,1036 @@
+name: Prebuild public Yukon 809 common proof components
+
+on:
+  push:
+    branches:
+      - ci/yukon-r42-verify-20261210
+    paths:
+      - .github/workflows/yukon-public-common.yml
+      - research/yukon-stateless/ci/r50-common/**
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Public-only component target partition
+        type: choice
+        options:
+          - full624
+          - strict9
+        default: full624
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yukon-public809-common-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  common:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 360
+    env:
+      PACKAGE: ${{ github.workspace }}/research-checkout/research/yukon-stateless/ci/r50-common
+      EVIDENCE: ${{ github.workspace }}/evidence
+      PROJECT: /srv/sig-benchmark
+    steps:
+      - name: Check out reviewed public prebuild instructions
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: research-checkout
+          persist-credentials: false
+      - name: Check out unchanged trusted contract
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+          path: contract
+          persist-credentials: false
+      - name: Check out exact public 809 source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 54398711633e6cc4ed9c821c6c32f5474100f076
+          path: public-source
+          persist-credentials: false
+      - name: Restore previously saved trusted dependencies
+        id: trusted-cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/trusted.tar.zst
+          key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+          fail-on-cache-miss: true
+      - name: Prepare the existing trusted cache without a setup rebuild
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$EVIDENCE"
+          uname -a > "$EVIDENCE/host.txt"
+          free -m >> "$EVIDENCE/host.txt"
+          df -h / >> "$EVIDENCE/host.txt"
+          test -f .cache/trusted.tar.zst
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends zstd python3-zstandard
+          sudo cp -a contract "$PROJECT"
+          sudo tar --zstd -xf .cache/trusted.tar.zst -C /srv
+          sudo chown -R "$(id -u):$(id -g)" /srv/sig "$PROJECT"
+          python3 -m py_compile "$PACKAGE/run_public_common.py"
+          test "$(git -C "$PROJECT" rev-parse HEAD)" = 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+          git -C "$PROJECT" diff --exit-code HEAD
+      - name: Verify retirement and authentic public source-compatible seeds
+        id: prepare
+        shell: bash
+        env:
+          PREBUILD_MODE: ${{ inputs.mode || 'full624' }}
+        run: |
+          set -euo pipefail
+          python3 "$PACKAGE/run_public_common.py" prepare \
+            --package "$PACKAGE" --project "$PROJECT" \
+            --public-source "$GITHUB_WORKSPACE/public-source" \
+            --evidence "$EVIDENCE" --mode "$PREBUILD_MODE"
+      - name: Build public components in checkpoint batch 01
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 01
+      - name: Freeze genuine component outputs for batch 01
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 01
+      - name: Preserve checkpoint 01
+        id: checkpoint_upload_01
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-01-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-01
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 01
+        if: ${{ always() && steps.checkpoint_upload_01.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 01
+      - name: Build public components in checkpoint batch 02
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 02
+      - name: Freeze genuine component outputs for batch 02
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 02
+      - name: Preserve checkpoint 02
+        id: checkpoint_upload_02
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-02-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-02
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 02
+        if: ${{ always() && steps.checkpoint_upload_02.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 02
+      - name: Build public components in checkpoint batch 03
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 03
+      - name: Freeze genuine component outputs for batch 03
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 03
+      - name: Preserve checkpoint 03
+        id: checkpoint_upload_03
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-03-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-03
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 03
+        if: ${{ always() && steps.checkpoint_upload_03.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 03
+      - name: Build public components in checkpoint batch 04
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 04
+      - name: Freeze genuine component outputs for batch 04
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 04
+      - name: Preserve checkpoint 04
+        id: checkpoint_upload_04
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-04-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-04
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 04
+        if: ${{ always() && steps.checkpoint_upload_04.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 04
+      - name: Build public components in checkpoint batch 05
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 05
+      - name: Freeze genuine component outputs for batch 05
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 05
+      - name: Preserve checkpoint 05
+        id: checkpoint_upload_05
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-05-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-05
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 05
+        if: ${{ always() && steps.checkpoint_upload_05.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 05
+      - name: Build public components in checkpoint batch 06
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 06
+      - name: Freeze genuine component outputs for batch 06
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 06
+      - name: Preserve checkpoint 06
+        id: checkpoint_upload_06
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-06-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-06
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 06
+        if: ${{ always() && steps.checkpoint_upload_06.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 06
+      - name: Build public components in checkpoint batch 07
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 07
+      - name: Freeze genuine component outputs for batch 07
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 07
+      - name: Preserve checkpoint 07
+        id: checkpoint_upload_07
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-07-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-07
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 07
+        if: ${{ always() && steps.checkpoint_upload_07.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 07
+      - name: Build public components in checkpoint batch 08
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 08
+      - name: Freeze genuine component outputs for batch 08
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 08
+      - name: Preserve checkpoint 08
+        id: checkpoint_upload_08
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-08-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-08
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 08
+        if: ${{ always() && steps.checkpoint_upload_08.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 08
+      - name: Build public components in checkpoint batch 09
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 09
+      - name: Freeze genuine component outputs for batch 09
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 09
+      - name: Preserve checkpoint 09
+        id: checkpoint_upload_09
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-09-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-09
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 09
+        if: ${{ always() && steps.checkpoint_upload_09.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 09
+      - name: Build public components in checkpoint batch 10
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 10
+      - name: Freeze genuine component outputs for batch 10
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 10
+      - name: Preserve checkpoint 10
+        id: checkpoint_upload_10
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-10-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-10
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 10
+        if: ${{ always() && steps.checkpoint_upload_10.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 10
+      - name: Build public components in checkpoint batch 11
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 11
+      - name: Freeze genuine component outputs for batch 11
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 11
+      - name: Preserve checkpoint 11
+        id: checkpoint_upload_11
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-11-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-11
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 11
+        if: ${{ always() && steps.checkpoint_upload_11.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 11
+      - name: Build public components in checkpoint batch 12
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 12
+      - name: Freeze genuine component outputs for batch 12
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 12
+      - name: Preserve checkpoint 12
+        id: checkpoint_upload_12
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-12-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-12
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 12
+        if: ${{ always() && steps.checkpoint_upload_12.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 12
+      - name: Build public components in checkpoint batch 13
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 13
+      - name: Freeze genuine component outputs for batch 13
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 13
+      - name: Preserve checkpoint 13
+        id: checkpoint_upload_13
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-13-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-13
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 13
+        if: ${{ always() && steps.checkpoint_upload_13.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 13
+      - name: Build public components in checkpoint batch 14
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 14
+      - name: Freeze genuine component outputs for batch 14
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 14
+      - name: Preserve checkpoint 14
+        id: checkpoint_upload_14
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-14-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-14
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 14
+        if: ${{ always() && steps.checkpoint_upload_14.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 14
+      - name: Build public components in checkpoint batch 15
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 15
+      - name: Freeze genuine component outputs for batch 15
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 15
+      - name: Preserve checkpoint 15
+        id: checkpoint_upload_15
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-15-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-15
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 15
+        if: ${{ always() && steps.checkpoint_upload_15.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 15
+      - name: Build public components in checkpoint batch 16
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 16
+      - name: Freeze genuine component outputs for batch 16
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 16
+      - name: Preserve checkpoint 16
+        id: checkpoint_upload_16
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-16-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-16
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 16
+        if: ${{ always() && steps.checkpoint_upload_16.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 16
+      - name: Build public components in checkpoint batch 17
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 17
+      - name: Freeze genuine component outputs for batch 17
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 17
+      - name: Preserve checkpoint 17
+        id: checkpoint_upload_17
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-17-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-17
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 17
+        if: ${{ always() && steps.checkpoint_upload_17.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 17
+      - name: Build public components in checkpoint batch 18
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 18
+      - name: Freeze genuine component outputs for batch 18
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 18
+      - name: Preserve checkpoint 18
+        id: checkpoint_upload_18
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-18-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-18
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 18
+        if: ${{ always() && steps.checkpoint_upload_18.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 18
+      - name: Build public components in checkpoint batch 19
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 19
+      - name: Freeze genuine component outputs for batch 19
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 19
+      - name: Preserve checkpoint 19
+        id: checkpoint_upload_19
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-19-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-19
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 19
+        if: ${{ always() && steps.checkpoint_upload_19.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 19
+      - name: Build public components in checkpoint batch 20
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 20
+      - name: Freeze genuine component outputs for batch 20
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 20
+      - name: Preserve checkpoint 20
+        id: checkpoint_upload_20
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-20-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-20
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 20
+        if: ${{ always() && steps.checkpoint_upload_20.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 20
+      - name: Build public components in checkpoint batch 21
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 21
+      - name: Freeze genuine component outputs for batch 21
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 21
+      - name: Preserve checkpoint 21
+        id: checkpoint_upload_21
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-21-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-21
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 21
+        if: ${{ always() && steps.checkpoint_upload_21.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 21
+      - name: Build public components in checkpoint batch 22
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 22
+      - name: Freeze genuine component outputs for batch 22
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 22
+      - name: Preserve checkpoint 22
+        id: checkpoint_upload_22
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-22-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-22
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 22
+        if: ${{ always() && steps.checkpoint_upload_22.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 22
+      - name: Build public components in checkpoint batch 23
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 23
+      - name: Freeze genuine component outputs for batch 23
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 23
+      - name: Preserve checkpoint 23
+        id: checkpoint_upload_23
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-23-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-23
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 23
+        if: ${{ always() && steps.checkpoint_upload_23.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 23
+      - name: Build public components in checkpoint batch 24
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 24
+      - name: Freeze genuine component outputs for batch 24
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 24
+      - name: Preserve checkpoint 24
+        id: checkpoint_upload_24
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-24-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-24
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 24
+        if: ${{ always() && steps.checkpoint_upload_24.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 24
+      - name: Build public components in checkpoint batch 25
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 25
+      - name: Freeze genuine component outputs for batch 25
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 25
+      - name: Preserve checkpoint 25
+        id: checkpoint_upload_25
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-25-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-25
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 25
+        if: ${{ always() && steps.checkpoint_upload_25.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 25
+      - name: Build public components in checkpoint batch 26
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 26
+      - name: Freeze genuine component outputs for batch 26
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 26
+      - name: Preserve checkpoint 26
+        id: checkpoint_upload_26
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-26-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-26
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 26
+        if: ${{ always() && steps.checkpoint_upload_26.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 26
+      - name: Build public components in checkpoint batch 27
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 27
+      - name: Freeze genuine component outputs for batch 27
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 27
+      - name: Preserve checkpoint 27
+        id: checkpoint_upload_27
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-27-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-27
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 27
+        if: ${{ always() && steps.checkpoint_upload_27.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 27
+      - name: Build public components in checkpoint batch 28
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 28
+      - name: Freeze genuine component outputs for batch 28
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 28
+      - name: Preserve checkpoint 28
+        id: checkpoint_upload_28
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-28-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-28
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 28
+        if: ${{ always() && steps.checkpoint_upload_28.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 28
+      - name: Build public components in checkpoint batch 29
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 29
+      - name: Freeze genuine component outputs for batch 29
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 29
+      - name: Preserve checkpoint 29
+        id: checkpoint_upload_29
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-29-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-29
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 29
+        if: ${{ always() && steps.checkpoint_upload_29.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 29
+      - name: Build public components in checkpoint batch 30
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" batch \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 30
+      - name: Freeze genuine component outputs for batch 30
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" export \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 30
+      - name: Preserve checkpoint 30
+        id: checkpoint_upload_30
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-30-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/checkpoint-30
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved checkpoint 30
+        if: ${{ always() && steps.checkpoint_upload_30.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" acknowledge \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE" --batch-id 30
+      - name: Validate the expected completed target through normal Lake
+        if: always() && steps.prepare.outcome == 'success'
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_public_common.py" finalize \
+            --package "$PACKAGE" --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve actual final status and preparation diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public809-common-final-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            evidence/state.json
+            evidence/host.txt
+            evidence/LICENSE
+            evidence/THIRD_PARTY_NOTICES.md
+            evidence/PREBUILD-PLAN.md
+            evidence/seed-normal-lake-validation.json
+            evidence/seed-normal-lake-validation.log
+            evidence/r43-terminal-observation.json
+            evidence/public-source-policy.json
+            evidence/public-source-policy.log
+            evidence/seed-chunk-verification.json
+            evidence/final-normal-lake-target.json
+            evidence/final-normal-lake-target.log
+            evidence/build-*.json
+            evidence/build-*.log
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: warn
+      - name: Report whether all requested components actually built
+        if: always() && steps.prepare.outcome == 'success'
+        shell: bash
+        run: |
+          python3 - <<'PY_STATUS'
+          import json, os
+          from pathlib import Path
+          s=json.loads((Path(os.environ['EVIDENCE'])/'state.json').read_text())
+          completed=len(s['completed']); target=len(s['targets'])
+          print(json.dumps({'mode':s['mode'], 'completed':completed, 'target':target,
+                            'stop_reason':s['stop_reason'], 'full_certificate':False,
+                            'official_verification':False}, indent=2))
+          assert completed == target and not s['stop_reason'], 'Partial checkpoint preserved; target not complete'
+          assert len(s['exported']) == completed, 'Some completed component artifacts were not uploaded'
+          assert s.get('final_normal_lake_target_validated'), 'Final normal-Lake target validation did not pass'
+          PY_STATUS

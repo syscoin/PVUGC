@@ -1,0 +1,394 @@
+[
+  {
+    "module": "Lean",
+    "sha256": "b6d86d9546713512afdbbaecee5fbc5355e06a30cd70a405f4fa061dce3d56a7"
+  },
+  {
+    "module": "Lean.Elab.Term",
+    "sha256": "8817b7dff9d9763397dd1f726a605cb77b0f2a5cb0817f86c89504d8d45bf571"
+  },
+  {
+    "module": "Lean.Expr",
+    "sha256": "1fdf8c5584719daa93d8d41e0de93aeefb4ae16e652235c4e9467e9ac2c2153f"
+  },
+  {
+    "module": "Mathlib",
+    "sha256": "35ab1ec9b0fad25ed6f1f267d045812c90505d81472bcaafb6b93d0e05938ff7"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Field",
+    "sha256": "056418d9970121551ae93a79e6aa3284a03604114baadb7237b94253635cca71"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Fin",
+    "sha256": "b154c4875df6ff8d8c146e4424195b2c80b4c065ba31bc2ce28122ad039aecaa"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+    "sha256": "11fc4ab7dc006ee0468127e552d050272fe81f85eb024939cea94ad8a1d7f1aa"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Group.List.Basic",
+    "sha256": "b1f2808cca1cec4a446a9c1602f4bf00582bfa897248bb07375f69b38b965497"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.GroupWithZero.Finset",
+    "sha256": "64249488d43638c89edd2276ad1d239393d9c2e1e73a1419d50b37075860843d"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Intervals",
+    "sha256": "c533fe245053373b319b30a66cb0a89b7cf2ab706e2ca54d8db57f049989bec5"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Pi",
+    "sha256": "28e8fccba085727ae61af430cdaf9fe860f092e8ceb90c243314e95ba893bf83"
+  },
+  {
+    "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "sha256": "5613bc8df4c5c18fae2618177b5c3019bc6d278c41fe8789bd7d721ab60be156"
+  },
+  {
+    "module": "Mathlib.Algebra.Group.Fin.Basic",
+    "sha256": "c2ddeeab0f5f3d64484b145a29130089156e4da2192d5d968aed3a29f75f5f40"
+  },
+  {
+    "module": "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "sha256": "deef5869524e749a7fdc811e9a0860b9174a143f204eea0b345adf2dab511987"
+  },
+  {
+    "module": "Mathlib.Algebra.Order.BigOperators.Group.List",
+    "sha256": "2db71fae02f290419d70dd02fed9265543c01e59d1725c0de6dd7cf0de4abeef"
+  },
+  {
+    "module": "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+    "sha256": "da60955e03f1e7fec7c14df0d701537a13b307d9f36d5f3f1187f8a66ff3e6cc"
+  },
+  {
+    "module": "Mathlib.Algebra.Order.Chebyshev",
+    "sha256": "aaa6557d9cb302ee8f94c19704068310b7aeb55434c7b4a131fb9091fa1e0fcc"
+  },
+  {
+    "module": "Mathlib.Algebra.Order.Field.GeomSum",
+    "sha256": "8467250bcee245af9311c1ab3114b8e58f00824c5f4ba64792dcbf5b955ea415"
+  },
+  {
+    "module": "Mathlib.Algebra.Order.Floor.Semifield",
+    "sha256": "8f28038d4231bb2b354cff202e10887189a0c8c553a1fe219425537a1437da6a"
+  },
+  {
+    "module": "Mathlib.Algebra.Polynomial.BigOperators",
+    "sha256": "dfacd659478036c20ff633a8126e5b7724038dcef89aa2e8960b50b46aca7915"
+  },
+  {
+    "module": "Mathlib.Algebra.Polynomial.Coeff",
+    "sha256": "77ce5240c74484438c7d332a9f775248ff393c68b70577c890497d1b266c8f91"
+  },
+  {
+    "module": "Mathlib.Algebra.Polynomial.Eval.Degree",
+    "sha256": "0612e1347126b5657e5f8608ff8af506fb9413f6987b18f7c26d8bf891c0e844"
+  },
+  {
+    "module": "Mathlib.Algebra.Polynomial.Roots",
+    "sha256": "488f2e1dde52dd2f618b922e7b22efa6c6dce9f9791985a3a616eac422ac60f8"
+  },
+  {
+    "module": "Mathlib.Algebra.Ring.GeomSum",
+    "sha256": "5014e03ca51bc9eb956930fdfaecf4a65e4498ddc1e3df3c07d981025f304d79"
+  },
+  {
+    "module": "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+    "sha256": "00f6384bbac8151062ff23dbda101f48abf1885bc68533120d7587b57763e3a8"
+  },
+  {
+    "module": "Mathlib.Analysis.Complex.Exponential",
+    "sha256": "dead766fb43f0de0d98ebb46f4cabc25d1d21e3e00f7dfee07f75e3a2ae748f4"
+  },
+  {
+    "module": "Mathlib.Analysis.Complex.ExponentialBounds",
+    "sha256": "42d800cbb58942eb9a648f8fe7b37ef2a3ca5a1d38fe1662ac816b8544cddb39"
+  },
+  {
+    "module": "Mathlib.Analysis.Real.Sqrt",
+    "sha256": "2fe25b99eee8ed6abe2c640c973778ef93990f04977c75895426fabe4f34cf2f"
+  },
+  {
+    "module": "Mathlib.Analysis.SpecialFunctions.Exp",
+    "sha256": "1a7b6980ff4f2eb0a965af8d9ce4f257e38e7ece149ae9db21651fb01db0be67"
+  },
+  {
+    "module": "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+    "sha256": "b3e1d9d203a964bd38a8a701a8f5eb1adf07d828294c80e572f673b68255ec3d"
+  },
+  {
+    "module": "Mathlib.Analysis.SpecialFunctions.Exponential",
+    "sha256": "af44ef6136e462f2b0c5004e193ace55de1e111927593126ceb71d1a290cb8b8"
+  },
+  {
+    "module": "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+    "sha256": "3573a8a7daf859eb549ebd0909338a38253b7e926cda30169945fe2ff2504c98"
+  },
+  {
+    "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+    "sha256": "ab49b92f2138f9aacc47d325d332154d6a89dd489996c2ca1532d9b379cc8ed2"
+  },
+  {
+    "module": "Mathlib.Data.BitVec",
+    "sha256": "e85c94b6d6536ad4731893d0a8e5a586372cf9dd119074ebff95e7d4abd6e5f5"
+  },
+  {
+    "module": "Mathlib.Data.ENNReal.BigOperators",
+    "sha256": "599f3f7ea7e50d4324146546ad9d8948696aa8788a4472568b7dc115b2823631"
+  },
+  {
+    "module": "Mathlib.Data.ENNReal.Inv",
+    "sha256": "24d37bd62f02856ec70548811db4f35fba0d02e807ea21500e0d9cedf88b6d9f"
+  },
+  {
+    "module": "Mathlib.Data.ENNReal.Real",
+    "sha256": "d67ec0d66fd62b8a56ee32e0f6a4772a176417544b55ee802b9f42dec3e51ab3"
+  },
+  {
+    "module": "Mathlib.Data.Fin.Basic",
+    "sha256": "34b1bcdadb5857ba6fcf2bb50711283a85087c45f37504b6c0ad48c1741b3db6"
+  },
+  {
+    "module": "Mathlib.Data.FinEnum",
+    "sha256": "41fa5e08ced5bd87914e3d63063d5eca40bdc3d3da5ca71d4a7a68a902ccb005"
+  },
+  {
+    "module": "Mathlib.Data.Finset.Card",
+    "sha256": "edd8cceabe354df48b891a4afb211a1201b9283ed9c274e226ac5b2855a4da0a"
+  },
+  {
+    "module": "Mathlib.Data.Finset.Pi",
+    "sha256": "806aab391d3d0f9a80bf9bf666c393982f42d5896bbf9e9a58c6a9943a83f1f7"
+  },
+  {
+    "module": "Mathlib.Data.Finset.Powerset",
+    "sha256": "667384a87b942d6084148a18e1e026c9243eb5e8334db6c996161a68b301897e"
+  },
+  {
+    "module": "Mathlib.Data.Finset.Prod",
+    "sha256": "5bf757030e3ca63a10eac3b6b9e2ef2e0235ee75692eedcbf4ef5d9581aeac0c"
+  },
+  {
+    "module": "Mathlib.Data.Finset.Sort",
+    "sha256": "986baabdae62034e85011aa69e51798b7cd3c93cdf7600e2a7b5794ccd898d1a"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.Basic",
+    "sha256": "deb60b12448ed0da3c47558f095bb38029c96b8df1be242df3a5c1f53e509e91"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.BigOperators",
+    "sha256": "b8e090b03ee21561d4a6b8467c161afac29ad8383d90926af40af15a95aa6105"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.Card",
+    "sha256": "486710e337f319d22837c09f3e565f22b5574a8d410251560c275c89bd8c5b40"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.CardEmbedding",
+    "sha256": "204dd3ed393b54c2038187196db496883f552f27505b2778452d515b69d4fffd"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.Fin",
+    "sha256": "d71958266a47a5ef416200c46786abcf31affc299c7ec6e55103da5bd60c810b"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.Pi",
+    "sha256": "55c681afa836ac6f76616566ed7f46042648ecf6e7fb0b6813acc120b8e5f539"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.Powerset",
+    "sha256": "9d9131c644f7bb8ed8611c90683dbe5287339cedb67d197b691c12a35a467ae1"
+  },
+  {
+    "module": "Mathlib.Data.Fintype.Prod",
+    "sha256": "bef38af97e89d7c55fed96860a30bbb07abb2f3e998a627a98a47b1b7f766096"
+  },
+  {
+    "module": "Mathlib.Data.List.GetD",
+    "sha256": "9bc639f3f3558eda1f8d79e2fc81142140dd331e9939e5065b867d85ee62bb79"
+  },
+  {
+    "module": "Mathlib.Data.Nat.Bitwise",
+    "sha256": "7050492b2eb9b02f34a4b1444fc99ca41d79b156e0a71c2666e08c2673d8ff5e"
+  },
+  {
+    "module": "Mathlib.Data.Nat.Choose.Basic",
+    "sha256": "22c84649f058ec8b797deb2e6284d57446aa135202f3e8b2452ad5f05176c8c7"
+  },
+  {
+    "module": "Mathlib.Data.Nat.Choose.Bounds",
+    "sha256": "9b9157ad63a831d7513416a0560d2aee170ce007db72a598decebaf804713426"
+  },
+  {
+    "module": "Mathlib.Data.Nat.Choose.Vandermonde",
+    "sha256": "bb0cf637cb42e6972242d25945fc506800d0373007f2c1c3c4419b61b3c1e64c"
+  },
+  {
+    "module": "Mathlib.Data.Nat.Factorial.Basic",
+    "sha256": "6f3f8d66d005425490bb7513c467a99d4c3e8c783809f421500b66d7a5f6d8cf"
+  },
+  {
+    "module": "Mathlib.Data.Nat.Notation",
+    "sha256": "fe111921609db0d70965cb16deeb5c308471ed3771eebef844f56af28be6a201"
+  },
+  {
+    "module": "Mathlib.Data.Rat.Cast.Order",
+    "sha256": "382a232e2d3ada99b7a25185e1c0920c894960414134a4686d3464bd5ff3d22d"
+  },
+  {
+    "module": "Mathlib.Data.Rat.Defs",
+    "sha256": "cc9632c1073ef110f7ea40d365b454da4d06b3d63f012255c358954f11c61c65"
+  },
+  {
+    "module": "Mathlib.Data.Rat.Lemmas",
+    "sha256": "82efb0a31713cec6f12f29d755386d05901126319704a54bbd80333726e2e2bd"
+  },
+  {
+    "module": "Mathlib.Data.Real.Basic",
+    "sha256": "559efb0e853f55be8ae0de97c10d22f58e7ed4b71a5e2e4c92bdfe764636b724"
+  },
+  {
+    "module": "Mathlib.Data.Set.Basic",
+    "sha256": "4a2f6eed0945fb682747aedc886921169ea65f388dadc359b4453327c586e55d"
+  },
+  {
+    "module": "Mathlib.Data.Set.Finite.Basic",
+    "sha256": "e180ee0c46e764dee5a47505d47eecd2a5a777cf17f7af934f5abf013a3ca4b6"
+  },
+  {
+    "module": "Mathlib.Data.Set.Function",
+    "sha256": "8536ff79fed9fc8feacc89d70317b079aac7e2683e6a65f631b9897223063c27"
+  },
+  {
+    "module": "Mathlib.Data.ZMod.Basic",
+    "sha256": "08fcfca016098813513f9728b64fa56c05747b1fd4721309a1e654345c8c7a9d"
+  },
+  {
+    "module": "Mathlib.Data.ZMod.Defs",
+    "sha256": "1dacb606eca3b8b3938c75e295f301de91cf9b1fe15923e485b342003229b61f"
+  },
+  {
+    "module": "Mathlib.FieldTheory.Finite.Basic",
+    "sha256": "72e50ab7bc95c43d9b315b85707c6bf5100b4f8b1aba30906c3f51804696089a"
+  },
+  {
+    "module": "Mathlib.Init",
+    "sha256": "fae39420364104aa658431391a5bf2d306c711beb27498ef044f4ef383c52340"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+    "sha256": "1886f90ac55ff4ab7ad975d4a3caf757c720c91cac6ee2ecb94075fb98540283"
+  },
+  {
+    "module": "Mathlib.LinearAlgebra.Vandermonde",
+    "sha256": "22c1639036b6845ac726120b9990513150538761ba9618889a0ec8887c50c982"
+  },
+  {
+    "module": "Mathlib.Logic.Equiv.Defs",
+    "sha256": "7fa81de85972e99c9ad6e1f6165265a7c941b7af66371b39a7fc2b3a0fb19074"
+  },
+  {
+    "module": "Mathlib.NumberTheory.LucasPrimality",
+    "sha256": "b7304a0268cfc8a35d735d4c2b073c2708288b6f8fc110a9f9d411332bbbfbb8"
+  },
+  {
+    "module": "Mathlib.Order.Interval.Finset.Nat",
+    "sha256": "6a37af5aa3ae7fc4697e3c718aab62c9dea8da782d7144296c4f0682087451cb"
+  },
+  {
+    "module": "Mathlib.Probability.Distributions.Uniform",
+    "sha256": "4aaf626e4e87326041b3c837179ed642ef893ba0a522a59bc5ff69d966481bf1"
+  },
+  {
+    "module": "Mathlib.RingTheory.MvPolynomial.Basic",
+    "sha256": "bbd7744bbf354a27eff679abb8737c1d6652e217886ec9f5a7fc360556853b24"
+  },
+  {
+    "module": "Mathlib.RingTheory.PowerSeries.Basic",
+    "sha256": "c285f20dc8df85df1fee003f61098b402883d3812e84bbbd182d9526e009b563"
+  },
+  {
+    "module": "Mathlib.Tactic",
+    "sha256": "f46e5ff43dc05c52d7d7b04275e3dd261f0190f4a7bae51d699d97914ff64feb"
+  },
+  {
+    "module": "Mathlib.Tactic.Abel",
+    "sha256": "dfa3c7c7f93c5b78ee25b89d4e5360d6e0c51487291adbdaede73d8828f7ae00"
+  },
+  {
+    "module": "Mathlib.Tactic.FieldSimp",
+    "sha256": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4"
+  },
+  {
+    "module": "Mathlib.Tactic.FinCases",
+    "sha256": "8f3dfc361bde73e4dfcb36faeb341849e935e7b4fd479776cdd79384bfaab469"
+  },
+  {
+    "module": "Mathlib.Tactic.IntervalCases",
+    "sha256": "222cc1500a2a0b65b6e1cb2da0ff051a85e34b22993cd5881c218a2c993bc22e"
+  },
+  {
+    "module": "Mathlib.Tactic.Linarith",
+    "sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+  },
+  {
+    "module": "Mathlib.Tactic.LinearCombination",
+    "sha256": "1d86ffa954ebec9523134d235223fb004c4b7a220ee1f13aac76bedbe986f74f"
+  },
+  {
+    "module": "Mathlib.Tactic.NormNum",
+    "sha256": "f6be00ff19229f44a6a58dff006a3896f6da3dee197d730fb566889c0c532843"
+  },
+  {
+    "module": "Mathlib.Tactic.NormNum.Prime",
+    "sha256": "bcff5a281e7603abaae8c3a3995c2c9a7019cfc35f6156736ebd2f276cf188c2"
+  },
+  {
+    "module": "Mathlib.Tactic.Positivity",
+    "sha256": "11440b335f1cd98c125aeae637daaf01c5c90386929d40a15db7bfeea47ace8a"
+  },
+  {
+    "module": "Mathlib.Tactic.Ring",
+    "sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+  },
+  {
+    "module": "ShrincsGolf",
+    "sha256": "3b153c32b4aa45406ecc3dd394b8aa017307778e3a5aa04831d1f4f7d5525a98"
+  },
+  {
+    "module": "ShrincsGolf.Parameters",
+    "sha256": "13c5f9627e1665e3f44f11cedf070ac8a45e6ce8229912f0cf3670d55d670c1b"
+  },
+  {
+    "module": "ShrincsGolf.Statements",
+    "sha256": "338d261439ae38a51eb960031e21636fafbde8b29cf06d4e38ecb5299b09327f"
+  },
+  {
+    "module": "VCVio.EvalDist.Expectation",
+    "sha256": "d27766d13273889e9b9b58f6ca04b9c6f91e9a5f21d3813f330e70d35b0970f7"
+  },
+  {
+    "module": "VCVio.OracleComp.Constructions.SampleableType",
+    "sha256": "2a4f910ed1c3f55a93eb7f2b059558213dbf909277951d0cb4a3a8515f485e03"
+  },
+  {
+    "module": "VCVio.OracleComp.ProbComp",
+    "sha256": "7701d0371494b96e65d1433042d2ccbb581383a093cfe85df9b6c128d19c38e2"
+  },
+  {
+    "module": "VCVio.OracleComp.QueryTracking.QueryBound",
+    "sha256": "20e86b124ca69cbae0276c1edf6c8747e9452958200d17b4cac587b2b65ec10f"
+  },
+  {
+    "module": "VCVio.OracleComp.QueryTracking.RandomOracle.Simulation",
+    "sha256": "c99ad7162e4b7c1c1c4a05c28835cd33f0e442cf19063df773cdb716d0a19ebc"
+  },
+  {
+    "module": "VCVio.OracleComp.QueryTracking.WriterCost",
+    "sha256": "f63a25f377b890918b6644422b4e25539fece3a9753ffb0f481186d209655c1d"
+  }
+]

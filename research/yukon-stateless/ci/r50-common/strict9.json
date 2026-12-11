@@ -1,0 +1,11 @@
+[
+  "ShrincsGolfCandidate.Match.Bind2Codec",
+  "ShrincsGolfCandidate.Match.Bind2Wire",
+  "ShrincsGolfCandidate.Match.Bind2Dec",
+  "ShrincsGolfCandidate.Match.NumParam",
+  "ShrincsGolfCandidate.Match.NumSheet",
+  "ShrincsGolfCandidate.Match.CodeWSplitDef",
+  "ShrincsGolfCandidate.Match.NumPrime",
+  "ShrincsGolfCandidate.Match.BudCount",
+  "ShrincsGolfCandidate.Match.BudCode"
+]

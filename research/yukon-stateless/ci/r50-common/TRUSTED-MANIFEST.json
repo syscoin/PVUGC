@@ -1,0 +1,416 @@
+{
+  "trusted_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+  "files": [
+    {
+      "path": ".github/workflows/benchmark.yml",
+      "git_blob": "aa681657fc23d981e0d872f88da00d53ee10ed2f",
+      "bytes": 2459,
+      "sha256": "7098ccca4764b571feb5ed6088e8455e01dfbaabd0e294cb20980edf3e7af15a"
+    },
+    {
+      "path": ".github/workflows/test-pr.yml",
+      "git_blob": "7a179faf3c87548c662a17bfb3a3362c577cdad8",
+      "bytes": 2584,
+      "sha256": "c461409d2c1a183869d0c2b2fb3c54b37d2afd5390cb35b253a1ba7fcb836fad"
+    },
+    {
+      "path": ".gitignore",
+      "git_blob": "ef2b223a2c79d99c03ea96af57de6390d19d0a8d",
+      "bytes": 148,
+      "sha256": "4035018f502614d9d889f5b0073e0a34c959b22632354c7bd9cf7170c4425317"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "a9274af9234c6088c31b860431a60a275c1ae83a",
+      "bytes": 1661,
+      "sha256": "03e8a9ee12fe3cb2cd435795706c89836d99f8dd85348e4384589240732f5f14"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "dc08187c8ffe5bb626e4e7bbc8d4f9c60c78839f",
+      "bytes": 5253,
+      "sha256": "02df77e2a839d19bdc5ad410a69f4163102f4b78d2ef4b5c15ef9cf46c508e58"
+    },
+    {
+      "path": "RULES.md",
+      "git_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28",
+      "bytes": 21201,
+      "sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c"
+    },
+    {
+      "path": "ShrincsGolf.lean",
+      "git_blob": "0800df8f0b28fd468770309ce890f49071f30d22",
+      "bytes": 30,
+      "sha256": "5fbb36b8bb4c92224a5d1d5eb84d75766e631e87ba02c2bab80ab8074e56069c"
+    },
+    {
+      "path": "ShrincsGolf/Oracle.lean",
+      "git_blob": "0de0df6332a5cd58c7fd394cdf2dafba661b0717",
+      "bytes": 2769,
+      "sha256": "4cccf4c8d50cce60cf8475ff339f52a47be976911918de5d7b324f197e620bc7"
+    },
+    {
+      "path": "ShrincsGolf/Parameters.lean",
+      "git_blob": "ec57e1684d81fe2cff2bffc4921e2c4063132110",
+      "bytes": 3327,
+      "sha256": "38907d68f0dd57675f6bf740055b67f5890e314da0b06b140d24042d43d09481"
+    },
+    {
+      "path": "ShrincsGolf/Programs.lean",
+      "git_blob": "07ba9207c3d721cb426bb3048ff80e2725ce3564",
+      "bytes": 4771,
+      "sha256": "1128aac1e0f4e797e56e68ad065c0e7bc4662d5d8c82972ee52d365ce09290e1"
+    },
+    {
+      "path": "ShrincsGolf/Riscv.lean",
+      "git_blob": "27603b5a72121a17122bd29af7232811fc5fa5e0",
+      "bytes": 9697,
+      "sha256": "f9e9058359898cbe07de6a32a4ddc65d1708e1535347d4d3e913efb4f55d69c2"
+    },
+    {
+      "path": "ShrincsGolf/Security.lean",
+      "git_blob": "ecb891f65eee1b29b975f8ec61e4f56a34a479e2",
+      "bytes": 5210,
+      "sha256": "d9fdae9070286f845f71c4cd495a970dd04c1d9d369b64ed1eb03a8a550b6a00"
+    },
+    {
+      "path": "ShrincsGolf/Statements.lean",
+      "git_blob": "28b7b92535a014e1eb25cb839855650f8abd66ea",
+      "bytes": 4383,
+      "sha256": "06e93637254be1fce15c1c6482d94926ee0df727ab828ba7ded64762ccc68f1a"
+    },
+    {
+      "path": "ShrincsGolfTests.lean",
+      "git_blob": "c5e893627308414788706aa7c51580dd1b2135f6",
+      "bytes": 24370,
+      "sha256": "59fd2f8b3a90e82652ff5f32a520b637413a924ff338ee3ca2d5278926346032"
+    },
+    {
+      "path": "ShrincsGolfTests/ProgramSize.lean",
+      "git_blob": "fc0e407ea99da25d7e7b324841d747fbfa0a2666",
+      "bytes": 954,
+      "sha256": "bde7ad7cfb02c6bd6508dd8e798964de8d3935dc8de3ba44b5fae10bd233127d"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "git_blob": "5e353409e4c2a07cc5267348ed1f57adeb3af188",
+      "bytes": 895,
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    },
+    {
+      "path": "benchmark.json",
+      "git_blob": "b7ca3e37f0b84714f7f493faa6085ba60a82e551",
+      "bytes": 798,
+      "sha256": "4f5e7dfaeb9964c517660e1b403cb53a021567d2700455b6ca572eba9811388e"
+    },
+    {
+      "path": "lake-manifest.json",
+      "git_blob": "d2e9a684769236af556b0e9d5a531da5c7f26786",
+      "bytes": 5825,
+      "sha256": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996"
+    },
+    {
+      "path": "lakefile.lean",
+      "git_blob": "15b34f9299e01d76d57c16f8671cfa0bb4cf90b4",
+      "bytes": 534,
+      "sha256": "577d22515c002ad3f1d72a5a0050e9f3d43fe342ab5d7af375bf1d03e897e7ea"
+    },
+    {
+      "path": "lean-toolchain",
+      "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "bytes": 25,
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "path": "licenses/Apache-2.0.txt",
+      "git_blob": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "scripts/blacksmith.sh",
+      "git_blob": "6a31281c538e2a1b0c6fffe75250e225de0f7fdb",
+      "bytes": 4016,
+      "sha256": "4f06d86460d450eea0abb0971cdedd2f3b711c4becdfded13707ccb8b6fed257"
+    },
+    {
+      "path": "scripts/run.py",
+      "git_blob": "aa8ca2393cdd109e05fe7baef560cfd311f772b9",
+      "bytes": 2104,
+      "sha256": "9cba7b5cb63d52e8b7bcbc590ecc2af093f4a0ef1f63152bd6d8cac76b924ea8"
+    },
+    {
+      "path": "scripts/setup.sh",
+      "git_blob": "828dc4677354cb479010cf424c69d542c013fd78",
+      "bytes": 684,
+      "sha256": "d0ebd62d6add03b9acd8bde21ab7a0f73f809b98fbda1e8f24f668361b041002"
+    },
+    {
+      "path": "scripts/vm-setup.sh",
+      "git_blob": "119a26c68f97071959df6882ae64d05a750b53b7",
+      "bytes": 869,
+      "sha256": "4761f51941ba7b157e15d05d4031154a76ee0470a5d88460f8f88ffeab0504a4"
+    },
+    {
+      "path": "verifier/Challenge.lean.in",
+      "git_blob": "5713f4a206a57a48af216bd641abfab87f152c02",
+      "bytes": 692,
+      "sha256": "76c768cac538eb80119a2051acf68dbbc0ca3224eb329bdf9dfcbd040b92d199"
+    },
+    {
+      "path": "verifier/check_submission.py",
+      "git_blob": "637415c7a4844c55c794ffa015e5e547d0171b29",
+      "bytes": 7207,
+      "sha256": "421e7333407b8298d80257d354b3d0c5b26474ee303134e71e1fc2048842636f"
+    },
+    {
+      "path": "verifier/comparator.json",
+      "git_blob": "920bc6969cd1c70a0143bb610cae4d3f138d91eb",
+      "bytes": 462,
+      "sha256": "7730dff5cda8ac04e438ac0f258bca5a08c83e261079798030966bab308ac53a"
+    },
+    {
+      "path": "verifier/fetch.py",
+      "git_blob": "73e21126d8e26f6ff5caac9f363bef8fdc423e9b",
+      "bytes": 5797,
+      "sha256": "cb6cf879fc7b7169a41d5d03bfd7415cbb5939d8a4172de01bc32d38a0d66131"
+    },
+    {
+      "path": "verifier/linux_exec.py",
+      "git_blob": "ef7845e31dddb6261dbbc8806a99f692484eade4",
+      "bytes": 3152,
+      "sha256": "f42763851a75c0bffd4d08ad8c86e233b89b6d714c85bc90401bca6cbf6cbf72"
+    },
+    {
+      "path": "verifier/promotion.py",
+      "git_blob": "f285041469b63b51da07eb109f83cb0c191034f7",
+      "bytes": 872,
+      "sha256": "77de182afe62a7c22cf8909986c53be6fb4b3f11d832dc9e22d93f03387af8d8"
+    },
+    {
+      "path": "verifier/setup_tools.sh",
+      "git_blob": "dca25bed52be48e9c70750ffcb466df6b9c9d97a",
+      "bytes": 3941,
+      "sha256": "42ab58b4d8cdf07fdcdad5899bc615c9d43037c726ef292e9e9ba153c477c042"
+    },
+    {
+      "path": "verifier/tests/test_interface.py",
+      "git_blob": "615fe62331a10b0920428f1598b91298ff465b73",
+      "bytes": 2544,
+      "sha256": "c54a2c924a33fbb04ab0046f991c81cc50a5ad4ead498a45177fa867e267fc1b"
+    },
+    {
+      "path": "verifier/tests/test_policy.py",
+      "git_blob": "a36d1cd3037723aa989a669e4ae86fd2899d3ef6",
+      "bytes": 5910,
+      "sha256": "28037ffde77ea99a0e75ae4cdd36266455f474862c9e87e03b12b137a145d726"
+    },
+    {
+      "path": "verifier/tests/test_promotion.py",
+      "git_blob": "cf2b0dff12d9a3a6fa804641b8bbf59df04e623c",
+      "bytes": 4502,
+      "sha256": "ae2e78a7fb0c010bf2eb0f48823aeafbd6b0b073022b585d3062dd809df44b58"
+    },
+    {
+      "path": "verifier/verify.py",
+      "git_blob": "ead7062e11cc0bd7745d1b18a6461ba9374df337",
+      "bytes": 13662,
+      "sha256": "c555299d426b450798a53ad7ead3de2e354a43d647f3be0c92bba3cd93d74c0a"
+    }
+  ],
+  "dependencies": {
+    "version": "1.2.0",
+    "packagesDir": ".lake/packages",
+    "packages": [
+      {
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "name": "mathlib",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "v4.33.1",
+        "inherited": true,
+        "configFile": "lakefile.lean"
+      },
+      {
+        "url": "https://github.com/Verified-zkEVM/PolyFun.git",
+        "type": "git",
+        "subDir": null,
+        "scope": "",
+        "rev": "2348446013d72990237232444e656955f85f97c9",
+        "name": "PolyFun",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "2348446013d72990237232444e656955f85f97c9",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/quangvdao/loom2",
+        "type": "git",
+        "subDir": null,
+        "scope": "",
+        "rev": "2f65f311fae959c302586b07aa45390999b935d4",
+        "name": "loom2",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "2f65f311fae959c302586b07aa45390999b935d4",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/plausible",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+        "name": "plausible",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/LeanSearchClient",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+        "name": "LeanSearchClient",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/import-graph",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+        "name": "importGraph",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/ProofWidgets4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+        "name": "proofwidgets",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.lean"
+      },
+      {
+        "url": "https://github.com/leanprover-community/aesop",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+        "name": "aesop",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "master",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/quote4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+        "name": "Qq",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "master",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/batteries",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+        "name": "batteries",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/dtumad/cslib.git",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover",
+        "rev": "268b2bb36c7ac161f3a95f97d5946097befcfdd1",
+        "name": "cslib",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "268b2bb36c7ac161f3a95f97d5946097befcfdd1",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover/lean4-cli",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover",
+        "rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+        "name": "Cli",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "v4.33.0",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/dhsorens/lean-sail",
+        "type": "git",
+        "subDir": null,
+        "scope": "",
+        "rev": "8d57a8b537f1a4e7cdf558c3d87a79f453bf3817",
+        "name": "Sail",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "8d57a8b537f1a4e7cdf558c3d87a79f453bf3817",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/Verified-zkEVM/riscv-zkvm",
+        "type": "git",
+        "subDir": null,
+        "scope": "",
+        "rev": "4634e41b229da4256e4a1f1688b94133fffa4af0",
+        "name": "\u00abriscv-zkvm\u00bb",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "4634e41b229da4256e4a1f1688b94133fffa4af0",
+        "inherited": false,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/Verified-zkEVM/VCVio",
+        "type": "git",
+        "subDir": null,
+        "scope": "",
+        "rev": "25f26bfee60d6700644eb1a69f091091948f15da",
+        "name": "VCVio",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "25f26bfee60d6700644eb1a69f091091948f15da",
+        "inherited": false,
+        "configFile": "lakefile.lean"
+      }
+    ],
+    "name": "ShrincsGolf",
+    "lakeDir": ".lake",
+    "fixedToolchain": false
+  }
+}

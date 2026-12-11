@@ -1,0 +1,73 @@
+{
+  "status": "REVIEW_READY_COMPLETE_DETACHED_CHUNKS_NO_REF_OR_JOB_CREATED",
+  "package_destination": "research/yukon-stateless/ci/r50-common",
+  "workflow_destination": ".github/workflows/yukon-public-common.yml",
+  "branch": "ci/yukon-r42-verify-20261210",
+  "expected_branch_head": "8ee4aa8c301f68995f35181553389af482ee4f39",
+  "files": [
+    {
+      "path": "run_public_common.py",
+      "bytes": 20076,
+      "sha256": "10d5b5f5a4b11d879727b68d3b741c3c60ce31642ef5996bf8ab34f065468442"
+    },
+    {
+      "path": "yukon-public-common.yml",
+      "bytes": 49307,
+      "sha256": "d6f13bae7c5d40a26abf63fb0fb2da4dc7ceca937b091b315d4354be4b5f4e8d"
+    },
+    {
+      "path": "CLOSURE-809.json",
+      "bytes": 405773,
+      "sha256": "f844107e7d4da6157d5a9ca0ca240d605e15273e132b46503db871bd59a7781e"
+    },
+    {
+      "path": "SEED-MANIFEST.json",
+      "bytes": 597302,
+      "sha256": "d407de0b37faee2bdeb9a864a6e7cdfa8ea7a126f806edb28bf54bac49cbadec"
+    },
+    {
+      "path": "EXTERNAL-IMPORTS.json",
+      "bytes": 13508,
+      "sha256": "4bab389d11009b80669e60ab6fdb1b83bbfe823e5e625eacd1436917ee8cda5b"
+    },
+    {
+      "path": "TRUSTED-MANIFEST.json",
+      "bytes": 14352,
+      "sha256": "056a370e9502c5e8ee29eb6acd2af62c9590b64079b9d6a3fa1996f953d3dc99"
+    },
+    {
+      "path": "strict9.json",
+      "bytes": 379,
+      "sha256": "c49f029989c24fdaf8e18d3038dc6262eb9f4e0110701f77da387b961fc9bf96"
+    },
+    {
+      "path": "PREBUILD-PLAN.md",
+      "bytes": 8296,
+      "sha256": "b488e69b3651ee9a0c53bbaa646ca1735c1ddb44d1baf124e51dd333479264e4"
+    },
+    {
+      "path": "SEED-CHUNKS.json",
+      "bytes": 40343,
+      "sha256": "c1cb0121f3d9337f8e99c6de724accbcc034a86a9324efa56d74c7eb1f595bcb"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 895,
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    }
+  ],
+  "chunk_manifest_pending": false,
+  "private_engine_included": false,
+  "credential_required": false,
+  "dispatched": false,
+  "detached_seed_chunks": 117,
+  "chunk_content_independently_reverified": true,
+  "redistribution_notices_pinned": true,
+  "source_headers_unchanged": true,
+  "seed_archive_unchanged": true
+}
