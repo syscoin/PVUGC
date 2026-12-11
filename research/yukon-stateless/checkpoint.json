@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "r66_full_q2_q6_screen_complete_820_pending_overtaken",
+  "phase": "r67_variable_width_screen_complete_820_pending_overtaken",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -528,8 +528,8 @@
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
   "next_step": {
-    "kind": "variable_width_structural_screen",
-    "action": "Derive variable-modulus class transition and compare partial width schedules by exact direct q2-q6 penalty per signing work refunded; maintain #820 and inspect official receipt. No new expensive marginal qualification.",
+    "kind": "structural_verifier_cost_screen",
+    "action": "Use common mask 15360 and 16256 to recompute exact signing search/exponential moment and whole adaptive pair/path/firewall bounds only if a new verifier primitive first clears the 73-compression necessary deficit for nominal S2742; otherwise pivot to structurally cheaper disclosure. Keep PR820 immutable and inspect official receipt.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -605,7 +605,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "7b27b5e53024580a11dc92f0eb46dbcb768742ab",
+  "previous_verified_checkpoint": "a6c36d3b255c9107336897132703b6171cf676e5",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -6533,5 +6533,44 @@
       }
     ],
     "qualification": "diagnostic only"
+  },
+  "r67_variable_width": {
+    "path": "research/yukon-stateless/runs/20261211T2000Z-r67-variable-width-9f3c/",
+    "status": "completed_unqualified",
+    "source_blob": "45b46ce9f27fcc1cedbb6111bfc0c07e88999a3e",
+    "verified_baseline": {
+      "pr": 815,
+      "S": 2758,
+      "A": 19030,
+      "C": 551600,
+      "score": 185086265942,
+      "contract": "9b239789fd90ddce6308da8ccabe72149211d764"
+    },
+    "official820": "benchmark in progress, dispatch-only; A19300 is 270 bytes behind",
+    "profiles_q2": 98304,
+    "distinct_width_schedules": 16384,
+    "transition_checks": 3932160,
+    "backward_dp_ops": 3490325,
+    "selected_masks": 63,
+    "selected_multi_profiles": 1890,
+    "anchor_checks": 30,
+    "uniform_schedule": {
+      "mask": 15360,
+      "half_width_rounds": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "initial_U": "unchanged 16/32/64",
+      "construction_refund": 123904,
+      "worst_q2_bits": 0.2103198196489302,
+      "worst_q6_bits": 1.0570484112818122
+    },
+    "new_candidate": false,
+    "proof": false,
+    "upload": false,
+    "artifact_commit": "a6c36d3b255c9107336897132703b6171cf676e5",
+    "next": "Use common mask 15360 and 16256 to recompute exact signing search/exponential moment and whole adaptive pair/path/firewall bounds only if a new verifier primitive first clears the 73-compression necessary deficit for nominal S2742; otherwise pivot to structurally cheaper disclosure. Keep PR820 immutable and inspect official receipt."
   }
 }

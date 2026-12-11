@@ -1,13 +1,39 @@
 {
-  "status": "active",
-  "baseline": "69d7717e670c7dda688472f9ea8709ff713849e5",
-  "contract": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
-  "promoted_claim": {
+  "path": "research/yukon-stateless/runs/20261211T2000Z-r67-variable-width-9f3c/",
+  "status": "completed_unqualified",
+  "source_blob": "45b46ce9f27fcc1cedbb6111bfc0c07e88999a3e",
+  "verified_baseline": {
+    "pr": 815,
     "S": 2758,
     "A": 19030,
-    "C": 551600
+    "C": 551600,
+    "score": 185086265942,
+    "contract": "9b239789fd90ddce6308da8ccabe72149211d764"
   },
-  "existing_PR": 820,
-  "plan": "Derive variable-width owner transition using exact 2-adic valuations, verify finite transition law for both widths and radix choices, screen selective width schedules for direct q2 coverage; retain only provisional owner-round refund proxy, no security/cost claim. Check q2 against R65/R66. No new expensive proof or duplicate submission.",
-  "next": "Read actual signing-budget model; execute deterministic exact screen; publish results."
+  "official820": "benchmark in progress, dispatch-only; A19300 is 270 bytes behind",
+  "profiles_q2": 98304,
+  "distinct_width_schedules": 16384,
+  "transition_checks": 3932160,
+  "backward_dp_ops": 3490325,
+  "selected_masks": 63,
+  "selected_multi_profiles": 1890,
+  "anchor_checks": 30,
+  "uniform_schedule": {
+    "mask": 15360,
+    "half_width_rounds": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "initial_U": "unchanged 16/32/64",
+    "construction_refund": 123904,
+    "worst_q2_bits": 0.2103198196489302,
+    "worst_q6_bits": 1.0570484112818122
+  },
+  "new_candidate": false,
+  "proof": false,
+  "upload": false,
+  "artifact_commit": "a6c36d3b255c9107336897132703b6171cf676e5",
+  "next": "Use common mask 15360 and 16256 to recompute exact signing search/exponential moment and whole adaptive pair/path/firewall bounds only if a new verifier primitive first clears the 73-compression necessary deficit for nominal S2742; otherwise pivot to structurally cheaper disclosure. Keep PR820 immutable and inspect official receipt."
 }

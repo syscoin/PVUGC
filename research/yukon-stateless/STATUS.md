@@ -1,5 +1,9 @@
 # Current research status
 
+## R67 — selective owner widths (completed, unqualified)
+
+#815 verified/promoted S2758/A19030/C551600, score185086265942, contract9b239789fd90ddce6308da8ccabe72149211d764. #820 remains pending, 270 bytes behind. 3,932,160 variable-transition checks, 98,304 exact q2 profiles, 1,890 selected q2–q6 profiles; all30 R66 anchors agree. Halve only rounds11–14, keep initial U: refund123904 construction compressions, worst q6 direct penalty1.05705 bits. Conditional funding exceeds prior112128 minimum, but at least73 other verification calls must be removed for nominal S2742. No full security/cost proof, new candidate or upload. [Report](runs/20261211T2000Z-r67-variable-width-9f3c/REPORT.md).
+
 ## R66 — full q2–q6 direct coverage (completed, unqualified)
 
 #815 verified/promoted S2758/A19030/C551600, score185086265942. #820 A19300 remains pending, 270 bytes behind; #822 A18630 dispatch-only. 9400 grouped terms, 57912474 coefficient transitions, 40 tiny-book exhaustive checks and 90 exact R65 prefix comparisons. All 30 full profiles complete; q6 half-width penalty 5.439–5.545 bits (range across routes; see report). No smaller candidate, certificate or submission. Next screen partial-width schedules and actual refund. [Report](runs/20261211T1858Z-r66-full-multidisclosure-4e91/REPORT.md).
