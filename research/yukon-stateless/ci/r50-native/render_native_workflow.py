@@ -72,6 +72,8 @@ jobs:
           sudo cp -a contract "$PROJECT"
           sudo tar --zstd -xf .cache/trusted.tar.zst -C /srv
           sudo chown -R "$(id -u):$(id -g)" /srv/sig "$PROJECT"
+          cp "$GITHUB_WORKSPACE/research-checkout/.github/workflows/yukon-public-common.yml" "$COMMON_PACKAGE/yukon-public-common.yml"
+          printf '%s  %s\\n' '8d9dd3717b85faf0f13bdf83eab92cc45160a7c6aab78dae8435f20ea899da75' "$COMMON_PACKAGE/yukon-public-common.yml" | sha256sum --check --status
           python3 -m py_compile "$PACKAGE/run_native_proofs.py" "$PACKAGE/fetch_common_inputs.py"
           test "$(git -C "$PROJECT" rev-parse HEAD)" = 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
           git -C "$PROJECT" diff --exit-code HEAD

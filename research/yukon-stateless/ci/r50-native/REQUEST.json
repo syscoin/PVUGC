@@ -242,12 +242,12 @@
       "sha256": "f5319e20340ecfd692b75736bf68a3226178e296279ccd47f5ae9861d98ab291"
     },
     "yukon-native-components.yml": {
-      "bytes": 45245,
-      "sha256": "9242df7f2e2021fb1557c34f885eaa05afc8b33bfdba48da8c738a1b084eae64"
+      "bytes": 45546,
+      "sha256": "6f6545122891edc8c39e45afef3fcb8d3b27c56718a70cddd952b28ea817e0e1"
     },
     "render_native_workflow.py": {
-      "bytes": 7899,
-      "sha256": "d07e89422926c08bcbf72063f947c1f42e9b497bad054eca713cd4689f101cae"
+      "bytes": 8201,
+      "sha256": "3aca056f143d2f761b06a4e219eedd9c024d1dccab762d911bb092c340b7923d"
     },
     "freeze_native_request.py": {
       "bytes": 5161,
