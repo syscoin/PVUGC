@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:54:00Z",
+  "updated_at": "2026-12-11T08:05:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -48,13 +48,6 @@
         "C": 551600,
         "verified": false,
         "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
-      },
-      {
-        "pr": 812,
-        "S": 2758,
-        "A": 19536,
-        "C": 551600,
-        "verified": false
       },
       {
         "pr": 809,
@@ -114,7 +107,7 @@
   ],
   "next_step": {
     "kind": "material_candidate_qualification",
-    "action": "Complete exact native engine, decoder and every-access memory invariants; compose the existing full security certificate; inspect active R42 receipt without duplicate jobs; submit through authorized CI only after exact qualification gates pass.",
+    "action": "Finish the exact guest and VM2 proof components, compose the full security certificate, run exact Solution/type/axiom/source-policy gates, then use the authorized normal CLI route for hosted official verification. Prepare a reusable public common-proof job after confirmed retirement of obsolete R43.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2161,7 +2154,16 @@
       "official": "not submitted",
       "last_observed": "2026-12-11T05:31:04Z"
     },
-    "next": "Inspect R43 exact verifier and R42/R39/#792, repair genuine diagnostics, complete exact five-export axiom audit, source policy and full certificate; refresh live floor before authenticated Yukon submission."
+    "next": "Inspect R43 exact verifier and R42/R39/#792, repair genuine diagnostics, complete exact five-export axiom audit, source policy and full certificate; refresh live floor before authenticated Yukon submission.",
+    "r50_retirement": {
+      "run": 48669512933,
+      "head": "4bc43f08829af82402b110fe9a36d5bb163cc9e2",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "observed_utc": "2026-12-11T08:04:18Z",
+      "reason": "Obsolete S2759 candidate cannot beat live S2758; frozen workflow exports no reusable candidate proof cache. Retired through normal GitHub UI before a replacement public common-proof prebuild.",
+      "new_candidate_unaffected": true
+    }
   },
   "r44": {
     "status": "source_composition_complete_unqualified",
@@ -2384,8 +2386,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T07:54:00Z",
-    "progress": "Live #804 is now accepted/promoted at S2758/A20140; the frozen A19300 claim remains840 bytes smaller (324 inherited from809 and516 ours). Exact VM2 proof work continues without rebasing. The first10 VM2 modules/105 axiom checks passed; three source-only guest JAL proof-literal corrections are staged while the owned worker finishes independent tree/search modules. The current accepted800 keygen was empirically reproduced against guest andVM2; it is now a historical baseline receipt. Complete final qualification and upload remain pending.",
+    "heartbeat_utc": "2026-12-11T08:05:00Z",
+    "progress": "The exact accepted #804 keygen has now been empirically reproduced against frozen VM2: all 394,241 ordered SHA-256 queries and the public key agree for seed 50. Candidate S2758/A19300 remains 840 program bytes below verified #804 (324 inherited and 516 ours), with no signature reduction. Ten exact VM2 components passed 116 distinct allowed-axiom audits, including 11 axiom-free declarations; the earlier count105 omitted those 11 lines. The guest dependency worker continues, with 69 completed normal-Lake modules durably preserved. Full Solution, final audit, official verification and submission remain pending.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone6.zip",
       "sha256": "60463fdf881a675440f27631032f5009736d6e11f956d6786dfb860b832ab777",
@@ -2454,7 +2456,8 @@
         "721eb1ef768d7a80b1fe85584948f258de0e18c6",
         "26273f9897b5d91d2666749a83a4d6a90273eb1e",
         "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
-        "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0"
+        "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+        "3dc6b80aaa36d7f705ade67877332897bd537c56"
       ],
       "observed_utc": "2026-12-11T07:20:00Z"
     },
@@ -2466,14 +2469,16 @@
       "full_solution": false
     },
     "vm2_initial_components": {
-      "status": "10_modules_passed_105_allowed_axiom_audits",
+      "status": "10_modules_passed_116_allowed_axiom_audits",
       "whole_vm2_certificate": false,
       "normalizer_memory_v1": "failed_one_memory_frame_goal",
-      "normalizer_memory_v2": "source_fix_queued"
+      "normalizer_memory_v2": "source_fix_queued",
+      "distinct_audited_declarations": 116,
+      "axiom_free_declarations": 11
     },
     "guest_core": {
       "status": "partial_real_passes_then_exact_proof_literal_failure",
-      "completed_new_modules": 52,
+      "completed_new_modules": 69,
       "three_source_only_relocations": [
         {
           "module": "TreeLeafFieldPoly",
@@ -2502,11 +2507,11 @@
       "whole_certificate": false
     },
     "guest_compiled_recovery": {
-      "filename": "peer-partial-normal-cache-20261211T074252Z.tar.zst",
-      "sha256": "d27b130dfea73155529647957609a275e7ffb23693a3b9ccdc419192dce44ae2",
-      "bytes": 39522258,
-      "completed_modules": 55,
-      "members_verified": 447,
+      "filename": "peer-partial-normal-cache-20261211T075544Z.tar.zst",
+      "sha256": "12905bd62b5bab79e25b744ddb77d6e7628e7fcc0236a099e68646c254119a63",
+      "bytes": 42577626,
+      "completed_modules": 69,
+      "members_verified": 559,
       "genuine_normal_lake_traces": true,
       "source_object_import_stability_checked": true,
       "saved": true,
@@ -2569,7 +2574,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "planning_and_overlap_audit_only_no_job_dispatched",
+      "status": "concrete_workflow_and_seed_preparation_no_job_dispatched",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2577,8 +2582,34 @@
       "guest_only_modules_excluded": 101,
       "local_source_matching_objects": 150,
       "absent_modules": 624,
-      "active_r43_comparison_pending": true,
-      "no_secrets_or_private_engine": true
+      "active_r43_comparison_pending": false,
+      "no_secrets_or_private_engine": true,
+      "identical_r43_source_files": 696,
+      "identical_r43_transitive_closures": 567,
+      "missing_compatible_modules_in_r43_scope": 426,
+      "r43_retired": true
+    },
+    "baseline_keygen_reproduction_804": {
+      "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+      "oracle": "sha256",
+      "seed": 50,
+      "queries": 394241,
+      "hash_compressions": 394241,
+      "public_key": "b09f5816327980f9a42c3b1f02021f58",
+      "baseline_cycles": 73908357,
+      "vm2_cycles": 548676261,
+      "ordered_queries_and_public_output_equal": true,
+      "all_ram_compared": false,
+      "scope": "actual independent empirical keygen replay; not full certificate rebuild or official verification"
+    },
+    "r43_retirement": {
+      "run": 48669512933,
+      "head": "4bc43f08829af82402b110fe9a36d5bb163cc9e2",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "observed_utc": "2026-12-11T08:04:18Z",
+      "reason": "Obsolete S2759 candidate cannot beat live S2758; frozen workflow exports no reusable candidate proof cache. Retired through normal GitHub UI before a replacement public common-proof prebuild.",
+      "new_candidate_unaffected": true
     }
   },
   "historical_active_fields_before_r50": {
