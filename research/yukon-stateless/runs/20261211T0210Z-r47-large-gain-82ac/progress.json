@@ -1,18 +1,28 @@
 {
   "schema_version": 1,
   "run_id": "20261211T0210Z-r47-large-gain-82ac",
-  "phase": "large_gain_research_and_reuse_audit",
-  "status": "active",
-  "source_head": "32ea35fd974dc3a4f528f69ed8f3733edf20b90f",
-  "heartbeat_utc": "2026-12-11T02:15:00Z",
+  "status": "complete_scoped_screen",
+  "phase": "material_improvement_research",
+  "started_source_head": "32ea35fd974dc3a4f528f69ed8f3733edf20b90f",
+  "initial_plan_commit": "e1c7d60815db1f62807f4e50de98a5267db299eb",
+  "heartbeat_utc": "2026-12-11T02:23:47Z",
   "owner": "/root",
-  "partitions": [
-    "upstream_workflow:source_reuse",
-    "submission_sanity:implementation_and_frontier",
-    "structural_search:signature_co_design",
-    "root:durable_strategy_and_quantified_selection"
-  ],
-  "next_checkpoint": "Publish source-reuse evidence and initial quantitative experiment.",
-  "requires_live_process": false,
-  "expensive_jobs_started": []
+  "completed": {
+    "provenance": "exact later payload/offset match; transfer and intent unresolved",
+    "ordered_cap_profiles": 123,
+    "exact_tiny_crosschecks": 8,
+    "outer_six_call_allocations": 84,
+    "free_weight_seed": 0,
+    "free_weight_restarts": 12,
+    "program_instruction_roundtrips": {
+      "keygen": 941,
+      "sign": 2584,
+      "verify": 1151
+    }
+  },
+  "new_qualified_candidate": false,
+  "new_official_submission": false,
+  "expensive_jobs_started": [],
+  "next_action": "Joint owner/topology/load structural screen for48-byte objective; independent fully-costed keygen engine887-byte gate. Fixed-codebook weights alone did not pass the local diagnostic.",
+  "requires_live_process": false
 }

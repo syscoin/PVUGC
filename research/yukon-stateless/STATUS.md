@@ -1,8 +1,10 @@
 # Current research status
 
-## R47 — material improvement priority (active)
+## R47 — material improvement directive and completed first screens
 
-The user requested larger creative gains. The scheduled research directive now prioritizes whole signature elements and substantial new program reductions, stops repeated two-byte ports to each leader, and retains smaller drafts as maintenance work. Three independent partitions are inspecting provenance, current construction limits and structural co-design. No new verified candidate is claimed. [Plan](runs/20261211T0210Z-r47-large-gain-82ac/PLAN.md).
+The scheduled task now prioritizes whole signature elements and substantial new program reductions, ending repeated two-byte ports. The read-only provenance audit finds #799's exact payload/token match and #804's matching prefix technique; transfer and intent remain unresolved, with no visible credit in the checked record. #790 is verified S2758/A37944; #804 claims S2758/A20140 and remains pending. Our #792 failed official verification and never scored.
+
+New work: 123 local cap profiles, eight exact tiny checks, all 84 six-call outer allocations, 12 seeded free-weight runs plus a joint diagnostic, and all-word semantic-codec roundtrips on #804. The nominal 48-byte round-deletion objective needs joint owner/topology/load changes; fixed-book weight-only repairs did not pass even the local diagnostic. A conditional 500-byte keygen saving needs a complete runtime engine within 887 bytes; no interpreter or net saving exists. No new complete proof, accepted result, upload or expensive job. [Report and precise continuation](runs/20261211T0210Z-r47-large-gain-82ac/REPORT.md).
 
 ## R46 — verified #790 zero-suffix trim (draft)
 

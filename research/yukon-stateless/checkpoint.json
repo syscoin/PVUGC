@@ -1,18 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:15:00Z",
+  "updated_at": "2026-12-11T02:23:47Z",
   "run_id": "runs/20261211T0210Z-r47-large-gain-82ac",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "large_gain_research_and_reuse_audit",
-  "active_research_run": {
-    "run_id": "20261211T0210Z-r47-large-gain-82ac",
-    "owner": "/root",
-    "status": "active",
-    "heartbeat_utc": "2026-12-11T02:15:00Z"
-  },
+  "phase": "material_improvement_screens_complete",
+  "active_research_run": null,
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
@@ -122,8 +117,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "large_gain_screen",
-    "action": "Read R47 plan and publish exact structural screen; preserve maintenance drafts and existing jobs.",
+    "kind": "material_improvement_construction",
+    "action": "Joint owner/topology/load screen before whole proof work; independent complete keygen engine sizing. Preserve maintenance evidence, avoid stale marginal builds, refresh official and pending frontier.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -140,10 +135,10 @@
     ]
   },
   "current_search": {
-    "partition": "R47 material signature/program improvement",
-    "active_owner": "20261211T0210Z-r47-large-gain-82ac",
-    "status": "active",
-    "next_cursor": "Quantified structural screen plus source reuse evidence; no more repeated two-byte ports."
+    "partition": "R47 joint signature topology/load redesign; conditional keygen interpreter",
+    "active_owner": null,
+    "status": "restartable_screen_checkpoint",
+    "next_cursor": "Follow R47 REPORT.md. Fixed-book weighting alone was screened out. Structural target about48bytes; full-security/digest/moment gates unproved. Keygen engine mustfit887bytes for500netbytes beyondpending#804."
   },
   "current_proof": {
     "id": "R38",
@@ -2293,9 +2288,29 @@
   },
   "r47": {
     "run": "runs/20261211T0210Z-r47-large-gain-82ac",
-    "status": "active",
+    "status": "complete_scoped_screen",
+    "report": "research/yukon-stateless/runs/20261211T0210Z-r47-large-gain-82ac/REPORT.md",
     "user_priority": "material_improvement",
     "verified_gain": false,
-    "plan": "research/yukon-stateless/runs/20261211T0210Z-r47-large-gain-82ac/PLAN.md"
+    "new_qualified_candidate": false,
+    "structural_target_bytes": 48,
+    "structural_status": "component savings and necessary cost arithmetic only; fixed-codebook local repair failed; full graph security open",
+    "cap_profiles": 123,
+    "tiny_checks": 8,
+    "outer_allocations": 84,
+    "free_weight_restarts": 12,
+    "program_baseline_pr": 804,
+    "program_baseline_A": 20140,
+    "program_baseline_verified": false,
+    "keygen_container_bytes": 2377,
+    "keygen_engine_max_bytes_for_500_saving": 887,
+    "net_program_gain_achieved": false,
+    "reuse_audit": {
+      "exact_data_match_pr": 799,
+      "prefix_technique_match_pr": 804,
+      "visible_credit_in_checked_scope": false,
+      "transfer_or_intent_established": false
+    },
+    "no_new_expensive_jobs": true
   }
 }
