@@ -2379,8 +2379,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T11:04:13.079292Z",
-    "progress": "The approved caller-cost repair and17-file notice recipe are adopted with986 exact active source matches. Normal guest v4 has genuinely passed the previous TreeLeafChain failure; the complete guest gate remains running. Exact VM2 ImageLink also passed. The fresh989-file/1000-entry candidate snapshot passed unchanged source policy at source60fae2ef, with A19300 unchanged. Pending814 claims A19034 but has only a dispatch receipt; accepted809 remains the verified floor. No complete Solution certificate or upstream upload.",
+    "heartbeat_utc": "2026-12-11T11:41:41Z",
+    "progress": "The complete corrected and noticed 128-module original guest core has genuinely passed normal Lake v4 in2830.409seconds with unchanged source manifest and exit0. VM2 boot/runtime/ImageLink components and the source60fa policy pass remain valid. Full original KeygenTop/TopP, final exact VM2 instantiation, native sign/verify closure, complete bundle/Solution and final audit remain pending. Public common CI has preserved13 successful checkpoint batches; the disjoint107-target native hosted lane is being prepared, not dispatched. A bounded hybrid-signer experiment retained native owner helpers and completed441 exact native control traces; no new hybrid image or proof.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2475,7 +2475,7 @@
       "axiom_free_declarations": 11
     },
     "guest_core": {
-      "status": "noticed_v4_running_previous_chain_failure_now_passed",
+      "status": "noticed_v4_complete_normal_Lake_pass",
       "completed_new_modules": 97,
       "three_source_only_relocations": [
         {
@@ -2492,10 +2492,10 @@
         }
       ],
       "instruction_bytes_changed": false,
-      "whole_gate_passed": false,
+      "whole_gate_passed": true,
       "v1_seconds": 7762.406,
       "v1_min_available_mib": 6298,
-      "objects_present": 112,
+      "objects_present": 128,
       "total_dependencies": 128,
       "repairs_adopted": true,
       "coherent_guest_source_audit_modules": 986,
@@ -2504,9 +2504,7 @@
         "TreeLeafFieldPoly",
         "SrFrameSG"
       ],
-      "actual_failed_modules": [
-        "TreeLeafChain"
-      ],
+      "actual_failed_modules": [],
       "v3": {
         "exit_code": 1,
         "seconds": 1666.27,
@@ -2528,7 +2526,7 @@
         "repair_compiled": false
       },
       "v4": {
-        "status": "running",
+        "status": "genuine_normal_Lake_guest_core_pass",
         "request_sha256": "4b34c28ae38598ad22e0c93032a895452b908a70c9b3f66650315acde5d0bcfa",
         "source_adoption_receipt_sha256": "f0d0cebd7be8b279594d3c87062c01b5d4f5db67e727bbac944c766d45c8c9d8",
         "source_audit_sha256": "baf574ef68c483aaa4817c2ddc54648cad9e0de684623bf1db0d1b52008bb42a",
@@ -2538,8 +2536,25 @@
         "actual_checked_repair_module": "TreeLeafChain",
         "actual_checked_repair_seconds": 124,
         "progress_log_snapshot_sha256": "6885d8cf3d4643d4a12c413e859ec3f99fbc371799482412e42205b78064801e",
-        "whole_gate_passed": false
-      }
+        "whole_gate_passed": true,
+        "exit_code": 0,
+        "seconds": 2830.409,
+        "minimum_available_memory_mib": 6512,
+        "log_sha256": "4cd22fcc06fdfe6deb0720987796d4a349ce78aea696f446a3ca4c252662c8bd",
+        "source_manifest_before": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+        "source_manifest_after": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+        "targets": [
+          "ShrincsGolfCandidate.Match.Machine.KeygenTree",
+          "ShrincsGolfCandidate.Match.Machine.RodInit"
+        ],
+        "candidate_dependency_modules": 128,
+        "full_original_KeygenTop_checked": false,
+        "full_Solution_checked": false,
+        "official_acceptance": false
+      },
+      "historical_v3_actual_failed_modules": [
+        "TreeLeafChain"
+      ]
     },
     "vm2_compiled_recovery": {
       "filename": "vm2-component-cache-20261211T072442Z.tar.zst",
@@ -2623,7 +2638,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "batch11_running_eight_deltas_strictly_validated",
+      "status": "thirteen_checkpoint_batches_preserved_batch14_active_last_read",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2709,7 +2724,9 @@
         16511297819,
         16511454699
       ],
-      "latest_staged_manifest_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5"
+      "latest_staged_manifest_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5",
+      "last_observed_utc": "2026-12-11T11:30:09Z",
+      "successful_preserved_batches": 13
     },
     "baseline_keygen_reproduction_804": {
       "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
@@ -2777,7 +2794,7 @@
       "executed": false
     },
     "latest_frontier_observation": {
-      "observed_utc": "2026-12-11T10:50:00Z",
+      "observed_utc": "2026-12-11T11:38:44Z",
       "verified_pr": 809,
       "S": 2758,
       "A": 19816,
@@ -2789,7 +2806,9 @@
       "receipt_created_utc": "2026-12-11T09:45:27Z",
       "trusted_rules_pins_unchanged": true,
       "all18_non_submission_entries_equal_pinned_trusted": true,
-      "candidate_rebase_or_image_change": false
+      "candidate_rebase_or_image_change": false,
+      "pending813_accepting_receipt_observed": false,
+      "pending814_accepting_receipt_observed": false
     },
     "final_qualification_preparation": {
       "complete_source_interface_review": true,
@@ -2850,14 +2869,36 @@
           "bytes": 27213197,
           "sha256": "926f9a71c5af893d5afe283738be9f704a089cc385c42bea4f48a217496d93ee",
           "strict_staging_pending": true
+        },
+        {
+          "checkpoint": 11,
+          "artifact_id": 16514921353,
+          "bytes": 48417144,
+          "sha256": "80d56ea4d08fa0e87e38211a7af35e7f61a813d6d562c9ac5dbe88607f9fcd3a",
+          "strict_staging_pending": true
+        },
+        {
+          "checkpoint": 12,
+          "artifact_id": 16517101417,
+          "bytes": 23997845,
+          "sha256": "2bc3f2580486ad5360447104dda0cf26a67e20957fb59779096bbe570bb6fde0",
+          "strict_staging_pending": true
+        },
+        {
+          "checkpoint": 13,
+          "artifact_id": 16516123583,
+          "bytes": 19532706,
+          "sha256": "c6c5fe416912a89193ddb4a40a57f5402f8b0842706c4ab29468fb0829d10899",
+          "strict_staging_pending": true
         }
       ],
       "actual_active_steps": [
-        "Build public components in checkpoint batch 11"
+        "Build public components in checkpoint batch14"
       ],
-      "stage08_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5"
+      "stage08_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5",
+      "observed_utc": "2026-12-11T11:30:09Z"
     },
-    "live_frontier_checked_utc": "2026-12-11T10:50:00Z",
+    "live_frontier_checked_utc": "2026-12-11T11:38:44Z",
     "vm2_boot": {
       "all46_passed": true,
       "bound_steps_cycles": 707246,
@@ -2875,7 +2916,7 @@
       "adopted_under_lock": true,
       "files": 17,
       "coherent_source_modules": 986,
-      "normal_lake_validation": "Approved cost repair and17-notice composition source audit passed; guest v4 is running and TreeLeafChain passed124s."
+      "normal_lake_validation": "All17 notices and approved proof-only repairs passed the complete original guest-core v4 gate. Full Solution remains pending."
     },
     "final_closure_review": {
       "modules": 101,
@@ -2916,11 +2957,7 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "aab630d117849aaaf5589af20e1dd60aa07d8af0",
-      "unpublished_prepared_commit": "f1269aa060c8fc4d65c966605e0ff6973c3249ca",
-      "previous_published_parent": "91469142fe276b267188753ae2a0d449b961e58f",
-      "concurrent_R57_plan_and_final_preserved": true,
-      "fresh_r50_equals_previous_published_base": true,
+      "fresh_parent": "c39c7e203e1d857a03afd4433c79d864736b81e7",
       "all_non_r50_top_level_values_preserved": true,
       "other_status_sections_preserved": true,
       "expected_head_required": true,
@@ -2941,7 +2978,7 @@
       "full_solution": false
     },
     "guest_cost_repair": {
-      "status": "adopted_exact_composition_partial_normal_rebuild_pass",
+      "status": "adopted_and_genuinely_checked_in_complete_guest_v4",
       "manifest_sha256": "14a1a1049d66702a5414abe95a20770dbb46c5d3b32a528f6fbe7f2300ba767f",
       "patch_sha256": "473598504a8a07b9a8f357a9468e2964204c10fc26399d8d1dac49fde98f12ef",
       "root_review_sha256": "254e9f4846cfa3ddcea692c360c98e15b2ff25d61fc38c6abe2ba203b26deb67",
@@ -2957,14 +2994,14 @@
       "instruction_bytes_changed": false,
       "source_recipe_and_notice_updates_pending": false,
       "active_sources_changed": true,
-      "kernel_pass": false,
+      "kernel_pass": true,
       "active_source_changes_authorized_and_source_only": true,
-      "all_three_full_proofs_passed": false,
-      "actual_checked_component": "TreeLeafChain passed124seconds; full closure pending",
+      "all_three_full_proofs_passed": true,
+      "actual_checked_component": "TreeLeafChain, TreeLeaf and KeygenTree passed within normal Lake v4; source manifest unchanged.",
       "root_recipe_review_sha256": "f639287cb298d519df768d6a395bb7a2f54309a15bcf99ff92d638253a821873"
     },
     "next_native_queues": {
-      "status": "source_only_held_no_execution",
+      "status": "107_disjoint_native_targets_selected_for_hosted_preparation_not_dispatched",
       "phase1_native_modules": 62,
       "public_unlockers": 6,
       "public_unlocker_candidate_closure": 83,
@@ -2976,7 +3013,10 @@
       "no_additional_ci_dispatch": true,
       "actual_package_attached": true,
       "phase1_request_sha256": "347e5349cf5c100b01c7b0fa3ee46cb31ee39dc8dd3d6912e5c5c6472965a097",
-      "phase2_request_sha256": "c7e7a5824c4f551f8120edde6b091e10aadc1444e854c8b2a8bfef55a3e58563"
+      "phase2_request_sha256": "c7e7a5824c4f551f8120edde6b091e10aadc1444e854c8b2a8bfef55a3e58563",
+      "hosted_native_modules": 107,
+      "hosted_dispatched": false,
+      "local_next": "Finish compatible cache transfer, early four private diagnostic checks, then exact VM2 profile; final full-source gates unchanged."
     },
     "vm2_image_link": {
       "status": "genuine_component_pass",
@@ -3032,6 +3072,29 @@
       "images_or_proofs_changed": false,
       "Lean_executed": false,
       "new_claim_established": false
+    },
+    "hybrid_signer_screen": {
+      "status": "bounded_empirical_and_exact_field_stream_screen_complete_no_hybrid_implementation",
+      "cases": 441,
+      "oracle": "SHA256",
+      "native_owner_trace_seconds": 5.005144057002326,
+      "selected_sign_bytes": 10912,
+      "signature_bytes_changed": false,
+      "all_owner_cold_gross_saving": 618,
+      "retained_native_owner_helper_bytes": 120,
+      "retained_helper_gross_saving": 566,
+      "additional_byte_budget_for_300_net": 266,
+      "additional_byte_budget_for_500_net": 66,
+      "owner_cycles_per_attempt_model": 132914809,
+      "modeled_global_headroom_before_other_costs": 2502986013,
+      "whole_sign_universal_bound": false,
+      "new_native_image_assembled": false,
+      "new_Lean_checked": false,
+      "selected_images_changed": false,
+      "report_sha256": "37c24469b5eb4290591af8d0e63724692e95ac0d51a10432d6204019ec6640b0",
+      "traces_sha256": "63fe576785318cc6fbb1b2b0c3874f012feda9079575c9de9111048b62145ab1",
+      "ledger_sha256": "2cef8c024e3d51939c1934d3e13c5b5de060d22182e396415fac7d335c637afe",
+      "next": "Isolated complete hybrid assembly with native search and owner helpers, counting every gateway/map/new handler/padding byte before new proof work."
     }
   },
   "historical_active_fields_before_r50": {
