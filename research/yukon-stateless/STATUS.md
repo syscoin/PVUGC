@@ -11,6 +11,10 @@ The new [joint-book admission screen](runs/20261211T0426Z-r50-continuous-6f3d/jo
 Promoted master remains#813 S2758/A19332. Refreshed#814–#819 comments remain dispatch-only. Common774/native107 complete closures and current source images are unchanged. Historical pending publication notes and root source/reuse reviews are preserved as research evidence. Concurrent R61/R62 records remain intact.
 
 
+## R63 — balanced multi-list matching cap screen (completed, unqualified)
+
+Fresh #813 verified S2758/A19332; #814–#819 dispatch-only. Independently confirmed exact R50 full Solution/type/axiom/policy qualification in successful run48818565412; sole owner preparing authorized normal publication, no duplicate. 80 exact profiles,112293210 DP transitions,81 brute crosschecks. Fixed-cap balanced prefix-blind 128-bit XOR joins with full16-byte explicit records exclude keygen k<=64 and sign k<=32 under 16MiB memory; streamed/asymmetric algorithms not excluded. No new structural candidate. [Report](runs/20261211T1602Z-r63-wagner-cap-e2c9/REPORT.md).
+
 ## R62 — matched-node entropy and fixed-cap resource screen (completed, negative)
 
 Live #813 verified S2758/A19332; #814–#818 dispatch-only, lowest pending #818 A18970. R50 A19300 remains unqualified; final hosted run48801388926 failed actual keygen_ok normalization, no resource stop; owner retains repair. New independent top-tree DP (5204 initial and3389 tightened transitions) proves a necessary relaxed maximum of14 additional raw matched bits at fixed caps/nonces/shape, including width redistribution. Multi-list 128-bit uniform constraint bound using actual moment budgets excludes k<=7 for keygen and k<=6 for signing under independent fixed pools. 48 exact occupancy cases,7450 brute assignments,300 random-length mixtures,80 tuple checks. No full security proof, no new candidate/upload. [Report](runs/20261211T1502Z-r62-match-entropy-6d21/REPORT.md).
