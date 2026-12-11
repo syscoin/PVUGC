@@ -6360,5 +6360,19 @@
       "next_action": "Observe existing upstream #792 and official verifier48619733416, repair any actual checker failure from exact source, retain attribution, avoid duplicate upload. This is a pending submission, not an accepted result.",
       "latest_receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/792#issuecomment-7605698947"
     }
-  ]
+  ],
+  "r64_middle_owner_screen": {
+    "phase": "complete",
+    "report": "runs/20261211T1700Z-r64-owner-count-46d1/REPORT.md",
+    "observed_master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+    "verified_pr": 813,
+    "official_820": "in_progress_no_receipt",
+    "class_checks": 6144,
+    "tiny_crosschecks": 68,
+    "kernels": 250,
+    "implicit_zero": 160,
+    "q6_ratio": 19.475678,
+    "scope": "stationary 12-middle-round direct coverage only, no full security or new candidate",
+    "next": "extend early rounds and last guard with exact weights; preserve submitted source"
+  }
 }
