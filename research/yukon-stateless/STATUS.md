@@ -1,5 +1,9 @@
 # Current research status
 
+## R46 — verified #790 zero-suffix trim (draft)
+
+#790 remains verified S2758/A37944; exact keygen trim 768→753 data bytes, all 16MiB initial memory and 96 words match, unchanged SP and code. Candidate S2758/A37929, 15 program bytes, score185086284841. Four-file uncompiled overlay; no policy/kernel/axiom/official pass. #800 pending smaller, R45 preserved. R39 cancelled, R42/R43 queued. [Report](runs/20261211T0200Z-r46-memory-5df1/REPORT.md).
+
 ## R45 — official #792 comparator OOM confirmed; #790 verified 2758 frontier
 
 #790 verified S2758/A37944/C551600, score185086284856. #792 officially rejected after 9786 Lean jobs: guest cgroup killed comparator at 25,000,032 KiB anonymous RSS. Independent R38 also comparator OOM. R45 proof-only R44 draft replaces 1424-byte list access with word-indexed access and generic quotient/remainder lemma; all 1424 bytes and 94 tokens checked, Lean/export/policy not checked. R39 active, R42/R43 queued. No new submission. [Report](runs/20261211T0100Z-r45-comparator-oom-3e9b/REPORT.md).

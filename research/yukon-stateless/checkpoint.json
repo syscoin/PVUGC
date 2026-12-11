@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:00:00Z",
-  "run_id": "runs/20261211T0100Z-r45-comparator-oom-3e9b",
+  "updated_at": "2026-12-11T02:00:00Z",
+  "run_id": "runs/20261211T0200Z-r46-memory-5df1",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "26a48ea9b55c3722538ae68bb35706cb367630d6",
-  "phase": "beat_live_verified_record_comparator_memory_repair",
+  "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
+  "phase": "verified_base_trim_and_comparator_memory_repair",
   "active_research_run": null,
   "target": {
     "genuinely_stateless": true,
@@ -17,17 +17,17 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
-    "promoted_source": "248bc2094066e6566975fd8dfd486af571b9af6d",
+    "contract_commit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+    "promoted_source": "77365c73668d2ae7288bb1b7112b69157738baad",
     "verified": {
-      "pr": 787,
-      "S": 2759,
-      "A": 22109,
-      "C": 551800,
-      "score": 185153377885,
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/787#issuecomment-7602135252",
-      "head": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
-      "contractCommit": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+      "pr": 790,
+      "S": 2758,
+      "A": 37944,
+      "C": 551600,
+      "score": 185086284856,
+      "contractCommit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+      "promoted": "77365c73668d2ae7288bb1b7112b69157738baad",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/790#issuecomment-7605933975",
       "verified": true
     },
     "pending": [
@@ -76,7 +76,7 @@
         "verified": false
       }
     ],
-    "verified_source": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+    "verified_source": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -117,8 +117,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "qualify_current_record_candidate",
-    "action": "Qualify exact R42 source using pinned stock CI; monitor R40 and #792; refresh official verified floor and all proof gates before submission. #799 ties R40 if accepted.",
+    "kind": "qualify_exact_candidate",
+    "action": "R46 exact four-file #790 overlay; full Lean/audit/policy then compare live. Preserve R45 memory repair and R42/R43 jobs; no unqualified upload.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2253,5 +2253,37 @@
       "official_verified": false
     },
     "next": "Overlay draft/TailLZ.lean onto exact R44 source; check imports and callers, run unchanged policy then lake build ShrincsGolfCandidate.Match.Machine.TailLZ Solution; audit five exports; run unchanged official isolated comparator within 24 GiB; compare live record before any submission. Preserve pending R42/R43 and active R39. No automatic rerun of rejected #792."
+  },
+  "r46": {
+    "status": "verified_base_image_trim_draft",
+    "run": "runs/20261211T0200Z-r46-memory-5df1/",
+    "claim": {
+      "S": 2758,
+      "C": 551600,
+      "A": 37929,
+      "layout": {
+        "message": 48,
+        "secret_key": 0,
+        "public_key": 32,
+        "signature": 80
+      }
+    },
+    "score": 185086284841,
+    "baseline": {
+      "pr": 790,
+      "S": 2758,
+      "A": 37944,
+      "C": 551600,
+      "score": 185086284856,
+      "contractCommit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+      "promoted": "77365c73668d2ae7288bb1b7112b69157738baad",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/790#issuecomment-7605933975"
+    },
+    "newProgramBytesSaved": 15,
+    "fullLean": false,
+    "axioms": false,
+    "policy": false,
+    "official": false,
+    "next": "Build exact four-file overlay on #790 on supported host; R45 smaller pending lane preserved; check live score before any upload."
   }
 }
