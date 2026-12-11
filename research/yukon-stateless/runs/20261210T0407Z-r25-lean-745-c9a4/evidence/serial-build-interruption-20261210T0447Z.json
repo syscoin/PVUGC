@@ -1,0 +1,48 @@
+{
+  "recorded_utc": "2026-12-10T04:49:12.430686+00:00",
+  "interruption": "Agent turn interrupted; owned execution session no longer exists",
+  "session_poll": "Unknown process id7784",
+  "execution_session_inventory": "none",
+  "observed_exit_code": null,
+  "guard_stop_recorded": false,
+  "old_build_status": {
+    "started_utc": "2026-12-10T04:20:03.903941+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.Match.Machine.VfBoot",
+      "+ShrincsGolfCandidate.Match.Machine.SignBoot",
+      "+ShrincsGolfCandidate.Match.TopP",
+      "+ShrincsGolfCandidate.Match.SearchP6",
+      "+ShrincsGolfCandidate.Match.SkelSolution",
+      "+ShrincsGolfCandidate.Match.Machine.USearch"
+    ],
+    "lean_num_threads": 1,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": false,
+    "memory_floor_mib": 1536,
+    "log_offset_bytes": 288244
+  },
+  "last_process_snapshot": {
+    "updated_utc": "2026-12-10T04:41:34.435084+00:00",
+    "build_pid": 5,
+    "lean_num_threads": 1,
+    "processes": [
+      {
+        "pid": 5,
+        "program": "lake",
+        "module": null,
+        "cpu_seconds": 7.43,
+        "rss_bytes": 221339648
+      },
+      {
+        "pid": 173,
+        "program": "lean",
+        "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP23a.lean",
+        "cpu_seconds": 58.23,
+        "rss_bytes": 6791712768
+      }
+    ]
+  }
+}

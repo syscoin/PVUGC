@@ -1,0 +1,28 @@
+{
+  "status": "complete_wip",
+  "base": "75d621bf4a7886b71117dc6b845c6e6c302b0a10",
+  "candidate": {
+    "S": 2759,
+    "C": 551800,
+    "A": 22591,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    },
+    "score": 185153378367,
+    "images": {
+      "keygen": 4773,
+      "sign": 11887,
+      "verify": 5931
+    },
+    "status": "WIP; not kernel checked or submitted"
+  },
+  "next": "Await actual R38 proof diagnostics; qualify R39 exactly before submission; refresh floor.",
+  "existingOfficial": {
+    "pr": 792,
+    "run": 48619733416,
+    "status": "running; now overtaken; do not duplicate"
+  }
+}

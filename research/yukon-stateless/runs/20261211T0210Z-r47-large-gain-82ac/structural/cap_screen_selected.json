@@ -1,0 +1,134 @@
+{
+  "baseline_commit": "77365c73668d2ae7288bb1b7112b69157738baad",
+  "tiny_exact_checks": 8,
+  "rows": 123,
+  "range": {
+    "caps": [
+      2,
+      14
+    ],
+    "cap_sum": 22,
+    "digit_sum": 9,
+    "rank_total": 255
+  },
+  "baseline": {
+    "caps": [
+      8,
+      8,
+      6
+    ],
+    "sum": 9,
+    "unique_words": 47,
+    "ranks": 255,
+    "coverage": {
+      "1": {
+        "n": 2389,
+        "d": 86700,
+        "log2": -5.181553234540227
+      },
+      "2": {
+        "n": 102992879,
+        "d": 530604000,
+        "log2": -2.3650909595695127
+      },
+      "4": {
+        "n": 1080028655689859,
+        "d": 2208161606400000,
+        "log2": -1.0317761700088093
+      },
+      "8": {
+        "n": 30328554105972233742544821659,
+        "d": 38242962195913949184000000000,
+        "log2": -0.3345175548267568
+      },
+      "16": {
+        "n": 11014648085064337669556932604218062258958695213030843659,
+        "d": 11470777706024340911447541183301445222400000000000000000,
+        "log2": -0.05853980572489792
+      },
+      "28": {
+        "n": 59323554966081566654158537307419460631077898201456713123792934646785987314321920652009222892659,
+        "d": 59587459903145357398037651012675560171715748507369068712006411878400000000000000000000000000000,
+        "log2": -0.0064036955616216945
+      }
+    }
+  },
+  "best_q2": {
+    "caps": [
+      4,
+      9,
+      9
+    ],
+    "sum": 9,
+    "unique_words": 40,
+    "ranks": 255,
+    "coverage": {
+      "1": {
+        "n": 523,
+        "d": 13005,
+        "log2": -4.636111642583412
+      },
+      "2": {
+        "n": 8288041,
+        "d": 44217000,
+        "log2": -2.415498100640178
+      },
+      "4": {
+        "n": 8829638590607,
+        "d": 18401346720000,
+        "log2": -1.0593850624705619
+      },
+      "8": {
+        "n": 125566062235873733769829451,
+        "d": 159345675816308121600000000,
+        "log2": -0.34371328109465527
+      },
+      "16": {
+        "n": 22909118909519666549267847582534416295159287764717403,
+        "d": 23897453554217376898849044131878010880000000000000000,
+        "log2": -0.06093492355410522
+      },
+      "28": {
+        "n": 494212478551018345657257273468239280288240639277122257332697790627968453641980784831801691477,
+        "d": 496562165859544644983647091772296334764297904228075572600053432320000000000000000000000000000,
+        "log2": -0.006842905401469484
+      }
+    },
+    "owner_chain_compressions": 116,
+    "verification_round_compressions": 34
+  },
+  "local_independence_surrogate": {
+    "1": {
+      "baseline12_round_local_product_log2": -62.178638814482724,
+      "candidate11_round_local_product_log2": -50.99722806841753,
+      "difference": 11.181410746065197
+    },
+    "2": {
+      "baseline12_round_local_product_log2": -28.381091514834154,
+      "candidate11_round_local_product_log2": -26.570479107041958,
+      "difference": 1.8106124077921955
+    },
+    "4": {
+      "baseline12_round_local_product_log2": -12.38131404010571,
+      "candidate11_round_local_product_log2": -11.653235687176181,
+      "difference": 0.7280783529295292
+    },
+    "8": {
+      "baseline12_round_local_product_log2": -4.0142106579210814,
+      "candidate11_round_local_product_log2": -3.780846092041208,
+      "difference": 0.23336456587987353
+    },
+    "16": {
+      "baseline12_round_local_product_log2": -0.702477668698775,
+      "candidate11_round_local_product_log2": -0.6702841590951575,
+      "difference": 0.032193509603617554
+    },
+    "28": {
+      "baseline12_round_local_product_log2": -0.07684434673946033,
+      "candidate11_round_local_product_log2": -0.07527195941616432,
+      "difference": 0.0015723873232960095
+    }
+  },
+  "conclusion": "Local direct coverage can improve through heterogeneous cap order, but the tested best q2 candidate does not compensate for deleting one whole middle round in the explicitly independent local surrogate. Do not claim S2710 secure/feasible; next screen must jointly adjust actual owner-path/position loads and all mean/pair/firewall tables.",
+  "status": "mathematical screen only; no signature implementation or Lean check"
+}

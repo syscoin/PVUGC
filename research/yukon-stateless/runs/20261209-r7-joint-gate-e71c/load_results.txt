@@ -1,0 +1,29 @@
+tiny exact crosschecks 10
+reference pair count verified (7, 8, 20, 22) histogram bins 2542
+reference pair count verified (8, 8, 20, 25) histogram bins 5554
+reference pair count verified (9, 8, 20, 28) histogram bins 10347
+reference pair count verified (10, 8, 20, 28) histogram bins 12680
+d 1 min ideal mean load 2536.2229102167184 half-floor 1268
+ d 1 q 2 same-route sufficient event exponent interval 175.88406495472555 175.88406495472555 lower-bound violates prior fixed-target comparison False
+ d 1 q 8 same-route sufficient event exponent interval 146.90537317085227 146.90537317085182 lower-bound violates prior fixed-target comparison False
+ d 1 q 32 same-route sufficient event exponent interval 121.18092562429092 121.18092562429092 lower-bound violates prior fixed-target comparison True
+ d 1 q 128 same-route sufficient event exponent interval 94.62462040084074 94.6246204008412 lower-bound violates prior fixed-target comparison True
+ d 1 q 1268 same-route sufficient event exponent interval 49.84822248099681 49.848222480997265 lower-bound violates prior fixed-target comparison True
+d 2 min ideal mean load 1268.1114551083592 half-floor 634
+ d 2 q 2 same-route sufficient event exponent interval 172.94965820778725 172.94965820778725 lower-bound violates prior fixed-target comparison False
+ d 2 q 8 same-route sufficient event exponent interval 143.9594593481179 143.9594593481179 lower-bound violates prior fixed-target comparison False
+ d 2 q 32 same-route sufficient event exponent interval 118.19294141267846 118.19294141267846 lower-bound violates prior fixed-target comparison True
+ d 2 q 128 same-route sufficient event exponent interval 91.53488635184613 91.53488635184613 lower-bound violates prior fixed-target comparison True
+ d 2 q 634 same-route sufficient event exponent interval 59.573978433441425 59.573978433441425 lower-bound violates prior fixed-target comparison True
+d 3 min ideal mean load 634.0557275541796 half-floor 317
+ d 3 q 2 same-route sufficient event exponent interval 167.3696741681756 167.3696741681756 lower-bound violates prior fixed-target comparison False
+ d 3 q 8 same-route sufficient event exponent interval 133.50437878166122 133.50437878166122 lower-bound violates prior fixed-target comparison False
+ d 3 q 32 same-route sufficient event exponent interval 103.01249441181153 103.01249441181153 lower-bound violates prior fixed-target comparison True
+ d 3 q 128 same-route sufficient event exponent interval 71.32965272381443 71.32965272381489 lower-bound violates prior fixed-target comparison True
+ d 3 q 317 same-route sufficient event exponent interval 50.78201443810849 50.78201443810849 lower-bound violates prior fixed-target comparison True
+d 4 min ideal mean load 317.0278637770898 half-floor 158
+ d 4 q 2 same-route sufficient event exponent interval 164.45607084593075 164.45607084593075 lower-bound violates prior fixed-target comparison False
+ d 4 q 8 same-route sufficient event exponent interval 130.5972297811777 130.5972297811777 lower-bound violates prior fixed-target comparison False
+ d 4 q 32 same-route sufficient event exponent interval 100.07393505531536 100.07393505531536 lower-bound violates prior fixed-target comparison True
+ d 4 q 128 same-route sufficient event exponent interval 68.42265667958236 68.4226566795819 lower-bound violates prior fixed-target comparison True
+ d 4 q 158 same-route sufficient event exponent interval 63.573612996199245 63.5736129961997 lower-bound violates prior fixed-target comparison True

@@ -1,0 +1,15 @@
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.word_bytes_roundtrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.byteWords_flatMap_append' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.keygen_loading_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.sign_loading_state' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.initialState_memory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

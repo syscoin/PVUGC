@@ -1,0 +1,16 @@
+progress: SignAxioms.lean, elapsed=20.0s, cpu=8.2s, RSS=541096KiB
+progress: SignAxioms.lean, elapsed=40.0s, cpu=15.4s, RSS=904732KiB
+progress: SignAxioms.lean, elapsed=60.0s, cpu=22.8s, RSS=466144KiB
+progress: SignAxioms.lean, elapsed=80.0s, cpu=30.2s, RSS=389868KiB
+progress: SignAxioms.lean, elapsed=100.0s, cpu=37.9s, RSS=426260KiB
+progress: SignAxioms.lean, elapsed=120.0s, cpu=44.3s, RSS=346400KiB
+progress: SignAxioms.lean, elapsed=140.0s, cpu=50.9s, RSS=395948KiB
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.sign_steps_restored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.sign_final_eq' depends on axioms: [propext, Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.sign_sparse_steps_470' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SignAxioms.lean: exit=0, seconds=154.078
+maximum child RSS (KiB): 2954932

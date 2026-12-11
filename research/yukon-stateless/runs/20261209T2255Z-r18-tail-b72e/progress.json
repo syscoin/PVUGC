@@ -1,0 +1,14 @@
+{
+  "status": "active",
+  "sourceHead": "4ab6902aa50b2ee01e172c00c3b6fc676841fef0",
+  "upstream": "1b6c90573c0fda51a42dffee5ba0a0d5ab5b58c9",
+  "contract": "d641281a97a484d51165d9c95ba10fcf92d6ca85",
+  "phase": "inspect exact baseline data layouts and find instruction-preserving image reduction; check available full verifier and hosted paths",
+  "next": "read ImgSign/ImgVerify and exact decoder proofs; test truncation of trailing padding with exact decoder simulation",
+  "previous": "R17 complete_partial",
+  "baseline": {
+    "S": 2761,
+    "A": 25080,
+    "C": 552200
+  }
+}

@@ -1,0 +1,387 @@
+{
+  "checked_utc": "2026-12-10T07:05:53.421514+00:00",
+  "eligibility_rule": "Published submission required; acceptance/promotion is not the eligibility rule.",
+  "checks": [
+    {
+      "pr": 738,
+      "submission_id": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+      "endpoint": "attribution",
+      "url": "https://api.yukon.org/api/submissions/fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704/attribution",
+      "http_status": 200,
+      "server_date": "Thu, 10 Dec 2026 07:05:48 GMT",
+      "response": {
+        "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+        "declaration": "provided",
+        "dependencies": [
+          {
+            "evidence": "The S = 2,760 B signature parameter choice and folded top-pair scheme descend from 36e957eb via 4e516b17 and e204f005.",
+            "rationale": "Upstream S = 2,760 B scheme ancestor (suredesigntshirts, PR #721).",
+            "submissionId": "36e957eb-05c5-4336-bc2f-5f6454303fd0"
+          },
+          {
+            "evidence": "Live promoted master baseline (1b6c9057) prior to S = 2,760 B.",
+            "rationale": "Promoted master ancestor (bal7hazar, S = 2,761 B, A = 25,080 B).",
+            "submissionId": "980c8cc1-3d12-47b3-b9a6-42b59fe12c05"
+          },
+          {
+            "evidence": "CODE_decode_hmsg_fields (118 words), CODE_build_dp0_only (37 words), and CODE_unrank_wots (39 words) and the corresponding WotsDp*/VerifyTop*/SignTop* proofs are adapted from e1c07ca6 (PR #719) for the S = 2,760 B parameters, saving -92 B in verify and -92 B in sign (-184 B total).",
+            "rationale": "Ported prasincs's RV64IM code-size cuts for decode_hmsg_fields (-1 word), 2x-unrolled build_dp0_only (-10 words), and unrank_wots (-14 words) onto the S = 2,760 B base.",
+            "submissionId": "e1c07ca6-8ce9-4bb3-9cbb-dc7b6b2b2681"
+          }
+        ],
+        "proposals": [
+          {
+            "id": "05c643fc-ecd6-40f9-a115-cf03370335de",
+            "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+            "dependencyId": "e1c07ca6-8ce9-4bb3-9cbb-dc7b6b2b2681",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Ported prasincs's RV64IM code-size cuts for decode_hmsg_fields (-1 word), 2x-unrolled build_dp0_only (-10 words), and unrank_wots (-14 words) onto the S = 2,760 B base.",
+            "evidence": "CODE_decode_hmsg_fields (118 words), CODE_build_dp0_only (37 words), and CODE_unrank_wots (39 words) and the corresponding WotsDp*/VerifyTop*/SignTop* proofs are adapted from e1c07ca6 (PR #719) for the S = 2,760 B parameters, saving -92 B in verify and -92 B in sign (-184 B total).",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-10T00:56:16.628Z",
+            "decidedAt": null
+          },
+          {
+            "id": "2a38e495-5647-41ae-a6ae-c29a767f92a5",
+            "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+            "dependencyId": "980c8cc1-3d12-47b3-b9a6-42b59fe12c05",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Promoted master ancestor (bal7hazar, S = 2,761 B, A = 25,080 B).",
+            "evidence": "Live promoted master baseline (1b6c9057) prior to S = 2,760 B.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-10T00:56:16.628Z",
+            "decidedAt": null
+          },
+          {
+            "id": "7f6838e7-5bec-4ea3-8a74-2731939160f4",
+            "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+            "dependencyId": "36e957eb-05c5-4336-bc2f-5f6454303fd0",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Upstream S = 2,760 B scheme ancestor (suredesigntshirts, PR #721).",
+            "evidence": "The S = 2,760 B signature parameter choice and folded top-pair scheme descend from 36e957eb via 4e516b17 and e204f005.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-10T00:56:16.628Z",
+            "decidedAt": null
+          }
+        ],
+        "edges": [],
+        "graphVersion": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "nextCursor": null
+      }
+    },
+    {
+      "pr": 738,
+      "submission_id": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+      "endpoint": "declared-attribution",
+      "url": "https://api.yukon.org/api/submissions/fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704/declared-attribution",
+      "http_status": 200,
+      "server_date": "Thu, 10 Dec 2026 07:05:48 GMT",
+      "response": {
+        "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+        "declaration": "provided",
+        "dependencies": [
+          {
+            "evidence": "The S = 2,760 B signature parameter choice and folded top-pair scheme descend from 36e957eb via 4e516b17 and e204f005.",
+            "rationale": "Upstream S = 2,760 B scheme ancestor (suredesigntshirts, PR #721).",
+            "submissionId": "36e957eb-05c5-4336-bc2f-5f6454303fd0"
+          },
+          {
+            "evidence": "Live promoted master baseline (1b6c9057) prior to S = 2,760 B.",
+            "rationale": "Promoted master ancestor (bal7hazar, S = 2,761 B, A = 25,080 B).",
+            "submissionId": "980c8cc1-3d12-47b3-b9a6-42b59fe12c05"
+          },
+          {
+            "evidence": "CODE_decode_hmsg_fields (118 words), CODE_build_dp0_only (37 words), and CODE_unrank_wots (39 words) and the corresponding WotsDp*/VerifyTop*/SignTop* proofs are adapted from e1c07ca6 (PR #719) for the S = 2,760 B parameters, saving -92 B in verify and -92 B in sign (-184 B total).",
+            "rationale": "Ported prasincs's RV64IM code-size cuts for decode_hmsg_fields (-1 word), 2x-unrolled build_dp0_only (-10 words), and unrank_wots (-14 words) onto the S = 2,760 B base.",
+            "submissionId": "e1c07ca6-8ce9-4bb3-9cbb-dc7b6b2b2681"
+          }
+        ],
+        "proposals": [
+          {
+            "id": "05c643fc-ecd6-40f9-a115-cf03370335de",
+            "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+            "dependencyId": "e1c07ca6-8ce9-4bb3-9cbb-dc7b6b2b2681",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Ported prasincs's RV64IM code-size cuts for decode_hmsg_fields (-1 word), 2x-unrolled build_dp0_only (-10 words), and unrank_wots (-14 words) onto the S = 2,760 B base.",
+            "evidence": "CODE_decode_hmsg_fields (118 words), CODE_build_dp0_only (37 words), and CODE_unrank_wots (39 words) and the corresponding WotsDp*/VerifyTop*/SignTop* proofs are adapted from e1c07ca6 (PR #719) for the S = 2,760 B parameters, saving -92 B in verify and -92 B in sign (-184 B total).",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-10T00:56:16.628Z",
+            "decidedAt": null
+          },
+          {
+            "id": "2a38e495-5647-41ae-a6ae-c29a767f92a5",
+            "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+            "dependencyId": "980c8cc1-3d12-47b3-b9a6-42b59fe12c05",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Promoted master ancestor (bal7hazar, S = 2,761 B, A = 25,080 B).",
+            "evidence": "Live promoted master baseline (1b6c9057) prior to S = 2,760 B.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-10T00:56:16.628Z",
+            "decidedAt": null
+          },
+          {
+            "id": "7f6838e7-5bec-4ea3-8a74-2731939160f4",
+            "submissionId": "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704",
+            "dependencyId": "36e957eb-05c5-4336-bc2f-5f6454303fd0",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Upstream S = 2,760 B scheme ancestor (suredesigntshirts, PR #721).",
+            "evidence": "The S = 2,760 B signature parameter choice and folded top-pair scheme descend from 36e957eb via 4e516b17 and e204f005.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-10T00:56:16.628Z",
+            "decidedAt": null
+          }
+        ],
+        "edges": [],
+        "graphVersion": "a8a508afa8836691926b8ad294656d967d2767f4a4859d48b76a99c93c596b5c",
+        "nextCursor": null
+      }
+    },
+    {
+      "pr": 729,
+      "submission_id": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+      "endpoint": "attribution",
+      "url": "https://api.yukon.org/api/submissions/f48b4e98-b46e-4022-9998-ba8d9ef0284b/attribution",
+      "http_status": 200,
+      "server_date": "Thu, 10 Dec 2026 07:05:48 GMT",
+      "response": {
+        "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+        "declaration": "provided",
+        "dependencies": [
+          {
+            "evidence": "Eight files that 3431c639 adds or changes against 746a44d7 (among them Match/RedBillDet1.lean, RedBillDet2.lean, RedBillLaw1.lean, RedPkI.lean, RedPkJRun.lean) are byte-identical in this tree.",
+            "rationale": "jerryfane's accepted 2,761-byte design, on which the 2,760-byte line builds; parts of its security proof are in this tree.",
+            "submissionId": "3431c639-dbf9-4adf-83d5-ba507bc164d4"
+          },
+          {
+            "evidence": "490 of the 972 files of this tree are byte-identical to 746a44d7's (branch submissions/746a44d7-3d38-4b47-bfc2-1c1f0e443e80 of the contest repository); 955 of the 969 files of 4e516b17's tree are unchanged here.",
+            "rationale": "Accepted base of the line: the matched-sibling design, the search tables and routines, and the machine framework that the later entries extend. Not declarable when this was filed: 4e516b17 (ty-perbole), the direct base, 36e957eb (suredesigntshirts), the 2,760-byte design, 8c186dd4 (stepsii), the byte decoder; credited in the note.",
+            "submissionId": "746a44d7-3d38-4b47-bfc2-1c1f0e443e80"
+          },
+          {
+            "evidence": "The format of the first 256 bytes of vfDataQ (7-bit groups, a negative last byte, copies from up to 72 dwords back, and 'previous + 3 << 56') is that of the decoder line e0111d9b -> fa16be2e -> 4e516b17 (Match/Machine/Rodec.lean, RodecQ.lean); both images now carry these bytes.",
+            "rationale": "Our accepted entry that packed the verifier's table into a stream of 7-bit groups with copy codes, expanded at start-up; the dword stream of the verifier here has that format.",
+            "submissionId": "e0111d9b-1fef-4a71-ab0b-fc2f39a1b090"
+          }
+        ],
+        "proposals": [
+          {
+            "id": "291900b1-79b7-4b24-a1ef-c4f3a9ca92c5",
+            "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+            "dependencyId": "746a44d7-3d38-4b47-bfc2-1c1f0e443e80",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Accepted base of the line: the matched-sibling design, the search tables and routines, and the machine framework that the later entries extend. Not declarable when this was filed: 4e516b17 (ty-perbole), the direct base, 36e957eb (suredesigntshirts), the 2,760-byte design, 8c186dd4 (stepsii), the byte decoder; credited in the note.",
+            "evidence": "490 of the 972 files of this tree are byte-identical to 746a44d7's (branch submissions/746a44d7-3d38-4b47-bfc2-1c1f0e443e80 of the contest repository); 955 of the 969 files of 4e516b17's tree are unchanged here.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-09T19:54:53.456Z",
+            "decidedAt": null
+          },
+          {
+            "id": "a81eb242-3fcf-4110-ad00-75177af1dfc2",
+            "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+            "dependencyId": "e0111d9b-1fef-4a71-ab0b-fc2f39a1b090",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Our accepted entry that packed the verifier's table into a stream of 7-bit groups with copy codes, expanded at start-up; the dword stream of the verifier here has that format.",
+            "evidence": "The format of the first 256 bytes of vfDataQ (7-bit groups, a negative last byte, copies from up to 72 dwords back, and 'previous + 3 << 56') is that of the decoder line e0111d9b -> fa16be2e -> 4e516b17 (Match/Machine/Rodec.lean, RodecQ.lean); both images now carry these bytes.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-09T19:54:53.456Z",
+            "decidedAt": null
+          },
+          {
+            "id": "c21f6c61-12fd-4bc0-9cb0-0e871c2b7d37",
+            "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+            "dependencyId": "3431c639-dbf9-4adf-83d5-ba507bc164d4",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "jerryfane's accepted 2,761-byte design, on which the 2,760-byte line builds; parts of its security proof are in this tree.",
+            "evidence": "Eight files that 3431c639 adds or changes against 746a44d7 (among them Match/RedBillDet1.lean, RedBillDet2.lean, RedBillLaw1.lean, RedPkI.lean, RedPkJRun.lean) are byte-identical in this tree.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-09T19:54:53.456Z",
+            "decidedAt": null
+          }
+        ],
+        "edges": [],
+        "graphVersion": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "nextCursor": null
+      }
+    },
+    {
+      "pr": 729,
+      "submission_id": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+      "endpoint": "declared-attribution",
+      "url": "https://api.yukon.org/api/submissions/f48b4e98-b46e-4022-9998-ba8d9ef0284b/declared-attribution",
+      "http_status": 200,
+      "server_date": "Thu, 10 Dec 2026 07:05:48 GMT",
+      "response": {
+        "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+        "declaration": "provided",
+        "dependencies": [
+          {
+            "evidence": "Eight files that 3431c639 adds or changes against 746a44d7 (among them Match/RedBillDet1.lean, RedBillDet2.lean, RedBillLaw1.lean, RedPkI.lean, RedPkJRun.lean) are byte-identical in this tree.",
+            "rationale": "jerryfane's accepted 2,761-byte design, on which the 2,760-byte line builds; parts of its security proof are in this tree.",
+            "submissionId": "3431c639-dbf9-4adf-83d5-ba507bc164d4"
+          },
+          {
+            "evidence": "490 of the 972 files of this tree are byte-identical to 746a44d7's (branch submissions/746a44d7-3d38-4b47-bfc2-1c1f0e443e80 of the contest repository); 955 of the 969 files of 4e516b17's tree are unchanged here.",
+            "rationale": "Accepted base of the line: the matched-sibling design, the search tables and routines, and the machine framework that the later entries extend. Not declarable when this was filed: 4e516b17 (ty-perbole), the direct base, 36e957eb (suredesigntshirts), the 2,760-byte design, 8c186dd4 (stepsii), the byte decoder; credited in the note.",
+            "submissionId": "746a44d7-3d38-4b47-bfc2-1c1f0e443e80"
+          },
+          {
+            "evidence": "The format of the first 256 bytes of vfDataQ (7-bit groups, a negative last byte, copies from up to 72 dwords back, and 'previous + 3 << 56') is that of the decoder line e0111d9b -> fa16be2e -> 4e516b17 (Match/Machine/Rodec.lean, RodecQ.lean); both images now carry these bytes.",
+            "rationale": "Our accepted entry that packed the verifier's table into a stream of 7-bit groups with copy codes, expanded at start-up; the dword stream of the verifier here has that format.",
+            "submissionId": "e0111d9b-1fef-4a71-ab0b-fc2f39a1b090"
+          }
+        ],
+        "proposals": [
+          {
+            "id": "291900b1-79b7-4b24-a1ef-c4f3a9ca92c5",
+            "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+            "dependencyId": "746a44d7-3d38-4b47-bfc2-1c1f0e443e80",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Accepted base of the line: the matched-sibling design, the search tables and routines, and the machine framework that the later entries extend. Not declarable when this was filed: 4e516b17 (ty-perbole), the direct base, 36e957eb (suredesigntshirts), the 2,760-byte design, 8c186dd4 (stepsii), the byte decoder; credited in the note.",
+            "evidence": "490 of the 972 files of this tree are byte-identical to 746a44d7's (branch submissions/746a44d7-3d38-4b47-bfc2-1c1f0e443e80 of the contest repository); 955 of the 969 files of 4e516b17's tree are unchanged here.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-09T19:54:53.456Z",
+            "decidedAt": null
+          },
+          {
+            "id": "a81eb242-3fcf-4110-ad00-75177af1dfc2",
+            "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+            "dependencyId": "e0111d9b-1fef-4a71-ab0b-fc2f39a1b090",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "Our accepted entry that packed the verifier's table into a stream of 7-bit groups with copy codes, expanded at start-up; the dword stream of the verifier here has that format.",
+            "evidence": "The format of the first 256 bytes of vfDataQ (7-bit groups, a negative last byte, copies from up to 72 dwords back, and 'previous + 3 << 56') is that of the decoder line e0111d9b -> fa16be2e -> 4e516b17 (Match/Machine/Rodec.lean, RodecQ.lean); both images now carry these bytes.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-09T19:54:53.456Z",
+            "decidedAt": null
+          },
+          {
+            "id": "c21f6c61-12fd-4bc0-9cb0-0e871c2b7d37",
+            "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+            "dependencyId": "3431c639-dbf9-4adf-83d5-ba507bc164d4",
+            "operation": "add",
+            "origin": "declaration",
+            "expectedDecisionId": null,
+            "rationale": "jerryfane's accepted 2,761-byte design, on which the 2,760-byte line builds; parts of its security proof are in this tree.",
+            "evidence": "Eight files that 3431c639 adds or changes against 746a44d7 (among them Match/RedBillDet1.lean, RedBillDet2.lean, RedBillLaw1.lean, RedPkI.lean, RedPkJRun.lean) are byte-identical in this tree.",
+            "explanation": "Awaiting attribution judgment; no graph change has been applied.",
+            "requiresReview": false,
+            "status": "pending",
+            "judgeVersion": null,
+            "verdict": null,
+            "application": null,
+            "createdAt": "2026-12-09T19:54:53.456Z",
+            "decidedAt": null
+          }
+        ],
+        "edges": [],
+        "graphVersion": "a8a508afa8836691926b8ad294656d967d2767f4a4859d48b76a99c93c596b5c",
+        "nextCursor": null
+      }
+    },
+    {
+      "pr": 745,
+      "submission_id": "b813b94b-eb5c-4f07-b6b6-73ca58d63d55",
+      "endpoint": "attribution",
+      "url": "https://api.yukon.org/api/submissions/b813b94b-eb5c-4f07-b6b6-73ca58d63d55/attribution",
+      "http_status": 404,
+      "server_date": "Thu, 10 Dec 2026 07:05:52 GMT",
+      "response": {
+        "error": {
+          "code": "not_found",
+          "message": "submission not found"
+        }
+      }
+    },
+    {
+      "pr": 745,
+      "submission_id": "b813b94b-eb5c-4f07-b6b6-73ca58d63d55",
+      "endpoint": "declared-attribution",
+      "url": "https://api.yukon.org/api/submissions/b813b94b-eb5c-4f07-b6b6-73ca58d63d55/declared-attribution",
+      "http_status": 404,
+      "server_date": "Thu, 10 Dec 2026 07:05:52 GMT",
+      "response": {
+        "error": {
+          "code": "not_found",
+          "message": "submission not found"
+        }
+      }
+    }
+  ],
+  "remote_mutations": false
+}

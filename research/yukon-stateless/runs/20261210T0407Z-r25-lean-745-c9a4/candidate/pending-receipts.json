@@ -1,0 +1,51 @@
+{
+  "checked_utc": "2026-12-10 04:00:33 UTC",
+  "all_listed_candidates_still_without_verified_receipt": true,
+  "records": [
+    {
+      "pr": 745,
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/745#issuecomment-7573824045",
+          "created_at": "2026-12-10T03:21:20Z",
+          "body": "Benchmark workflow dispatched: [view run #48463672589](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48463672589)."
+        }
+      ]
+    },
+    {
+      "pr": 742,
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/742#issuecomment-7572094194",
+          "created_at": "2026-12-10T01:48:14Z",
+          "body": "Benchmark workflow dispatched: [view run #48451332463](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48451332463)."
+        }
+      ]
+    },
+    {
+      "pr": 736,
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7569009127",
+          "created_at": "2026-12-09T23:14:04Z",
+          "body": "Benchmark workflow dispatched: [view run #48428382166](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48428382166)."
+        }
+      ]
+    },
+    {
+      "pr": 746,
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/746#issuecomment-7573853068",
+          "created_at": "2026-12-10T03:22:53Z",
+          "body": "Benchmark workflow dispatched: [view run #48463871963](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48463871963)."
+        },
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/746#issuecomment-7573950713",
+          "created_at": "2026-12-10T03:28:18Z",
+          "body": "(Y)"
+        }
+      ]
+    }
+  ]
+}

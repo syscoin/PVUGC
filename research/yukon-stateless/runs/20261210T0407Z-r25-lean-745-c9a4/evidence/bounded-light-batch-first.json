@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-12-10T05:39:42.466669+00:00",
+  "status": {
+    "started_utc": "2026-12-10T05:36:57.570026+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.Match.CodeWPair0",
+      "+ShrincsGolfCandidate.S2795.PairKSGen",
+      "+ShrincsGolfCandidate.S2795.PairTSGen",
+      "+ShrincsGolfCandidate.S2795.PairKSProg",
+      "+ShrincsGolfCandidate.S2795.PairTSProg",
+      "+ShrincsGolfCandidate.Match.PairEval",
+      "+ShrincsGolfCandidate.Match.PairStop"
+    ],
+    "lean_num_threads": 2,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": true,
+    "memory_floor_mib": 1536,
+    "log_offset_bytes": 379068,
+    "inherited_build_lock": {
+      "descriptor": 3,
+      "verified_in_lake_child": true
+    },
+    "minimum_available_memory_mib": 8406,
+    "finished_utc": "2026-12-10T05:37:16.610920+00:00",
+    "exit_code": 1,
+    "elapsed_seconds": 19.04110459000003,
+    "child_peak_rss_kib": 1910956
+  },
+  "classification": "missing explicit Mathlib import after candidate header narrowing",
+  "failed_module": "ShrincsGolfCandidate.Match.PairLaw",
+  "error": "Unknown identifier finSumFinEquiv.symm at line106:49",
+  "candidate_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "log": "toolchain/bounded-light-batch-first.log",
+  "log_sha256": "139fc16d221845d5516c0829f5ce5d8be226739034acdce0ceb7815debbe07a0",
+  "inherited_lake_lock_verified": true
+}

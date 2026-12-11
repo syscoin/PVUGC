@@ -1,0 +1,158 @@
+{
+  "phase": "diagnostic_retry_dispatched",
+  "run": "runs/20261210T1500Z-r36-isolation-diagnostic-91c2",
+  "verified_floor": {
+    "pr": 760,
+    "S": 2759,
+    "A": 23538,
+    "C": 551800,
+    "score": 185153379314,
+    "verified": true,
+    "head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+    "contractCommit": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+    "promoted_head": "d1b79d04f7030e280e96cb451761beb80041c663",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/760#issuecomment-7587169573"
+  },
+  "candidate": {
+    "S": 2759,
+    "A": 23532,
+    "C": 551800,
+    "score": 185153379308,
+    "own_program_bytes_saved": 6,
+    "source_tree_sha256": "6841ca4dfb0a3de4afaaee07ce4682f29f1edc56e2f7346629de7db2602b9d83",
+    "source_files": 976,
+    "full_certificate_checked": false,
+    "officially_verified": false
+  },
+  "previous_ci": {
+    "run_id": 48564223962,
+    "job_id": 149214457928,
+    "status": "failure",
+    "source_policy": "passed",
+    "stock_setup": "passed",
+    "go": "1.26.11",
+    "trusted_build_jobs": 2712,
+    "trusted_cache": "yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1",
+    "failure": "Failed to start transient service unit: Connection reset by peer",
+    "classification": "host service startup failure; no demonstrated candidate theorem failure",
+    "artifact_url": "https://github.com/syscoin/PVUGC/actions/runs/48564223962/artifacts/16415441226",
+    "artifact_sha256": "c985f1d73335c0809624a13d32f8f33fb6dfe3ece431c734e5f1989057bff56e"
+  },
+  "retry": {
+    "run_id": 48575103118,
+    "url": "https://github.com/syscoin/PVUGC/actions/runs/48575103118",
+    "commit": "8a9cbc6a7e373a510a2f1f39da0071abd09df8b3",
+    "workflow_blob": "eae1602fb780a73e35ca2ed61b24097acf2a507d",
+    "request_blob": "188ca83dc6afa1ccf1ee84358be0b506662ffc8d",
+    "jobs": [
+      {
+        "id": 149253352269,
+        "status": "in_progress",
+        "conclusion": null,
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the recorded research snapshot",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the exact trusted contract",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Record runner resources and prepare disk space",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "name": "Reconstruct and validate the exact candidate source",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Restore the pinned trusted dependency cache",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Install pinned host Go toolchain",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Provision the stock isolated checker",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Preserve the trusted cache before candidate execution",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Save the trusted dependency cache",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Restart dedicated judge user manager and probe stock isolation",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Run the unchanged isolated verifier on one CPU",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Preserve judge service and kernel diagnostics",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Collect score, proof logs and exact source receipts",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Publish verification evidence",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Check out the exact trusted contract",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "name": "Post Check out the recorded research snapshot",
+            "status": "pending",
+            "conclusion": null
+          }
+        ]
+      }
+    ],
+    "checker_unchanged": true
+  },
+  "contract_non_submission_root_entries_equal": 18,
+  "pending_open_lower": [
+    787,
+    785,
+    784,
+    782,
+    778,
+    775,
+    774
+  ],
+  "local_workspace_accessible": false,
+  "local_lean": false,
+  "upstream_submission": false,
+  "authentication": "not resolved",
+  "next": "Observe job 149253352269. Exact harmless probe must pass stock linux_exec isolation before candidate verifier runs. If it fails, inspect collected manager/user/kernel journals; no weakening or blind repeated retries. If it passes, monitor exact candidate certificate and axioms. Recheck floor before authenticated Yukon submission."
+}

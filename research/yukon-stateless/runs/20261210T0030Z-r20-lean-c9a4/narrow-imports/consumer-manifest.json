@@ -1,0 +1,17 @@
+{
+  "module": "SearchNode",
+  "original": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/submission/ShrincsGolfCandidate/Match/SearchNode.lean",
+  "candidate": "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.lean",
+  "original_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+  "candidate_sha256": "9757ee90848e945070cad9670e51b832c62497bad078921f0ff1a3a2eba38e02",
+  "body_sha256": "447674cd8b97ef6e334f2c40d4f5cdae347dceb909b58e5229f2ded328824d8a",
+  "body_byte_identical": true,
+  "imports": [
+    "Mathlib.Algebra.Order.Ring.Pow",
+    "SearchChernoff",
+    "SearchProb"
+  ],
+  "kernel_checked": true,
+  "duration_seconds": 15.698,
+  "receipt": "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.build.json"
+}

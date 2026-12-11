@@ -1,0 +1,23 @@
+{
+  "kind": "CI source reconstruction preflight; no compiler or isolated verifier executed",
+  "timestamp_utc": "2026-12-10T07:08:36.202674+00:00",
+  "command": [
+    "python3",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/ci-r25/prepare_candidate.py",
+    "--research-root",
+    "/workspace/scratch/208b9feaa22d/yukon-proof",
+    "--contract",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/checkout",
+    "--request",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/ci-r25/local-preflight738-request.json",
+    "--staging",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/ci-r25/local-preflight738-stage"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 3.485,
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "script_sha256": "744e28aa8b749f83b0d511681ee73380456b255c6106d378a18d5a1c252d8506",
+  "reconstruction_script_sha256": "04fe151bcc95531773c703d5f9e3af2d7f70d6631a77a4af5a9dc5304e7f5921",
+  "whole_certificate_checked": false,
+  "official_acceptance": false
+}

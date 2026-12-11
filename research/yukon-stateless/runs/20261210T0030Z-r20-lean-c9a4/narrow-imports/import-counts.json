@@ -1,0 +1,17 @@
+[
+  {
+    "module": "SearchChernoff",
+    "mathlib_source_import_count": 806,
+    "external_leaf_count": 193
+  },
+  {
+    "module": "SearchProb",
+    "mathlib_source_import_count": 790,
+    "external_leaf_count": 192
+  },
+  {
+    "module": "FullMathlib",
+    "mathlib_source_import_count": 8312,
+    "external_leaf_count": 245
+  }
+]

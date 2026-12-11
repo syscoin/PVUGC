@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "source_review_complete_candidate_qualification_blocked",
+  "review_root": "research/blake-inner/20261209",
+  "registered_pin": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+  "candidate_pin": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+  "candidate_pr": "https://github.com/syscoin/zksync-airbender/pull/20",
+  "report": "REPORT.md",
+  "findings": "findings.json",
+  "arithmetic_check": "verify_hash_modes.py",
+  "validation": "validation-results.json",
+  "proposed_patch": "proposed-pr20-profile-fix.patch",
+  "proposed_patch_status": "applies_cleanly_to_exact_sources_uncompiled_not_applied_remotely",
+  "source_copies_verified": 146,
+  "distinct_repository_ref_paths": 131,
+  "production_changes": false,
+  "qualification_not_performed": [
+    "Rust builds",
+    "actual CUDA",
+    "RV32 execution",
+    "circuit tests",
+    "full recursive proofs",
+    "private settlement"
+  ],
+  "next_action": "Repair the proof-tree alias and five transcript bindings; run runtime alias/proof regressions, then regenerate and qualify the full ten-round artifact chain before deployment or benchmark conclusions."
+}
+

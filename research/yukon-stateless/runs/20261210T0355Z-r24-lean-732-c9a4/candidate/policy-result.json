@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "files": 990,
+  "bytes": 15033103,
+  "claim": {
+    "S": 2760,
+    "C": 552000,
+    "A": 23676,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "errors": [],
+  "command": "python3 checkout/verifier/check_submission.py retarget732/submission",
+  "checker_matches_exact_base": true,
+  "checker_sha256": "421e7333407b8298d80257d354b3d0c5b26474ee303134e71e1fc2048842636f",
+  "official_acceptance": false
+}

@@ -1,0 +1,9 @@
+{
+  "run": "R41",
+  "status": "complete_scoped_screen",
+  "observed_head": "6bf1e2301df6bcb1505641582cd059631f2cc9aa",
+  "basePR": 798,
+  "baseHead": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+  "verified": false,
+  "next": "Monitor R40 and official #798; adapt exact prefix invariant and callers only if verified frontier justifies it."
+}

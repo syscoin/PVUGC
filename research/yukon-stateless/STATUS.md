@@ -1,0 +1,308 @@
+# Current research status
+
+## R52 — exact peer VM codec screen (completed, negative)
+
+Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 still promoted at observation. Pending #811/#812 introduce a peer VM, not our gain. Exact 941-uop baseline decode and 34 distance-code + 306 tuple/delta profiles round-trip. Best distance variant saves only six gross payload bytes, no net engine win; alternate tuple codec loses 424 bytes before decoder. No new qualified result or upload. R50 ownership preserved; R42/R43 still in checker. [Report](runs/20261211T0557Z-r52-vm-codec-9a2f/REPORT.md).
+
+## R50 — active exact-program qualification
+
+Material qualification continues. VM1's complete native three-book decoder, memory footprint, source erasure and final interpreter-entry relation passed; all115 bounded exact normalizer chunks and the native whole loop passed, with final wrappers/full boot still checking. The compact original fold safety adaptation and its7 audits passed. A separate new engine experiment now saves508 of our own program bytes versus the exact guest baseline; all914 boot records,12796 instruction cases and one full SHA256 keygen (seed50,394241 identical ordered queries, identical public key and external RAM) passed empirical comparisons. It has no exact-source Lean certificate yet. The frozen VM1 sources and receipts remain separate. A private recovery checkpoint preserves118 matching compiled components and all experiment sources/logs;124 compatible R25 modules were validated through normal Lake. Current promoted record is #800 S2758/A25114; pending #813 claims A19332 without acceptance. Peer #811 failed before Solution/comparator with Lean process-launch errors, not an observed theorem failure; cause remains unestablished. No new hosted full-candidate job or upload was launched. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
+
+## R51 — independent native program fallback (scoped screen complete)
+
+#798 remains verified S2758/A25874. Literal native factoring yields only 32 gross bytes on pending #804; 45 LZ and 3825 semantic codec profiles executed, all chosen semantic streams round-trip all 4676 words. Direct keygen bitstream costs 2563 bytes including charged metadata, leaving 701 bytes for the complete runtime engine to achieve 500 net bytes; no engine or executable replacement exists. Both R42/R43 in unchanged verifier; R50 material work and private source preserved. No new qualified score or upload. [Report](runs/20261211T0459Z-r51-native-factor-4b8e/REPORT.md).
+
+## R49 — joint material-improvement research (unqualified)
+
+Official #795 is now verified S2758/A34256/C551600, score185086281168 ([receipt](https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299)); #806 claims S2758/A19972 but no scored receipt. Rules inspected at 6e85429c77fc58b12afc03c12d70e11ebd15906f. Recovered previous private attachment and carried out substantial exact graph/resource screens, 2623 profiles, 334611 completed width schedules and 65536 order profiles. A timeout interrupted one search after 43 completed groups; detailed exact logs, next cursor, source, and unqualified research results preserved in the private conversation archive (SHA256 21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8). No new full security/cost qualification, Lean run, or submission. R42 and R43 still executing at observation; no duplicate jobs. Public source disclosure is deferred until a qualifying candidate, without altering repository visibility or earlier records.
+[Checkpoint](runs/20261211T0401Z-r49-joint-screen-f3c2/REPORT.md).
+
+## R48 — structural screening completed (not qualified)
+
+Verified #790 remains S2758/A37944/C551600, official score 185086284856. Pending #804 claims A20140, #805 A21245 at S2758; neither has a verified receipt. 25 topology profiles and 55,575 exact small capacity checks plus mixed-depth and pair-event screens completed. No full security/cost-feasible candidate yet; next research should change the disclosure primitive or co-design depth, owner width, and occupancy. R42 active, R43 queued, no duplicate build or upload. Exact unfinished research is retained in a user-facing recovery archive rather than publicly exposing novel intermediate details. Private persistent Library upload was denied; archive durability outside the conversation is not confirmed. No changes to public repository visibility. [Checkpoint](runs/20261211T0300Z-r48-structural-7b9e/REPORT.md).
+
+## R47 — material improvement directive and completed first screens
+
+The scheduled task now prioritizes whole signature elements and substantial new program reductions, ending repeated two-byte ports. The read-only provenance audit finds #799's exact payload/token match and #804's matching prefix technique; transfer and intent remain unresolved, with no visible credit in the checked record. #790 is verified S2758/A37944; #804 claims S2758/A20140 and remains pending. Our #792 failed official verification and never scored.
+
+New work: 123 local cap profiles, eight exact tiny checks, all 84 six-call outer allocations, 12 seeded free-weight runs plus a joint diagnostic, and all-word semantic-codec roundtrips on #804. The nominal 48-byte round-deletion objective needs joint owner/topology/load changes; fixed-book weight-only repairs did not pass even the local diagnostic. A conditional 500-byte keygen saving needs a complete runtime engine within 887 bytes; no interpreter or net saving exists. No new complete proof, accepted result, upload or expensive job. [Report and precise continuation](runs/20261211T0210Z-r47-large-gain-82ac/REPORT.md).
+
+## R46 — verified #790 zero-suffix trim (draft)
+
+#790 remains verified S2758/A37944; exact keygen trim 768→753 data bytes, all 16MiB initial memory and 96 words match, unchanged SP and code. Candidate S2758/A37929, 15 program bytes, score185086284841. Four-file uncompiled overlay; no policy/kernel/axiom/official pass. #800 pending smaller, R45 preserved. R39 cancelled, R42/R43 queued. [Report](runs/20261211T0200Z-r46-memory-5df1/REPORT.md).
+
+## R45 — official #792 comparator OOM confirmed; #790 verified 2758 frontier
+
+#790 verified S2758/A37944/C551600, score185086284856. #792 officially rejected after 9786 Lean jobs: guest cgroup killed comparator at 25,000,032 KiB anonymous RSS. Independent R38 also comparator OOM. R45 proof-only R44 draft replaces 1424-byte list access with word-indexed access and generic quotient/remainder lemma; all 1424 bytes and 94 tokens checked, Lean/export/policy not checked. R39 active, R42/R43 queued. No new submission. [Report](runs/20261211T0100Z-r45-comparator-oom-3e9b/REPORT.md).
+
+## R44 — exact conditional #800 composition and completed CI failures
+
+#787 remains verified S2759/A22109. Pending #800 S2758/A25114, R44 draft S2758/A25112, two own program bytes; 94 finite tokens and all 1424 bytes replayed, 13 source overlays, 985 candidate blobs pinned. R38 independent full Solution build succeeded (9786 jobs) but stock verifier rejected; R35 failed KgDec. R39 executing; R42/R43 queued; official #792 executing. No new submission. [Report](runs/20261211T0004Z-r44-composition-3bd1/REPORT.md).
+
+## R43 — verified #787, exact draft prefix port
+
+#787 verified and promoted S2759/A22109/C551800, score185153377885. R43 draft S2759/A22107, two own program bytes; 1,045,047 DP transitions, exact 1424-byte replay, 12 source overlays, 977 source files pinned. R43 verifier [48669512933](https://github.com/syscoin/PVUGC/actions/runs/48669512933) queued; complete Lean/policy/axioms pending. Superseded queued R40 branch retargeted, R42/R39/#792 preserved. No new upstream submission. [R43 report](runs/20261210T2300Z-r43-verified787-screen-c6d1/REPORT.md).
+
+## R42 — pending #798 complete draft prefix proof port
+
+#785 remains verified S2759/A22534. R42 conditional S2758/A25872 (two own program bytes); 13 overlay paths, all 94 finite token conditions and 1424 reconstructed bytes checked; updated 14461 startup cost and both callers, no Lean/policy/axiom pass. #799 independently claims same R40 S2759/A22532, unverified. R40 queued, R39 verifier running, #792 awaiting official receipt. [R42 report](runs/20261210T2157Z-r42-798-proof-port-38be/REPORT.md).
+
+Independent exact R42 [run 48658563887](https://github.com/syscoin/PVUGC/actions/runs/48658563887), job 149552946991, at pinned workflow commit `8ee4aa8c301f68995f35181553389af482ee4f39` was observed queued; no steps or verification result yet. Existing R40, R39 and official #792 jobs preserved. No new upstream submission. 
+
+## R41 — independent pending 2758 frontier screen
+
+#785 remains verified S2759/A22534; #798 pending S2758/A25874. Exact byte DP and baseline Lean offsets independently checked: 125→124 bytes per shared stream, conditional A25872 (two program bytes), 3870→3874 unsplit steps, no relocation. Image-only WIP, no full proof or official result. R40 queued; R39 and #792 running. [R41 report](runs/20261210T2103Z-r41-2758-frontier-29c1/REPORT.md).
+
+## R40 — #785 promoted, exact WIP transfer
+
+Verified #785 S2759/A22534/C551800, score185153378310. R40 S2759/A22532, two program bytes (not signature bytes), 14-file draft; all 1424 reconstructed table bytes and all 91 token offsets checked, 975 source blobs and 18 trusted root entries pinned. Independent exact R40 [run 48636222721](https://github.com/syscoin/PVUGC/actions/runs/48636222721) queued, no complete kernel or source-policy check. R39 independent isolation and policy succeeded, verifier executing; R38 #792 official benchmark executing, both overtaken. [R40 report](runs/20261210T2003Z-r40-verified785-screen-64ce/REPORT.md).
+
+## R39 — verified #784 overtakes submitted R38
+
+#784 now verified and promoted S2759/A22593/C551800, score185153378369. R38 #792 remains under official verification but is 163 program bytes behind. New fourteen-file R39 WIP overlay S2759/A22591/C551800, score185153378367: exact finite byte replay restores 1424 bytes, all Lean token offsets match. Not kernel checked, no new submission. Independent R38 policy and isolation passed; verifier running. R39 exact 975-file manifest, 14 overlay identities and all 18 trusted non-submission root entries pinned; independent R39 stock-checker [run 48623979426](https://github.com/syscoin/PVUGC/actions/runs/48623979426) queued, not a proof pass. [Report](runs/20261210T1859Z-r39-verified784-2d51/REPORT.md).
+
+## R38 is published upstream as #792
+
+The user requested immediate upstream publication. The normal official Yukon CLI has now submitted the exact R38 candidate as [Layr-Labs/shrincs.golf #792](https://github.com/Layr-Labs/shrincs.golf/pull/792), submission `eb5fccf2-21fe-45a1-893b-cc5859bfbfd0`, under `sidhujag`. The public note explicitly states that complete verification is pending. Candidate claim: **S2759/A22756/C551800**, two program bytes below the accepted #775 baseline.
+
+The upstream head `83b4a88ab617e9b335045ef9d03275a8d8b028b7` contains all **975 exact candidate source blobs**, all independently compared with the frozen R38 manifest; the PR changes 14 files and contains the complete public note. Three direct dependencies were declared and acknowledged. [Successful publication workflow](https://github.com/syscoin/PVUGC/actions/runs/48619486498). The official [benchmark run](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48619733416) has been dispatched; **acceptance and scoring remain pending**.
+
+[Publication receipt and readback](runs/20261210T1845Z-r38-upstream-792/REPORT.md). Monitor this existing upstream submission; do not upload the same source again. Preserve the independent R38 checker and earlier diagnostic evidence. This supersedes historical statements below that no upstream submission exists.
+
+
+## R38 — split/unsplit prefix proof and exact CI (2026-12-10)
+
+#775 is promoted at `7a9af536...`; verified S2759/A22758/C551800. The two-byte R37 image optimization now has a 14-file WIP proof/caller/claim overlay: S2759/A22756, score185153378532. Exact 91-token finite checks pass; complete Lean and final axiom audit unchecked. 975 source files pinned; distinct stock-checker CI [48612688715](https://github.com/syscoin/PVUGC/actions/runs/48612688715) running, checkout passed, source-policy and verification pending. R35 diagnostic remains running; no duplicate or cancellation. Auth verified separately; no upstream submission. [Report and exact source](runs/20261210T1803Z-r38-split-prefix-7c2e/REPORT.md).
+
+## Yukon authentication verified (2026-12-10)
+
+The official CLI authenticated `sidhujag` through the protected repository Actions secret. All steps of [run48608296433](https://github.com/syscoin/PVUGC/actions/runs/48608296433) passed. [Receipt and continuation](runs/20261210T1747Z-yukon-auth-ci-56fc/REPORT.md). Authentication is available for CI submission; R37's full proof and official acceptance remain pending.
+
+## R37 — verified #775 and stock isolation probe passes (2026-12-10)
+
+Verified open #775 S2759/A22758/C551800, score185153378534, supersedes #760. [Receipt](https://github.com/Layr-Labs/shrincs.golf/pull/775#issuecomment-7591593862). Exact two-byte tail-stream image-only WIP S2759/A22756, 130 paired actual 17-word startup replays pass, 3862→3866 steps, all 1424 table bytes restored. Keygen fixed-mask/bias screen finds no reduction. Full proof adaptation and checker pending; no complete candidate or submission. R35 obsolete but its stock isolation probe passed and unchanged isolated verifier is running; retain as diagnostic, no duplicate. [R37 evidence](runs/20261210T1605Z-r37-verified775-screen-9f41/REPORT.md).
+
+## R36 — stock setup passed; isolation service diagnosis (2026-12-10)
+
+Official #760 is now promoted (master d1b79d04...), S2759/A23538/C551800. All lower open claims examined remain unscored. Exact R35 A23532 (source SHA256 6841ca4d...) passed hosted reconstruction and policy; Go 1.26.11 provisioning, 2712 trusted build jobs and cache publication succeeded. The unchanged isolated verifier failed to start the systemd transient service: Connection reset by peer. No candidate proof pass or theorem failure demonstrated. New CI commit 8a9cbc6a adds only a dedicated judge-manager restart, a harmless probe using the unchanged stock linux_command/linux_exec.py, and service/kernel diagnostics. [Retry](https://github.com/syscoin/PVUGC/actions/runs/48575103118) running, probe pending at observation. No new candidate or duplicate live job. [Report](runs/20261210T1500Z-r36-isolation-diagnostic-91c2/REPORT.md). Full certificate/audit and normal authentication remain outstanding.
+
+## R35 — verified #760 and actual CI provisioning repair (2026-12-10)
+
+Verified open #760 S2759/A23538/C551800, score185153379314, overtakes #762; master still #751 at refresh. R35 six-byte keygen overlay S2759/A23532, score185153379308, 65 exact startup replays per image passed (2005→2020 instructions), all 96 words restored and proof offsets match. 976 base and five overlay identities pinned. Full Lean and audit pending. R34 independent CI actually passed exact reconstruction and policy but failed before setup on missing `golang-go` (apt exit100). Independent workflow only repaired to pin Go 1.26.11 and expose it to `sig`; trusted checker, isolation and verification command unchanged. [New CI run](https://github.com/syscoin/PVUGC/actions/runs/48564223962) queued; no official submission. [Report](runs/20261210T1402Z-r35-host-repair-760/REPORT.md). Next: observe new actual job outcome and qualify exact candidate before authenticated upstream submission.
+
+## R34 — verified open #762 supersedes #751 (2026-12-10)
+
+Official verified #762 S2759/A24942/C551800, score185153380718; master still #751 at refresh. Exact R34 keygen trim S2759/A24940/C551800 (two program bytes, score185153380716) has all96 finite conditions per stream checked and exact inherited decoder code/inputs, not a complete Lean certificate. All967 base and six overlay blob IDs pinned; raw roWords/roBytes, msWords and msParams match. [Report](runs/20261210T1300Z-r34-verified762-4e6c/REPORT.md). CI branch updated to 75bf66f2dae6c30d02f40fe9ac846ad2f1981737 with stock checker workflow unchanged; new run observation: 48552066867 queued. Old R31 is overtaken. No upstream upload. Next: inspect exact CI and full certificate/axiom evidence before normal authenticated submission. Pending #785 is not verified and has a changed keygen decoder.
+
+Updated: 2026-12-10T10:12:00Z  
+Research PR: [syscoin/PVUGC #2](https://github.com/syscoin/PVUGC/pull/2)  
+Phase: beat the live officially verified Yukon record; historical structural research retained.
+
+## R33 — pending #778 exact tail dictionary screen
+
+Verified #751 remains promoted; R31 CI queued. Exact token DP and byte replay find 120 vs 121 bytes on pending #778, conditional A22592. No executable overlay or kernel pass. [Report](runs/20261210T1155Z-r33-qualification-frontier/REPORT.md).
+
+## R32 — independent R31 qualification review
+
+#751 is now promoted at 16d5e89230821980e2097094b483845f7c6fe3c1; its accepted and promoted trees are identical. Still S2759/A25180, verified. R31 remains S2759/A25178 (unverified). All 967 base and candidate Git blob IDs and all six overlay IDs match; 978 entries, 15,164,900 source bytes. Independent executed trace verifies exact Lean finite offsets and all 96 words, checks all 252 restored logical bytes, confines loads above 0xffff00 and writes to the 768-byte table, and explains the two reads of initial zero bytes. No low input dependency in this fixed startup model; not a Lean pass. #768 cancelled; #775/#776/#774 smaller pending claims change all six R31 overlay paths and KeygenTop. [Review and replay](runs/20261210T1059Z-r32-qualification-review-a83e/REPORT.md). Exact R31 CI remains queued, no new compiler or authentication; no upstream submission.
+
+## R31 — verified 2,759-byte frontier and accepted-base transfer
+
+**Official open PR #751 is now verified** at S2759/A25180/C551800, score185153380956 ([accepting receipt](https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7582063827)). Promoted master was still #738 at refresh; #751's official receipt is the lower verified floor. The earlier selected S2760/A23356 is now overtaken. Its source and component proofs remain historical evidence, not a winning result.
+
+The previous #749 padding idea has now been adapted into an exact six-file WIP overlay on accepted #751. Candidate S2759/A25178/C551800 (score185153380954), two own program bytes saved, unchanged signature construction and instruction words. All 96 decoder finite checks on both streams and 65 paired actual startup subset replays per image passed (2026→2036 cycles, same table/registers/frame). Updated the packed and restored tail constants, logical offsets and cost theorems. Lean proofs remain uncompiled; no whole certificate or upstream submission. [R31 report](runs/20261210T1004Z-r31-verified751-transfer-21b8/REPORT.md).
+
+The independent stock-checker job has been retargeted to exact R31, pinned by all 967 Git blob IDs, retaining the identical workflow and trusted non-submission contract. [New run](https://github.com/syscoin/PVUGC/actions/runs/48522448053) is queued; no runner steps or proof result observed. The obsolete S2760 job 48510799333 was cancelled by normal concurrency. The new preparation script records SHA256 during reconstruction and requires exact base and overlay blob identities; it has not executed here. #768 is still pending; its R30 six-byte patch may be preferable once accepted. #751 and #768 differ in only one common non-Machine source, but 115 common files overall; old S2760 security source reuse requires careful dependency invalidation. No access to active shared compiler path and no new authentication established. Preserve existing artifacts and coordinate retarget; no duplicate expensive process launched.
+
+## R30 exact-source CI retarget and #768 proof portability
+
+[Replay and source port](runs/20261210T0900Z-r30-768-proof-port-42ad/REPORT.md): pending #768 S2759/A23210 uses the exact #760 table/decoder. R29's six-byte patch replays the original and patched startup (2005→2020 steps), including 64 nonzero-register cases per image. Preserved #768's additional eight-word zero-memory invariant in RodInit. Conditional A23204; no kernel or official check, not selected. The verified floor remains #738 S2760/A23394 at refresh. The previously queued CI request targeted an obsolete source. The existing unchanged isolated-checker workflow has now been retargeted to exact selected 91796… A23356 ([run 48510799333](https://github.com/syscoin/PVUGC/actions/runs/48510799333), queued); normal concurrency governs superseding the old job. No result yet. [CI receipt](runs/20261210T0900Z-r30-768-proof-port-42ad/ci-retarget-receipt.json). Active local build not disturbed.
+
+## R29 independent finite witness repair
+
+[Exact defect, corrected WIP and portability evidence](runs/20261210T0800Z-r29-portability-67bc/REPORT.md): R28's unchecked Lean offset at index 93 was incorrectly 253; correct value 250 restores strict monotonicity. Original finite checks reject words 92/93; corrected checks pass all 96, 2017 loop/2020 startup steps. No new executable change or Lean pass. The fixed profile also encodes the three changed words of pending #760 (S2759), retaining 244 physical bytes, 253 logical bytes; conditional six-byte program reduction, unqualified. Current selected accepted-738 qualification unchanged.
+
+## R28 independent accepted-base keygen encoding
+
+[Exact replay, source and proof draft](runs/20261210T0657Z-r28-independent-keygen-79bd/REPORT.md): #738's 250-byte embedded stream becomes 244 bytes by using negative continuation digits and zero terminators, with nine implicit initial zeros (253 logical bytes). 5208 profiles tested, 29 candidate machine replays pass, including all 96 words and strict stream safety. Exact projected A23388 at unchanged S2760; six own program bytes. 2005→2020 startup steps; all code addresses unchanged. **Lean draft unchecked, no whole certificate or submission.** Preserve active proof/trace work; retarget if a lower pending claim is accepted.
+
+## R27 independent proof-memory contingency
+
+[Generated WIP and exact source checks](runs/20261210T0555Z-r27-memory-review-9f2c/REPORT.md). The original PairEJ5 `chX` aggregate is decomposed into 36 kernel decision cells and eight row combiners; all 288 digit-check obligations remain. The independent integer guard passes (522-bit required integer, 561-bit bound). 510 small Boolean aggregation cases passed; no Lean check of the generated proof or cell truth claims. Use only if the active owner's unchanged PairEJ5 aggregate hits the memory guard. The active R25 source digest was updated by the concurrent owner to d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90 after checked import repairs. No new candidate, no submission, no duplicate build.
+
+## R26 independent refresh
+
+Verified #736 now leads at S2760/A23657/C552000, score185220488297 ([receipt](https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381)). Frozen R25 A23418 remains nominally 239 bytes below this record, of which two bytes are our own change from pending #745. All 18 non-submission root entries match across old/new accepted, promoted and #745 sources. Eleven synthetic local axiom-audit parser regression tests passed; optional diagnostic hardening preserved. No new Lean pass, no upstream upload; active R25 whole-certificate partition remains unchanged. [Independent report](runs/20261210T0458Z-r26-independent-audit-7e2b/REPORT.md).
+
+## Current Lean qualification — R25
+
+Updated 2026-12-10T07:14:33.150Z. **The selected candidate now claims S2760/A23356/C552000**, a 38-byte program improvement over accepted [#738](https://github.com/Layr-Labs/shrincs.golf/pull/738#issuecomment-7577835885). The complete combined certificate remains pending. [Exact source, comparison and proof status](runs/20261210T0700Z-r25-738-composition-c9a4/REPORT.md).
+
+The new keygen bytes exactly match accepted #738. The signer and verifier bytes exactly match the earlier R25 candidate, including its checked prefix-dictionary encoding. Their lengths are 4,974 + 12,391 + 5,991 = 23,356 bytes. Our encoding contributes two bytes; inherited upstream changes contribute the rest. Six keygen and fifteen signer shared instruction lists, raw tables and addresses match.
+
+Current source identity is `91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c`. It has 982 regular files, 993 policy entries and 15,028,486 source bytes. It changes exactly eleven files from preserved 43c6: five accepted keygen files, four checked explicit-import repairs, the claim and final export comment/size. Fresh reconstruction and the unchanged source-policy checker pass; all four import repairs passed pinned Lean with original proof bodies. Source-only adoption checked every file and all 37 trusted files, preserving old receipts and copying no shadow artifacts or traces.
+
+The common security closure contains 758 modules; only one checked import header changes within it. The whole Solution closure contains 979 modules, with 174 dependencies affected by keygen/import changes. These require normal rebuilding. Earlier generic decoder, startup, CodeWP and bounded PairEJ3 receipts are preserved under their original source identities. PairEJ3 also has a genuine selected-source Lake pass. The next oversized PairEJ2 calculation is being decomposed through its common prefix; that full repair is still unproved.
+
+The exact new-source runtime group has now passed normal pinned Lake in 186.654 seconds: three images, keygen decoder/initialization, both startup callers and four import consumers. The run retained at least 5,797 MiB available RAM. [Exact runtime receipt](runs/20261210T0700Z-r25-738-composition-c9a4/evidence/retarget738-runtime-success.json). These are genuine new-source results; the full security certificate remains pending.
+
+The separate final Solution compiler and all-five-export axiom audit are prepared for this exact source. Their source-only preflights are not compiler results. The currently queued [independent CI run](https://github.com/syscoin/PVUGC/actions/runs/48485951887) still targets the previous source and will receive a new exact request after this publication. **No full certificate result, final audit pass, upstream upload or official acceptance is claimed yet.**
+
+Independent R28's six-byte keygen proposal remains preserved and uncompiled. The current composition already has a smaller total program claim; that extra proposal may be considered after its proof and combined-byte checks, without replacing active qualification. [Earlier R25 evidence](runs/20261210T0407Z-r25-lean-745-c9a4/REPORT.md) remains available.
+
+## Previous Lean checkpoint — R24
+
+Updated 2026-12-10T03:57:00.212340+00:00. The exact #732-based candidate is now assembled at S2760/A23676/C552000, a nominal65-byte reduction from verified A23741. Its keygen/sign images are unchanged. The generic decoder proof and axiom audit passed; source policy and independent reconstruction passed. The relocated verifier caller and complete Solution still require Lean checking. The reusable common security build continues. [Exact source, proof receipts and recovery](runs/20261210T0355Z-r24-lean-732-c9a4/REPORT.md). This is not an official verified result. Refresh the live accepted floor before submission; preserve compatible work if pending submissions overtake it.
+
+## Previous Lean checkpoint — R23
+
+Updated 2026-12-10T03:48:43.229110+00:00. The new prefix-dictionary decoder's full instruction-level Lean proof and allowed-axiom audit passed. The combined #727/#729 candidate totals A24407 at S2760/C552000 and passes source policy, but its full Solution remains unchecked. Verified #732 now has A23741, so this candidate is overtaken and is not a current winning submission. Continue the reusable full security build and transfer compatible improvements to exact #732. [Source, proof receipts, reconstruction and next step](runs/20261210T0348Z-r23-lean-combined-c9a4/REPORT.md). Preserve the independent R22 stream optimization for later composition; do not duplicate the active expensive build.
+
+## Latest user direction (2026-12-09)
+
+Beat the live verified full-track score, even by a one-byte signature saving or a same-size program-byte tiebreak. The original <=2499-byte goal is a stretch goal. The user authorizes normal upstream submission of a qualifying, fully checked result, not merging or promotion. Prioritize proven upstream constructions and maintain all security/resource requirements. Historical notes below retain their original scope and targets.
+
+## Historical structural repair target (stretch research)
+
+| Item | Current evidence |
+|---|---|
+| Historical stretch goal | At most 2,499 complete signature bytes |
+| Primary layout | 2,490-byte asymmetric few-time-signature format/cost model |
+| Alternate screened layout | 2,474 bytes; no security pass |
+| Structural saving | 46 few-time edge values reduced to 29; four outer layers and 36 Merkle values retained |
+| Modeled verifier | 2,042 compressions; the recorded allowance at 2,490 bytes is also 2,042 |
+| Modeled FTS build plus top search | 997,532 against the allocated 1,002,680 |
+| First repair gate | Security against two prior disclosures supplying complementary coordinates |
+| Cryptographic implementation | Not complete |
+| Full security/resource certificate | Not established |
+| Original code/output import | Thirteen files and the original ZIP preserved unchanged; experiments not rerun during import |
+
+The original antichain lemma handles one earlier disclosure on a fixed route. It does not establish security against two disclosures. The balanced 29-route-bit variant's reported exact count gives about 2^-20.55 conditional coverage, and about 2^-107.63 for one modeled contribution after its route/filter factors.
+
+**Scope:** that number conditions on a shared bottom key and independent uniform depth words. It is not an overall security level, a whole-game advantage estimate, or a complete adaptive reduction.
+
+The original repair lead is roughly ten additional independently authenticated route-diversity bits without ten extra sibling values, or a genuinely two-disclosure-resistant topology. Ten bits addresses only the displayed comparison for one term; authenticating those bits, all other coverage terms, the full signing lifetime and adaptive security remain unresolved.
+
+## Next concrete action
+
+1. Read the preserved 2,490 preflight and [repair plan](candidates/2490-repair/PLAN.md); pin the current official Yukon contract and compare with the historical PR #698 revision.
+2. Reproduce the exact joint/subset counters and documented Lean arithmetic when the toolchain is available. Record commands and outcomes in a new run directory.
+3. Express a repair's authenticated route entropy and two-disclosure bound precisely. Charge every new bit, node, hash and instruction. Reject unbound labels or correlated choices counted as independent entropy.
+4. Evaluate the full security bound, completeness, exponential moments and actual machine obligations before treating any repair as a candidate.
+5. Preserve a concrete obstruction and move to another topology if this architecture cannot meet the unchanged target.
+
+## Earlier reference retained
+
+The [2,761-byte preflight](baselines/2761-preflight/README.md) remains useful comparative work. Its 6,012 round trips cover abstract format fields. Its 0.012% margin means 8,347,224 modeled cycles below the universal 2^36-cycle limit, using unproved allowances; it is not a proved signing compression margin. Its pair-availability model is Poisson-based.
+
+Both packets cite comparison commit `ff48d4aa0c615a2b764e5d5953c978b2abf8312e` in [Yukon PR #698](https://github.com/Layr-Labs/shrincs.golf/pull/698). Current upstream status must be rechecked.
+
+The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b5e1a`. Read the current remote head rather than treating that receipt as permanently current. No new cryptographic advance is claimed by this setup.
+
+## Run 2 result: stronger scoped obstruction and new cost frontier
+
+[Research, source, executed output and next step](runs/20261209-r2-entropy-topology/RESEARCH.md), under live contract b33997e186d905c257f88c27c3fb08a79c5605c3. Reproduced the exact original central coverage coefficient and tested all 98 fixed sums 0..97, with six tiny exhaustive cross-checks. New entropy bound H(max(X,Y)) <= 79.123301019 for any iid common depth-word law on the fixed sum-97 balanced alphabet. This excludes arbitrary central depth-code recoding **in the old simplified two-disclosure comparison**, not the full contest game. All 98 uniform sum choices fail at least one of the original fixed-pair/exact-repeat screens with zero extra independent labels. Eight hypothetical extra authenticated bits are sufficient for those two comparisons at some lower sums, while nine at sum 86 preserve more raw code entropy (118.289 bits) and allow a modeled 17 additional verification compressions at 2490 bytes, 24 at 2499. These label bits are not constructed or authenticated yet. No new qualified signature. Next: genuine authenticated topology, not just another central fixed-sum recode; preserve outer WOTS one-time binding and account for all new wire fields. Lean not available; no cryptographic certificate.
+
+## Run 3 — local route convergence correction
+
+[Exact counts, split-code screen and next step](runs/20261209-r3-topology-c4e1/RESEARCH.md). Reference owner state is modulo 512, so matching the last owner and leaf takes only 12 route bits, not 35. Prior sum86/nine-label screen misses this local substitution: 117.260 top-only or 126.260 persistent conditional exponent. Naive persistent label replication costs 67.63M compressions just in final-round eager build. Separate fixed sums (78,19) with ten hypothetical top labels pass four limited conditional screens (middle127.482, same-route127.594), but nine labels fail after middle substitution; actual label authentication and other coverage terms unresolved. No new qualified size. Next: authenticated position partition or sparse owner topology, not top-only label counting.
+
+## Run 4 — independently authenticated non-reconvergent forest (rejected)
+
+[Construction, exact screen and reproduction](runs/20261209-r4-partition-8f2a/RESEARCH.md). Replaced modulo-owner topology and matched FTS top with a forest of fixed-root guarded binary trees; each lane has no reconvergence, roots grouped into existing two-value WOTS input. Complete conservative wire model 2495 bytes, modeled 2046 verify compressions and 325075 FTS build + 2 group hashes. Conditional two-disclosure term exponent 106.8053, failing prior simplified gate. Exact DP over 192 profiles / 6384 rows, 2..6 lanes, even granting zero grouping cost and ignoring signing build, gives exponent upper bound 107.375. Six tiny exhaustive cross-checks pass; no Lean. Uniform extra independent digest rejection cannot restore this screen without losing completeness (single-message success <=0.007275 even all cycle budget on fresh digest trials). Scoped to screened independent uniform fixed-sum forest, not a general impossibility or full SUF result. Next: correlated cross-lane code or changed digest/outer-position allocation, actual acceptance and coverage accounting. No new qualified signature.
+
+## Independent outer-layer allocation screen (parallel r5)
+
+[Derivation and exact executable screen](runs/20261209-r5-outer-4d91/RESEARCH.md). Under the retained 86 WOTS fields, eager full-tree builds, fixed-sum vectors and fresh per-word carry gate <=2^-127, even the optimistic necessary 105.163-bit word alphabet implies >=3070 verification compressions for five layers, before other work; >=97 WOTS fields required just to pass 2049 chain suffixes. At most four layers, exact rational position-capacity upper bound log2 40.440515 vs reference 36.607330: <4 additional position bits, even granting all sign/keygen work to leaf chains. No new qualifying signature. This excludes only the scoped outer allocation family, not the parallel multi-guard partition or full Yukon designs. Live master 9138eaf... claim 2762; PR 698 merged. See run report; no Lean.
+
+## Run 6 — arbitrary antichain and seed-group outer screen
+
+[Derivation and executable exact results](runs/20261209-r6-antichain-b519/RESEARCH.md). Symmetric-chain-decomposition paper proof extends fixed-rank capacity to any antichain of bounded suffix cost. New disjoint start-seed group primitive (one seed replaces several full-chain starts) screened 1,505,443 profiles with 1,318 small coefficient crosschecks; no reference alphabet-preserving one-field saving under the tested costs. A broader relaxed envelope with variable group counts and arbitrary positive caps, uniform group arity, still requires 97 outer fields for five layers at 2049 suffix compressions (3070 with 86 fields). Scope: prior fresh per-word carry gate and independent-chain antichain model; not full SUF or general impossibility. No qualified size, Lean absent. Next: genuinely different disclosure topology or justified carry-judge charging. Preserve parallel multi-guard work.
+
+## Independent R7 — hierarchical seed-cut capacity (completed)
+
+[Paper derivation, exact source and output](runs/20261209-r7-hierarchical-seeds-63ac/RESEARCH.md). Generalizes disjoint start-seed groups to arbitrary nested laminar hierarchies (including mixed arity via binary refinement). Preorder cut counting plus SCD bounds all allowed antichains under this scoped full-start compression model. With one fewer outer field, upper alphabet log2 108.916 at top (W21,V399,T950) and 111.188 lower (W20,V444,unlimited T), below reference alphabets 111.349 and 111.599. Exact fixed-rank uniform-cap forest search: 10,704 profiles / 4,604,160 rank evaluations, best top 102.449 and lower 100.987, below relaxed KMIN. Five-layer lower bound 3070 suffix compressions with 86 fields, needs >=96 fields at 2049 in wider relaxation (not an achievable design). 591 tree, 44,973 rank-bound, 180 mask checks pass. No qualified size or Lean; preserve distinct joint-gate/multi-guard work. Next: partial/interior-chain compression with proved disclosure closure or a valid changed carry charging argument.
+
+## Independent R8 — partial-chain split-join cuts (completed)
+
+[Proof, exact source and outputs](runs/20261209-r8-diamond-79c2/RESEARCH.md). Rank-preserving prefix decoder injects canonical fixed-rank cuts of arbitrary nested series-parallel split-join DAGs with <=W fields into W-part weak compositions. With W20,V444 lower layer bound 110.947 bits <111.599 reference alphabet, needs rank >=455 even unlimited build; top W20,V399 bound 108.085 bits <111.349, needs rank >=451. Top W21 not ruled out by unrestricted theorem, but uniform cap950 grid best 107.298. 12384 uniform +10868 focus profiles; 252 brute checks, 81 nested local and 6561 forest checks. No new complete layout, no Lean or SUF. Conditional deletion of one lower field from 2490 ledger would require recovering at least 24 additional verification compressions elsewhere. Next: actual joint carry gate or non-series-parallel dependency with explicit closure. Preserve other partitions.
+
+## Independent R9 — overlapping paired-gate poset (completed)
+
+[Derivation and exact results](runs/20261209-r9-paired-hash-5e2c/RESEARCH.md). Fixed-width gates (including overlapping pair updates) embed their downstream upsets in W chains via a rank/order-preserving suffix count. Balanced chain caps maximize all coefficients; arbitrary bounded-rank antichains inherit SCD bound. Top W21 requires >=1037 build gates even at any rank for reference alphabet, or 1364 at rank399; 416 eager leaves alone exceed keygen budget at either value. Lower W20 needs rank>=455 even unlimited build. Two disclosures supply the union frontier. 55987 schedules, 587857 cuts, 6857833 order and union checks each passed. No qualifying size, no Lean. Next: variable frontier with actual gate-poset width >W and canonical cuts <=W, or separate changed carry gate; preserve parallel work.
+
+## User proposal — bounded-use stateless deployment profile
+
+[Feasibility, source profiles and recovery model](notes/bounded-use-stateless-rotation-20261209.md). A stateless primitive covering a small lifetime, initially q=1024, can tolerate abandoned/restored signing attempts while normally retiring each key after one accepted spend. Published compact profiles exist, but complete Syscoin bytes, successor generation and faster-than-current signing remain to be qualified. This is a separate deployment option; the original Yukon 2^40-signing contract is unchanged. This entry records source review and design reasoning, not executed cryptographic benchmarks.
+
+## Bounded-stateless 32 / 64 / 256 search (completed arithmetic)
+
+[Full report, source and exact results](runs/20261209-low-q-3264256-c7a9/REPORT.md). Keeping the pinned model's 128-bit classical coverage target, best found signatures including a proposed one-byte profile are **2229 / 2261 / 2425 bytes** for q=32 / 64 / 256 within current modeled signing-plus-successor work. Faster sub2500 points are **2485 / 2485 / 2489 bytes**, with rotation work 347203 / 540236 / 1063866 SHA-256 compressions. Corrected PORS verifier undercount before applying limits; exact coverage and proof-size checks for 25 finalists, 54 exhaustive small cases, independent 133-row arithmetic review pass. Public keys and full witness overhead excluded. Expected hash work only: no implemented signer, phone benchmark, full security certificate or Yukon qualification. Hidden256 commitment remains separate from exposed-signature quantum security. Next: authenticated wire format, full composition review, reference implementation and warm/cold/rotation benchmarking. Original Yukon 2^40 research continues unchanged.
+
+## R10 — variable-width butterfly cut experiment (completed)
+
+[Proof, executable screen and exact results](runs/20261209-r10-butterfly-a831/RESEARCH.md). Escapes R9 fixed-width hypothesis by allowing width 2..4 per cross-connected module; bivariate cut count and exact balancing bound. 27,541 coarse profiles, 1,455 refinement visits, best top/lower alphabet 107.665/107.413 bits vs 111.349/111.598 reference and slightly below independent chains. Exact unequal-cap relaxation excludes 55/110 top and 53/100 lower (m,b) shapes, including every single butterfly. General DAG intersection-frontier closure: 95,246 pair checks pass, 2,744 combined frontiers wider than both originals; signer width is not an attacker bound. Remaining asymmetric multi-module pairs not excluded; no new qualified layout or machine/Lean proof. Next: inspect joint-gate progress, reduce carry alphabet with rigorous joint charging or shared cross-leaf topology. Live contract d977b307... unchanged, official S=2762. Deployment profiles remain separate.
+
+## EVM comparison with the new 144-bit leanSPHINCS draft
+
+[Version-pinned comparison](notes/leansphincs-144-evm-comparison-20261209.md). leanVM PR #1076 at 2ab72b99 uses 18-byte nodes, 9,930-byte stateless signatures and 596 Keccak permutations, with a stated 143-bit classical bound and 2^30 lifetime. Its approximately 72-bit quantum target is explicitly unproved; the new formal port is unfinished. Current EIP-8141 prices the older 7,740-byte profile at 13,200 gas. New-profile pricing at the same rate would be 15,198 before rounding, an extrapolation only. Our low-use candidates are about 75% smaller but target a different security/lifetime envelope; SHA compressions do not imply EVM gas. Compared native verification, data floor and aggregation separately. Next: matched-strength EVM/prover comparison; preserve original Yukon contract.
+
+## zkSYS signature choice and current signer work
+
+[Source-pinned architecture and cost review](notes/zksys-signature-choice-20261209.md), with reproducible SHA input/count arithmetic. The current development wallet uses unbalanced depth 8: 548/564/580-byte per-key short forms and a 5777-byte fallback. Full hybrid successor generation is 297048 optimized SHA compressions; first short sign plus successor is 301568 versus fallback 2004277. The current Rust rehashes prefixes: source-derived full-input values are documented separately, not measured WASM timing. A worker-wide three-reservation budget is not replenished indefinitely by rotation. Ethereum frame semantics already support the custom SHRINCS verifier; swapping to leanSPHINCS does not by itself deliver MetaMask support. The new 9930-byte lean draft at 751354de is distinct from EIP-8141's older profile. A hidden256 commitment's preimage protection does not upgrade the exposed signature to256-bit classical security. Next: matched implementation/prover benchmarks and upstream compatibility qualification. Original Yukon contract and production path unchanged.
+
+## R11 — matched-child adaptive cost and mixed-arity top tree (completed)
+
+[Derivation, exact code and outputs](runs/20261209-r11-arity-6f42/RESEARCH.md). Adaptive fresh-query streams imply tuple-match probability by q queries <=C(q,r)*2^-b and exact expected-cost lower bound q(1-delta)-C(q,r+1)*2^-b, stronger with fixed child leaves. Fixed 416 top WOTS leaves, 385736 base compressions and optimistic 9944 remaining group calls. Integer DP over all fixed unbalanced arities 2..10 (>=11 excluded for improving paths), with fixed local lossless reconstruction, gives average raw path >=1005.1645 bits (exact 6850944028/6815744), vs reference deepest <=1097. Even fractional local radices permit <101.836 bits uniform saving in this model; cannot remove a full 128-bit field by changing only this top tree. Both dual minimizers binary; no achievable savings claimed. 281 small exact checks pass. No Lean, full signer, security certificate or machine measurement. Next actual binary matched-list allocation including nonces, tails and full wire; smaller savings and cross-level authenticated structures not excluded. Primary 2490 model still unqualified, other partitions preserved.
+
+## Pali WASM optimization reproduced; V33 SHA backend review
+
+[Review and reproducible evidence](notes/pali1647-and-v33-sha-review-20261209.md). Ran the exact old/new bundled WASM under Node 24.22.3, Linux x64, for 15 paired rounds: byte-identical keys/signatures; keygen 147.565→75.128 ms, compact signing 2.232→1.149 ms, stateless signing 837.080→435.519 ms. The new crypto/native-cache hosted step passed; overall CI remains red, including an inherited 31337n TypeScript literal error. Corrected the earlier PR #1637 slot snapshot: #1646/#1647 frame slots use durable per-key budgets, renewed on confirmed owner advancement. V31/V32 PR #305 shipped portable optimization, without delegation; V33 default has prefix reuse with generic tails. New zkOS #29 adds opt-in direct-block and round-CSR candidates, with standalone Airbender #19 synthesis only. SHA 0x7cb currently collides with KeccakSpecial5; integration and matched CPU/CUDA timings remain open. The #29 default guest artifact pin check also fails. Existing V33 prefix caching saved 35.37% guest cycles but about 3.7% CUDA time on one checked batch. The original Yukon contract is unchanged.
+
+## R12 — adaptive equality-match tails and finite nonce allocation (completed)
+
+[Derivation, executable exact arithmetic and next step](runs/20261209T1700Z-r12-nonce-b8e4/RESEARCH.md). Live official accepted claim 2761 at 4d4e1d00; contract unchanged. New pathwise adaptive hazard-product lower bound, fixed 416-leaf/320-deep topology: even granting 10360 group calls, uniform gain <=52 integer bits, while an extra full Merkle field requires 52.825 bits within the unchanged 2490 codec plus nine spare bytes. Finite nonce r tiers 2/12/18/26/38/53/76/107 (cap1 has no variation) all require >=2500 modeled envelope bytes with original eager leaf cost and distinct domains. Scope narrowly fixed codec/topology and uniform nonce; cap2 margin only 0.0176 raw bits, not general impossibility. Live folded-three leaf saves 416 top compressions; its more generous sensitivity leaves several tiers open. No new qualified size or Lean/RV64IM proof. Next: couple parent demand to lower distinct-pair throughput, recompute folded WOTS judge and codec, or pivot topology. Preserve active correlated-depth and joint-gate work.
+
+## SHRINCS verifier lanes and SHA/SHAKE choice
+
+[Source review, independent checks and recommendation](notes/sha-wots-verifier-review-20261209.md). Core #636 c5d311c and zkOS #30 2cc8527 preserve SHA-256 transcripts; no concrete new defect found in scoped review. Core executed 10,502 exact-source WOTS comparisons, plus 4,096 paired-block and 1,024 double-SHA batches per backend, in scalar and actual SHA-NI modes; all source blobs verified. Rust/full-admission and new timing benchmarks not executed here; hosted CI still queued. Retain SHA-256 SHRINCS and Sentry's existing SHAKE256 scheduled WOTS (already four/eight SIMD lanes); both have 16-byte chain values, and a hash-family swap adds no security bits or size reduction by itself. New Keccak/SHAKE profiles merit matched-strength native/WASM/prover evaluation. Clarified older actual host pin 2b7a82e is uncached, unlike newer cached verifier/guest revisions. Original Yukon research and release pins remain unchanged.
+
+
+## R13 — first record-oriented executable image experiment
+
+[Report and candidate files](runs/20261209T1800Z-r13-image-golf-a94c/REPORT.md). Verified upstream S=2761, A=26510, C=552200 at 4d4e1d005bb823f9916a8b0e4ff76532a072825a; open #722 claims S=2760/A=24677, #719 claims S=2761/A=24612, neither scored at recheck. Changed signer startup table bias 63→33 to enable 80-word backward references. Exact 24-instruction decoder subset emulation reproduces all 738 table words, 720 stores and final SP; signer image loses 128 bytes, decoder costs 255 fewer steps, projected A=26382 at unchanged S. Candidate Lean sources/claim preserved, **not kernel checked or officially verified**. No upstream PR. Local Lean/Yukon/isolated verifier unavailable (GitHub DNS failure from shell); use pinned supported host. Competing pending claims are already substantially smaller, so recheck them and prefer adapting their accepted source before spending time verifying an obsolete tiebreak. Historical structural work remains separate.
+
+## R14 — all-image codec screen (completed partial)
+
+[Report and exact decoder evidence](runs/20261209T1900Z-r14-codec-d9a7/REPORT.md). One additional keygen embedded-data byte removed (254→253); exact setup/loop emulator recovered all 96 words, 1867→1862 steps, same SP. Sign R13 result unchanged; verify no savings. Combined unverified S=2761 A=26381, 129-byte tiebreak improvement over verified 26510. No Lean/full checker, no upstream submission. Pending #722/#719 still unscored at check. See next step in checkpoint; preserve historical baselines.
+
+
+## R16 — actual keygen alignment slack (partial)
+
+[Source patch, executed RV64 decoder evidence and continuation](runs/20261209T2058Z-r16-keyverify-73c1/REPORT.md). Official PR #714 remains the verified baseline at run start: S=2761, A=25348, C=552200, score=185287598852. Removing six leading zero continuation bytes from the keygen stream leaves the exact decoder instructions and aligned data base unchanged, preserves all 96 dwords and final stack pointer, and reduces startup 1949→1919 cycles. Candidate S=2761, A=25342, score=185287598846; program-size tiebreak only, not signature reduction. Seven or more deleted bytes exit early and are rejected. Reproduced verify startup 160 decoded plus 18 raw words. Candidate Lean source adapted, not kernel checked; partial word loading lemma and full certificate remain open. #722 failed its benchmark; #727/#729 pending at start. No upstream submission. See verified research commit 1b69f54daefc556ea31d7d1b52805baabfb95ec1.
+
+## R17 — live #715 transfer and keygen codec screen
+
+[Report, candidate overlay and executed search](runs/20261209T2155Z-r17-transfer-6c9d/REPORT.md). New verified leader S=2761 A=25080. Exact three keygen source files unchanged from #714, so transfer R16 six-byte reduction to A=25074 (unverified). 128 biases, 118 decoder runs; minimum raw262, admitted266, fastest1915 cycles, no additional size gain. Fixed decoder 272-byte alignment class cannot admit <266 (strict penultimate guard plus one final byte). Retain instruction-preserving overlay. Full Lean/official verification blocked by unsupported environment. No upstream submission. Next supported runner and full certificate, recheck live before any submission.
+
+## R19 — promoted 2760-byte source, sparse-table loader
+
+[Report and executable evidence](runs/20261210T0004Z-r19-promoted-c18f/REPORT.md). Official #721 verified S=2760 A=31804 C=552000, score 185220496444 at 3b7c5ade. New loader on keygen/sign preserves exact post-entry state in isolated RV64 subset emulation, including all 16MiB memory and registers; raw 768/6160 bytes compress to 280/2407 plus 148-byte loader each. Candidate S=2760 A=27859 (3945 program-byte saving), projected score 185220492499; extra startup cycles 7489/60271. No whole-program replay, proof transport or full Lean verification, no upstream submission. #736 claims lower A but is unscored. Old 2761 candidates obsolete. Next exact cycle margin and trace preservation, supported verifier. Historical baselines untouched.
+
+## R20 — exact R19 qualification follow-up
+
+[Report, proof goals and executed trace](runs/20261210T0105Z-r20-qualification-9b27/REPORT.md). Unchanged R19 candidate; independent frame replay checks exact emitted instructions and no input access. Conditional sign termination margin 3,044,130,596 cycles. Proposed Lean suffix and arithmetic goals remain unchecked; full Steps prefix and certificate transport missing. No verified improvement or submission. Current priority is finishing qualification on a supported runner, not another unproved size variant. #739 claims smaller A but no accepting receipt at start.
+
+
+## R21 — byte-cursor proof bridge (partial)
+
+[Report and Lean draft](runs/20261210T0202Z-r21-proof-bridge-6e94/REPORT.md). R19 unchanged. Discovered that upstream symRun's subKey align8 obligations are false on unaligned byte cursors (245/280 and 2106/2407 byte reads). Exact ten-block replay passes and all containing aligned words stay above input frame. Draft checkedStep/checkedRun using trusted ordinaryStep and conditional overlay lifting; OverlayStepGoal, public run, suffix/certificate not kernel checked. Official #721 unchanged; #742 lower claim unscored. No verified improvement. Supported Lean runner needed; no upstream submission.
+
+
+## R22 — verified #729 supersedes R19
+
+[Report](runs/20261210T0304Z-r22-729-transfer-dcb8/REPORT.md). Verified floor S2760 A24532; R19 A27859 no longer wins. Exact R22 draft A24526 (six program bytes), finite model passed; complete Lean build, audit, policy, and official verification pending. Preserve concurrent R20 work. No upstream submission.
+
+## Independent R24 — keygen stream screen and portability triage
+
+[Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.

@@ -1,0 +1,111 @@
+{
+  "measured_utc": "2026-12-10T06:51:53.493395+00:00",
+  "note": "Timestamp estimates are conservative; Lake compares hashes. Only the completed exact endpoint build establishes the complete result.",
+  "endpoints": {
+    "ShrincsGolfCandidate.Match.TopP": {
+      "closure_modules": 757,
+      "artifact_and_trace_present": 410,
+      "missing_artifact_or_trace": 347,
+      "conservative_transitive_timestamp_current": 410,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.SkelTop",
+        "ShrincsGolfCandidate.Match.UnsentAgain",
+        "ShrincsGolfCandidate.Match.SignerCaps",
+        "ShrincsGolfCandidate.S2795.RedFts"
+      ]
+    },
+    "ShrincsGolfCandidate.Match.SearchP6": {
+      "closure_modules": 758,
+      "artifact_and_trace_present": 410,
+      "missing_artifact_or_trace": 348,
+      "conservative_transitive_timestamp_current": 410,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.SearchP5",
+        "ShrincsGolfCandidate.Match.TopP"
+      ]
+    },
+    "ShrincsGolfCandidate.Match.Machine.KeygenTopOk": {
+      "closure_modules": 863,
+      "artifact_and_trace_present": 447,
+      "missing_artifact_or_trace": 416,
+      "conservative_transitive_timestamp_current": 447,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.KeygenTop",
+        "ShrincsGolfCandidate.Match.Machine.TreeAll",
+        "ShrincsGolfCandidate.Match.Machine.TreeAllAt",
+        "ShrincsGolfCandidate.Match.Machine.SrAll"
+      ]
+    },
+    "ShrincsGolfCandidate.Match.Machine.SignAll": {
+      "closure_modules": 930,
+      "artifact_and_trace_present": 475,
+      "missing_artifact_or_trace": 455,
+      "conservative_transitive_timestamp_current": 471,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.SignTop",
+        "ShrincsGolfCandidate.Match.Machine.HtSign",
+        "ShrincsGolfCandidate.Match.Machine.FtsSign",
+        "ShrincsGolfCandidate.Match.Machine.FtsOwner2",
+        "ShrincsGolfCandidate.Match.Machine.SignPre0",
+        "ShrincsGolfCandidate.Match.Machine.UFts",
+        "ShrincsGolfCandidate.Match.Machine.Pack"
+      ]
+    },
+    "ShrincsGolfCandidate.Match.Machine.VerifyOk": {
+      "closure_modules": 801,
+      "artifact_and_trace_present": 445,
+      "missing_artifact_or_trace": 356,
+      "conservative_transitive_timestamp_current": 441,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.VerifyDone",
+        "ShrincsGolfCandidate.Match.Machine.HtVer"
+      ]
+    },
+    "ShrincsGolfCandidate.Match.SkelSolution": {
+      "closure_modules": 979,
+      "artifact_and_trace_present": 476,
+      "missing_artifact_or_trace": 503,
+      "conservative_transitive_timestamp_current": 472,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.SearchP6",
+        "ShrincsGolfCandidate.Match.Machine.VerifyOk",
+        "ShrincsGolfCandidate.Match.Machine.KeygenTopOk",
+        "ShrincsGolfCandidate.Match.Machine.TreeAllAt",
+        "ShrincsGolfCandidate.Match.Machine.TreeAll",
+        "ShrincsGolfCandidate.Match.Machine.HtTreeU",
+        "ShrincsGolfCandidate.Match.Machine.HtSignAgain",
+        "ShrincsGolfCandidate.Match.Machine.SignAll",
+        "ShrincsGolfCandidate.Match.Machine.SrAll"
+      ]
+    },
+    "ShrincsGolfCandidate.Match.Machine.USearch": {
+      "closure_modules": 129,
+      "artifact_and_trace_present": 81,
+      "missing_artifact_or_trace": 48,
+      "conservative_transitive_timestamp_current": 81,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.UJoin",
+        "ShrincsGolfCandidate.Match.Machine.UPhase2",
+        "ShrincsGolfCandidate.Match.Machine.SrTopEnd"
+      ]
+    },
+    "Solution": {
+      "closure_modules": 980,
+      "artifact_and_trace_present": 476,
+      "missing_artifact_or_trace": 504,
+      "conservative_transitive_timestamp_current": 472,
+      "endpoint_artifact_present": false,
+      "direct_candidate_imports": [
+        "ShrincsGolfCandidate.Match.SkelSolution",
+        "ShrincsGolfCandidate.Match.Machine.USearch"
+      ]
+    }
+  }
+}
