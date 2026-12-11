@@ -5875,5 +5875,20 @@
     },
     "qualified": false,
     "next": "joint authenticated matched-sibling search, preserve R50 owner"
+  },
+  "independent_r62": {
+    "run": "runs/20261211T1502Z-r62-match-entropy-6d21",
+    "status": "complete_unqualified",
+    "report": "runs/20261211T1502Z-r62-match-entropy-6d21/REPORT.md",
+    "fixed_cap_top_max_extra_bits": 14,
+    "initial_transitions": 5204,
+    "tightened_transitions": 3389,
+    "full128_constraint_fixed_pool_exclusions": {
+      "keygen_max_excluded_k": 7,
+      "sign_max_excluded_k": 6
+    },
+    "full_candidate": false,
+    "official_submission": false,
+    "active_owner_unchanged": true
   }
 }
