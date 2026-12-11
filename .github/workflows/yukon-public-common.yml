@@ -1020,6 +1020,8 @@ jobs:
             evidence/public-source-policy.json
             evidence/public-source-policy.log
             evidence/seed-chunk-verification.json
+            evidence/external-*.json
+            evidence/external-*.log
             evidence/final-normal-lake-target.json
             evidence/final-normal-lake-target.log
             evidence/build-*.json

@@ -1,19 +1,19 @@
 {
-  "status": "METADATA_RATE_LIMIT_FIX_ROOT_REVIEWED_READY_TO_PUBLISH",
+  "status": "MISSING_EXTERNAL_PREREQUISITE_FIX_FROZEN_FOR_ROOT_PUBLICATION",
   "package_destination": "research/yukon-stateless/ci/r50-common",
   "workflow_destination": ".github/workflows/yukon-public-common.yml",
   "branch": "ci/yukon-r42-verify-20261210",
-  "expected_branch_head": "4ee16fd3a0e24c07241d207c72d18645778b1946",
+  "expected_branch_head": "74e08c7336d87d34c5d81419e57919535758e34a",
   "files": [
     {
       "path": "run_public_common.py",
-      "bytes": 20789,
-      "sha256": "d1fde5092720a9ede2b147fe703ce004eb716457a533fc7d50c5bcc0238d0bc7"
+      "bytes": 23402,
+      "sha256": "e7077ed67ff81a444cf47d323729b592db4d0246cdd6c8e4f46d3f916c3a69a6"
     },
     {
       "path": "yukon-public-common.yml",
-      "bytes": 49636,
-      "sha256": "3169d0c736aea10eb170f80b65b1c734d54bf0421fbe26749e8c79f312edc3e7"
+      "bytes": 49709,
+      "sha256": "8d9dd3717b85faf0f13bdf83eab92cc45160a7c6aab78dae8435f20ea899da75"
     },
     {
       "path": "CLOSURE-809.json",
@@ -42,8 +42,8 @@
     },
     {
       "path": "PREBUILD-PLAN.md",
-      "bytes": 8763,
-      "sha256": "00d0bebd269d7bbddcf4a8f9a83134953245eaf8bc1a1f550e2c4a50602e6e3d"
+      "bytes": 10457,
+      "sha256": "7d54d6e29d9f6005855a69ed378240bb194c977b22f3920adf71a79c9e312c05"
     },
     {
       "path": "SEED-CHUNKS.json",
@@ -64,6 +64,26 @@
       "path": "read_retired_run.py",
       "bytes": 2221,
       "sha256": "f14cb0a8775de8565317a97019f6c23c10c91e65ad14dc2bb2aa72904de66313"
+    },
+    {
+      "path": "PREPARATION-EVIDENCE.json",
+      "bytes": 3886,
+      "sha256": "3cb0fb30493b496b659d76791eb5ec92dc1a747308ee028f24b2ab33b0d775b0"
+    },
+    {
+      "path": "PREBUILD-NO-BUILD-BOUNDED-RECEIPT.json",
+      "bytes": 2900,
+      "sha256": "5497a6571773f5354d9ce537874c85373c569041a70677f8cd486e41e86b0f04"
+    },
+    {
+      "path": "PREBUILD-FILESYSTEM-PREFLIGHT.json",
+      "bytes": 7681,
+      "sha256": "1a2b8b7be853494d2571ccfbb0bfe3377f977d027515ad99e4737a25cf102c3d"
+    },
+    {
+      "path": "EXTERNAL-EXPECTATION-PRIOR-BUILD.json",
+      "bytes": 904,
+      "sha256": "4f703890dcb2bd2fa63599f9294623b856a39b05c84bf25d28c9f52972eb2d3d"
     }
   ],
   "chunk_manifest_pending": false,
@@ -76,9 +96,15 @@
   "seed_archive_unchanged": true,
   "first_workflow_run": 48745526491,
   "first_workflow_conclusion": "failure_before_candidate_evaluation",
-  "latest_workflow_run": 48746214863,
-  "latest_workflow_conclusion": "failure_on_unauthenticated_status_read_before_candidate_evaluation",
+  "latest_workflow_run": 48747370547,
+  "latest_workflow_conclusion": "failure_before_candidate_seed_installation_at_external_prerequisite_gate",
   "actual_public_source_policy_passed": true,
   "user_credential_required": false,
-  "automatic_github_token_metadata_only": true
+  "automatic_github_token_metadata_only": true,
+  "actual_metadata_only_step_passed": true,
+  "actual_chunk_reconstruction_passed": true,
+  "local_remaining_filesystem_preflight_passed": true,
+  "local_no_build_trace_validation_pending": false,
+  "local_no_build_result": "bounded_wall_stop_not_pass",
+  "hosted_no_build_gate_still_required": true
 }

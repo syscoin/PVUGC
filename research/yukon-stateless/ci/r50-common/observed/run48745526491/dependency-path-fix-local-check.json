@@ -1,0 +1,13 @@
+{
+  "status": "READ_ONLY_TRUSTED_SOURCE_AND_DEPENDENCY_GATE_PASS",
+  "runner_sha256": "7dd5d223c545e929081a2a200715173a6be8d8c3a06db8a69a53dfc606098886",
+  "elapsed_seconds": 0.3475358486175537,
+  "trusted_files": 37,
+  "dependencies": 15,
+  "literal_manifest_name": "\u00abriscv-zkvm\u00bb",
+  "actual_directory": "riscv-zkvm",
+  "all_exact_revisions_and_clean_source_diffs_passed": true,
+  "new_compilation": false,
+  "branch_changed": false,
+  "workflow_retried": false
+}

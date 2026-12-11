@@ -1,0 +1,8 @@
+{
+  "manifest_sha256": "c1cb0121f3d9337f8e99c6de724accbcc034a86a9324efa56d74c7eb1f595bcb",
+  "chunks": 117,
+  "archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
+  "archive_bytes": 61018803,
+  "all_chunk_hashes_verified": true,
+  "all_Git_blob_ids_verified": true
+}

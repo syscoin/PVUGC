@@ -1,0 +1,12 @@
+{
+  "run_id": 48669512933,
+  "head_sha": "4bc43f08829af82402b110fe9a36d5bb163cc9e2",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "observed_epoch": 1796978726.7828906,
+  "url": "https://api.github.com/repos/syscoin/PVUGC/actions/runs/48669512933",
+  "observation_sha256": "06df11bdc281f19935d66dfd302dc308a27c0b748d52e2f36fdd3f2c6ff1fd9e",
+  "authorization": "Automatic GitHub Actions token; metadata-only step",
+  "compiler_started": false,
+  "credential_written": false
+}

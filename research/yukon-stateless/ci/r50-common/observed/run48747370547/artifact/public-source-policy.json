@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/usr/bin/python3",
+    "/srv/sig-benchmark/verifier/check_submission.py",
+    "/home/runner/work/PVUGC/PVUGC/public-source/submission"
+  ],
+  "exit_code": 0,
+  "public_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "checker_sha256": "421e7333407b8298d80257d354b3d0c5b26474ee303134e71e1fc2048842636f",
+  "log_sha256": "71273594f9bbb393e9fef935ac10e9543c42634402e4943888076a48e2a29e1d"
+}

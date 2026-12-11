@@ -1,0 +1,29 @@
+{
+  "status": "SOURCE_ONLY_METADATA_FIX_PREFLIGHT_PASS",
+  "run_id": 48669512933,
+  "head_sha": "4bc43f08829af82402b110fe9a36d5bb163cc9e2",
+  "actual_connector_observation_status": "completed",
+  "actual_connector_observation_conclusion": "cancelled",
+  "public_status_exact_fields": [
+    "conclusion",
+    "head_sha",
+    "id",
+    "repository",
+    "run_attempt",
+    "status",
+    "updated_at"
+  ],
+  "workflow_steps": 130,
+  "permission_scope": {
+    "contents": "read",
+    "actions": "read"
+  },
+  "automatic_token_scoped_to_one_metadata_step": true,
+  "metadata_process_exits_before_compiler_step": true,
+  "token_references_absent_from_build_runner": true,
+  "Yukon_secret_not_used": true,
+  "authenticated_CI_read_executed_locally": false,
+  "candidate_compilation": false,
+  "branch_mutation": false,
+  "workflow_retry": false
+}

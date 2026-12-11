@@ -1,0 +1,27 @@
+{
+  "label": "expectation-dependency-v1",
+  "cwd": "/workspace/scratch/bb891aeb2cdd/proof-runtime-20261211/common-798-809",
+  "command": [
+    "taskset",
+    "-c",
+    "0",
+    "lake",
+    "build",
+    "VCVio.EvalDist.Expectation"
+  ],
+  "start_unix": 1796971307.1375244,
+  "manifest_sha256_before": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+  "memory_floor_mib": 1536,
+  "disk_floor_mib": 512,
+  "cpu": 0,
+  "kind": "development_only_not_official_acceptance",
+  "pid": 5,
+  "exit_code": 0,
+  "stopped_by": null,
+  "elapsed_seconds": 9.011,
+  "minimum_available_memory_mib": 8143,
+  "manifest_sha256_after": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+  "log": "/workspace/scratch/bb891aeb2cdd/proof-runtime-20261211/expectation-dependency-v1.log",
+  "log_sha256": "315b6a028f150f9f4b10bc141ac5f40175641873a363798a379be517059081a9",
+  "complete": true
+}

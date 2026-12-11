@@ -1,0 +1,42 @@
+{
+  "kind": "actual normal-Lake no-build trace validation only; not new proof or full certificate",
+  "compiler_exclusion_basis": "Pinned Lake --no-build refuses buildAction before invoking the build; process observations and exact original seed artifact hashes are retained",
+  "ptrace_used": false,
+  "lake_no_build_implementation_sha256": "a6bb844e1fa5b3129aaa2f1f20697a713bccffd95e6a2e821cd9877432b8ea35",
+  "exit_code": -15,
+  "stopped_by": "bounded_wall_limit",
+  "seconds": 55.0434983640007,
+  "maximum_polled_group_rss_bytes": 917598208,
+  "maximum_wait4_child_rss_bytes": 850169856,
+  "minimum_mem_available_bytes": 7586562048,
+  "observed_candidate_compiler_calls": [],
+  "candidate_compiler_ran": false,
+  "all_1050_seed_artifact_hashes_unchanged": true,
+  "all_774_source_hashes_unchanged": true,
+  "config_before": {
+    ".lake/config/2/lakefile.olean.trace": "54dcab94fa852c94926713301eb88be92b70b8999edcff608c2a0b08be653ace",
+    ".lake/config/2/lakefile.olean": "6c9d5e6056ee804499033eb5d289ac83d997156f31181ff91cc1931e8b056415",
+    ".lake/config/10/lakefile.olean.trace": "7e6600e13783979c279eee3c461cccd04564ddefa36d6728e2adf45d6faca740",
+    ".lake/config/10/lakefile.olean": "4c30ec2d86064e544abba7ba5b39c25d243313ce1bcd46101aeac7515886098d",
+    ".lake/config/0/lakefile.olean.trace": "466771b5887cfef9ae76fea6d5cd212b67e189fe28f95cdb2b70a25b369be881",
+    ".lake/config/0/lakefile.olean": "5d34d7cbe148e849732ef310197059b55999a4265c2a7dcb2ac643d2b84464bc",
+    ".lake/config/4/lakefile.olean.trace": "6c9e6459e48264d3a0f7b754198f916052326157f133729a570af63e3152c933",
+    ".lake/config/4/lakefile.olean": "94393fd862a7a83af1016e0b5b91d752359040d53551cf316f55065740d38a69"
+  },
+  "config_after": {
+    ".lake/config/2/lakefile.olean.trace": "54dcab94fa852c94926713301eb88be92b70b8999edcff608c2a0b08be653ace",
+    ".lake/config/2/lakefile.olean": "6c9d5e6056ee804499033eb5d289ac83d997156f31181ff91cc1931e8b056415",
+    ".lake/config/10/lakefile.olean.trace": "7e6600e13783979c279eee3c461cccd04564ddefa36d6728e2adf45d6faca740",
+    ".lake/config/10/lakefile.olean": "4c30ec2d86064e544abba7ba5b39c25d243313ce1bcd46101aeac7515886098d",
+    ".lake/config/0/lakefile.olean.trace": "466771b5887cfef9ae76fea6d5cd212b67e189fe28f95cdb2b70a25b369be881",
+    ".lake/config/0/lakefile.olean": "5d34d7cbe148e849732ef310197059b55999a4265c2a7dcb2ac643d2b84464bc",
+    ".lake/config/4/lakefile.olean.trace": "6c9e6459e48264d3a0f7b754198f916052326157f133729a570af63e3152c933",
+    ".lake/config/4/lakefile.olean": "94393fd862a7a83af1016e0b5b91d752359040d53551cf316f55065740d38a69"
+  },
+  "logs": {
+    "stdout.log": "33292a37bc5a88fc36f2a5f99378923acf2adfd2ece1ef3a2a1510ca8ae169b4",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "observed-processes.json": "ec51ac67c4e6c57d24927e706cabed68a3eff04b0762cd55b0864e4aa666ef73"
+  },
+  "status": "failed"
+}

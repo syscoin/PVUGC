@@ -6,7 +6,7 @@ This job compiles public proof components only. It is not a full candidate build
 
 The source is exactly Layr-Labs/shrincs.golf commit `54398711633e6cc4ed9c821c6c32f5474100f076` (#809). `ShrincsGolfCandidate.Match.TopP` has 774 candidate modules. The authentic import-closed seed has 150 already built modules, leaving 624 targets in topological order. The 27 modules also needed by the active local 128-module guest closure are all seeded; its 101 guest-only modules are excluded. The optional `strict9` partition is retained for diagnostic recovery and is import-closed relative to the same seed.
 
-R43 has been cancelled through the normal GitHub controls. The workflow performs a fresh public API read and refuses the full 624-target mode while run 48669512933 is still active. The archived R43 sources and outputs do not establish a reusable candidate cache. Root preserved its empty verifier logs and terminal status independently.
+R43 has been cancelled through the normal GitHub controls. A separate trusted metadata-only step performs a fresh read of the fixed GitHub API URL for run 48669512933 using the automatic GitHub Actions token with actions:read. It checks the exact run ID, repository and head commit and saves only the expected public status fields. That process exits before compiler preparation. The compiler receives the public JSON and its hash/time receipt, never the token, and refuses to build while the observed run remains active. This replaces an actual unauthenticated HTTP403 rate-limit failure without weakening the retirement gate. The archived R43 sources and outputs do not establish a reusable candidate cache. Root preserved its empty verifier logs and terminal status independently.
 
 ## Source credits and redistribution notices
 
@@ -22,7 +22,7 @@ Exact copies of upstream `LICENSE` (Apache-2.0) and `THIRD_PARTY_NOTICES.md` fro
 
 The branch choice is deliberate: the genuine R42 cache `yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1` was saved on that branch before candidate evaluation. It is 3,568,972,053 bytes and contains trusted dependencies/toolchain/tools only. The restore action fails quickly on a miss; this plan does not silently rebuild that cache or assume that sibling branches can restore it.
 
-The selected trusted source is `4ec66126dec5d108f3a2cd3862802d3bc6b7131d`. All 37 non-submission files are pinned in `TRUSTED-MANIFEST.json`, and its 15 dependency commits plus the original Lake configuration are checked. The earlier 3b7c5ade trusted tree has the same non-submission root entries. The pinned Lean and Lake binary hashes and all 98 direct external import-object hashes are checked before candidate evaluation. Any mismatch stops the job; none is relabelled as compatible.
+The selected trusted source is `4ec66126dec5d108f3a2cd3862802d3bc6b7131d`. All 37 non-submission files are pinned in `TRUSTED-MANIFEST.json`, and its 15 dependency commits plus the original Lake configuration are checked. The earlier 3b7c5ade trusted tree has the same non-submission root entries. The pinned Lean and Lake binary hashes and all 98 direct external import-object hashes are checked before candidate evaluation. A complete before/after inventory distinguishes absent files from unequal existing hashes. Any unequal existing object stops immediately without an overwrite. Only absent pinned external prerequisites are built through normal Lake under the same single-worker/resource guard, with actual logs retained; every resulting hash must then equal the recorded boundary. No source or options are changed and no trace is rewritten by the preparer.
 
 The unchanged `verifier/check_submission.py` runs on the complete exact public #809 submission before objects are installed or candidate code is evaluated. The local source-only rehearsal passed with 998 entries, 16,091,523 source bytes, no policy errors, and the original S2758/A19816/C551600 claim.
 
@@ -32,7 +32,9 @@ The original seed archive is `public809-topP-seed150.tar.zst`, 61,018,803 bytes,
 
 Normal Git read works, but the noninteractive push dry-run returned `fatal: unable to get password from user`. No credential was requested and no ref was changed. The approved alternative is detached public GitHub blob chunks. `SEED-CHUNKS.json` lists ordered 524,288-byte chunks with byte counts, offsets, SHA256 and exact Git blob IDs. The runner verifies every chunk and the joined whole archive before using it. Root owns review, tree/commit creation and publication; detached blob upload alone does not start the job.
 
-The workflow package consists of this reviewed runner/YAML, `CLOSURE-809.json`, `SEED-MANIFEST.json`, `EXTERNAL-IMPORTS.json`, `TRUSTED-MANIFEST.json`, `strict9.json`, `LICENSE`, `THIRD_PARTY_NOTICES.md`, this attribution plan, the completed `SEED-CHUNKS.json`, and its `seed-chunks/` files. The large original archive need not be committed alongside the chunks.
+The workflow package consists of this reviewed runner/YAML and metadata reader, `CLOSURE-809.json`, `SEED-MANIFEST.json`, `EXTERNAL-IMPORTS.json`, `TRUSTED-MANIFEST.json`, `strict9.json`, `LICENSE`, `THIRD_PARTY_NOTICES.md`, this attribution plan, the completed `SEED-CHUNKS.json`, and its `seed-chunks/` files. The large original archive need not be committed alongside the chunks.
+
+The first two preparation failures and their exact logs are preserved separately: a Lean-quoted package directory spelling, then an unauthenticated GitHub metadata rate limit. Both fixes retained their original checks. The third run passed the metadata, source-policy and all 117 chunk checks, then stopped before installing candidate seeds at the strict external-object gate for `VCVio.EvalDist.Expectation`. Stock setup omits that candidate-only external prerequisite. An earlier genuine normal-Lake build took 9.011 seconds and reproduced all eight historical artifact hashes; this evidence motivates the bounded missing-prerequisite build, not acceptance of an absent or unequal object. An isolated source/artifact-only preflight checked all remaining filesystem stages, 98 external hashes, 1,204 archive members and 1,050 original seed artifacts. A separately bounded normal-Lake no-build attempt reached its 55-second wall cap without a Lake error or candidate compiler and left all1,050 seed artifacts,774 sources and eight config artifacts unchanged. That bounded stop is not a pass. Root retained the hosted workflow's full600-second normal-Lake no-build gate before any candidate compilation; the optional local preparer check does not add a new qualification requirement or require a duplicate local run.
 
 ## Execution and recovery
 
@@ -47,7 +49,7 @@ Root's final candidate remains a separate coherent source freeze and must still 
 ## Local preparation checks already executed
 
 - Python parser/bytecode syntax check passed for the runner.
-- YAML parsed successfully with 129 concrete steps.
+- YAML parsed successfully with 130 concrete steps.
 - Both full624 and strict9 target orders were checked against the exact import DAG.
 - The complete original public #809 source policy passed.
 - The genuine seed and all archive members passed independent hash checks.

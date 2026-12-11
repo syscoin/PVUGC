@@ -130,6 +130,49 @@ def run_guarded(cmd,log,env,deadline):
                 log=log.name,log_sha256=sha(log))
 def roots_for_imports(state):
     return [Q/'.lake/build/lib/lean']+[p/'.lake/build/lib/lean' for p in sorted((Q/'.lake/packages').iterdir()) if p.is_dir()]+[Path(state['toolchain_bin']).parent/'lib/lean']
+def external_inventory(state, expected):
+    roots=roots_for_imports(state);rows=[]
+    for module,digest in sorted(expected.items()):
+        suffix=Path(*module.split('.')).with_suffix('.olean')
+        path=next((root/suffix for root in roots if (root/suffix).is_file()),None)
+        actual=sha(path) if path else None
+        rows.append(dict(module=module,expected_sha256=digest,
+            actual_sha256=actual,path=str(path) if path else None,
+            status='missing' if path is None else 'match' if actual==digest else 'mismatch'))
+    return rows
+def prepare_external_imports(state, seed):
+    external=json.loads((P/'EXTERNAL-IMPORTS.json').read_text())
+    assert len(external)==98
+    assert {row['module'] for row in external}==set(C['direct_external_imports'])
+    expected={}
+    for row in external+seed['external_import_objects']:
+        assert row['module'] not in M,'External prerequisite must not be candidate code'
+        assert row['module'] not in expected or expected[row['module']]==row['sha256']
+        expected[row['module']]=row['sha256']
+    before=external_inventory(state,expected)
+    (E/'external-objects-before.json').write_text(json.dumps(before,indent=2)+'\n')
+    unequal=[row['module'] for row in before if row['status']=='mismatch']
+    assert not unequal,('Existing external object SHA mismatch; no overwrite attempted',unequal)
+    missing=[row['module'] for row in before if row['status']=='missing']
+    (Q/'.prebuild-tmp').mkdir(exist_ok=True)
+    for module in missing:
+        assert_trusted();sources_unchanged()
+        receipt=run_guarded([str(Path(state['toolchain_bin'])/'lake'),'build',module],
+            E/('external-build-'+module+'.log'),clean_env(Path(state['toolchain_bin'])),time.time()+600)
+        receipt.update(module=module,expected_olean_sha256=expected[module],
+                       scope='Pinned external prerequisite only; no candidate build target')
+        (E/('external-build-'+module+'.json')).write_text(json.dumps(receipt,indent=2)+'\n')
+        assert receipt['exit_code']==0 and not receipt['stopped_by'],receipt
+        assert_trusted();sources_unchanged()
+    after=external_inventory(state,expected)
+    (E/'external-objects-after.json').write_text(json.dumps(after,indent=2)+'\n')
+    wrong=[row for row in after if row['status']!='match']
+    assert not wrong,('External imports remain absent or unequal after normal build',wrong)
+    (E/'external-preparation.json').write_text(json.dumps(dict(
+        required_modules=len(expected),normal_build_targets=missing,
+        all_expected_olean_hashes_match=True,traces_rewritten=False,
+        before_sha256=sha(E/'external-objects-before.json'),
+        after_sha256=sha(E/'external-objects-after.json')),indent=2)+'\n')
 def module_record(n,state):
     rel=Path(*n.split('.'));artifacts=[]
     for folder,exts in [('.lake/build/lib/lean',['.olean','.olean.hash','.ilean','.ilean.hash','.trace']),('.lake/build/ir',['.c','.c.hash'])]:
@@ -193,14 +236,10 @@ if args.operation=='prepare':
       seed_modules=[r['module'] for r in seed['modules']],completed=[],exported=[],
       source_manifest_sha256=sha(P/'CLOSURE-809.json'),seed_archive_sha256=SEED,
       full_certificate=False,official_verification=False,stop_reason=None)
-    # Check imports before installing the cached candidate objects.
-    roots=roots_for_imports(state)
-    external=json.loads((P/'EXTERNAL-IMPORTS.json').read_text())
-    assert len(external)==98
-    assert {r['module'] for r in external}==set(C['direct_external_imports'])
-    for dep in external+seed['external_import_objects']:
-        suf=Path(*dep['module'].split('.')).with_suffix('.olean');p=next((r/suf for r in roots if (r/suf).is_file()),None)
-        assert p is not None and sha(p)==dep['sha256'],('External object mismatch',dep['module'])
+    # Stock setup can omit candidate-only external prerequisites. Build only
+    # absent pinned external modules normally, then require exact import hashes.
+    # Any already present unequal object stops before any attempted overwrite.
+    prepare_external_imports(state,seed)
     seen=set()
     with (P/'public809-topP-seed150.tar.zst').open('rb') as raw:
       with zstandard.ZstdDecompressor().stream_reader(raw) as stream:
@@ -307,4 +346,6 @@ else:
                  'public-source-policy.json','public-source-policy.log',
                  'seed-chunk-verification.json','final-normal-lake-target.json','final-normal-lake-target.log']:
         if (E/name).is_file():shutil.copy2(E/name,out/name)
+    for path in sorted(E.glob('external-*.json'))+sorted(E.glob('external-*.log')):
+        shutil.copy2(path,out/path.name)
     print(json.dumps(dict(checkpoint=args.batch_id,new_modules=len(fresh),total_completed=len(state['completed']),directory=str(out))))
