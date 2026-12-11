@@ -1,13 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:23:47Z",
+  "updated_at": "2026-12-11T04:27:59Z",
   "run_id": "runs/20261211T0401Z-r49-joint-screen-f3c2",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
   "phase": "material_improvement_screens_complete",
-  "active_research_run": null,
+  "active_research_run": {
+    "run_id": "20261211T0426Z-r50-continuous-6f3d",
+    "owner": "/root",
+    "status": "active",
+    "heartbeat_utc": "2026-12-11T04:27:59Z"
+  },
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
@@ -2345,5 +2350,21 @@
     "fullLean": false,
     "privateArchiveRecoveredFromR48": true,
     "next": "Resume private archive's exact cursor and near-frontier candidate; full adaptive security, digest, resource and Lean obligations outstanding; do not release detailed research before qualification."
+  },
+  "r50": {
+    "run": "runs/20261211T0426Z-r50-continuous-6f3d",
+    "status": "active",
+    "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
+    "verified_floor": {
+      "pr": 798,
+      "S": 2758,
+      "A": 25874,
+      "C": 551600,
+      "score": 185086272786,
+      "contract": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+      "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
+    },
+    "private_archives_recovered": true
   }
 }

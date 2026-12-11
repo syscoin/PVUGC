@@ -1,5 +1,9 @@
 # Current research status
 
+## R50 — active continuation toward qualification
+
+Both private research archives recovered and hash checked. Construction analysis, implementation and proof-runtime recovery are active; existing R42/R43 verification jobs preserved. #798 is now verified S2758/A25874. No new qualified result yet. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
+
 ## R49 — joint material-improvement research (unqualified)
 
 Official #795 is now verified S2758/A34256/C551600, score185086281168 ([receipt](https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299)); #806 claims S2758/A19972 but no scored receipt. Rules inspected at 6e85429c77fc58b12afc03c12d70e11ebd15906f. Recovered previous private attachment and carried out substantial exact graph/resource screens, 2623 profiles, 334611 completed width schedules and 65536 order profiles. A timeout interrupted one search after 43 completed groups; detailed exact logs, next cursor, source, and unqualified research results preserved in the private conversation archive (SHA256 21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8). No new full security/cost qualification, Lean run, or submission. R42 and R43 still executing at observation; no duplicate jobs. Public source disclosure is deferred until a qualifying candidate, without altering repository visibility or earlier records.
