@@ -2408,5 +2408,22 @@
       "new_research_scope": "Exact integer coefficient/DP screen, six brute crosschecks, no Lean or cryptographic signer."
     },
     "latest_qualification_run": "runs/20261210T1803Z-r38-split-prefix-7c2e/"
+  },
+  "r51": {
+    "run": "runs/20261211T0459Z-r51-native-factor-4b8e/",
+    "status": "completed_scoped_screen",
+    "baseline": {
+      "pr": 798,
+      "S": 2758,
+      "A": 25874,
+      "C": 551600,
+      "score": 185086272786,
+      "contract": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+      "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
+    },
+    "results": "runs/20261211T0459Z-r51-native-factor-4b8e/results.json",
+    "report": "runs/20261211T0459Z-r51-native-factor-4b8e/REPORT.md",
+    "next": "Do not pursue literal factoring or raw-word LZ for large savings. Prioritize R50's material candidate. If a fallback is needed, assemble a direct semantic engine under complete 701-byte allowance (or improve codec); demand exact differential traces and universal simulation before certification."
   }
 }

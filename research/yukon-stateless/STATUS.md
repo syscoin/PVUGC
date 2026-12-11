@@ -1,5 +1,9 @@
 # Current research status
 
+## R51 — independent native program fallback (scoped screen complete)
+
+#798 remains verified S2758/A25874. Literal native factoring yields only 32 gross bytes on pending #804; 45 LZ and 3825 semantic codec profiles executed, all chosen semantic streams round-trip all 4676 words. Direct keygen bitstream costs 2563 bytes including charged metadata, leaving 701 bytes for the complete runtime engine to achieve 500 net bytes; no engine or executable replacement exists. Both R42/R43 in unchanged verifier; R50 material work and private source preserved. No new qualified score or upload. [Report](runs/20261211T0459Z-r51-native-factor-4b8e/REPORT.md).
+
 ## R50 — active continuation toward qualification
 
 Both private research archives recovered and hash checked. The exact experimental material program has passed full differential executions and initial native block proofs. Scoped construction and query-preserving transport components passed pinned Lean with permitted axioms. Universal memory access, full executable simulation, whole Solution and official verification remain unfinished. Existing R42/R43 jobs are preserved; R51 independently screens native factoring. #798 remains verified S2758/A25874. No new qualified result yet. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).

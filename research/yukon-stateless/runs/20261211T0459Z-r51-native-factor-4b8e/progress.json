@@ -1,13 +1,6 @@
 {
-  "status": "active",
-  "parent": "7c0503741624c3035f8d5b62b4a966e154eb37e2",
-  "contract": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-  "baseline": {
-    "S": 2758,
-    "A": 25874,
-    "C": 551600,
-    "receipt": 798
-  },
-  "partition": "Independent native program factoring feasibility, without touching R50 construction or compiler ownership. Screen exact R47 #804 words for repeat extraction, count relocation, link register, branch entry and cycle constraints; reject unrealistic gains. Preserve private novel details until qualification, consistent with R50.",
-  "next": "Measure native factoring candidates and compare to competitive pending frontier; no expensive build until justified."
+  "status": "complete",
+  "parent": "69f146db6eb02387e312c241a39bfb33694f6e88",
+  "phase": "scoped negative screens",
+  "next": "Do not pursue literal factoring or raw-word LZ for large savings. Prioritize R50's material candidate. If a fallback is needed, assemble a direct semantic engine under complete 701-byte allowance (or improve codec); demand exact differential traces and universal simulation before certification."
 }
