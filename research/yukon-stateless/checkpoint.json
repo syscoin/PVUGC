@@ -2713,5 +2713,15 @@
     "post_search_gross": 519,
     "qualified": false,
     "next": "Purpose-specific native pack_sig arithmetic or straight-line superinstructions with liveness/cycle proof; no full-engine sign port from this codec."
+  },
+  "independent_owner_transfer_r54": {
+    "run": "runs/20261211T0801Z-r54-owner-transfer-a6f2",
+    "status": "completed_scoped_negative",
+    "verified_pr": 804,
+    "profiles": 42,
+    "local_checks": 16,
+    "qualification": false,
+    "next": "joint width/depth topology and disclosure primitive; use exact q2 transfer as one filter only",
+    "report": "runs/20261211T0801Z-r54-owner-transfer-a6f2/REPORT.md"
   }
 }

@@ -1,5 +1,9 @@
 # Current research status
 
+## R54 — owner-transition exact two-disclosure screen (negative)
+
+#804 promoted S2758/A20140/C551600; #813 and #809 pending. 42 exact direct-coverage graph profiles and 16 local enumeration comparisons. All six alternate retention schedules worse than baseline; round deletion loses about 8.01 bits in this iid two-disclosure mean. Not full security; no new qualified result. R42 failed, R43 cancelled; R50 active ownership retained. [Report](runs/20261211T0801Z-r54-owner-transfer-a6f2/REPORT.md).
+
 ## R53 — selective signing-code compression screen (unqualified)
 
 #800 promoted and verified S2758/A25114/C551600, score185086272026. #813 pending A19332; #811/#812 failed official benchmark. On #813's exact 2557 native signing words, seven selective cohorts and 245 lossless bit-template profiles round-trip. Best post-search cohort: 732 words, 2928→2409 bytes including table/header, 519 gross; just 19 bytes remain for all engine/boundary overhead to net 500. Broader cohort: 1005 words, 4020→3241, 779 gross, 279 engine allowance, but includes potentially hot decoder paths. Peer keygen VM native engine is 932 bytes (3370 total minus 2438 data). No 500-byte net executable improvement established. R42/R43 still in progress; R50 ownership preserved. No upload or duplicate build. [Report](runs/20261211T0703Z-r53-cold-code-91d7/REPORT.md).

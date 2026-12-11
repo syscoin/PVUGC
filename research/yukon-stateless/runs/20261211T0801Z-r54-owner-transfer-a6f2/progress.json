@@ -1,14 +1,8 @@
 {
-  "phase": "active",
-  "base": "40ca1cb1894d0ab9bec10329c44068fc622d81f8",
-  "contract": "3dc6b80aaa36d7f705ade67877332897bd537c56",
-  "baseline": {
-    "pr": 804,
-    "S": 2758,
-    "A": 20140,
-    "C": 551600,
-    "score": 185086267052
-  },
-  "partition": "Independent q=2 direct-coverage transfer screen for linear bit-routing owner topologies; retain R50 ownership. Compare baseline shift with alternative retention schedules; no qualification claim.",
-  "next": "Implement local word-mask counts, independent tiny exhaustive checks, exact transfer; record source and outputs."
+  "phase": "completed_scoped_negative",
+  "profiles": 42,
+  "local_checks": 16,
+  "verified_pr": 804,
+  "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+  "next": "joint width/depth topology and disclosure primitive; use exact q2 transfer as one filter only"
 }
