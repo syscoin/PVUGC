@@ -1,7 +1,7 @@
 {
-  "phase": "active",
-  "source": "2e305a2eec010d75ba52b8b9ee75e061d5199998",
-  "contract": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
-  "partition": "Cold signing code selective interpretation/factoring; independent of active R50. Screen exact instruction blocks for repeated sequences with call overhead and control flow. No expensive proof jobs.",
-  "next": "Read image blocks and earlier screen, quantify disjoint opportunities; preserve R50 ownership."
+  "phase": "completed_negative_scoped_screen",
+  "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+  "profiles": 245,
+  "qualified": false,
+  "next": "Purpose-specific native pack_sig arithmetic or straight-line superinstructions with liveness/cycle proof; no full-engine sign port from this codec."
 }

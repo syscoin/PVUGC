@@ -1,5 +1,9 @@
 # Current research status
 
+## R53 — selective signing-code compression screen (unqualified)
+
+#800 promoted and verified S2758/A25114/C551600, score185086272026. #813 pending A19332; #811/#812 failed official benchmark. On #813's exact 2557 native signing words, seven selective cohorts and 245 lossless bit-template profiles round-trip. Best post-search cohort: 732 words, 2928→2409 bytes including table/header, 519 gross; just 19 bytes remain for all engine/boundary overhead to net 500. Broader cohort: 1005 words, 4020→3241, 779 gross, 279 engine allowance, but includes potentially hot decoder paths. Peer keygen VM native engine is 932 bytes (3370 total minus 2438 data). No 500-byte net executable improvement established. R42/R43 still in progress; R50 ownership preserved. No upload or duplicate build. [Report](runs/20261211T0703Z-r53-cold-code-91d7/REPORT.md).
+
 ## R52 — exact peer VM codec screen (completed, negative)
 
 Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 still promoted at observation. Pending #811/#812 introduce a peer VM, not our gain. Exact 941-uop baseline decode and 34 distance-code + 306 tuple/delta profiles round-trip. Best distance variant saves only six gross payload bytes, no net engine win; alternate tuple codec loses 424 bytes before decoder. No new qualified result or upload. R50 ownership preserved; R42/R43 still in checker. [Report](runs/20261211T0557Z-r52-vm-codec-9a2f/REPORT.md).

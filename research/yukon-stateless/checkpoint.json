@@ -2554,5 +2554,25 @@
     "net_win_established": false,
     "qualified": false,
     "next": "cold-function-only sign VM or native specialization, exact per-call worst-case cycle bounds and full bridging costs; leave R50 active"
+  },
+  "independent_r53_cold_code": {
+    "run": "runs/20261211T0703Z-r53-cold-code-91d7/",
+    "status": "completed_negative_scoped_screen",
+    "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "verified_baseline": {
+      "pr": 800,
+      "S": 2758,
+      "A": 25114,
+      "C": 551600,
+      "score": 185086272026
+    },
+    "pending_pr": 813,
+    "profiles": 245,
+    "words": 2557,
+    "best_gross": 779,
+    "best_engine_budget_for_500": 279,
+    "post_search_gross": 519,
+    "qualified": false,
+    "next": "Purpose-specific native pack_sig arithmetic or straight-line superinstructions with liveness/cycle proof; no full-engine sign port from this codec."
   }
 }
