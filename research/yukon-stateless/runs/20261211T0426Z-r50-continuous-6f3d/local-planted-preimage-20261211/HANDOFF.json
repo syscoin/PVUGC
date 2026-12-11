@@ -1,0 +1,40 @@
+{
+  "status": "completed_exact_local_game",
+  "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/local-planted-preimage-20261211",
+  "performed_by": "root",
+  "observed_utc": "2026-12-11T16:32:35Z",
+  "profiles": 20,
+  "distinct_oracle_secret_pairs": 296674,
+  "all_exhaustive_profiles_match": true,
+  "formula": "1-(1-q/M)*(1-1/M)^q",
+  "one_query": "2/M-1/M^2",
+  "saved_script_replayed_by_root": true,
+  "saved_script_replay_ms": 73,
+  "independent_payload_readback_by": "r49_security",
+  "scope": "Local planted-preimage game only; not a contest attack, full-game bound, or proof the actual certificate events are identical.",
+  "next": "Map the actual SHRINCS site events and complete query charges before transferring this toy result; do not assume the generic2/M factor can be halved.",
+  "selected_source_changed": false,
+  "new_job": false,
+  "files": [
+    {
+      "path": "planted_preimage.cjs",
+      "blob": "82889344f9cec1876444c7665ca16029fda8fe0c",
+      "bytes": 1860,
+      "sha256": "0de822b04fa4e7c1ef9acdee7f11784cf5dbb5f2f1daf1634f5605b6afa40e34"
+    },
+    {
+      "path": "RESULT.json",
+      "blob": "67c3302ea5c3fadf883b577f3a73f151d9f3e613",
+      "bytes": 3521,
+      "sha256": "c84b47ef707b74edd9e6786eff3671fef9250966c4add7d3755979a56af87260"
+    },
+    {
+      "path": "REPORT.md",
+      "blob": "aad373aa32996d147069abb7b136631d2127ed89",
+      "bytes": 1692,
+      "sha256": "9f550ebc5dccd1eea2a05fe390ce67b4b32ad1e69590e34449f5aa859a5f415b"
+    }
+  ],
+  "no_reexecution_by_checkpoint_publisher": true,
+  "publication_expected_parent": "151470b794ec1c70190ecf5cf957af8658c64102"
+}

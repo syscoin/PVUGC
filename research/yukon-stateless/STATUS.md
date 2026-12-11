@@ -10,7 +10,9 @@ This research batch is checkpointed, with no active local compiler or owned proo
 
 [The completed three-stream LZ screen](runs/20261211T0426Z-r50-continuous-6f3d/lz-semantic-streams-20261211/REPORT.md) ran395 configured profiles and3645 exact roundtrips. Its complete data container saves only64 bytes before any additional native decoder overhead, so it does not meet the200-byte research objective. All914 guest words reconstruct exactly; no native assembly, Lean build or selected-source change followed.
 
-The next competition action is to follow existingPR820 and its actual receipt. The next material research step is the exact256-owner conditional merger/count law with whole security and verifier budgets, or a tiny finite-oracle study of same-site input/output overlap before127-bit implementation. Concurrent completed R63 and all other records are preserved below.
+The root also completed [an exact local planted-preimage game](runs/20261211T0426Z-r50-continuous-6f3d/local-planted-preimage-20261211/REPORT.md):20 exhaustive profiles over296674 oracle/secret pairs reproduce1-(1-q/M)(1-1/M)^q, including one-query2/M-1/M². This rejects a generic claim that overlap halves the local factor2; mapping the actual SHRINCS events and all query charges remains necessary. It is not a contest attack or full security bound.
+
+The next competition action is to follow existingPR820 and its actual receipt. The next material research step is the exact256-owner conditional merger/count law with whole security and verifier budgets, or a game-specific mapping of the now-completed local input/output result before127-bit implementation. Concurrent completed R63 and all other records are preserved below.
 
 ## R63 — balanced multi-list matching cap screen (completed, unqualified)
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:30:36Z",
+  "updated_at": "2026-12-11T16:32:35Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "research_batch_checkpointed_official_verification_pending",
-    "heartbeat_utc": "2026-12-11T16:30:36Z",
+    "heartbeat_utc": "2026-12-11T16:32:35Z",
     "active_local_compiler": false,
     "active_owned_proof_job": false,
     "next_competition_action": "Follow existingPR820 officialrun48821545734; no duplicate upload."
@@ -2804,7 +2804,7 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T16:30:36Z",
+    "heartbeat_utc": "2026-12-11T16:32:35Z",
     "progress": "Complete exact qualification and normal PR820 publication are finished. This bounded research batch is checkpointed. Official isolated verification remains in progress; no accepting receipt.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
@@ -5620,10 +5620,28 @@
         "current_domain_partition_already_present": true,
         "scope": "inherited certificate obstruction, not an attack or impossibility"
       },
-      "next": "Derive exact256-owner joint-block conditional merger/count laws and whole six-load bill, jointly meeting the84-call deficit at nominal2728bytes; separately test same-site input/output overlap in a tiny finite-oracle model before127-bit implementation.",
+      "next": "Derive exact256-owner joint-block conditional merger/count laws and whole six-load bill, jointly meeting the84-call deficit at nominal2728bytes. The generic local input/output overlap shortcut is now excluded by the exact planted-preimage game; map actual SHRINCS events and all hash charges before any127-bit claim.",
       "new_candidate": false,
       "new_Lean": false,
-      "new_job": false
+      "new_job": false,
+      "local_input_output_followup": {
+        "status": "completed_exact_local_game",
+        "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/local-planted-preimage-20261211",
+        "performed_by": "root",
+        "observed_utc": "2026-12-11T16:32:35Z",
+        "profiles": 20,
+        "distinct_oracle_secret_pairs": 296674,
+        "all_exhaustive_profiles_match": true,
+        "formula": "1-(1-q/M)*(1-1/M)^q",
+        "one_query": "2/M-1/M^2",
+        "saved_script_replayed_by_root": true,
+        "saved_script_replay_ms": 73,
+        "independent_payload_readback_by": "r49_security",
+        "scope": "Local planted-preimage game only; not a contest attack, full-game bound, or proof the actual certificate events are identical.",
+        "next": "Map the actual SHRINCS site events and complete query charges before transferring this toy result; do not assume the generic2/M factor can be halved.",
+        "selected_source_changed": false,
+        "new_job": false
+      }
     },
     "lz_semantic_streams_screen": {
       "status": "completed_empirical_negative",
@@ -5650,6 +5668,24 @@
       "manifest_blob": "1cffbac41697b74de798c50af01615916f934ce4",
       "all_eight_payloads_independently_readback_verified": true,
       "selected_source_changed": false
+    },
+    "local_planted_preimage_screen": {
+      "status": "completed_exact_local_game",
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/local-planted-preimage-20261211",
+      "performed_by": "root",
+      "observed_utc": "2026-12-11T16:32:35Z",
+      "profiles": 20,
+      "distinct_oracle_secret_pairs": 296674,
+      "all_exhaustive_profiles_match": true,
+      "formula": "1-(1-q/M)*(1-1/M)^q",
+      "one_query": "2/M-1/M^2",
+      "saved_script_replayed_by_root": true,
+      "saved_script_replay_ms": 73,
+      "independent_payload_readback_by": "r49_security",
+      "scope": "Local planted-preimage game only; not a contest attack, full-game bound, or proof the actual certificate events are identical.",
+      "next": "Map the actual SHRINCS site events and complete query charges before transferring this toy result; do not assume the generic2/M factor can be halved.",
+      "selected_source_changed": false,
+      "new_job": false
     }
   },
   "historical_active_fields_before_r50": {
