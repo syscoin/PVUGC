@@ -8,5 +8,10 @@
   },
   "phase": "independent structural screen",
   "plan": "Generalize R54 exact relative-owner transfer to wider/narrower owner spaces and round deletion; screen the coupled extra tree depth/size cost and q2 coverage. Preserve R50 compiler ownership; no duplicate builds. Use unique path and contents API to avoid replacing existing tree.",
-  "status": "active"
+  "status": "completed_scoped_negative",
+  "profiles": 42,
+  "exact_reference_comparisons": 6,
+  "exact_strict_loss_comparisons": 3,
+  "qualification": false,
+  "next": "Change local books/depth/position charging; evaluate nonmerging q2 floor first; preserve R50 ownership."
 }
