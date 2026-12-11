@@ -25,7 +25,7 @@ import time
 
 PUBLIC = "54398711633e6cc4ed9c821c6c32f5474100f076"
 TRUSTED = "4ec66126dec5d108f3a2cd3862802d3bc6b7131d"
-EXPECTED = "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926"
+EXPECTED = "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e"
 NATIVE = "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32"
 CLAIM = {"S": 2758, "C": 551600, "A": 19300,
          "layout": {"message": 48, "secret_key": 0, "public_key": 32, "signature": 80}}
@@ -159,7 +159,7 @@ def selected_manifest(package):
     manifest = read_json(package / "FINAL-SOURCE-MANIFEST.json")
     need(manifest["candidate_source_tree_sha256"] == EXPECTED, "Final source pin differs")
     need(manifest["claim"] == CLAIM, "Final claim differs")
-    need(manifest["regular_files"] == 989 and manifest["source_bytes"] == 17042264,
+    need(manifest["regular_files"] == 989 and manifest["source_bytes"] == 17042274,
          "Final manifest size/count differs")
     rows = manifest["files"]
     names = [row["path"] for row in rows]

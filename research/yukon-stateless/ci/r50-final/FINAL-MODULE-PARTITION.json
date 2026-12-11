@@ -115,8 +115,8 @@
     },
     {
       "module": "ShrincsGolfCandidate.R50Vm",
-      "bytes": 850945,
-      "sha256": "058591afaa77c9b84c99501f1a706bdd59b17eee1c1d80440b5ac0d8389597b3",
+      "bytes": 850955,
+      "sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
       "candidate_imports": [
         "ShrincsGolfCandidate.M167_2832.Machine.Rv",
         "ShrincsGolfCandidate.M167_2832.Machine.RvTactic",

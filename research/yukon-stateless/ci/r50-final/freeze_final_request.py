@@ -53,7 +53,7 @@ def main():
         launchable=ready, root_reviewed=ready,
         preparation_status='READY_FOR_ACTUAL_COMPONENT_VALIDATION' if ready else 'UNLAUNCHABLE_PREPARATION_ONLY',
         candidate_source_tree_sha256=source['candidate_source_tree_sha256'],
-        candidate_regular_files=989, candidate_source_bytes=17042264,
+        candidate_regular_files=989, candidate_source_bytes=17042274,
         claim=source['claim'], source_policy_entries=1000,
         trusted_commit='4ec66126dec5d108f3a2cd3862802d3bc6b7131d',
         requested_contract_commit='41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84',

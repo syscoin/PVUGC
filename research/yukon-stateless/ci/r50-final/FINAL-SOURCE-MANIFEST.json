@@ -1,8 +1,8 @@
 {
-  "kind": "EXACT_AE01_FINAL_SOURCE_NOT_YET_QUALIFIED",
-  "candidate_source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "kind": "EXACT_R50_FINAL_SOURCE_NOT_YET_QUALIFIED",
+  "candidate_source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
   "regular_files": 989,
-  "source_bytes": 17042264,
+  "source_bytes": 17042274,
   "files": [
     {
       "path": "ShrincsGolfCandidate/Bgs4/Ext2899/AdaptivePoissonDom.lean",
@@ -3966,9 +3966,9 @@
     },
     {
       "path": "ShrincsGolfCandidate/R50Vm.lean",
-      "bytes": 850945,
-      "sha256": "058591afaa77c9b84c99501f1a706bdd59b17eee1c1d80440b5ac0d8389597b3",
-      "git_blob": "5ddaf86c53443ba2b728bf83ce2c5c140d6826ea"
+      "bytes": 850955,
+      "sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+      "git_blob": "48c3a71922c8e8ac805058576ac8b5b5475c73d6"
     },
     {
       "path": "ShrincsGolfCandidate/S2795/BudF.lean",

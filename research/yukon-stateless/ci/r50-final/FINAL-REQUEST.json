@@ -3,9 +3,9 @@
   "launchable": true,
   "root_reviewed": true,
   "preparation_status": "READY_FOR_ACTUAL_COMPONENT_VALIDATION",
-  "candidate_source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "candidate_source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
   "candidate_regular_files": 989,
-  "candidate_source_bytes": 17042264,
+  "candidate_source_bytes": 17042274,
   "claim": {
     "S": 2758,
     "C": 551600,
@@ -49,24 +49,24 @@
   },
   "file_pins": {
     "FINAL-SOURCE-MANIFEST.json": {
-      "bytes": 238303,
-      "sha256": "67e92db4d3d2201ab5bcdc5270ca9fd19ed41a4487082182d9dbeb3a95801ede"
+      "bytes": 238302,
+      "sha256": "2bfffe0f2e37d236ca30cf772c937dba5f0498ba1af157489abc2ca5e34b796b"
     },
     "FINAL-SOURCE-OVERLAY.json": {
-      "bytes": 2508,
-      "sha256": "f95b2371163fd0aa1c0171b4774915a0742f1540f1791a1450c356d1bf9e6631"
+      "bytes": 2509,
+      "sha256": "d7f4ffddfbc99b432485f0cb26eeca415cdd32728f63950036db821ba240a55a"
     },
     "FINAL-MODULE-PARTITION.json": {
       "bytes": 6056,
-      "sha256": "264e8d99cebc0988586fe55108282ae304a0691a2d62a73a35bc8fe4eb22b237"
+      "sha256": "2d4f88dab7330b5a7ab358672ec918e5d5d796f977044c346075186561a8520e"
     },
     "FINAL-DRIVERS.json": {
       "bytes": 904,
       "sha256": "689b145c8a97e8bc9a8e6dfe3f1c35f57c2efa99cc8a6ff97de60c5d3161acbc"
     },
     "final-source-overlay.tar.zst": {
-      "bytes": 163282,
-      "sha256": "da0aff572cba19ed17e2efbb9abd631856b2ce553eb54177b8b7b6082c90df5f"
+      "bytes": 1024033,
+      "sha256": "b398ae7d897d0f44e8c6066115eef451e93b4d21e7ffb52c237f7627d9334ee3"
     },
     "EXTRA-GUEST4-MANIFEST.json": {
       "bytes": 20411,
@@ -82,11 +82,11 @@
     },
     "COMPONENT-INPUTS.json": {
       "bytes": 8960,
-      "sha256": "a8d92c1dfcd90533cca3827f50bf3e17a55a4c4613393acd8410cc04a7d6cb86"
+      "sha256": "7ce2cb538b80157a8594e735e9ae627d271c713c2f2a7885490f4fe72b56c7f7"
     },
     "HOSTED-FINAL-PLAN.md": {
-      "bytes": 10260,
-      "sha256": "4bc0075cf2982beb931f4443df9f8d0fdbd67cb398e8c759f440bc036da8062e"
+      "bytes": 12573,
+      "sha256": "6730b4976541e2ba2c8c6a4f50922912bc26be937f0c290b503a7e5e5538fc96"
     },
     "fetch_final_inputs.py": {
       "bytes": 10166,
@@ -102,11 +102,11 @@
     },
     "final_driver_adapter.py": {
       "bytes": 28078,
-      "sha256": "a435e13bbd8fafb2f35563d11d61f20410e855d29e41a591a25018f1c3e4727e"
+      "sha256": "26780990691732389e2f3c64c6f8eb375a2d1810dd219acd8569400bfc25a2cc"
     },
     "freeze_final_request.py": {
       "bytes": 4899,
-      "sha256": "d8b085bb06da08a643bd30e799584acd57c5fd582b5ed732a43c0dffc0ec9bf7"
+      "sha256": "4f160513de6226ee1f4b3519cc5e7ee06c86a7ee464601217f3424bcc05251ed"
     },
     "test_final_input_gates.py": {
       "bytes": 5351,

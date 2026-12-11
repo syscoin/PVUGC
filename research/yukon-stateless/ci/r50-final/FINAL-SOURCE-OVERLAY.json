@@ -2,7 +2,7 @@
   "kind": "EXACT_FINAL_EIGHT_FILE_OVERLAY_NOT_YET_QUALIFIED",
   "public_base": "54398711633e6cc4ed9c821c6c32f5474100f076",
   "native_source_manifest_sha256": "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32",
-  "candidate_source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "candidate_source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
   "files": [
     {
       "path": "ShrincsGolfCandidate/Match/Machine/KeygenTop.lean",
@@ -36,9 +36,9 @@
     },
     {
       "path": "ShrincsGolfCandidate/R50Vm.lean",
-      "bytes": 850945,
-      "sha256": "058591afaa77c9b84c99501f1a706bdd59b17eee1c1d80440b5ac0d8389597b3",
-      "git_blob": "5ddaf86c53443ba2b728bf83ce2c5c140d6826ea"
+      "bytes": 850955,
+      "sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+      "git_blob": "48c3a71922c8e8ac805058576ac8b5b5475c73d6"
     },
     {
       "path": "Solution.lean",
@@ -55,9 +55,9 @@
   ],
   "archive": {
     "path": "final-source-overlay.tar.zst",
-    "bytes": 163282,
-    "sha256": "da0aff572cba19ed17e2efbb9abd631856b2ce553eb54177b8b7b6082c90df5f",
-    "git_blob": "cec357028cc49f7d3c058390d63b723e3c87f1d8"
+    "bytes": 1024033,
+    "sha256": "b398ae7d897d0f44e8c6066115eef451e93b4d21e7ffb52c237f7627d9334ee3",
+    "git_blob": "7dd312ef1034017ed3ae9dec4d9547f7f08e11e1"
   },
   "full_certificate": false,
   "private_engine_included": true
