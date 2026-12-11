@@ -2379,8 +2379,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T10:17:57Z",
-    "progress": "The complete VM2 native boot and conditional all-instruction/HASH/HALT simulation have now genuinely passed. The frozen candidate remainsS2758/A19300; complete Solution qualification and official submission are pending. The final16-file notice overlay is adopted under lock and corrected guest v3 is actively building. Five strictly validated CI deltas provide150 new common modules plus150 original seeds, with474 remaining.",
+    "heartbeat_utc": "2026-12-11T10:39:30.819621Z",
+    "progress": "VM2 native boot, conditional all-instruction/HASH/HALT simulation and four transport bridges genuinely passed. The noticed guest v3 completed with one actual TreeLeafChain cost error; all three earlier JAL repairs passed. A three-file source-only restoration of accepted809 cost accounting is reviewed but uncompiled. Six strictly staged public CI deltas provide173 new modules plus150 original seeds. The frozen S2758/A19300 candidate remains516 own program bytes below accepted809; no full Solution certificate or upstream submission yet.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2456,10 +2456,12 @@
       "observed_utc": "2026-12-11T07:20:00Z"
     },
     "draft_source_policy": {
-      "status": "passed_for_draft_snapshot_only",
+      "status": "passed_for_fresh_snapshot_only_before_pending_cost_repair",
       "regular_files": 989,
       "entries": 1000,
-      "source_bytes": 17034606,
+      "source_bytes": 17041657,
+      "largest_file_bytes": 850945,
+      "source_tree_sha256": "d94d80fbc350cf6bbfde23aad7b2e81db11e3ab7d86b9163c2291b0fc5e5ef7a",
       "full_solution": false
     },
     "vm2_initial_components": {
@@ -2471,7 +2473,7 @@
       "axiom_free_declarations": 11
     },
     "guest_core": {
-      "status": "original_batch_completed_expected_failures_repairs_adopted",
+      "status": "noticed_v3_completed_one_cost_failure",
       "completed_new_modules": 97,
       "three_source_only_relocations": [
         {
@@ -2493,13 +2495,36 @@
       "v1_min_available_mib": 6298,
       "objects_present": 112,
       "total_dependencies": 128,
-      "actual_failed_modules": [
+      "repairs_adopted": true,
+      "coherent_guest_source_audit_modules": 986,
+      "repaired_retry_missing": 16,
+      "historical_v1_failed_modules": [
         "TreeLeafFieldPoly",
         "SrFrameSG"
       ],
-      "repairs_adopted": true,
-      "coherent_guest_source_audit_modules": 986,
-      "repaired_retry_missing": 16
+      "actual_failed_modules": [
+        "TreeLeafChain"
+      ],
+      "v3": {
+        "exit_code": 1,
+        "seconds": 1666.27,
+        "minimum_available_memory_mib": 7323,
+        "log_sha256": "cf89890d0a89e6c57158ea6497456cd453ca10e3916542186154ed4347fe64f1",
+        "source_manifest_unchanged": true,
+        "actual_jal_repair_passes": {
+          "TreeLeafFieldPoly": 90,
+          "TreeLeafFieldCoef": 102,
+          "SrFrameSG": 260
+        },
+        "additional_checked_modules": {
+          "TreeLeafFieldDiv": 102,
+          "TreeLeafFieldPrf": 96,
+          "TreeLeafFieldRun": 87,
+          "SrFrameKG": 110
+        },
+        "failure": "TreeLeafChain inherited local Rt says45 but the selected compact fold requires1+45=46; no executable or global resource bound changes are required.",
+        "repair_compiled": false
+      }
     },
     "vm2_compiled_recovery": {
       "filename": "vm2-component-cache-20261211T072442Z.tar.zst",
@@ -2583,7 +2608,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "batch03_running_two_deltas_validated",
+      "status": "batch09_running_six_deltas_strictly_validated",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2654,16 +2679,20 @@
       "whole_certificate": false,
       "no_yukon_secret_or_private_engine": true,
       "artifact_validator_sha256": "c82eec33e94faba5b7959153996bcb6936e6a519ddc03b288fc84b78f40dfe12",
-      "ready_delta_modules": 87,
+      "ready_delta_modules": 173,
       "ready_seed_modules": 150,
       "blocked_delta_modules": 0,
-      "remaining_modules": 537,
+      "remaining_modules": 451,
       "adopted": false,
       "checkpoint_artifacts": [
         16503334698,
-        16504604349
+        16504604349,
+        16507785219,
+        16506467932,
+        16511205078,
+        16510741894
       ],
-      "latest_staged_manifest_sha256": "e91fa02a2fe98b64be757554ed1f8b61e6d1035f4e92ef44a4e80533f7e0806a"
+      "latest_staged_manifest_sha256": "ebddf9f26aeb7c3a9cd7821e3679dcb996ea30f73685e0b79f021d174aa399fd"
     },
     "baseline_keygen_reproduction_804": {
       "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
@@ -2692,7 +2721,7 @@
       "reviewed_sources": 42,
       "official_certificate_fields_preserved": 8,
       "independent_native_image_extractions": 3,
-      "known_final_bundle_staleness": "intentional frozen NormalizerMemoryv1; regenerate only after coherent repairs pass",
+      "known_final_bundle_staleness": "Fresh101-module bundle source-policy passed; it predates the now-required three-file caller-cost repair and remains unqualified.",
       "formal_qualification": false
     },
     "capacity_recovery": {
@@ -2731,7 +2760,7 @@
       "executed": false
     },
     "latest_frontier_observation": {
-      "observed_utc": "2026-12-11T10:17:57Z",
+      "observed_utc": "2026-12-11T10:24:00Z",
       "verified_pr": 809,
       "S": 2758,
       "A": 19816,
@@ -2752,10 +2781,16 @@
       "actual_expected_trusted_tree_checked": true,
       "executed_full_solution": false,
       "executed_final_axiom_audit": false,
-      "qualification_file_created": false
+      "qualification_file_created": false,
+      "fresh_bundle_modules": 101,
+      "source_policy_passed_for_fresh_snapshot": true,
+      "readiness_sha256": "5c529054dfb4da72831095b39507070af4bce77214b32966425bc1d2ea5bbd4e",
+      "export_source_review_only": true,
+      "cost_repair_requires_fresh_source_freeze": true,
+      "local_full_comparator_is_not_preupload_prerequisite": true
     },
     "vm2_batch02": {
-      "status": "running",
+      "status": "actual_requested_engine_components_passed",
       "first_five_modules_passed": [
         "VmCycleBudget",
         "NormalizerMemory",
@@ -2766,30 +2801,42 @@
       "cycle_gate_seconds": 91.886,
       "normalizer_memory_v2_seconds": 11.563,
       "full_certificate": false,
-      "passed": 22,
+      "passed": 25,
       "requested": 25,
-      "remaining": "repaired VmOperandMerge; held VmOrdinary and VmSimulation"
+      "remaining": null
     },
-    "vm2_component_passes": 32,
+    "vm2_component_passes": 85,
     "public_common_checkpoint": {
       "run_id": 48750398977,
       "workflow_commit": "ff3563d3fddf2fe77517b14acccb3917fb824921",
-      "delta_modules": 150,
+      "delta_modules": 173,
       "seed_modules": 150,
-      "remaining_modules": 474,
-      "latest_validated_artifact": 16511205078,
+      "remaining_modules": 451,
+      "latest_validated_artifact": 16510741894,
       "stage05_sha256": "08519b92b3ddea451e5da1fc8e85f04aa0eda4d3eca7aeb8516bc4cf6fab078f",
       "adopted": false,
-      "latest_uploaded_unstaged": {
-        "checkpoint": 6,
-        "artifact_id": 16510741894,
-        "bytes": 46936225,
-        "sha256": "a5957f8ee0ba7d8ed658c32c8cc35411b103f70b61ed39c018f007d83cc68a4f",
-        "uploaded_utc": "2026-12-11T10:10:00Z",
-        "strict_staging_pending": true
-      }
+      "stage06_sha256": "ebddf9f26aeb7c3a9cd7821e3679dcb996ea30f73685e0b79f021d174aa399fd",
+      "uploaded_not_staged": [
+        {
+          "checkpoint": 8,
+          "artifact_id": 16511454699,
+          "bytes": 49817600,
+          "sha256": "e5ebc34097ce3d6f12a8ec0158633d5a6d3a60f5aec8a664a8af18dae36fc0bb",
+          "strict_staging_pending": true
+        },
+        {
+          "checkpoint": 7,
+          "artifact_id": 16511297819,
+          "bytes": 49884932,
+          "sha256": "5916beb6294db25ffbc71e70ba47fc59dc45b6d000e1a53c7362cc97c3c25012",
+          "strict_staging_pending": true
+        }
+      ],
+      "actual_active_steps": [
+        "Build public components in checkpoint batch 09"
+      ]
     },
-    "live_frontier_checked_utc": "2026-12-11T10:17:57Z",
+    "live_frontier_checked_utc": "2026-12-11T10:24:00Z",
     "vm2_boot": {
       "all46_passed": true,
       "bound_steps_cycles": 707246,
@@ -2807,7 +2854,7 @@
       "adopted_under_lock": true,
       "files": 16,
       "coherent_source_modules": 986,
-      "normal_lake_validation": "corrected noticed128-target guest v3 actively running"
+      "normal_lake_validation": "Noticed v3 completed with actual TreeLeafChain cost mismatch; three earlier source relocation repairs passed. Seventeenth trailing KeygenTree notice is prepared in the reviewed cost patch but not adopted."
     },
     "final_closure_review": {
       "modules": 101,
@@ -2848,14 +2895,58 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "300aca1d5ed550d6e878913cecf2f3fea0400a64",
-      "previous_prepared_parent": "2336edaf6ac0d314b19cba29ec3b81008c4c7632",
-      "unpublished_attempt": "c060f98cb23097b70c7b6246a050239d5c316c67",
-      "fresh_r50_equal_previous_base": true,
+      "fresh_parent": "ed9309dd5cecaf088cc3e1ec28837c2818e751ff",
       "all_non_r50_top_level_values_preserved": true,
       "other_status_sections_preserved": true,
       "expected_head_required": true,
-      "force": false
+      "force": false,
+      "prior_published_checkpoint": "ed9309dd5cecaf088cc3e1ec28837c2818e751ff"
+    },
+    "vm2_compatible_inputs": 14,
+    "vm2_component_count_scope": "Current complete component recovery inventory; not the separate101-module final transitive closure and not a whole Solution certificate.",
+    "vm2_bridge_passes": {
+      "actual_passes": [
+        "TraceSimRun",
+        "PeerSafetyBridge",
+        "PeerTraceBridge",
+        "VmKeygenTransport"
+      ],
+      "held": [
+        "VmImageLink"
+      ],
+      "whole_keygen_instantiation": false,
+      "full_solution": false
+    },
+    "guest_cost_repair": {
+      "status": "root_source_reviewed_uncompiled",
+      "manifest_sha256": "14a1a1049d66702a5414abe95a20770dbb46c5d3b32a528f6fbe7f2300ba767f",
+      "patch_sha256": "473598504a8a07b9a8f357a9468e2964204c10fc26399d8d1dac49fde98f12ef",
+      "root_review_sha256": "254e9f4846cfa3ddcea692c360c98e15b2ff25d61fc38c6abe2ba203b26deb67",
+      "files": [
+        "TreeLeafChain.lean",
+        "TreeLeaf.lean",
+        "KeygenTree.lean"
+      ],
+      "first_two_byte_exact_accepted809": true,
+      "safe_extensions_preserved": true,
+      "global_exported_bounds_unchanged": true,
+      "local_Rt_changes_45_to_46": true,
+      "instruction_bytes_changed": false,
+      "source_recipe_and_notice_updates_pending": true,
+      "active_sources_changed": false,
+      "kernel_pass": false
+    },
+    "next_native_queues": {
+      "status": "source_only_held_no_execution",
+      "phase1_native_modules": 62,
+      "public_unlockers": 6,
+      "public_unlocker_candidate_closure": 83,
+      "public_unlocker_already_ready_prerequisites": 77,
+      "public_unlocker_other_missing_prerequisites": 0,
+      "phase2_native_modules": 45,
+      "final_remaining_modules": 6,
+      "source_repin_required_after_cost_repair": true,
+      "no_additional_ci_dispatch": true
     }
   },
   "historical_active_fields_before_r50": {
