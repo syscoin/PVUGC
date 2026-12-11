@@ -3479,5 +3479,45 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/814#issuecomment-7617389451"
     },
     "next": "Screen seed-cover disclosure primitive with exact multi-union coverage; keep R50 qualification separate."
+  },
+  "independent_r59": {
+    "run": "runs/20261211T1230Z-r59-seed-cut-7c81",
+    "phase": "completed_negative_screen",
+    "profiles": 40,
+    "exhaustive_cut_checks": 131884,
+    "single_seed_order_checks": 127780,
+    "antichain_widths": [
+      2,
+      4,
+      12,
+      40
+    ],
+    "q2_strict_profiles": 5,
+    "q3_strict_profiles": 7,
+    "verified": {
+      "pr": 813,
+      "S": 2758,
+      "A": 19332,
+      "C": 551600,
+      "score": 185086266244
+    },
+    "pending": [
+      {
+        "pr": 814,
+        "A": 19034
+      },
+      {
+        "pr": 815,
+        "A": 19030
+      }
+    ],
+    "native_blocker": {
+      "run": 48782402666,
+      "job": 149973944728,
+      "status": "failed before compilation",
+      "reason": "missing pinned common workflow path",
+      "repair": "copy exact regular root workflow to expected staging path and verify unchanged SHA256; owner to coordinate"
+    },
+    "next": "Screen canonical zero-prefix omission with independent search choices; preserve R50 owner and check actual native failure repair."
   }
 }
