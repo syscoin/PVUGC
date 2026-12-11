@@ -17,7 +17,7 @@ FILES=[
  'native_seed_validation.py','native_runner_functions.py','public_delta_validation.py',
  'run_native_proofs.py','fetch_common_inputs.py','test_fetch_common_inputs.py',
  'test_run_native_proofs.py','validate_native_delta.py','test_validate_native_delta.py',
- 'test_native_fatal_latch.py',
+ 'test_native_fatal_latch.py','check_preparation_consistency.py',
  'native-source-overlay.tar.zst','SEED-CHUNKS.json','yukon-native-components.yml',
  'render_native_workflow.py','freeze_native_request.py',
 ]
@@ -62,7 +62,7 @@ def main():
     assert not any('.private.' in x['path'] or '/review/' in x['path'] or 'VM2' in x['path'] or 'Solution' in x['path'] for x in entries)
     save(P/'review'/'PUBLICATION-PREPARED.json',dict(
       kind='REVIEW_REQUIRED_NATIVE_COMPONENT_PUBLICATION_PLAN',repository='syscoin/PVUGC',
-      target_branch='ci/yukon-r42-verify-20261210',expected_branch_head='066a595a9c663b842d69e3012b9c0858b53b4b8e',
+      target_branch='ci/yukon-r42-verify-20261210',expected_branch_head='865e888c31152c1c53aaf9068a9ed60b20e48e23',
       request_sha256=sha(P/'REQUEST.json'),entries=entries,changed_path_count=len(entries),
       publication_byte_total=sum(x['bytes'] for x in entries),old_common_workflow_changed=False,
       old_r25_workflow_changed=False,refs_updated=False,commit_created=False,job_dispatched=False,
