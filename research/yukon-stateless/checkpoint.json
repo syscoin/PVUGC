@@ -118,7 +118,7 @@
   ],
   "next_step": {
     "kind": "material_improvement_construction",
-    "action": "Joint owner/topology/load screen before whole proof work; independent complete keygen engine sizing. Preserve maintenance evidence, avoid stale marginal builds, refresh official and pending frontier.",
+    "action": "Change disclosure topology/primitive or co-design depth/owner-width/occupancy; retrieve detailed user-facing recovery archive if available; no stale prefix ports.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2312,5 +2312,37 @@
       "transfer_or_intent_established": false
     },
     "no_new_expensive_jobs": true
+  },
+  "r48": {
+    "status": "completed_scoped_screen_not_qualified",
+    "run": "runs/20261211T0300Z-r48-structural-7b9e",
+    "verified": {
+      "pr": 790,
+      "S": 2758,
+      "A": 37944,
+      "C": 551600,
+      "score": 185086284856,
+      "source": "77365c73668d2ae7288bb1b7112b69157738baad",
+      "contract": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0"
+    },
+    "pending": [
+      {
+        "pr": 804,
+        "S": 2758,
+        "A": 20140
+      },
+      {
+        "pr": 805,
+        "S": 2758,
+        "A": 21245
+      }
+    ],
+    "maps": 25,
+    "small_checks": 55575,
+    "qualified": false,
+    "official_submission": false,
+    "private_archive_sha256": "f118e1ae099c2b4b3fdb40effb9f6656d0ceeb41362fd964c25d41c955581f8d",
+    "private_library_upload": "denied; recover from conversation artifact if available",
+    "next": "Change disclosure topology/primitive or co-design depth/owner-width/occupancy; retrieve detailed user-facing recovery archive if available; no stale prefix ports."
   }
 }

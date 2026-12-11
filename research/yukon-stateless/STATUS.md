@@ -1,5 +1,9 @@
 # Current research status
 
+## R48 — structural screening completed (not qualified)
+
+Verified #790 remains S2758/A37944/C551600, official score 185086284856. Pending #804 claims A20140, #805 A21245 at S2758; neither has a verified receipt. 25 topology profiles and 55,575 exact small capacity checks plus mixed-depth and pair-event screens completed. No full security/cost-feasible candidate yet; next research should change the disclosure primitive or co-design depth, owner width, and occupancy. R42 active, R43 queued, no duplicate build or upload. Exact unfinished research is retained in a user-facing recovery archive rather than publicly exposing novel intermediate details. Private persistent Library upload was denied; archive durability outside the conversation is not confirmed. No changes to public repository visibility. [Checkpoint](runs/20261211T0300Z-r48-structural-7b9e/REPORT.md).
+
 ## R47 — material improvement directive and completed first screens
 
 The scheduled task now prioritizes whole signature elements and substantial new program reductions, ending repeated two-byte ports. The read-only provenance audit finds #799's exact payload/token match and #804's matching prefix technique; transfer and intent remain unresolved, with no visible credit in the checked record. #790 is verified S2758/A37944; #804 claims S2758/A20140 and remains pending. Our #792 failed official verification and never scored.

@@ -1,12 +1,8 @@
 {
-  "phase": "active",
-  "baseline": {
-    "pr": 790,
-    "source": "77365c73668d2ae7288bb1b7112b69157738baad",
-    "S": 2758,
-    "A": 37944
-  },
-  "prior": "3f5b6e4ffea48f4fa4b011dad1ab843435900ffd",
-  "plan": "Structural coverage and resource screening; no stale marginal rebase. Preserve technical intermediate details in nonpublic recovery if available, public qualification only after gates.",
-  "qualified": false
+  "phase": "complete_scoped_screen",
+  "qualified": false,
+  "source": "77365c73668d2ae7288bb1b7112b69157738baad",
+  "prior": "df387839fb5e7c0127f2367f6a89d1a9bdd69a8e",
+  "report": "REPORT.md",
+  "private_archive_sha256": "f118e1ae099c2b4b3fdb40effb9f6656d0ceeb41362fd964c25d41c955581f8d"
 }
