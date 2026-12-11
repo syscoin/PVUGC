@@ -1,5 +1,9 @@
 # Current research status
 
+## R57 — paired correlated rank screen (completed, negative)
+
+#809 still verified S2758/A19816; new #814 A19034 dispatch-only, ahead of unqualified R50 A19300 by266 bytes. Exact class-conditioned block kernels across2048 profiles: no improvement over deleted-round iid reference, and best costs7.925 additional rank bits. R50 common CI batch11 active, no duplicate. [Report](runs/20261211T1058Z-r57-correlated-ranks-b9d2/REPORT.md). No new certificate or submission.
+
 ## R56 — heterogeneous-depth local codebook screen (completed, unqualified)
 
 #809 officially verified and promoted S2758/A19816/C551600 (score185086266728). R50 A19300 remains 516 own bytes ahead, pending full proof. 151 codebooks, 13,320 two-book multiplicity profiles, 23,733 ordered schedules and six exact reference comparisons. Best q2 nonmerging schedule still loses7.377 bits relative to old finite graph; mixed depths do not restore the 48-byte deletion. [Report](runs/20261211T1001Z-r56-depth-codes-c724/REPORT.md). No duplicate build or upstream submission.
