@@ -1,5 +1,5 @@
 {
-  "phase": "planned",
+  "phase": "complete",
   "observed_head": "2926682c00995152e4641520ac5372409f9e1c6f",
   "contract": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
   "verified": {
@@ -9,5 +9,7 @@
   },
   "candidate": "independent seed-cut local disclosure experiment",
   "plan": "Enumerate canonical mixed secret-seed/public-commitment cuts in bounded binary and multiary trees, compare capacity, two/three-disclosure closure and verification work with local WOTS book. Reject unsafe sibling-secret expansion; leave R50 compiler ownership intact. Record reproducible results and scope.",
-  "next": "screen and report"
+  "next": "zero-prefix omission screen, R50 owner handles exact staging repair",
+  "report": "REPORT.md",
+  "outcome": "negative field reduction screen; exact seed closure refined; native CI missing staged workflow diagnosed; no full qualification or submission"
 }
