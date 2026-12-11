@@ -1,5 +1,9 @@
 # Current research status
 
+## R64 — exact coverage-conditioned middle-owner transfer (completed, unqualified)
+
+#813 remains promoted and verified S2758/A19332, score185086266244. PR820 A19300 remains submitted, benchmark step in progress; #814–#819 dispatch-only at this read. 6144 exact owner/leaf checks, 68 tiny exhaustive cross-checks, 250 weighted-book joint kernels and 160 implicit zero profiles. Stationary 12-middle-round direct coverage for width256 vs512 rises 4.59x at q2 and 19.48x at q6; this is not the full conditioned security bill. No candidate change, Lean run or upload. [Report](runs/20261211T1700Z-r64-owner-count-46d1/REPORT.md).
+
 ## R50 checkpoint — 2026-12-11T16:30:36Z
 
 **Normal upstream publication is complete: [PR820](https://github.com/Layr-Labs/shrincs.golf/pull/820). Official verification is pending.** The submitted source96fe and head9e280997fbb3579d6747499e013dc9c7e9b230e7 are immutable. Exact full Solution, all five export types/allowed axioms and source policy passed before successful [normal CLI publication48821117974](https://github.com/syscoin/PVUGC/actions/runs/48821117974). Root independently compared all989 source blobs and18 unchanged trusted root entries. No duplicate upload or new authentication request occurred.
