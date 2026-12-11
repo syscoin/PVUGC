@@ -2,7 +2,7 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T06:13:22Z",
+  "heartbeat_utc": "2026-12-11T06:29:00Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
     "pr": 801,
@@ -32,11 +32,11 @@
   "progress": {
     "trusted_core": "passed",
     "experimental_execution": "passed independent full-program checks; not official verification",
-    "component_Lean": "all32 ordinary instruction cases and exact HASH handler passed; native header/setup/advance/decoded-byte composition passed",
+    "component_Lean": "complete instruction simulation including HASH and termination passed; three bounded book facts, generic full-book native execution, actual initial memory, erasure and final entry passed",
     "whole_candidate": "not qualified",
     "existing_R42": "unchanged isolated verifier in progress at06:05UTC",
     "concurrency": "R51/R52 independent completed screens preserved; one compiler owner",
-    "memory_footprint": "complete chain routine and five-query PRF loop passed every-access proofs; whole keygen closure remains",
+    "memory_footprint": "peer safety and exact interval/trace bridges passed with explicit public source attribution; compact fold adaptation and complete keygen closure active",
     "comparator": {
       "status": "passed",
       "scope": "development component closure only; not isolated full comparison",
@@ -50,6 +50,12 @@
       "full_solution": false,
       "official_acceptance": false
     },
-    "resource_repair": "per-book guarded smoke passed7.006s; first58-chunk complete stream passed49.064s/min7935MiB; remaining2 streams checking"
+    "resource_repair": "all three exact books passed with stable memory; 94 exact-compatible prior modules validated by normal Lake; private recovery checkpoint contains 74 matching compiled component objects",
+    "private_checkpoint": {
+      "sha256": "78e9b6b56d49f4dd53145277731fe2ecb083e26d539ed3ca9d81769c79eac3e9",
+      "bytes": 27490349,
+      "matching_component_objects": 74,
+      "whole_certificate": false
+    }
   }
 }

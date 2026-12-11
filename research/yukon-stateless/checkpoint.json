@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T06:13:22Z",
+  "updated_at": "2026-12-11T06:29:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T06:13:22Z"
+    "heartbeat_utc": "2026-12-11T06:29:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -81,7 +81,7 @@
     "scope": "Current R50 experimental source",
     "independent_full_program_differential": "passed on ordinary and degenerate oracle cases",
     "exact_native_component_Lean": "passed",
-    "generic_simulation_component_Lean": "passed with explicit unresolved image and invariant premises",
+    "generic_simulation_component_Lean": "complete actual-instruction simulation passed, with initial relation and original safe trace premises",
     "whole_certificate": false,
     "official_acceptance": false
   },
@@ -97,8 +97,8 @@
     "Constructed non-reconvergent fixed-root forest wire/cost model and exact 192-profile/6384-row conditional coverage screen with 6 exhaustive small cross-checks. Optimistic exponent upper bound 107.375 over scanned family; independent digest-gate repair contradicts completeness in this model."
   ],
   "unresolved": [
-    "Exact native boot and interpreter composition",
-    "Every-access original keygen footprint for every input/oracle",
+    "Compose exact native initial state, all decoder books, normalizer, erasure and runtime entry",
+    "Complete compatible original all-oracle keygen safety closure",
     "Whole exact-source Solution and allowed-axiom audit",
     "Source policy and official isolated verification",
     "Live verified record comparison immediately before authorized publication"
@@ -129,7 +129,7 @@
   },
   "current_proof": {
     "id": "R50",
-    "status": "scoped_components_passed_whole_candidate_unqualified",
+    "status": "full_instruction_simulation_and_all_book_facts_passed_boot_composition_active",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
