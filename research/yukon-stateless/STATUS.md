@@ -1,5 +1,9 @@
 # Current research status
 
+## R56 — heterogeneous-depth local codebook screen (completed, unqualified)
+
+#809 officially verified and promoted S2758/A19816/C551600 (score185086266728). R50 A19300 remains 516 own bytes ahead, pending full proof. 151 codebooks, 13,320 two-book multiplicity profiles, 23,733 ordered schedules and six exact reference comparisons. Best q2 nonmerging schedule still loses7.377 bits relative to old finite graph; mixed depths do not restore the 48-byte deletion. [Report](runs/20261211T1001Z-r56-depth-codes-c724/REPORT.md). No duplicate build or upstream submission.
+
 ## R55 — exact owner-width/nonmerging floor (completed)
 
 #804 still promoted S2758/A20140/C551600. #809/#813 dispatch-only; R50 ownership retained. 42 exact q2 profiles and all six width-9 reference fractions reproduce R54. Even the unbounded nonmerging prefix tree with 14 rounds is 119.76–166.96 times worse on iid q2 direct coverage than the original 15-round width9 graph at matched U. Prefix-to-owner coupling gives a topology-independent lower bound for fixed local codebooks/arities, not full-game security. No new qualifying size, Lean or upload. Pivot to changed local disclosure/ranks/depth or position charging; [report](runs/20261211T0858Z-r55-width-screen-8d21/REPORT.md).
