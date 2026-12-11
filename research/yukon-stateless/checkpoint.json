@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "research_batch_checkpointed_official_820_verification_pending",
+  "phase": "research_batch_checkpointed_official_820_verification_pending_overtaken",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -31,30 +31,19 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "promoted_source": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+    "promoted_source": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
     "verified": {
-      "pr": 813,
+      "pr": 814,
       "S": 2758,
-      "A": 19332,
+      "A": 19034,
       "C": 551600,
-      "score": 185086266244,
-      "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
-      "promoted": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
+      "score": 185086265946,
+      "source_commit": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+      "promoted": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/814#issuecomment-7628799878",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "pending": [
-      {
-        "pr": 814,
-        "S": 2758,
-        "A": 19034,
-        "C": 551600,
-        "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
-        "dispatch_comment": 7617389451,
-        "verified": false,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:02:34Z"
-      },
       {
         "pr": 815,
         "S": 2758,
@@ -124,9 +113,25 @@
         "verified": false,
         "observation": "submitted_and_dispatch_observed_no_accepting_receipt",
         "observed_at": "2026-12-11T16:11:22Z"
+      },
+      {
+        "pr": 821,
+        "verified": false,
+        "run_id": 48838978750,
+        "observation": "dispatch_only_no_accepting_receipt"
+      },
+      {
+        "pr": 822,
+        "S": 2758,
+        "A": 18630,
+        "score": 185086265542,
+        "verified": false,
+        "source": "fda52899970d3b41cd135207090efda75c9f58fd",
+        "run_id": 48840894818,
+        "observation": "dispatch_only_no_accepting_receipt"
       }
     ],
-    "verified_source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "verified_source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -134,7 +139,7 @@
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     },
-    "accepted_submission_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "accepted_submission_commit": "0a9864b32493ce82bd78d3eec5886964abd279f7",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
     "last_live_master_read": "2026-12-11T16:25:52Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
@@ -272,8 +277,7 @@
       "observation_note": "Existing lowest verified813 unchanged; PR820 added by actual normal publication and direct PR/comment/run reads. Earlier814–819 entries remain forecasts."
     },
     "latest_official820_observation": {
-      "observed_utc": "2026-12-11T16:25:52Z",
-      "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+      "master": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
       "run": 48821545734,
       "head": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
       "status": "in_progress",
@@ -282,7 +286,18 @@
         7626675955
       ],
       "official_acceptance": false,
-      "scope": "Fresh master/run820/comment read; earlier other-entry scan retains its original observation timestamp."
+      "scope": "R65 fresh read; #814 verified and promoted, #820 overtaken by 266 bytes."
+    },
+    "previous_verified_before_r65": {
+      "pr": 813,
+      "S": 2758,
+      "A": 19332,
+      "C": 551600,
+      "score": 185086266244,
+      "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+      "promoted": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
+      "promotion_status": "officially_accepted_and_promoted"
     }
   },
   "artifacts": {
@@ -478,8 +493,8 @@
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
   "next_step": {
-    "kind": "official_existing_submission_verification",
-    "action": "Follow PR820 officialrun48821545734 and actual accepting/failing receipt; preserve immutable96fe. Repair actual failures only and refresh all live records before any future submission. No duplicate upload or new login.",
+    "kind": "structural_research_and_existing_submission_receipt",
+    "action": "Preserve immutable #820 and follow receipt. Extend R65 transfer to q3..6, then compare full adaptive proof bill and actual costs; no new marginal qualification.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -6374,5 +6389,27 @@
     "q6_ratio": 19.475678,
     "scope": "stationary 12-middle-round direct coverage only, no full security or new candidate",
     "next": "extend early rounds and last guard with exact weights; preserve submitted source"
+  },
+  "r65_full_q2": {
+    "phase": "complete",
+    "report": "runs/20261211T1806Z-r65-budget-frontier-3f27/REPORT.md",
+    "observed_master": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
+    "verified_pr": 814,
+    "S": 2758,
+    "A": 19034,
+    "score": 185086265946,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/814#issuecomment-7628799878",
+    "our_pr": 820,
+    "our_A": 19300,
+    "official_820": "in_progress_no_accepting_receipt",
+    "class_checks": 491520,
+    "reference_crosschecks": 2,
+    "ratios": [
+      6.023427295568666,
+      5.929526736223117,
+      5.811441153444429
+    ],
+    "next": "q3..6 early/terminal extension; no duplicate expensive qualification",
+    "scope": "iid two-disclosure direct coverage; not full-game security or executable improvement"
   }
 }
