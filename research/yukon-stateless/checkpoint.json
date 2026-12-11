@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:20:00Z",
+  "updated_at": "2026-12-11T07:37:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T07:20:00Z"
+    "heartbeat_utc": "2026-12-11T07:37:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -133,11 +133,11 @@
     "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Finish isolated VM2 proof port and original guest129-module early safety/trace gate; then compile complete original security/sign/verify closure, final source bundle and Solution. Use the explicitA19300 composition, source-bound audit/policy receipts, live comparison and protected official CLI workflow."
+    "next_cursor": "Check VM2 normalization-memory repair and remaining runtime/boot; apply3 exact JAL proof-literal repairs and resume genuine guest-core gate. Preserve completed52-module cache. Then complete full security/sign/verify closure, final bundle/Solution, final axiom/policy/live comparison and authorized protected upload. Full comparator memory remains a separate gate from passed VM1 component replay."
   },
   "current_proof": {
     "id": "R50",
-    "status": "vm1_complete_boot_simulation_and_fresh_kernel_replay_passed_vm2_exact_port_checking",
+    "status": "vm2_exact_port_and_original_guest_source_repairs_in_progress",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
@@ -2383,14 +2383,14 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T07:20:00Z",
-    "progress": "VM1 complete native boot, exact normalization, full instruction simulation, generic transport and official initial-state links passed. Its full95-module component closure also passed the pinned exporter, permitted-axiom walk and fresh-kernel replay (438.440s; replay peak1918400KiB; export peak5031752KiB). VM2's516-byte own reduction composition is explicitly pinned: keygen3346/sign10912/verify5042, S2758/A19300; exact VM2 proofs are now checking in an isolated context. Source-only final integration passed unchanged policy (989regular files,1000entries,17034606bytes); this is not a full Solution result. Full guest safety/sign/verify/security closure, final bundle/Solution and final axiom audit remain pending. No new hosted full-candidate job or upload.",
+    "heartbeat_utc": "2026-12-11T07:37:00Z",
+    "progress": "The selected VM2 image and first10 isolated proof modules passed105 allowed-axiom audits; its normalization memory-frame repair is queued. The original guest build completed52 modules, then found3 stale peer-to-selected JAL proof offsets (112-byte displacement). Exact native decoding confirms intended targets; source-only fixes5960/6176/8744 preserve every executable byte. The full guest gate is pending, not passed. VM1 complete boot/simulation already passed fresh-kernel replay; finalA19300 certificate remains unqualified. An older R42 job completed: Solution built, but official comparator was OOM-killed at14.9GiB; no accepting score or reusable candidate cache. No rerun or new upload.",
     "private_checkpoint": {
-      "filename": "yukon-r50-private-milestone5.zip",
-      "sha256": "26ac0597569ff7db9c938225294f78d18d6e79b1cd54f86e268712c6ac159f72",
-      "bytes": 42717999,
+      "filename": "yukon-r50-private-milestone6.zip",
+      "sha256": "60463fdf881a675440f27631032f5009736d6e11f956d6786dfb860b832ab777",
+      "bytes": 59674409,
       "saved": true,
-      "matching_compiled_components": 125,
+      "matching_compiled_components": 135,
       "whole_certificate": false
     },
     "component_memory_diagnostic": {
@@ -2463,6 +2463,68 @@
       "entries": 1000,
       "source_bytes": 17034606,
       "full_solution": false
+    },
+    "vm2_initial_components": {
+      "status": "10_modules_passed_105_allowed_axiom_audits",
+      "whole_vm2_certificate": false,
+      "normalizer_memory_v1": "failed_one_memory_frame_goal",
+      "normalizer_memory_v2": "source_fix_queued"
+    },
+    "guest_core": {
+      "status": "partial_real_passes_then_exact_proof_literal_failure",
+      "completed_new_modules": 52,
+      "three_source_only_relocations": [
+        {
+          "module": "TreeLeafFieldPoly",
+          "immediate": 5960
+        },
+        {
+          "module": "TreeLeafFieldCoef",
+          "immediate": 6176
+        },
+        {
+          "module": "SrFrameSG",
+          "immediate": 8744
+        }
+      ],
+      "instruction_bytes_changed": false,
+      "whole_gate_passed": false
+    },
+    "vm2_compiled_recovery": {
+      "filename": "vm2-component-cache-20261211T072442Z.tar.zst",
+      "sha256": "5cc777e7271656ec726213ba15a66b1ceef5c9ac9e7c747c0c449c87ebe8d083",
+      "bytes": 7088096,
+      "checked_vm2_modules": 10,
+      "strictly_compatible_generic_inputs": 14,
+      "context_labels_preserved": true,
+      "saved": true,
+      "whole_certificate": false
+    },
+    "guest_compiled_recovery": {
+      "filename": "peer-partial-normal-cache-20261211T073230Z.tar.zst",
+      "sha256": "d28f427c1b1f975a8097fbc78f2a8c59309f0403bacdeeba6292fc73b335d4bb",
+      "bytes": 38470121,
+      "completed_modules": 52,
+      "members_verified": 423,
+      "genuine_normal_lake_traces": true,
+      "source_object_import_stability_checked": true,
+      "saved": true,
+      "whole_certificate": false
+    },
+    "r42_completed_receipt": {
+      "run": 48658563887,
+      "head": "8ee4aa8c301f68995f35181553389af482ee4f39",
+      "status": "failed_after_Solution_build",
+      "solution_jobs": 9802,
+      "comparator_exit": 137,
+      "reason": "official kernel globally OOM-killed comparator",
+      "peak_gib": 14.9,
+      "anon_rss_kib": 15475804,
+      "artifact_files": 17,
+      "score_json": false,
+      "candidate_objects_or_traces": false,
+      "rerun": false,
+      "source_is_selected_vm2": false
     }
   },
   "historical_active_fields_before_r50": {
