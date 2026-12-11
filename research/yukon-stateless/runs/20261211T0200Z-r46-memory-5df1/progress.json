@@ -1,0 +1,14 @@
+{
+  "run": "R46",
+  "sourceHead": "b40294638cbe7237e5ca092b1a540c0b111c4fa5",
+  "contract": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+  "baseline": {
+    "S": 2758,
+    "A": 37944,
+    "pr": 790
+  },
+  "candidate": "R45/R44 S2758 A25112",
+  "phase": "active",
+  "plan": "Inspect exact R44 image codeAt proof repetition and use verified #790's suffix-chain pattern to reduce kernel re-evaluation, with exact list equivalence check. Independently screen #790 data padding. No duplicate builds or uploads; record cancelled R39 and queued R42/R43.",
+  "next": "Publish code and replay receipts; no Lean available in this runtime."
+}
