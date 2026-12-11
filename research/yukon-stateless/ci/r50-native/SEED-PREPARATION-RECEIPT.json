@@ -1,0 +1,18 @@
+{
+  "status": "EXACT97_SEED_PREPARED_NO_UPLOAD_NO_CI",
+  "archive": "native-guest97-seed.tar.zst",
+  "bytes": 82501199,
+  "sha256": "6f518fdc2d9446f435c8ed8436ce9712d65d0da574781ed842176485742fae21",
+  "modules": 97,
+  "members": 788,
+  "source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c",
+  "overlay_archive": {
+    "path": "native-source-overlay.tar.zst",
+    "bytes": 451327,
+    "sha256": "619852e248e08365f1c3e83c6312bed7431149026b0a6d44e8b1a132c99e1fc4"
+  },
+  "all_members_independently_verified": true,
+  "all_source_artifact_imports_unchanged": true,
+  "guest_v4_receipt_sha256": "06632ab190204da860c4c7e85722ad6a7498cdcdc981a1957165e9111e1e2d50",
+  "private_VM2_source_included": false
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "artifact_name_pattern": "native-proof-(phase1-[0-9]{2}|phase2-[0-9]{2}|final)-<run_id>-<run_attempt>",
+  "outer_files": [
+    "manifest.json",
+    "native-component-delta.tar.zst",
+    "state.json",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "NATIVE-PREBUILD-PLAN.md",
+    "seed-normal-lake-validation.json",
+    "seed-normal-lake-validation.log",
+    "source-policy.json",
+    "source-policy.log",
+    "PUBLIC-INPUTS-ACCEPTED.json"
+  ],
+  "optional_outer_files": [
+    "unlockers-normal-lake-validation.json",
+    "unlockers-normal-lake-validation.log",
+    "final-normal-lake-target.json",
+    "final-normal-lake-target.log",
+    "fatal-validation.json",
+    "fatal-validation-build.json",
+    "fatal-validation-build.log"
+  ],
+  "outer_additional_external_evidence": "external-objects-before.json, external-objects-after.json, external-preparation.json; external-build-<exact expected external module>.json/.log only for normally built missing imports",
+  "manifest_fields": {
+    "kind": "GENUINE_NORMAL_LAKE_DERIVATIVE_NATIVE_DELTA_NOT_CERTIFICATE",
+    "public_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+    "trusted_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "source_manifest_sha256": "SHA256 CLOSURE-NATIVE.json",
+    "native_seed_archive_sha256": "6f518fdc2d9446f435c8ed8436ce9712d65d0da574781ed842176485742fae21",
+    "public_seed_archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
+    "compiler": {
+      "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+      "lake_sha256": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3"
+    },
+    "modules": "ordered fresh native rows not already acknowledged in state.exported",
+    "state": "exact copied state.json object",
+    "complete_target_built": "len(completed)==107",
+    "traces_modified": false,
+    "private_engine_included": false,
+    "full_certificate": false,
+    "redistribution_notices": "ordered path/sha rows for LICENSE and THIRD_PARTY_NOTICES.md",
+    "attribution_plan_sha256": "SHA256 NATIVE-PREBUILD-PLAN.md",
+    "archive_sha256": "external manifest only; omitted inside tar MANIFEST.json",
+    "archive_bytes": "external manifest only; omitted inside tar MANIFEST.json"
+  },
+  "state_fields": {
+    "kind": "DERIVATIVE_NATIVE_COMPONENT_PREBUILD_NOT_CERTIFICATE",
+    "run_id": "actual GitHub run ID integer",
+    "workflow_head": "actual GitHub SHA40",
+    "run_attempt": "actual integer",
+    "public_source_commit": "same pinned809",
+    "trusted_commit": "same trusted pin",
+    "source_manifest_sha256": "same exact frozen manifest",
+    "native_seed_archive_sha256": "same exact97 seed",
+    "public_seed_archive_sha256": "same exact150 seed",
+    "targets": "phase1 then phase2 (107 unique exact names)",
+    "seed_modules": "public seed150 in manifest order, checkpoint01 modules65 in original order, guest97 in manifest order",
+    "completed": "topological prefix of targets with actual successful receipts",
+    "exported": "unique acknowledged subset of completed",
+    "public_unlockers_available": "ordered subset of closure.public_unlockers actually consumed from validated public artifacts",
+    "seed_normal_lake_validated": true,
+    "unlockers_normal_lake_validated": "true only after all6 imported and normal-Lake no-build passed",
+    "stop_reason": "null or exact failed native target + genuine receipt; no automatic retries",
+    "started": "epoch seconds",
+    "toolchain_bin": "absolute trusted executable directory",
+    "full_certificate": false,
+    "official_verification": false,
+    "fatal_validation": "null or exact NATIVE_POST_COMPILE_VALIDATION_FAILURE receipt; separate from genuine compiler stop_reason"
+  },
+  "module_row_fields": [
+    "module",
+    "source_sha256",
+    "selected_git_blob",
+    "imports[{module,sha256}]",
+    "artifacts[{path,sha256,bytes}]"
+  ],
+  "inner_members": [
+    "MANIFEST.json",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "NATIVE-PREBUILD-PLAN.md",
+    "source/<exact closure path> for each fresh module",
+    "all seven exact artifact paths for each fresh module",
+    "evidence/build-<module>.json/.log for each fresh module"
+  ],
+  "failed_module_evidence": "optional evidence/build-<failed native target>.json/.log, never failed artifacts",
+  "build_receipts": "unchanged reviewed common run_guarded output; command [taskset,-c,CPU,absolute lake,build,exact module]; max_Lean_workers<=1,exit_code0,stopped_by null and actual log hash",
+  "public_inputs_accepted": "records of imported public modules with full original row and authenticated artifact identity; return readiness must match locally validated public seed/delta pool, never trust these claims alone",
+  "authorization": "root-written separate exact future run_id/head/attempt + manifest/seed/package pins; null or guessed identity rejected",
+  "public_unlocker_builds_allowed": false,
+  "private_files": "Never publish *.private.json, Library identifiers, VM2/Solution sources or keys. Explicit package/output allowlist only.",
+  "fatal_validation_evidence": {
+    "kind": "NATIVE_POST_COMPILE_VALIDATION_FAILURE",
+    "fields": [
+      "module",
+      "compiler_receipt",
+      "compiler_receipt_sha256",
+      "compiler_exit_code=0",
+      "validation_exception_type",
+      "validation_message<=2048 characters",
+      "successful_prefix=state.completed",
+      "failed_artifacts_exported=false"
+    ],
+    "outer_triplet": "fatal-validation.json exactly equals state.fatal_validation; fatal-validation-build.json/.log are original unchanged actual exit0 receipt/log",
+    "inner_members_added": false,
+    "unchecked_target_artifacts_exported": false,
+    "later_batches_and_final_gate": "reject the persistent latch; no automatic retry",
+    "no_fresh_module_case": "No cache delta is created. The unconditional native-proof-run-evidence artifact preserves state.json, fatal-validation.json and the original flat build-<unchecked target>.json/.log; it is evidence only and never a component pass."
+  }
+}

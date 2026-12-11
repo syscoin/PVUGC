@@ -1,0 +1,4194 @@
+{
+  "kind": "GENUINE_NORMAL_LAKE_PUBLIC_COMPONENT_DELTA_NOT_CERTIFICATE",
+  "public_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "trusted_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+  "seed_archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
+  "compiler": {
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "lake_sha256": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3"
+  },
+  "modules": [
+    {
+      "module": "ShrincsGolfCandidate.Match.SearchAll",
+      "source_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+      "public_git_blob": "c056854ea73aedb9146a9811a3d2f34fd223ee24",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SearchShape",
+          "sha256": "0b80c1f8b3a8e3d38309110e128375b79b51f12fa522e381d3e7a5b5aee9c761"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SearchAll.olean",
+          "sha256": "b2904bddc401806549a83234142594190639d0e934f5932edc0d845c51bce189",
+          "bytes": 2453920
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SearchAll.olean.hash",
+          "sha256": "ea16f05b4e44f6e716ada2fb827ebb007a0e056703811ba524db961cfe89859f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SearchAll.ilean",
+          "sha256": "3eac0b56c87c60aa306f09879314a900e78d7d7be7fa476fbe98435e577ab16a",
+          "bytes": 99740
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SearchAll.ilean.hash",
+          "sha256": "3a9dd856da7471fa88bfe5590fb8eec064b2f0cf6cce293fae2232818ac5679f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SearchAll.trace",
+          "sha256": "069a5bf95d105d220c4a3c065a447a6765003f5dac0ae851c756bf8401893402",
+          "bytes": 7762
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SearchAll.c",
+          "sha256": "7998806581553e0699a73e6ae821056ff6ce818f7d5c843390eb10181bfa86c2",
+          "bytes": 44939
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SearchAll.c.hash",
+          "sha256": "47f77b42d4ab0d09e167ac61db207fb91936c1576322a802d0d971dbf561f3f2",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SignerScan",
+      "source_sha256": "989b9b5883865bed263a7ab6cbf2a63aa9640da24398b6d8c90e607f5a437380",
+      "public_git_blob": "ec6befc4a6fe84558328cf19025c3b2bd37a98b6",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SearchAll",
+          "sha256": "b2904bddc401806549a83234142594190639d0e934f5932edc0d845c51bce189"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerScan.olean",
+          "sha256": "0dd06a5cc80e914368fff66058d791ff25d12732389518c40f391a3ee2319f95",
+          "bytes": 701400
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerScan.olean.hash",
+          "sha256": "1a7e544608d1c99c4784d2558bfbaad9478c2830c7abc8c1b150ae460683bd02",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerScan.ilean",
+          "sha256": "6753134644bcfa5b146e62abb2213179481b9733531a4456fd09d371b8c080c5",
+          "bytes": 43278
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerScan.ilean.hash",
+          "sha256": "d6869aef202e4b4cb0101796a433f7f7bbf4de4bac024d0d722caabb7dbcb912",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerScan.trace",
+          "sha256": "281ba2b1799d7ab4c9686b2bee01e5e70bf1451aa748d9d5f9b7fa1e5f035bb3",
+          "bytes": 4276
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerScan.c",
+          "sha256": "cf6cabe08090f1426fd9a66fdbcba64119d1f3d0d630e5e93207f7202b5f324a",
+          "bytes": 33310
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerScan.c.hash",
+          "sha256": "fe9f4348b22488ab52204f387c23587a87a5c404ad5701bc754e8501f3f069e0",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedCircuitFts",
+      "source_sha256": "04baff3268631359e966a4ee334c01ae2bbf0fb350fd206469602569e223b806",
+      "public_git_blob": "7188a536132315c934dbef11e917a07a8f5488eb",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedCircuitEval",
+          "sha256": "24c0ce4b08af26b40403662c05054aada59d8a9ee709a5a1549b76533ca8cd64"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.CodeWBase",
+          "sha256": "0a1682192e52e00fa2835adf7e2823182137c17214f9123794182ff2dc458ab9"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitFts.olean",
+          "sha256": "2bc4d94479fc5242942ed60c81346b650c23fa7f58e9310d14023f75d6330ec7",
+          "bytes": 1819312
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitFts.olean.hash",
+          "sha256": "55ecadf8025e50cad15fbee9a15220680b7a9d13c457c1ac12872295a81caf92",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitFts.ilean",
+          "sha256": "d74ee16c3bdc55721962b2cceec41d6dfafe906eb743de21998325c5f33f7a5a",
+          "bytes": 124218
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitFts.ilean.hash",
+          "sha256": "8e00c8db9c5d6c8b5f5ac28c739d565c704d3de7af8fc8fba11694dc37eeab0b",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitFts.trace",
+          "sha256": "6ffbab1e5c72f18e23f7f05f266e52b7779ab7ff84c332449a1efb733f96c0b3",
+          "bytes": 3760
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedCircuitFts.c",
+          "sha256": "90441864c0cf4e1ad3f121a1a19aafde32e40f2be9ca0f64b5ea019d9d3bc0f1",
+          "bytes": 49090
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedCircuitFts.c.hash",
+          "sha256": "495482312a62ec186970b3a9b8bbbb22eada535fcf9fc27963ea5e0179f34a13",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedCircuitSign",
+      "source_sha256": "0a22069a3c57a92ebd1dab3092b8cd0ad3d6ded8b0a6d55a7c89d192c7e4d9a6",
+      "public_git_blob": "e98d308058d8e8c54bfac12ef8d77497d17a6dd5",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedCircuitFts",
+          "sha256": "2bc4d94479fc5242942ed60c81346b650c23fa7f58e9310d14023f75d6330ec7"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitSign.olean",
+          "sha256": "9c9ac9687748f5be49fa2f7864758f3dd05569f13050fbbb0ef9cda18d31133a",
+          "bytes": 1210488
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitSign.olean.hash",
+          "sha256": "7ae1879b01fc9c1ce39da70a811fbf9579d0ae1750784e813406fb81b17bab98",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitSign.ilean",
+          "sha256": "5955102e47b7a871a112f13abb05b96748d79db2d9ae82ecb66b54437c5b3509",
+          "bytes": 33068
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitSign.ilean.hash",
+          "sha256": "705b7752c0a6cdae785566c55ce1e5522431d2ea995a8bc9685252a5cbc3f492",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedCircuitSign.trace",
+          "sha256": "7ef576b1cc87dbf032866dcf9901c810de8d2507b25a8c519d5091333dd40ee7",
+          "bytes": 2790
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedCircuitSign.c",
+          "sha256": "96eb295e198938f3bc38035744a21b32e1f40ad850adb657039cd5264aa4c2d0",
+          "bytes": 2506
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedCircuitSign.c.hash",
+          "sha256": "c3dccdde3d7400b8513769e403614c8501456f006d15d1348cb725339f4eebfa",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedDiscFts",
+      "source_sha256": "8b1b966b6cfabb6dc756978af2d7804f7622b30b9c6203ae5da895789616af31",
+      "public_git_blob": "bba7c6a685278ed2223a186b4683bc0ddd285b7a",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.Cover",
+          "sha256": "f48446f2341ce0b24f856ebf09a5b2467693be6d726c198ec5373967a5a1be3f"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.CodeWBase",
+          "sha256": "0a1682192e52e00fa2835adf7e2823182137c17214f9123794182ff2dc458ab9"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscFts.olean",
+          "sha256": "db514272aa380f8ae368d5a7c4b8a773b644198d8973b907998003a84a6f79c8",
+          "bytes": 2891856
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscFts.olean.hash",
+          "sha256": "d9b59d9095018ffa59b1f988aae19df7afa6cde45a2c986192f1180ef2da0fe4",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscFts.ilean",
+          "sha256": "6965f14d03b46964faf34a975b44f853aa31e0e82e4b11be316f0eef6eb6e069",
+          "bytes": 93546
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscFts.ilean.hash",
+          "sha256": "c0c6567eda01c944b202ff160c67a992f61b30a7332ea634067513b2c97f1688",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscFts.trace",
+          "sha256": "f0884f2edbf2907567eeddd666ce7965cbab3b21058e730b3b7d58a77b628bdb",
+          "bytes": 2928
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedDiscFts.c",
+          "sha256": "d40787f4a57ff1b75caad52e68c10582e2bb337d7ab19cc0c09badc2a66afa4d",
+          "bytes": 12297
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedDiscFts.c.hash",
+          "sha256": "1c13dea4911c60d08ef00a2fc69add6c3fbf9efad52b4c56283372c38b1971d3",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedDisc",
+      "source_sha256": "a84afde8454171f065b954a92e880ddacced41f9d6a9c99fca38d3b065b9186f",
+      "public_git_blob": "81efd3d32856271584f93ad653d2a06c42008175",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedCircuitSign",
+          "sha256": "9c9ac9687748f5be49fa2f7864758f3dd05569f13050fbbb0ef9cda18d31133a"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedDiscFts",
+          "sha256": "db514272aa380f8ae368d5a7c4b8a773b644198d8973b907998003a84a6f79c8"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDisc.olean",
+          "sha256": "9d2cdc41c44e996b9378d87b4b1c04bf57cf21c12433938ce1e034cbe825920b",
+          "bytes": 1384984
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDisc.olean.hash",
+          "sha256": "e7bb27e809c7f5816610d63d7fb06cacad63ebbb5cfe6a3e785c22f43e17e870",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDisc.ilean",
+          "sha256": "be1a2e44728ca9b5985c0eb58a4ff139b963e6a0dcc07b49934e5247db031654",
+          "bytes": 91835
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDisc.ilean.hash",
+          "sha256": "a7ab0ef023fa29ba8d146b052fcadbb0b25f5e65ae2af17516e60aafec0afd84",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDisc.trace",
+          "sha256": "c4a11a38a7f3bc71a3e8e5a03eb93767747db550d4cd4f00f207969fcc682cbf",
+          "bytes": 3170
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedDisc.c",
+          "sha256": "3a59c5c13e4ac5bfc4459ca7d11c3d4323736cde76f0a8b2ae87904b658e655e",
+          "bytes": 1713
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedDisc.c.hash",
+          "sha256": "a01e183b8561256c314c43aaad80bb0ed67885e292bdac96e4cc159f75283e11",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedDiscUse",
+      "source_sha256": "5a3c7c1f91a27426292cf8ef1b363eb33ec4fd4bbf651027ac1bc53d3d4ff494",
+      "public_git_blob": "c8d1dd2c172913247da0e6b031fa96d99b299cf2",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedDisc",
+          "sha256": "9d2cdc41c44e996b9378d87b4b1c04bf57cf21c12433938ce1e034cbe825920b"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.Security",
+          "sha256": "fbcfbb7d65c2291599da9d0ff22c972c6c012adc7498c686a89caca4819ccef4"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscUse.olean",
+          "sha256": "b34be646da1aad9b7303cd736db1565513ad15caed28f659fb6c3562673938bc",
+          "bytes": 1352632
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscUse.olean.hash",
+          "sha256": "253e255b8e9850aedb9fc055410e6deb480110aabfb1a018e75df7df2dda6f34",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscUse.ilean",
+          "sha256": "c2d72f8f7c03e4c4b2b62d2e8efd8e921e3ded684f826a536fd2fdd4b51b443a",
+          "bytes": 108711
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscUse.ilean.hash",
+          "sha256": "7a7a3d99ae7f5c95d7b7b21d9df6c52e123896d3db6df53d38375a437b96cbf4",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedDiscUse.trace",
+          "sha256": "7262198fe264c505b81323e3367d694c89735cf26e01d8785d5cf99b8d006697",
+          "bytes": 2930
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedDiscUse.c",
+          "sha256": "746b63364acaf16aac0023027cb63af34fcf478d026aad1048facec6ac6aebb4",
+          "bytes": 6065
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedDiscUse.c.hash",
+          "sha256": "863c4a31ff67b18aca3175c9bd72d0818f203b5be1340bd55c2b81e6d819622a",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedFts",
+      "source_sha256": "6e1f6a0390c3b6c62a7febe4ba88798b72fb3c605de0c0b9433de26498040893",
+      "public_git_blob": "69896df055add65ac28a6d1b98264fd13b910cf5",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedDiscUse",
+          "sha256": "b34be646da1aad9b7303cd736db1565513ad15caed28f659fb6c3562673938bc"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedFts.olean",
+          "sha256": "a0fd32c9e0a1e9b9e71ba57258472515dfccc7b60ad5a37966ec72d56732b039",
+          "bytes": 1482808
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedFts.olean.hash",
+          "sha256": "3782cc9c9bf4bf513fed968824aca6580e894cfe505a0a6995ec52918a0f253d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedFts.ilean",
+          "sha256": "94c62aa020185c01f30eb1ff789b291518a6dcb3bf2bbbdec73376fa2cb89124",
+          "bytes": 91777
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedFts.ilean.hash",
+          "sha256": "ad676b6189c836279d94a5aafa8830d1f2408cb03513fddc960e967c38fe6952",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedFts.trace",
+          "sha256": "9c459f9e57ded78919da7ab134f05b0176c90091bba9bae8c332b8866394d843",
+          "bytes": 3110
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedFts.c",
+          "sha256": "4fa5cbb39f98e912210ae9d43079ffcf037d7bbf69de8b45d687e907c3c7149c",
+          "bytes": 25328
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedFts.c.hash",
+          "sha256": "e4c5f978a177070562a3d26dd2acb21711692759a3714c33318cfb778e18906c",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SignerSearch",
+      "source_sha256": "71cb59f429328148ff730969b8add5ea639ff3a64dc80ba1da608b9b2248163f",
+      "public_git_blob": "64504057d9666f804fd0bc2de2b0018cf7caf69c",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelSearch",
+          "sha256": "3d8669b61e27fc125aca3ed6aed21be1bb0113a5918afa06d9d719e90f8d4dcf"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerScan",
+          "sha256": "0dd06a5cc80e914368fff66058d791ff25d12732389518c40f391a3ee2319f95"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedFts",
+          "sha256": "a0fd32c9e0a1e9b9e71ba57258472515dfccc7b60ad5a37966ec72d56732b039"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerSearch.olean",
+          "sha256": "5bbc6e85b03ba7f50e29e00d05fecd44fd3d2ad8db7151c88b0963c821a38ced",
+          "bytes": 481824
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerSearch.olean.hash",
+          "sha256": "58d4a8232bff668833b73c5e42821785d1f34a57b03e4d477b22e2b5d981af2b",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerSearch.ilean",
+          "sha256": "a414b90f45ff043f50670ec5972bd86ad49fe385e5202e8d374ce6eb512c7eec",
+          "bytes": 22977
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerSearch.ilean.hash",
+          "sha256": "66ca9321ab96b4f0527df6901541568643f56267d3569c6f4dd9fdbc4dc5ed1d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerSearch.trace",
+          "sha256": "6a6a09908b2e6760829c92a8944c016fafc2f98187c37c2509bc94cfb5f1bfd4",
+          "bytes": 3147
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerSearch.c",
+          "sha256": "e33083c58e2d5acdb17ec9017a191d6d048c03183dbc5487c26dd58abe9024e1",
+          "bytes": 73916
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerSearch.c.hash",
+          "sha256": "e1a5be4cc5bb92fcfc43225e3d43a0e2f9369ff21ac51b46329a3fee55cb0100",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SignerLazy",
+      "source_sha256": "0b8c285d04b0b0f95b5de51dd663c655d098fd7a8bd04125286fcd7f74f4c5c5",
+      "public_git_blob": "ca185eed17cce2f287d1d39d06be6d31b3dcb2ba",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerSearch",
+          "sha256": "5bbc6e85b03ba7f50e29e00d05fecd44fd3d2ad8db7151c88b0963c821a38ced"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLazy.olean",
+          "sha256": "37d87e58454c7ac71c0565beae61813493f14f59a0e5a4ae165af5a6e5c238a9",
+          "bytes": 2790536
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLazy.olean.hash",
+          "sha256": "59bb19160e6f5f38759351f5d872cda1f579414a4794fedff6287e96160fb306",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLazy.ilean",
+          "sha256": "f5cada2c5e50d0a3e42b041bee293d759e6d79fc8e2ebdc22d6a8267c9b6d22c",
+          "bytes": 104756
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLazy.ilean.hash",
+          "sha256": "34410204bdf99c3e56adaeb614146523d22d65d97a5cb242b6b4e56e63c807fd",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLazy.trace",
+          "sha256": "e3a946eb7e28930bd0897b516139302da8d232e7b0449d27cbc049deb96e2a80",
+          "bytes": 2757
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerLazy.c",
+          "sha256": "a9f63901efa1d9363d26e65b44c3e0d12da57f57ad9854a47d4fd99100036408",
+          "bytes": 35322
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerLazy.c.hash",
+          "sha256": "91998a0df9241e8def13ef150bc17dcc36b296071e4b7a4d96e3f34afb812ccf",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SignerBatch",
+      "source_sha256": "d8852c6ebde361d66c747ce5ed515cc9fdc157e4a63a4d1328f0249545e9d888",
+      "public_git_blob": "8333c140737745ffc6da1ff9f7847a45103b9153",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerLazy",
+          "sha256": "37d87e58454c7ac71c0565beae61813493f14f59a0e5a4ae165af5a6e5c238a9"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerBatch.olean",
+          "sha256": "7c4d585c3619beb9892f51e09884a92fe1f30cce54b87f8b44f66e93179f0fd6",
+          "bytes": 1450744
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerBatch.olean.hash",
+          "sha256": "e06f9759726263a795be173f2780d0c1117b6c5dc902416a5527a41c96856a7a",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerBatch.ilean",
+          "sha256": "680132e1157bffb8ce07064767b821397318105caf05c06157f6e4ae4a9edf13",
+          "bytes": 67546
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerBatch.ilean.hash",
+          "sha256": "99e09d3fb4e7334a3aeda065cf20387c3fcf0ce3398205d22c86cb6670d091eb",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerBatch.trace",
+          "sha256": "28c4ff57ac3b26eb82bc985af7636076e329e09dce51e9eb2f2982cf7e3be46a",
+          "bytes": 2760
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerBatch.c",
+          "sha256": "95ae2af170bbe39da1c536524e4d05b794a277b7ab32bd6ec5067b725121a1de",
+          "bytes": 20336
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerBatch.c.hash",
+          "sha256": "b12e2ef8d971f8fe324df7d43459fefef5d793c920329e661aee0d39924012f6",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SignerLog",
+      "source_sha256": "1be70f84f6b211b56fe7290fc145769f0b9d4356392522a66573afd49e75bfef",
+      "public_git_blob": "2b4d18f961c5812775157e35a6a759d05bf2dd24",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerBatch",
+          "sha256": "7c4d585c3619beb9892f51e09884a92fe1f30cce54b87f8b44f66e93179f0fd6"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLog.olean",
+          "sha256": "169f441f5c3f881e3b412ae62c8c7c19a4bb216975d7ef9d0e9a0d9cc98b7777",
+          "bytes": 1497600
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLog.olean.hash",
+          "sha256": "83dde11949ae130bb76a88dcee505a9cf6c447461117a2b83c8633ad471e27a2",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLog.ilean",
+          "sha256": "a3dacbce78ee36f16b0f9260d65164f764aebc80b7a3d3b5aed1802345bf42c1",
+          "bytes": 71203
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLog.ilean.hash",
+          "sha256": "1adba38836510dcaf6efc318f0b1cc273c4bf39d98bfb9e4fe56ccc3dc5ce910",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerLog.trace",
+          "sha256": "95b9df7cb496b7542e8aab19d03e18da856810e0d7436270b40884be2d6f6ec1",
+          "bytes": 3138
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerLog.c",
+          "sha256": "ad133b0fd256fc0cdf82a3f9d9c32e1df4c05c14d975aa8d653c793a780af564",
+          "bytes": 12462
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerLog.c.hash",
+          "sha256": "b6478e0bf945bfb765b395c381b6b5115c5882f59cf7eb94bf577abc7c4f3e1d",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind2Codec",
+      "source_sha256": "aab7ec808f7ad6837da6cdf4ed8067d031a8a02f14d17bdeaba121e9782800d2",
+      "public_git_blob": "cd13fa64db31a03354eb051805447f5ad5384178",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCodec",
+          "sha256": "6c66f4a3f138c3e37a713fe3f78caf73c39c57ae8c72b4694fb5d62503b572a5"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.CodecProof",
+          "sha256": "3b451f91aa9d78278f2fb2fd3e08a52dc44b291397c55d58e6e47edb54455426"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Codec.olean",
+          "sha256": "d84e085e288c977747e6c2166c5c2fa15f0c5bf48619a2c848a10169806e2dc6",
+          "bytes": 1191512
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Codec.olean.hash",
+          "sha256": "31cf014caaca1d53d571a337e3d76376d5d659892b678168ae4ff9dd6e89c46f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Codec.ilean",
+          "sha256": "9c13a67541608478d913e144121b5d2b9bfb912166c30a8d88e168bf8ec2af85",
+          "bytes": 64010
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Codec.ilean.hash",
+          "sha256": "9725dd95099865c128aeba9356b2dd054a5d86bee1c8cbdfe1a3ce494d3feeb3",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Codec.trace",
+          "sha256": "bd9cabead8bc49b19a447d00cc6eb11679e217482d57a3c9e9fdc7c79c3e94d0",
+          "bytes": 2945
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Codec.c",
+          "sha256": "fb49b1e24b441fc5f23926332e971eff6b539184c1d8b6073c6bc3279184f41f",
+          "bytes": 59103
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Codec.c.hash",
+          "sha256": "6252e4ad1df63fa329d4d620a2a119a30ac6b44abae3b2c72294cfc6e5bffe84",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind2Wire",
+      "source_sha256": "dcd5228b392c970ab7fab6be2d06b1cae307696bbeaa0ba6885579ffe2781783",
+      "public_git_blob": "175024786f2f5240f3698d9dfc9c9b55e2a3eaaa",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Codec",
+          "sha256": "d84e085e288c977747e6c2166c5c2fa15f0c5bf48619a2c848a10169806e2dc6"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Wire.olean",
+          "sha256": "203462186876459b786ec12d6c1616f79f6ee48e78858bd35f863e0f6830ea06",
+          "bytes": 478920
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Wire.olean.hash",
+          "sha256": "81bb17b514bdd707de2b78fac6570ba7153c44da33b33a6c03ea2a1c7085a410",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Wire.ilean",
+          "sha256": "bef7c3944b86006cf64e68849396a1acc7383aa85e5b297d00fe3b8b45290485",
+          "bytes": 28611
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Wire.ilean.hash",
+          "sha256": "23454e9c5761057171416afabfff4c878161ca5b966e072906a05a4468045b3f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Wire.trace",
+          "sha256": "68ced074c350c6c312bb076c068d7a6f2f90ddd4c51a304e248c570efbbcbb50",
+          "bytes": 2746
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Wire.c",
+          "sha256": "0947941b9cf93087b4753c95b2e02bca9c8a9171cb8627639d6397804741f95c",
+          "bytes": 21896
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Wire.c.hash",
+          "sha256": "69c07ec9f22208a4e136ae39393af5735c94411a7803379ef9b625a37302de4f",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedHt",
+      "source_sha256": "14ed4d04561f195fda382319b98c90109713530f3675acdc3b7373b22027d5ab",
+      "public_git_blob": "87e61c6d4b2d5b5251b5dc66b03a950087fccbcc",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedFts",
+          "sha256": "a0fd32c9e0a1e9b9e71ba57258472515dfccc7b60ad5a37966ec72d56732b039"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.WotsProof",
+          "sha256": "d145c7ecdf0e4d79742d610fab0443ef33fbf7984ee4cc592c79108103d45a15"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedHt.olean",
+          "sha256": "b1bbebb001efb80b43b68488cba32941443e85531897d03e5137167907986883",
+          "bytes": 633784
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedHt.olean.hash",
+          "sha256": "4a7470acc4f7c0d2ef7769a83cc93240deda416f764b27b456229ebb8e1a98eb",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedHt.ilean",
+          "sha256": "6fb0a8ffb041ad28e4f5e778b452f6938495bd67d056dc5037c38a80b7d5ceef",
+          "bytes": 50104
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedHt.ilean.hash",
+          "sha256": "0865d42a92a52f7910a5ce7830de3b38842f038d57d08c5a90911f1b4c149e8c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedHt.trace",
+          "sha256": "d28f597ef9fc922310327e1dac0e3b9481996a3734561509f8af901f7ab0f221",
+          "bytes": 2895
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedHt.c",
+          "sha256": "0df724127cb41cf1e001da0505f7865cf1753db8a8714ba6bb9f71bd2a2f4140",
+          "bytes": 6206
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedHt.c.hash",
+          "sha256": "eea28bd9f88d864b8b5b48afdf764ba1d482f317e3388b77fd8e865b43e03617",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind",
+      "source_sha256": "b6fe6fa332c475b2b0f20bdc30fc5ebe4eab62a6faa8cd1bfb8c184ba88156af",
+      "public_git_blob": "f9c322f09d987194a0eae4e6eb49198d32ce391c",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelScheme",
+          "sha256": "228b72fa6710a7e3f1725d3acc73db7e927d8b0bc039dac316599844665b725c"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedHt",
+          "sha256": "b1bbebb001efb80b43b68488cba32941443e85531897d03e5137167907986883"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind.olean",
+          "sha256": "752eef8730c02da70a6e4556ed3bfe8b8125d85bd6be68084ea3429bd335a885",
+          "bytes": 665024
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind.olean.hash",
+          "sha256": "4af2fa6ccd9e2e77ddea4287397718f233d5298f292b33c3f483f9310ed99722",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind.ilean",
+          "sha256": "7ebcab910755688c375826030f1750ffdf4ba0a01810a449635342c2848638f0",
+          "bytes": 37859
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind.ilean.hash",
+          "sha256": "812f56ae01f52c9243a44dad1abdd938dc3a67ac05bb7c332c2d5b42e3519a4a",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind.trace",
+          "sha256": "f6aca9a8966079e44427cab3edb1311f6af45a0daed3be0d2f942e97dc56603d",
+          "bytes": 2895
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind.c",
+          "sha256": "89fd09acb486798bb32b1d6369c6483247bb7bbd771ebf5752bc898c45a63d5f",
+          "bytes": 29487
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind.c.hash",
+          "sha256": "a6cb3c8924a64f74b4a0e1bcfe46d331beb285baed81be9137f42ee1c5e596a0",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind2Ht",
+      "source_sha256": "7e05f6b08d387158b6365204a8fe8f4189f025b13fdd22bd72d52947442578f4",
+      "public_git_blob": "e514d70812e97b1f56bb78956c0bfd20e08fda84",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind",
+          "sha256": "752eef8730c02da70a6e4556ed3bfe8b8125d85bd6be68084ea3429bd335a885"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Ht.olean",
+          "sha256": "6d0fcc64285ce72092ed09f6b015a1691621307e812740648065eee43e278c5f",
+          "bytes": 1866680
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Ht.olean.hash",
+          "sha256": "bb568ab9c0680aa8301570c5663656b8bc1831fe1c368d0e2860324c799c849c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Ht.ilean",
+          "sha256": "1c16db9d39eb7c637abe52a43bb30741cfa8d12bb6b4db054ef5d79ea8f3fb07",
+          "bytes": 100304
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Ht.ilean.hash",
+          "sha256": "35704a6904beda829ad7e1db930836642b822999ac35e4db207764240fbeee09",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Ht.trace",
+          "sha256": "f463c26bc531ced4f4ab52c0290d002aa1f0d3bed1d64fcad77a1f3735adf3c4",
+          "bytes": 2713
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Ht.c",
+          "sha256": "5f77d2695fd54261a43ecab02d60e32e47a44972a560b158060fd81a3748ea06",
+          "bytes": 18976
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Ht.c.hash",
+          "sha256": "382b43a9cb704178dfc2bcd4107ff093a7004b60749b83ae4927ce4e2282eac7",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.CorrectHt",
+      "source_sha256": "efa792b215843c5756d84a5074a21e7168cc855fca6b39caff88981bdedca105",
+      "public_git_blob": "b6e2f2dd4291259c027970c0878a1924ebe52db6",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedCircuitSign",
+          "sha256": "9c9ac9687748f5be49fa2f7864758f3dd05569f13050fbbb0ef9cda18d31133a"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.WotsProof",
+          "sha256": "d145c7ecdf0e4d79742d610fab0443ef33fbf7984ee4cc592c79108103d45a15"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectHt.olean",
+          "sha256": "7a191a98da579a4f5688e882549f89c159c960a20fa05a852d1f5dff9620501c",
+          "bytes": 1006136
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectHt.olean.hash",
+          "sha256": "e67dc093aaa5af3e9b17990d257336890b553aa774ba4669a736bed139ba8a07",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectHt.ilean",
+          "sha256": "ed213f75b93d3bfc8f5bdd7208e0c2f574c12bc7ffafa1c03585e06b7ccc90c0",
+          "bytes": 55956
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectHt.ilean.hash",
+          "sha256": "7d2ac62fb302895687293669f33fbec9f8a8a48ebc2e6935f4ea162d71623ca1",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectHt.trace",
+          "sha256": "ee171dcdfbfb8303c84419616e281bbb3cc6a13e25e3e470e42bb4ecf1c5c8bb",
+          "bytes": 3259
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/CorrectHt.c",
+          "sha256": "1773535131fabf5441452083e5b275bbed02b7243960f260ec8984b04ffe0b5a",
+          "bytes": 13282
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/CorrectHt.c.hash",
+          "sha256": "4020fe2a76e013fe635a158b1fbb71fd4ed1e5c032da371447c5607848609115",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrTree",
+      "source_sha256": "4fe19cbd05afad62ca07d53de8d64c06384af2b138370c4504ba50bcf6eea28f",
+      "public_git_blob": "708c02cf7c200c4a00dba0401a0ea8523f910349",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerLog",
+          "sha256": "169f441f5c3f881e3b412ae62c8c7c19a4bb216975d7ef9d0e9a0d9cc98b7777"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Wire",
+          "sha256": "203462186876459b786ec12d6c1616f79f6ee48e78858bd35f863e0f6830ea06"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Ht",
+          "sha256": "6d0fcc64285ce72092ed09f6b015a1691621307e812740648065eee43e278c5f"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.CorrectHt",
+          "sha256": "7a191a98da579a4f5688e882549f89c159c960a20fa05a852d1f5dff9620501c"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrTree.olean",
+          "sha256": "2fb693120206b35a66c897d2d26d224519423bbe1275046626c1eca8f48c5a6f",
+          "bytes": 773312
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrTree.olean.hash",
+          "sha256": "9dbe9d307cb02afcd0389006789f5b8962fe773207444ff1333786e358079340",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrTree.ilean",
+          "sha256": "9f64100e4dc65f7342943e037d1297ec97663f1f337faf43add73bac844b140a",
+          "bytes": 33691
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrTree.ilean.hash",
+          "sha256": "b8f8a35d2ae5a79c8e5e4c53ed04ba9cc2f89a8b39ce53f4e56987bf16d5c6d3",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrTree.trace",
+          "sha256": "240bfea3ea6b019f0664f006df8623faf30c70ad4bca96d7b477995c0cae126c",
+          "bytes": 3330
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrTree.c",
+          "sha256": "2e848253736137959c6d5c1277418688a4fe0a101f413c0cebbe9408936f6e6f",
+          "bytes": 20295
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrTree.c.hash",
+          "sha256": "1e09855b2225b011db10573c6f01e1b3f2606c58f900f8fdf1087c5f29e90865",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrBits",
+      "source_sha256": "578adc3088c423231c1228a913de3973f794fc9fe00341dc1c39f2c8a995bfad",
+      "public_git_blob": "db52224bbfc3dc117b7fc45a279ae0eed762820b",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrTree",
+          "sha256": "2fb693120206b35a66c897d2d26d224519423bbe1275046626c1eca8f48c5a6f"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrBits.olean",
+          "sha256": "aa0b35b46fff0232bb6a3f7de9c66038ea319724a84e868565929e86a45639ae",
+          "bytes": 22920
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrBits.olean.hash",
+          "sha256": "0913c00fd21c3767d66124378dbb851d5cfdc4f38bf78c7a2843feb08a5e9d8b",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrBits.ilean",
+          "sha256": "ce5652fca80a85d2861c4ae5efb4bf0d5a6333cbcfc82cb29d2e6ed306d647c0",
+          "bytes": 3492
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrBits.ilean.hash",
+          "sha256": "7792070d8817a9fc9c069b7a6e93ee22b0759f3899516e1d216c00b24b82ce18",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrBits.trace",
+          "sha256": "bb0a5d86dcb04e1d64dfd15a9c8827e8d6ccfad69dc5baf83cc68131eb90078b",
+          "bytes": 2771
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrBits.c",
+          "sha256": "9790fca9a58f76bc4855f3c48c06a5e09b1a9ae98e84f2e78f61be233969380d",
+          "bytes": 1431
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrBits.c.hash",
+          "sha256": "9b6bd74402b41972f2caf6e7115abf12f23bf2fbebde9ffd18eb6ef313afdc33",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrWire",
+      "source_sha256": "ecbfe446353c972b07b9f82675e5badbc0324ba1c60d89c6ab31ee9d657f19e5",
+      "public_git_blob": "4bf1756a69b91e6d3331fab4546399d7ec47a9e3",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrTree",
+          "sha256": "2fb693120206b35a66c897d2d26d224519423bbe1275046626c1eca8f48c5a6f"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrWire.olean",
+          "sha256": "45ad374307e6f38209a42d0d17483f8233b56465264ba1018d3c5881562e7f96",
+          "bytes": 198464
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrWire.olean.hash",
+          "sha256": "d5069b4c5e5c6ee1991049f3a4b68d4df2b626370efc802025e7469a56167c23",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrWire.ilean",
+          "sha256": "aad5603c23e39ba554648dad667cb01c10f4dd7ce46eb6849c4a567a065768ea",
+          "bytes": 29916
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrWire.ilean.hash",
+          "sha256": "a7a2a9349fc2b7a2074c1ca926baa246687e65e3303a922465fca6b7753efc76",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrWire.trace",
+          "sha256": "ed263da8753b750c711dc20bcbe0b4fda80aaf6405819a871ded7081c39bc700",
+          "bytes": 2771
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrWire.c",
+          "sha256": "76c9f14b467068aa86f2dd007572df04863b261d04ebd4205e99888531d740df",
+          "bytes": 1431
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrWire.c.hash",
+          "sha256": "5846b65dca41f5f300f8ec863f92def85178c25b7bbd503c077bbc68b6be1e65",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.CorrectFts",
+      "source_sha256": "b9e30a28cf1296ae84886f36aeddba1811060c67649c8d589d5492d2a08a4a19",
+      "public_git_blob": "3b0bdd44bea84fe782e938bc6813b05591b89718",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.CorrectHt",
+          "sha256": "7a191a98da579a4f5688e882549f89c159c960a20fa05a852d1f5dff9620501c"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectFts.olean",
+          "sha256": "04d1911bd516cc0139f98d8f23ad0d942665cbff4fb8440ab4e3ce61679fbda3",
+          "bytes": 939176
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectFts.olean.hash",
+          "sha256": "5ad55e92244ab403b1f5f482bfb405c16dd3e66d39bae8c2d887cac755e52eda",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectFts.ilean",
+          "sha256": "9328fa744d6b0ef2db358afbf6ccd00e9a914b98630524e34f30436ab5ee11f6",
+          "bytes": 56378
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectFts.ilean.hash",
+          "sha256": "9e924f80b28f8a8cac8bccd62378d6bd5db22ecab2f5ff7f4946d50737687e23",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectFts.trace",
+          "sha256": "4689442154373e41c1ca78d5d8fbb1a064232e4b88fa1f6c176afab262081f7b",
+          "bytes": 2751
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/CorrectFts.c",
+          "sha256": "bf9588aacf10f2ad820ba348d9ec3169b8d090291510688a4cd7e50ed288baaa",
+          "bytes": 8026
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/CorrectFts.c.hash",
+          "sha256": "c80c397ed54f8889636d2c05519e5b48a5cad3cd9ce33e7932495de1d6238311",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.CorrectSign",
+      "source_sha256": "b48bee2023e9da38b9a836b72b4c5abb16aaf070c1fafe4f1a39482a9ec1dcdd",
+      "public_git_blob": "71b4b7ae5deff93bec05253cf7bee4091514c3f5",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.CorrectFts",
+          "sha256": "04d1911bd516cc0139f98d8f23ad0d942665cbff4fb8440ab4e3ce61679fbda3"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectSign.olean",
+          "sha256": "2ff27eb3f30246591a5ba69ad33ab666f3d145048dc20bb57d7dd7c9a35696ab",
+          "bytes": 802160
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectSign.olean.hash",
+          "sha256": "f887339f94661b54719181eff8f487dba78bcc5c4e9f31b6da0cdb4ea4dbbb54",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectSign.ilean",
+          "sha256": "1a44854da1056e47da72291dc88a34913164ef5f7022419cffcb6eaa372a5a8d",
+          "bytes": 55250
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectSign.ilean.hash",
+          "sha256": "5f1fa54973b1f8a758cf353bf4dbc7971d8e7fd245b58704e9810f4a3fe30fb5",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/CorrectSign.trace",
+          "sha256": "21c1a4dab9605937fe027d19749120e381a09501d0762672815e2dd9b8f58810",
+          "bytes": 2760
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/CorrectSign.c",
+          "sha256": "784d33fd73a6925f6eee9a7b1666828eb862a405186869d165d043663b4d301c",
+          "bytes": 14353
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/CorrectSign.c.hash",
+          "sha256": "e450cf2885c1e057250af7b9867785c6cc0a564e3939a2b5a770140c0cc53b87",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrHt",
+      "source_sha256": "3122e9d94dd9a3f95324e94e5c9edf44f8b0cb7f0e8f952cf102c44a69bc6902",
+      "public_git_blob": "129fb30a2cd93a534edd778ad8f6d7d567401eb8",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrBits",
+          "sha256": "aa0b35b46fff0232bb6a3f7de9c66038ea319724a84e868565929e86a45639ae"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrWire",
+          "sha256": "45ad374307e6f38209a42d0d17483f8233b56465264ba1018d3c5881562e7f96"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.CorrectSign",
+          "sha256": "2ff27eb3f30246591a5ba69ad33ab666f3d145048dc20bb57d7dd7c9a35696ab"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrHt.olean",
+          "sha256": "6bf41a9d29fcd3323a2cabe4662e6bb3576700efc8129f8902a5326e2961820a",
+          "bytes": 453096
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrHt.olean.hash",
+          "sha256": "c597e30891c32dcf27c12b6ee57757cfb578f97e1bdfd5941d8637afd8fa344d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrHt.ilean",
+          "sha256": "9c6b974b1592d36312e0dd1d834d2b50978ab0cb7003bdc727c5e4c86656226a",
+          "bytes": 42542
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrHt.ilean.hash",
+          "sha256": "cf8278a3dc09061c7d2a00a5b96cdbb107daeee3036096887ce1defb9bd91ce8",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrHt.trace",
+          "sha256": "8022af6e92b452f345480c12e746476dca6a487dfac3b69f1cc84ace40dcb46c",
+          "bytes": 3151
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrHt.c",
+          "sha256": "d1a4fe47864b011683f781f5ac0a225866038327ea14510451f9820394eddf55",
+          "bytes": 27912
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrHt.c.hash",
+          "sha256": "cba036ba04bb01bef2b143c2cf1454001b549f27442b41cc57c24969538fc3a0",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind2Fts",
+      "source_sha256": "f073b6a537b12072d951fa02c2d5536d08ee3ebf9d1407b10467056973266e89",
+      "public_git_blob": "d706b4d20b2ada66f019915442fc6b406343fddd",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Ht",
+          "sha256": "6d0fcc64285ce72092ed09f6b015a1691621307e812740648065eee43e278c5f"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Fts.olean",
+          "sha256": "aa90dc40348ecd675dd8c1e0eef0946dba2e766b9aac1ea1ec0de3b244480357",
+          "bytes": 1072536
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Fts.olean.hash",
+          "sha256": "8a2420ca5849481b6db6d067d12ca95a1e0f5dcc905bfe617f7856e80730c934",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Fts.ilean",
+          "sha256": "c2861895619f93a3f3840355a4fb763ba02f9d799e9573dd74f1276f72b0bd2b",
+          "bytes": 50747
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Fts.ilean.hash",
+          "sha256": "8bbed34a6cb36a51f4087a61b7885491d8bb92b1ac5f40e4a3dd64a4f960bf84",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Fts.trace",
+          "sha256": "440a3027f7babd23b4463fe8fb2f99566ab9b3e98d16eef728cd7dc12a27f232",
+          "bytes": 2733
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Fts.c",
+          "sha256": "46a7f7c7284340ff135f4e01f8a7d6bba4c004866060a3af51d299ed142aa134",
+          "bytes": 19387
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Fts.c.hash",
+          "sha256": "137f6979140f22194ef7d9087951d5a8e18f3c58170250049241e1faf93f8753",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrFts",
+      "source_sha256": "ad5408f2bffdc2ae68b8dba6a644b50a2d32fec425ff6b690e65773d82c9023e",
+      "public_git_blob": "9292cf459451987f362fd642c1c16a184dc558c3",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Fts",
+          "sha256": "aa90dc40348ecd675dd8c1e0eef0946dba2e766b9aac1ea1ec0de3b244480357"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.CorrectHt",
+          "sha256": "7a191a98da579a4f5688e882549f89c159c960a20fa05a852d1f5dff9620501c"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedDiscFts",
+          "sha256": "db514272aa380f8ae368d5a7c4b8a773b644198d8973b907998003a84a6f79c8"
+        },
+        {
+          "module": "Mathlib.Data.List.GetD",
+          "sha256": "9bc639f3f3558eda1f8d79e2fc81142140dd331e9939e5065b867d85ee62bb79"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrFts.olean",
+          "sha256": "9d77240288a08cbe97470c219ef58b5741de47a4e2c743da05af76f546ad9593",
+          "bytes": 1128512
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrFts.olean.hash",
+          "sha256": "0f9bdd57dac01e354d00a82bd7e29520c715a21a37898c9358777e714f978ac5",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrFts.ilean",
+          "sha256": "4e9cfaeac7156bf04989842b5223bc9bb843b3f021a26b57f02ee30cafc07e4f",
+          "bytes": 57009
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrFts.ilean.hash",
+          "sha256": "20715a80c739d0b3531ab4f8a0b298ba22e8d58a4d7dacfd91d7672335620aa8",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrFts.trace",
+          "sha256": "1d2fdae57ee1a05453bfc4d4cc19b5209211188221c32ec43bfb77c35e8dd3cd",
+          "bytes": 3292
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrFts.c",
+          "sha256": "09dc4ec471e2b26c134f8ea586da0589429de0d0d31d465f96aa3711cfb35e90",
+          "bytes": 33169
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrFts.c.hash",
+          "sha256": "4019386877c63ec3e3ead0a17e63d6d97cc0fb5666c32badb28cfc8f1fa7a03b",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SignerUnsent",
+      "source_sha256": "9077cea05f61afff667c25868fe015c258a9f9f1a62692219ddaadb8f8c95dfd",
+      "public_git_blob": "cdebdf8612a657060ae694f8079a00d45a20e946",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerLog",
+          "sha256": "169f441f5c3f881e3b412ae62c8c7c19a4bb216975d7ef9d0e9a0d9cc98b7777"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerUnsent.olean",
+          "sha256": "581816d63757076299abf0cd1cc3bd9fbc7f4dd6c02b676d3c7bca4f3c42b3a6",
+          "bytes": 595392
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerUnsent.olean.hash",
+          "sha256": "97cc31b9840f7d64359374b1252e8d9b8df54797e374e1cfdb7a0751025c5f0e",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerUnsent.ilean",
+          "sha256": "626b95650ff06c252bd88ccd5504503d6c1ce328dc3f9fc7fbfebb8bcbf47154",
+          "bytes": 23656
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerUnsent.ilean.hash",
+          "sha256": "2454f2d61248c4d3359b2571fe88c13ef0f70f01f2e42c1d55c31c67edb43599",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SignerUnsent.trace",
+          "sha256": "09a4c05158e72345b9df46f24cf03d9405aae7e91529d4a086b0d784303e3031",
+          "bytes": 2765
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerUnsent.c",
+          "sha256": "b865858fdf3c031d6d8d5e72820741a587dd178ed9196f11b5e8d32b98f676ec",
+          "bytes": 9162
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SignerUnsent.c.hash",
+          "sha256": "b06566aa12a3fe0101c7b4d33515fbc4254417da875d760a3cd8c3c28b6dcf63",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrLay",
+      "source_sha256": "0ba3b61a757b04b3ee4abd65f5327293183b284863671a32561ece04a7e49bb6",
+      "public_git_blob": "eb17adf47a1cdd6c35a9841f34a5c1e8fba6f725",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrHt",
+          "sha256": "6bf41a9d29fcd3323a2cabe4662e6bb3576700efc8129f8902a5326e2961820a"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrFts",
+          "sha256": "9d77240288a08cbe97470c219ef58b5741de47a4e2c743da05af76f546ad9593"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.SignerUnsent",
+          "sha256": "581816d63757076299abf0cd1cc3bd9fbc7f4dd6c02b676d3c7bca4f3c42b3a6"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrLay.olean",
+          "sha256": "fe114bfb239d0bab0f57dfeb39fbec07a818f97683d99786884875d84ea811f9",
+          "bytes": 1184896
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrLay.olean.hash",
+          "sha256": "868f0d19e7675c8eaa76c04628cdbbbe5c6b194d3299374ee7608cb4abc31b6e",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrLay.ilean",
+          "sha256": "8301c66e8742fed5f2cb8b83b755c07ebda95905d7dcfb59922b22d29c28f5ed",
+          "bytes": 74439
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrLay.ilean.hash",
+          "sha256": "6b2c4d7f1b83b8b91e80176fdb21e11cdd44eda7fb659d14ec6e4b66657210c4",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrLay.trace",
+          "sha256": "5543b3b87447633f5d2a2d849f3c870ce2c727fe8d6c322b71ad15e2609b2c2c",
+          "bytes": 3546
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrLay.c",
+          "sha256": "a84bffbe9741c5f5a79868a21d0630cb40a552e79b33be0555796f26e0b2b0e1",
+          "bytes": 2004
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrLay.c.hash",
+          "sha256": "8925965b707055cbd4a7ca111925d61eb89e47228ad63213e01ead172012c473",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrRange",
+      "source_sha256": "097a89a6bb1c69273c3b12890336f1645af29351d3dbeb3cf5e1e9d8ff8066b2",
+      "public_git_blob": "ec85efd2d1f0fd8ccfebe188465870e3516cce9b",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrFts",
+          "sha256": "9d77240288a08cbe97470c219ef58b5741de47a4e2c743da05af76f546ad9593"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrBits",
+          "sha256": "aa0b35b46fff0232bb6a3f7de9c66038ea319724a84e868565929e86a45639ae"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrRange.olean",
+          "sha256": "ada60603dda66c82ed7cb113997cbe07b68a20efd11556df13aadc3e63c5067c",
+          "bytes": 552912
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrRange.olean.hash",
+          "sha256": "0e6123ed98eddeeec75467281f33d9a8016a747d0558bf7a37ed16b3321f9d69",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrRange.ilean",
+          "sha256": "75bd2de51d01e99e6d5b8cd147513f024e15ac8233f40d970e6df1c4c83766ec",
+          "bytes": 47596
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrRange.ilean.hash",
+          "sha256": "53f605ac32994d7ce2a1b10ed7f56df6ea0265b40bb7b99fef574223380e0d63",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrRange.trace",
+          "sha256": "b752f1e2fc77d529693152e62958f794adfbe1349a0bde4ed32353990f4be33e",
+          "bytes": 2974
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrRange.c",
+          "sha256": "94fff8464168025cab1b7600da3d30cec5e9789cc2488f05fc88ca5b5d1238e0",
+          "bytes": 3678
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrRange.c.hash",
+          "sha256": "3110d0a1aa0a383412a8f8f6ba19a5e8ddae6764a31881e8e9117cb30e67f3bc",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind2",
+      "source_sha256": "9ddaee2ce7452520bd88077b4864ccd2ccd7c302fdc0437df85c0042de83b47a",
+      "public_git_blob": "d4ef5eee5807ce85046d2a6b9e1c54c022ceb4a3",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Wire",
+          "sha256": "203462186876459b786ec12d6c1616f79f6ee48e78858bd35f863e0f6830ea06"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Fts",
+          "sha256": "aa90dc40348ecd675dd8c1e0eef0946dba2e766b9aac1ea1ec0de3b244480357"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2.olean",
+          "sha256": "32cc00bfa1bc44a0b9854bf1d7428853b1032da4784279f544ee3e5c794c6b33",
+          "bytes": 1388320
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2.olean.hash",
+          "sha256": "4a04d560406cbde58bbf4789079090c2f7a4f80ef94478e65a539c4bffcfae0d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2.ilean",
+          "sha256": "032a0be60df3c7735a88d67892f9f76639bcba49d139d128fc13e4bdbfdecfc6",
+          "bytes": 77430
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2.ilean.hash",
+          "sha256": "ebe73eb610881fd355e261fe3030bf1d08ed4183821cff596d32bcfb4c1d9a23",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2.trace",
+          "sha256": "2ecb6d784bfb16b9f64e46408e362601710094ccbae9d9368eb9e353c038d6de",
+          "bytes": 2906
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2.c",
+          "sha256": "c2d6ae3c6cc4065c95726c34129d44632e1d6e31b6c1b20c66667caab16d908f",
+          "bytes": 42408
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2.c.hash",
+          "sha256": "c4f8d2c79a718467f09885228d44d237413e71605fa1bd023e0d8adc608d1419",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrOut",
+      "source_sha256": "2704fb04c5c28eeb28d29e87706d0cc3cac12d921c14c1987e177339ff1e06e1",
+      "public_git_blob": "14356d98e366bca210510c17574fa916a5166f93",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrLay",
+          "sha256": "fe114bfb239d0bab0f57dfeb39fbec07a818f97683d99786884875d84ea811f9"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrRange",
+          "sha256": "ada60603dda66c82ed7cb113997cbe07b68a20efd11556df13aadc3e63c5067c"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2",
+          "sha256": "32cc00bfa1bc44a0b9854bf1d7428853b1032da4784279f544ee3e5c794c6b33"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrOut.olean",
+          "sha256": "5bd54f8db25c808e27910c925f0d508b9098bc4bff73d7c0359af1b0e2039c76",
+          "bytes": 856712
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrOut.olean.hash",
+          "sha256": "14631a73b4170aa9fba6f02ae27e16bfaef5413f0cbc26def5e44856a824731d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrOut.ilean",
+          "sha256": "f9b2576932f3942663b3c5d2bf2a2b20ced387ca8cc3e51ec12b0927046c0bae",
+          "bytes": 53611
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrOut.ilean.hash",
+          "sha256": "419d96068e6942624c661511198ac098df5c70cf319b19fb0103a6bc6101748c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrOut.trace",
+          "sha256": "c950cb4d3eb43df7e3bdee3cf4d9aa94cf5fddf9fa2c3257948d71b713c34a28",
+          "bytes": 4332
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrOut.c",
+          "sha256": "fee599edc96f68b374c956ddefa325a1403d11bdfdde7b34b1d61fd7bcf170a4",
+          "bytes": 3556
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrOut.c.hash",
+          "sha256": "a74c8504f581850e6550de18e1ea71246c46fdc8492ce0b95db6d751bab064a0",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Bind2Dec",
+      "source_sha256": "66198c07dfcaf4f039b12f0b27ca8ff44ee49aea5c0a4166e5b7dbdf1d0b1206",
+      "public_git_blob": "8c1db03d36c236e92220d49170bec7200537b0d1",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Codec",
+          "sha256": "d84e085e288c977747e6c2166c5c2fa15f0c5bf48619a2c848a10169806e2dc6"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Dec.olean",
+          "sha256": "ec7c539aee60586756c4d29ed4ca16d06a7fc0a1499911d2f75e571b41eec005",
+          "bytes": 846864
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Dec.olean.hash",
+          "sha256": "31dc0d950636c5c5611db130cb4adc4e12b56796f5e75459ff79b2c72f729be4",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Dec.ilean",
+          "sha256": "b6a2ac83465ba6b23aeb247bbf11b3827b23deb944893681691db62f68cc96e6",
+          "bytes": 35032
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Dec.ilean.hash",
+          "sha256": "8eaac76845cf6e6539d312cd6e7e4e2ca1d89dd985ae91690071322eb45723d9",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Bind2Dec.trace",
+          "sha256": "506b2ab63ed99566b18aa46efdbf120bd25dbb305bbc2cb8bdd9a9bd24b9d687",
+          "bytes": 2739
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Dec.c",
+          "sha256": "1930485208d5175c4e024c899fa2f40de5927249edae7096149c9b2274b56309",
+          "bytes": 1417
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Bind2Dec.c.hash",
+          "sha256": "c5710be61b8fe5ae5b2e02cbad74a17cf0d48110002cf40129315441ae16bb10",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelCorrect",
+      "source_sha256": "cae5bd20537241157025968817727fd1b28681114b5d26c777432b0bcb2cffd9",
+      "public_git_blob": "c57de61357dcdede363581fdd320beae630c971c",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelCorrOut",
+          "sha256": "5bd54f8db25c808e27910c925f0d508b9098bc4bff73d7c0359af1b0e2039c76"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Bind2Dec",
+          "sha256": "ec7c539aee60586756c4d29ed4ca16d06a7fc0a1499911d2f75e571b41eec005"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrect.olean",
+          "sha256": "64bbe476519c48e8fec2a0b7150f4a9b5161ea7b67eaa7a6d54d8367689537b2",
+          "bytes": 961688
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrect.olean.hash",
+          "sha256": "431ba61f3288868a1f55c93f29e4d6e846f8a1f74680769b8b4565f60176463d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrect.ilean",
+          "sha256": "5adc537ccf449994c81c2e034316c0b62ba0fe3b7fa8903d49da9f233cfee393",
+          "bytes": 56077
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrect.ilean.hash",
+          "sha256": "d1839541e51b613e786292f348a8b7771104ff70616f8765c3ea6c9166cbe627",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/SkelCorrect.trace",
+          "sha256": "8f1ae2e116cc5d1cd73ad9dfcdfbc665a8e6bcc0ef2b540c3fb56b8cb514f72c",
+          "bytes": 2952
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrect.c",
+          "sha256": "8ba3af84dc379bfd7bd5fc51fbdfa679440e830a76b18bdaf86d37bca0f15e01",
+          "bytes": 9904
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/SkelCorrect.c.hash",
+          "sha256": "a983089adbc0587a4146cd42bd5e3306c1cbce9486d11ed4c7afc3344b3cbce7",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.RedPlantSite1",
+      "source_sha256": "487d83f1d9637e62bebb78be205844d3396c097b0ecfa06b42aca3a1b2d3389d",
+      "public_git_blob": "22281e422de9fbdebb05c86d37008a58415d68e8",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.SkelScheme",
+          "sha256": "228b72fa6710a7e3f1725d3acc73db7e927d8b0bc039dac316599844665b725c"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedOverWots",
+          "sha256": "ed1230ee3e465018d0662c2087a7bfa612b07134a48cebb21987f36889d6458a"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedDiscFts",
+          "sha256": "db514272aa380f8ae368d5a7c4b8a773b644198d8973b907998003a84a6f79c8"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantSite1.olean",
+          "sha256": "097f724d6920c6cfb29087694947477cbf579da2e895f191913e032f91b10f58",
+          "bytes": 1342296
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantSite1.olean.hash",
+          "sha256": "5cde116f4c507f64f2d946bf364a6c5cf697244da77630a057522a4632676af6",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantSite1.ilean",
+          "sha256": "7d33da54f80d3a3b6bcd1c0e7344959b6ee814735aa5a82cfb7331d194eafb22",
+          "bytes": 64103
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantSite1.ilean.hash",
+          "sha256": "6f88682c8a1f3d1a2ba4ec87622e60521a354210a11e3d8fbbe73de722621429",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantSite1.trace",
+          "sha256": "63d38008826fad1603d5254bdd5383264e4537720edbeac6b36397983d4a2e60",
+          "bytes": 3164
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantSite1.c",
+          "sha256": "1db1d8851494a9bb1c2b896e33b86644b641080504f869e8bfe3e7be007f651b",
+          "bytes": 96251
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantSite1.c.hash",
+          "sha256": "781c091b5f684651f2809c19918dde3e710adb370173b17a75cf9fc20725e181",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.RedPlantTree1",
+      "source_sha256": "55ed21ebd8f7cc2af0b51e9c4711249f338e8689e1b754af45acf08781c15d0f",
+      "public_git_blob": "67c01dae0ac319c0d7ae57370aeab732ad66382c",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.RedPlantSite1",
+          "sha256": "097f724d6920c6cfb29087694947477cbf579da2e895f191913e032f91b10f58"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantTree1.olean",
+          "sha256": "8e6366bc4a510b608a2a810c30ee1cb118f6abbe0e6642d59522182c54d9f513",
+          "bytes": 336800
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantTree1.olean.hash",
+          "sha256": "8affe4cf25325d470d0b65d721973fd05dfc3c9fe3a4280cc3f90f3ac984c35c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantTree1.ilean",
+          "sha256": "8ec007ae9dd6ca5eee9c1a6bb71154ef3eac643d1ca4745234b9cadf83a46aba",
+          "bytes": 35082
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantTree1.ilean.hash",
+          "sha256": "334488656da130f7e28bed2daca34212ee85fd694083d602d982c23e7948b481",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantTree1.trace",
+          "sha256": "f787d6ac89daa7848bd79a087598ada045546deb1e4e2797d5d279101eefdb79",
+          "bytes": 2780
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantTree1.c",
+          "sha256": "926df806fec232a6d351bea50fd1fb95e789d2ba427dbb3aac1a6b8d8ba119d8",
+          "bytes": 46963
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantTree1.c.hash",
+          "sha256": "358cd5fb57210edc352568d06eafc858e3e9d01dca4ca1d840df4b54d48bcdae",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.RedPlantUp",
+      "source_sha256": "8cd921545af2c70504beeb7f2952756650e81cf41b69d9ba693a91250609328e",
+      "public_git_blob": "def5df259b0b9f157c49a90eb440d1736ed03d2b",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.RedPlantTree1",
+          "sha256": "8e6366bc4a510b608a2a810c30ee1cb118f6abbe0e6642d59522182c54d9f513"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantUp.olean",
+          "sha256": "a1e8c315c626460b922fd7ea9c45abc6f827ba3cc3cb34a060659cfd7c7cb59a",
+          "bytes": 175304
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantUp.olean.hash",
+          "sha256": "2a452e84e40c5e9dc2049cc2ee58a649385372935658d5eb6dd48ca1bb6837c4",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantUp.ilean",
+          "sha256": "478823413b4c522e3070b60a02b4336f7de23aa9888f67043d26f5a323224760",
+          "bytes": 22295
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantUp.ilean.hash",
+          "sha256": "da52791579e2f4267b8f0fc12e3b63dccb96b91b72a65323d01ec4005347ae9c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantUp.trace",
+          "sha256": "29fbc3c28e65e4808d7caa8ecf5aa789c3c402188efd56a52f1e71c164970708",
+          "bytes": 2759
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantUp.c",
+          "sha256": "dd5cd84488c60478c99f7642a3c42a2d857a12e99fce1f7770288a969a2062a3",
+          "bytes": 10185
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantUp.c.hash",
+          "sha256": "2648a44e0989ebf55683fcb7a09455ebe042d1437a732a7a631509d3a565cc2e",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedOver",
+      "source_sha256": "0bd900052b464b37f8dff876851ad7869c82e9cf41bc5aa33677c26acf70c518",
+      "public_git_blob": "a5335008536c51ac72d7cb8b30d04754aa8cb7de",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedOverGen",
+          "sha256": "af50950505a977b234f50defc192d4e410fd46bd2fc5738c8d27ac2f05444353"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedOverWots",
+          "sha256": "ed1230ee3e465018d0662c2087a7bfa612b07134a48cebb21987f36889d6458a"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedBias",
+          "sha256": "31351eb97899eaf8d656ec077a654860127f86d35ca775d445d42d3c3b2ed7a0"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedCircuitFts",
+          "sha256": "2bc4d94479fc5242942ed60c81346b650c23fa7f58e9310d14023f75d6330ec7"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOver.olean",
+          "sha256": "34cd9549581a1b083539bbfce83eff5f9f48cccf4e7035e0a5653a0222274b1f",
+          "bytes": 881008
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOver.olean.hash",
+          "sha256": "b5838dda7c002f2d236182d5fcb76c9faa93650d0361edb4aa551db46bea538c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOver.ilean",
+          "sha256": "124e2990089a294e88ca7ae4b0fb40c603b8796b9e6053fe5b1233dd7e6a0b71",
+          "bytes": 80260
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOver.ilean.hash",
+          "sha256": "ac93802e02579b6a183ea44b882811928c55459c38d7f13ed8e05ff09d6be067",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOver.trace",
+          "sha256": "363c8f6af218a979f02cf31586d744ff12a08a08602d9779b3684ce8695aa8ec",
+          "bytes": 3309
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedOver.c",
+          "sha256": "5f141615feb5ec2312b37d3429f6f83c5d7ed172734e519c5db784540a508d0e",
+          "bytes": 29762
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedOver.c.hash",
+          "sha256": "431388cbf16525fb423e2e1c83a5b193c5d44e593d8b1fe69d69aa303d568bf9",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedBillLaw",
+      "source_sha256": "a64aada39e4e7a30977542879b28064eaa0e9d845ab06efa4265ec3675e655aa",
+      "public_git_blob": "4e2a3ae3d6dfd10dec739ed7816f7222a1275c46",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedBillMass",
+          "sha256": "7673fcf752c4167bc61473926bdb1b8aba5c71886beea42723624881c77c0a92"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedBias",
+          "sha256": "31351eb97899eaf8d656ec077a654860127f86d35ca775d445d42d3c3b2ed7a0"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedDiscUse",
+          "sha256": "b34be646da1aad9b7303cd736db1565513ad15caed28f659fb6c3562673938bc"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedBillLaw.olean",
+          "sha256": "a2462e20f7c6aa32338eb8517997f8a96dd3549ddbe8266542c590d862ab83fe",
+          "bytes": 578304
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedBillLaw.olean.hash",
+          "sha256": "1a22bd4c4786998cb57b07507e79ff53ee4f912f8debcbedf00ea86136eb55d7",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedBillLaw.ilean",
+          "sha256": "bbe6df98ba70f80ff27c050e863caba61e2520a9ad3820fcc3357bdb89b59345",
+          "bytes": 56283
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedBillLaw.ilean.hash",
+          "sha256": "f57e94fd94641a0529ff8dd3351701133128f6b5229dcf1cd59a3ca0212cda75",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedBillLaw.trace",
+          "sha256": "cedd51a4169f085afba2aa0818e84df704aa343c932ca9194aca3523c6e9319d",
+          "bytes": 5069
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedBillLaw.c",
+          "sha256": "d1901cdf8204bdfd97f5e84f5e5fbee7f156b713bcc8469bdcc3d7d3690496f0",
+          "bytes": 6551
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedBillLaw.c.hash",
+          "sha256": "b674ec639dc6ef3ef16f5dab1e20116317b948e3cdf63c36170d5f05fca228b4",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.RedOverLaw",
+      "source_sha256": "0921b11a293a1ead29628788c346321a7211ad31fa6c7a64e4ce5b3977a3e7a1",
+      "public_git_blob": "667d89a0ef9261df079e76088c168a167a3b47bc",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedOver",
+          "sha256": "34cd9549581a1b083539bbfce83eff5f9f48cccf4e7035e0a5653a0222274b1f"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedBillLaw",
+          "sha256": "a2462e20f7c6aa32338eb8517997f8a96dd3549ddbe8266542c590d862ab83fe"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.Transfer",
+          "sha256": "6436e6af9a1c0b3530bea241e8d5eace8b7ec21f209801825c618f5112c78f2f"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOverLaw.olean",
+          "sha256": "c492d8bdcbbc2ce9e229f3f528e9d3f9a2f750555b6bd66ccd9ea91c241de4df",
+          "bytes": 1133520
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOverLaw.olean.hash",
+          "sha256": "4ccdd813c842878802832768b7fc2399ec214a8a87c09ec8cd5a5283b50a386f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOverLaw.ilean",
+          "sha256": "c1a6b104729f8bb5a47fd49bc5540c0f064012f3b5801b74dd2cfc2726809098",
+          "bytes": 89099
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOverLaw.ilean.hash",
+          "sha256": "939343046cc702c65e71edc4287d4bb3201936e384a34ed159575aaed0a2e5cb",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/RedOverLaw.trace",
+          "sha256": "124fa550937b0332b7036defbd5730c9854d6cdc428a59cd4d12c4fca6c19ffa",
+          "bytes": 3124
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedOverLaw.c",
+          "sha256": "36a38a6c263f2846868c6128bf12681521f94cb0966eef30f03879b80836e1ea",
+          "bytes": 31181
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/RedOverLaw.c.hash",
+          "sha256": "ff26ea398242ac819cae5be31d58580d90b90b0ee8830d204e9524941faf27f3",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.RedPlantOver1",
+      "source_sha256": "0706390bad99b87123cad25d6db14c05b34bb1d27be969f4cee86d9fb9854b66",
+      "public_git_blob": "1ab699526f0bbd6bef8611da8786b89a833ae373",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.RedPlantUp",
+          "sha256": "a1e8c315c626460b922fd7ea9c45abc6f827ba3cc3cb34a060659cfd7c7cb59a"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.RedOverLaw",
+          "sha256": "c492d8bdcbbc2ce9e229f3f528e9d3f9a2f750555b6bd66ccd9ea91c241de4df"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantOver1.olean",
+          "sha256": "9a33362a51eb7a12c05308aa080d86696bfc0b752959a01635a19318922c1689",
+          "bytes": 474816
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantOver1.olean.hash",
+          "sha256": "d27aac377b656d9d9c32a886c7e88705dc38d0133186295d9cb7bb9743fe0206",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantOver1.ilean",
+          "sha256": "d28d1f44c2b58eca2958c3529640bdda6cc38418ae3709023871d64b22222fef",
+          "bytes": 38132
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantOver1.ilean.hash",
+          "sha256": "05ad14ce05e07a9f25d9c9fa14f1555cf6346a632c2a7debe35336d61f28ad73",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/RedPlantOver1.trace",
+          "sha256": "64f7e743425740b5fe83632d0aeb675319d45db675fe642d4d663cf2cb1e6acc",
+          "bytes": 2968
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantOver1.c",
+          "sha256": "52d843119e70141087e5ce35cd75626649887f269e3f468ba6cc01ded55f7129",
+          "bytes": 48019
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/RedPlantOver1.c.hash",
+          "sha256": "0b261ca0d501179dbf6b8ba2ead2fa2ae988b839c8f2a66b8a1e4e8073607a5a",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.NumParam",
+      "source_sha256": "fdb6ed9b0efb3e7174c69982466d8fb1791aa60fe4d3c4cdc622201c2fab562e",
+      "public_git_blob": "ab27a3dd261bdff7d3c4b85e8f4a5c8786035ac0",
+      "imports": [
+        {
+          "module": "Mathlib.Data.Nat.Notation",
+          "sha256": "fe111921609db0d70965cb16deeb5c308471ed3771eebef844f56af28be6a201"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumParam.olean",
+          "sha256": "5334a0249838b65015288f730ca12f5249f91a1c734942aae6a8ea8368231fce",
+          "bytes": 323736
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumParam.olean.hash",
+          "sha256": "ed230a7edaa15c8e9aa05f7d6885da2dbb6561db234e4f3a97eec4c9188e4564",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumParam.ilean",
+          "sha256": "e6eae5ea3aa9ba239058c996cca76ce5bb465b1c28f311e2e10d0e7797168ef8",
+          "bytes": 9393
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumParam.ilean.hash",
+          "sha256": "7e88a282f6d6cc0b88b3e9faa0b86337a126401ae8753289b9fc0919c2d6b7c0",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumParam.trace",
+          "sha256": "6ec676109e94e17ea66a6cce7d6b89dd20c34ffa5cb141309f2b0c2c64eac40f",
+          "bytes": 2708
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/NumParam.c",
+          "sha256": "d2ec5ad7b216607af367959c7180f5a3711fc6784fd1f205aaeba8cc6776f7fb",
+          "bytes": 101896
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/NumParam.c.hash",
+          "sha256": "9fe780a33d95a7754122110b2eb1f2fdd537359b48fb1ae4c2a7f13539bffdb0",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.NumSheet",
+      "source_sha256": "7d8e07bc37f26d864e4b9d1d22acb73c87879f5b8e754b95ec428e0e7aef2f62",
+      "public_git_blob": "b20738882a26a3b7919cd312b8a51576df0cc012",
+      "imports": [
+        {
+          "module": "ShrincsGolf",
+          "sha256": "3b153c32b4aa45406ecc3dd394b8aa017307778e3a5aa04831d1f4f7d5525a98"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.NumParam",
+          "sha256": "5334a0249838b65015288f730ca12f5249f91a1c734942aae6a8ea8368231fce"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.Sheet",
+          "sha256": "d5c4a067bf53439ddb4e906fffbcf77c8b916dc2cf998f83d29b3252ca36f30b"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumSheet.olean",
+          "sha256": "a4a306217271c22120f9c8d0d3da481e15ab822bd0d1bdf38022179dd652b124",
+          "bytes": 424864
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumSheet.olean.hash",
+          "sha256": "aa28f183780d3e74ef93793f11c14b05722c7f2b40ee2ca0aa695bd057511e06",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumSheet.ilean",
+          "sha256": "a66feaf9a3ac849020d8005977dac76c5d9291277afa550b4ed8e564cb1c87b4",
+          "bytes": 33014
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumSheet.ilean.hash",
+          "sha256": "989fc4189ef85ca8802cd7944196b7359023e136891b835411962d46e90dbc2d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/NumSheet.trace",
+          "sha256": "aca5b8f9cc94c55845bcd3e6f8666a5f3c0ac8e418248e45d108e16feeb32fe9",
+          "bytes": 3040
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/NumSheet.c",
+          "sha256": "44865c3afa683700ca9760d41d7901f3ff5c52bac12d12b1a41618ad944dcd52",
+          "bytes": 128560
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/NumSheet.c.hash",
+          "sha256": "0949fb71853d5abc8a3cbad8a22bf56e4229b9a2140612706e9655f9371ed8cd",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWSheet",
+      "source_sha256": "52a2731bdb53f19beb3c44daa383272e8f7cbf90f84b04719096803790aedee5",
+      "public_git_blob": "c14c49481b8ca997cbac7e3db22252bbd8b549f1",
+      "imports": [
+        {
+          "module": "Mathlib.Data.Nat.Notation",
+          "sha256": "fe111921609db0d70965cb16deeb5c308471ed3771eebef844f56af28be6a201"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheet.olean",
+          "sha256": "34f9b61bc975455630705a89b755afcd7bf5824db3d136b12c8ef239bfbf24d4",
+          "bytes": 700664
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheet.olean.hash",
+          "sha256": "ad2efe2915971f6611d78fc0380fb5da783147e6cbbc51d03283f944d0cd2695",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheet.ilean",
+          "sha256": "241f20459a1815d7a060594b5e4036bd5ac233e897abe87e9a7169c663b2c030",
+          "bytes": 2842
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheet.ilean.hash",
+          "sha256": "5bc1a254bbb3d756f6de620a48ec9e99ad27d38f0d97c6903658465353fa6de0",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheet.trace",
+          "sha256": "42fc8235b29f2d2fae489deafc9b34989977297a466a2bcd76831014ca0d1fc4",
+          "bytes": 2722
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/CodeWSheet.c",
+          "sha256": "5ebfb90a79531770ea7b704b02024a42a3c8d9182ce0779a8b1b204080942ba9",
+          "bytes": 412039
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/CodeWSheet.c.hash",
+          "sha256": "6fad53dbef0c46d9ad718fd0189506c3ecace4f2d7d24a861a8c53d733b57800",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWSheetP",
+      "source_sha256": "3b57b5af3b75728bd1934cfe5277d90f11418a82b58eddaddfaee128eae3e2c6",
+      "public_git_blob": "bdb8d74dded6f54b770a4909e58669237c7a4480",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.CodeWSheet",
+          "sha256": "34f9b61bc975455630705a89b755afcd7bf5824db3d136b12c8ef239bfbf24d4"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheetP.olean",
+          "sha256": "2106fef1e798a1e24c7bc432007a3e4ea67d643be191193ac7df97a3494db5b4",
+          "bytes": 209152
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheetP.olean.hash",
+          "sha256": "4a75777d7647a595675e5f5dd9f3fbdee728d402a7d1a7bf3d5f50558a3055a9",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheetP.ilean",
+          "sha256": "4547809bbaf0a1568431393a00eca8c8ccc3196342911f74896aebbbfcac1bd5",
+          "bytes": 790
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheetP.ilean.hash",
+          "sha256": "a4386019504133015bbc8e2b9960b4f9c4f944501013e7ad136585e3523a173f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSheetP.trace",
+          "sha256": "5ebc49fdd81250a03d2ff8fdd50a8f459c7451c765b712d64491e4ba47ef6afb",
+          "bytes": 2760
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/CodeWSheetP.c",
+          "sha256": "adcd02f732332c066c6940fae8502c4811ddd6efb3324792bc8dcd2610fa6ac9",
+          "bytes": 127516
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/CodeWSheetP.c.hash",
+          "sha256": "371cf2223d9335cdefa8879ddc12f9424c66ac11c828117695f02622eeed0d04",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWSplitDef",
+      "source_sha256": "4a7d9bc437faf7dcf5d320cad195180818913653523338bd1f2a224cd810e82b",
+      "public_git_blob": "06f0ddb25bafca955f24900d1977ea02157f5522",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.CodeWBase",
+          "sha256": "0a1682192e52e00fa2835adf7e2823182137c17214f9123794182ff2dc458ab9"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSplitDef.olean",
+          "sha256": "82511fc4a23d86936d10a04faf041c5a08fe9a12af0fdd2abbc737bd2cae4592",
+          "bytes": 160120
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSplitDef.olean.hash",
+          "sha256": "df546bbac4619e866e4ef9a63e4813f46436f5dedc2908d8fb990b1af26212aa",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSplitDef.ilean",
+          "sha256": "568da713a030200d3f1407663fd78dda5129a4bde78ffc4b4eade1abe114fdba",
+          "bytes": 9075
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSplitDef.ilean.hash",
+          "sha256": "90ee379b522daab409397b3235976a5057d591e732a75ed2add6e0187753a476",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/CodeWSplitDef.trace",
+          "sha256": "bb310bdfa99dcc403842a686e431385976b54c189a469d1b08f7ba6bc9e704f3",
+          "bytes": 2772
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/CodeWSplitDef.c",
+          "sha256": "9161cbc5ab64c61809403a679caab227ccd46e37b4bf7dac4f010103159822dd",
+          "bytes": 1424
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/CodeWSplitDef.c.hash",
+          "sha256": "3552f50e3016eb7935d610a0778109ba2a06a3fa31d9511acf056f85bc1737e6",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairEC",
+      "source_sha256": "e7cd00585a213aa8bdf6eb1dfc384c535e85cf8bc0734b942d82617e3847476b",
+      "public_git_blob": "ca927e41601c236a1d1fccf3ee76ea2887bcb43d",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairEB",
+          "sha256": "52ff5d74f2a3f9b271abac40f7e44ef71391d41ef7d42aee0e4f812b8ff01bae"
+        },
+        {
+          "module": "Lean",
+          "sha256": "b6d86d9546713512afdbbaecee5fbc5355e06a30cd70a405f4fa061dce3d56a7"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairEC.olean",
+          "sha256": "9d7c2547beae3b36c6cadd059bcd85cd11164e6a065c52d538d31cd758f564ea",
+          "bytes": 10513680
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairEC.olean.hash",
+          "sha256": "48368a0c009c51880a4a6fdeee1adf549fc76507c7c8ee16e90502dc226451ae",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairEC.ilean",
+          "sha256": "d79aba3a154e4236b04cb7ece2e028408d1465d4769dc25a6f8748d30eaf7f84",
+          "bytes": 149300
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairEC.ilean.hash",
+          "sha256": "32e5870af19d65bfa90416f9718b7241017410120e9571fe9a67d3f1a13af8b1",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairEC.trace",
+          "sha256": "b5636e0809804391ba23bec25021343dfaa6b609ca3425ad424545010de52576",
+          "bytes": 2937
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairEC.c",
+          "sha256": "4d52e00550dda23c3c5b4829d88587ed8622210c9583e8443ea0d42760a5a0ad",
+          "bytes": 2726467
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairEC.c.hash",
+          "sha256": "abf8d5db486e4da2c992b02a37cf86a31c84e12b844375b3929bbf013091ecf4",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathProg",
+      "source_sha256": "e75da88451d871040477fb6a434ebb175ea89a47c40e32ef0f187ac59c0dc14c",
+      "public_git_blob": "2b6f2325daa7a77994fcd38980f98202e3fa4ec8",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairTable",
+          "sha256": "c5aa0f985ee908b3490e90cb1a62d4a5ad28f0f67a7f9b51d4ca67590d12bdca"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairEC",
+          "sha256": "9d7c2547beae3b36c6cadd059bcd85cd11164e6a065c52d538d31cd758f564ea"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathProg.olean",
+          "sha256": "7009e1f3ffc4a01c275a2b1356e7265639ef824913bdf78f193d347a86668a55",
+          "bytes": 1836904
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathProg.olean.hash",
+          "sha256": "2652425d7189e8347f78db9d24da41b23c4def5815625f5cc24d6ae087dbc6ee",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathProg.ilean",
+          "sha256": "539d5e325657e787bfa374f998da85efbbdadc90241af52dc40e37d782d27b58",
+          "bytes": 47960
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathProg.ilean.hash",
+          "sha256": "47146790c47c69f8e713fd82eaeacd12dd1090f82cce8783c4c01a8994da2d52",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathProg.trace",
+          "sha256": "fcbc910c02b477073c06cd58fe613371bb359885e635bbe846d2fd5c0309d578",
+          "bytes": 2923
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathProg.c",
+          "sha256": "5cb27134fe61d81e7360bd7b5660e51f4ee1bc1db28d8a4c8932df4af382c154",
+          "bytes": 627772
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathProg.c.hash",
+          "sha256": "84187ca1743ebbf1681f555f10228f321533cf683708a14adafa4803ef8d7694",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathRnd",
+      "source_sha256": "95b0f58f683737572b0dd26f969e83ca01c39bc607811fa9a5396430f7e80bdc",
+      "public_git_blob": "eb94116d1c596b5a926bce5a5630347611553d32",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathStep",
+          "sha256": "f1cef831db27ecc5006814657b5f43387c658114726172ea0ffb9e54d29ed4fa"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathProg",
+          "sha256": "7009e1f3ffc4a01c275a2b1356e7265639ef824913bdf78f193d347a86668a55"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathRnd.olean",
+          "sha256": "3f27e1135caa9ae37bc800331292d8f335e74175ee6e2c9a54416512113db5dc",
+          "bytes": 1165936
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathRnd.olean.hash",
+          "sha256": "c9d096edae5bdf6ed24ab62d21a4f18065cdffdbdb7dbbb9844ae1ff86ce3a92",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathRnd.ilean",
+          "sha256": "73e0e10552eb56c3976be4e07ca703914de0dd5d9327ad2a37a29d913d69c978",
+          "bytes": 28184
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathRnd.ilean.hash",
+          "sha256": "5e369765c03ee759cb80de69290920253fa1ef0e3d8d44dd2c653149361e37f9",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathRnd.trace",
+          "sha256": "423616c9bfffcce94eaaabe6ec72643ff1b179c7754adcd58a738b8f84f074cf",
+          "bytes": 2911
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathRnd.c",
+          "sha256": "345d230629a097bfe1b2ec3e87c8e745225c98bb2467a1e1e39d0b1921cdebc4",
+          "bytes": 7444
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathRnd.c.hash",
+          "sha256": "49af52c737933fa0df44bc604758adfbb1068e9e81858e86ba3bd9e4655d30b7",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathSlot",
+      "source_sha256": "100cd3df14d27712d5bf129e3bafec54991016e4f6c1958209e8834fd7842ad3",
+      "public_git_blob": "6a19c620f8895d9b269251ee8ecdab2235a7fba1",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathRnd",
+          "sha256": "3f27e1135caa9ae37bc800331292d8f335e74175ee6e2c9a54416512113db5dc"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathSlot.olean",
+          "sha256": "8bf0ecb1b4d6423c8e5dbd829befc1987ecc1982c21c242bbc13da162dd27914",
+          "bytes": 1435672
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathSlot.olean.hash",
+          "sha256": "2e72d6e2a0ba932529f4d1359d6752f57c702c8297fe0d9faa02e79daa189592",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathSlot.ilean",
+          "sha256": "2316de57a9044b1d6aa023ce57d8c74bf37caeeeae8a901f5500711096b35901",
+          "bytes": 33404
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathSlot.ilean.hash",
+          "sha256": "07b30e5f915b6ebb7cba7f979a3a6fe4fdd0c559ae35fc0030551bcfc0a48273",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathSlot.trace",
+          "sha256": "edcdf70ea546c04e721df275cc6c8254b4cf094123d4aecd49efe079376aa307",
+          "bytes": 2733
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathSlot.c",
+          "sha256": "b0b90a73dadd2f98ed48645c893d7d91720fa28ce3b532a4e97af27a9a5b462c",
+          "bytes": 11171
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathSlot.c.hash",
+          "sha256": "eb2efe4de7739b3fe829e18925e260a943729a53f0de8258dd371d2e2a3614a4",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathCnt",
+      "source_sha256": "49cd3f46437472e809d71bf9cf5da0e1a08d5c31558d4a226c77df5df40f22b4",
+      "public_git_blob": "4bb3d23737e32ec23c1867abeb9f10182e546c1b",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathSlot",
+          "sha256": "8bf0ecb1b4d6423c8e5dbd829befc1987ecc1982c21c242bbc13da162dd27914"
+        },
+        {
+          "module": "Mathlib.Algebra.Polynomial.Roots",
+          "sha256": "488f2e1dde52dd2f618b922e7b22efa6c6dce9f9791985a3a616eac422ac60f8"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCnt.olean",
+          "sha256": "cb8f5436674e27a4df20a39d4b073057019daaca46e1fac81fc4c74dec78ff15",
+          "bytes": 1189264
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCnt.olean.hash",
+          "sha256": "69b13b21d433611828300bb6915b73ca0fdd823570a08f84d696f23f05fbf072",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCnt.ilean",
+          "sha256": "f2ae2c79f1a990265c67714915cfecb03005b0d0ccfc423e977fda659f67366e",
+          "bytes": 40180
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCnt.ilean.hash",
+          "sha256": "26e1189fcf47c505c855537b8e06081ef652b1aa95b061e2c8180629addbd4ea",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCnt.trace",
+          "sha256": "bccb2ab027642e8aa39a42a34924cbd2cf85c4d96120c661f0140a3071a153a5",
+          "bytes": 3967
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathCnt.c",
+          "sha256": "9395dc0e8f425c51b7561ff88440193d4962fe82ebe979942ad3f1554fc49ee1",
+          "bytes": 17820
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathCnt.c.hash",
+          "sha256": "fea7466d822b285a2f9777b18a8f5dfd37a18c41f3c73af81b223183a9c09c9a",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathOwn",
+      "source_sha256": "ca751f24d3ee810c72668a07a1799abecbd263c0fe0cc79fb6fcf92f87a24248",
+      "public_git_blob": "7ac5ee37b0b141549791644a02fe0a4e6239454c",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathCnt",
+          "sha256": "cb8f5436674e27a4df20a39d4b073057019daaca46e1fac81fc4c74dec78ff15"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairSound",
+          "sha256": "1ea7289ee2767d5fc18ca2768e1d88e1e6231a3893e85d61d7fa5a28c9d7bb29"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOwn.olean",
+          "sha256": "61f211a0a3c7e81c63a358a028d6910f6421946db42b1999ccabecd89cd22ce4",
+          "bytes": 1160024
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOwn.olean.hash",
+          "sha256": "5eb5368da00560e1848a2086d78d863530658acc9ff91fb7894bb0493c7dbf00",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOwn.ilean",
+          "sha256": "1be7908e3c261ce3c1b61cb25e58b761da5bc1b30b3a712a6e0e85e56ea5f7d5",
+          "bytes": 33806
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOwn.ilean.hash",
+          "sha256": "4690b49bf00809c720bce0599c3475e448e7c52a7fa507084f1be2b7711ccfad",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOwn.trace",
+          "sha256": "fe8d834be4a51a04f666028ebc9b4180983f38aa736665c52d72d8495a99be8f",
+          "bytes": 3729
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathOwn.c",
+          "sha256": "a6315e0f002354572ffdd6ed2f83e5eadab030da1593b724f32bad7a00f58113",
+          "bytes": 1689
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathOwn.c.hash",
+          "sha256": "14dc00a6ce09a79abadc5a3eb20044b09dd45b1af4581b4fba0042735d18eab6",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR1Def",
+      "source_sha256": "0dd247fc1b9ac1ddc6e3662169372bc36e7279b0ed9cd9db82a244a59ae8d87f",
+      "public_git_blob": "7c4466f85d74e19490aee9a51303eca7ef271142",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1Tools",
+          "sha256": "aea80f556cded8a8326d09abba41b32cb92c1a823bedd45bb8f8e42dcbcf4c9d"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Def.olean",
+          "sha256": "9d47269bc4c3776b0e56496626409e1d402ed135529628b0408d6aa0f01c3246",
+          "bytes": 1319496
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Def.olean.hash",
+          "sha256": "b6ddc922be57b45e53c07501c91c727142f7aa4d2962f593c8c81db6f0e4d6ed",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Def.ilean",
+          "sha256": "a66d29eeac206970c38d424448ad8025b4e336110b918ed2a54bf70e1c8a825e",
+          "bytes": 28574
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Def.ilean.hash",
+          "sha256": "fa5a9cd2bf164740b36718c7d23e14f6af7a5f05d6fe07e64b4c8dd532e5e071",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Def.trace",
+          "sha256": "4be97b3c8541ac0f06dae993ab0d775096eb8f44e8151ab81cdaf7aafc4074f4",
+          "bytes": 2748
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1Def.c",
+          "sha256": "870dffed566a074da1d952979493ee6760c64562427a67f9153d77d905bf7bf7",
+          "bytes": 353495
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1Def.c.hash",
+          "sha256": "83caff57d6375bad04bbc64247048ce76bc56abbfd34f1b30abf8af738cf6cf5",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR1Core",
+      "source_sha256": "871ac208bd11eab9b1240b5c49e83c13d45ab70164cda8fcf54a6eac86af9551",
+      "public_git_blob": "b637e5201f578dcf28b4bbb5b184fea488969a7f",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1Def",
+          "sha256": "9d47269bc4c3776b0e56496626409e1d402ed135529628b0408d6aa0f01c3246"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Core.olean",
+          "sha256": "5df30bbab1ceef560c12587856da13bef5ef2c3dbf2d42dbe7029d99068d209d",
+          "bytes": 1323544
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Core.olean.hash",
+          "sha256": "351bf8390fd660b3216883dcf620f77a217a6613530df24c16cc1610eeb91bdf",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Core.ilean",
+          "sha256": "78f83180b1fdc64ff033dfa8285a701e47ba0f84da7e735cd3d34c83cf7dfad0",
+          "bytes": 53165
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Core.ilean.hash",
+          "sha256": "b40472609b0837e06390098cb65af50cb6049d878c2a5b3e7bcac51f19af769e",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Core.trace",
+          "sha256": "43544c45f3dad492e38086991afca4aadfd11f875c1b1348822cd4ae608a7cf7",
+          "bytes": 2751
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1Core.c",
+          "sha256": "42fdfc5856aad28b40dfeac0e6891dc06d09a1d8f2b672c332f7eec600c4f7da",
+          "bytes": 9648
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1Core.c.hash",
+          "sha256": "61e34058c5000e3e7a096fb945d542cdca8cc59399097317e69aed5874f7ff10",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR0Tools",
+      "source_sha256": "b9ed0b2eb8a0bd4340bc100f9c2ae073afd0c44d6fa99899a61fa33482da2597",
+      "public_git_blob": "a282414430384a18a34313b4e25ef7c12bd16d8c",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1Core",
+          "sha256": "5df30bbab1ceef560c12587856da13bef5ef2c3dbf2d42dbe7029d99068d209d"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Tools.olean",
+          "sha256": "7d7340b067525949130e77e170394bee6a0137a850aaef974a645ca1ce19cf7c",
+          "bytes": 748792
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Tools.olean.hash",
+          "sha256": "6d658b8fda912f0403d4f54a6f193202848aff636dfab5ecc032738ecb376e44",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Tools.ilean",
+          "sha256": "8bc6a89e4e582cf0481cb57a700cada9b73a37dea54627606569e74ec6d58eba",
+          "bytes": 33963
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Tools.ilean.hash",
+          "sha256": "c646ad7ec59c6da3159a015afb13caae59377d5869110253e47a9b3b1e49e949",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Tools.trace",
+          "sha256": "5ed2a41aa73abd91cca068199c031b866df6e98ce2fda9cdf952b236edc24602",
+          "bytes": 2760
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR0Tools.c",
+          "sha256": "9b5d413788b8bdcc404225bfad2377d2b07a3681c77afa2eef01b1421284fcee",
+          "bytes": 11153
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR0Tools.c.hash",
+          "sha256": "f3df9b9a6a5d9d00718f23e5db6f6f37ab4fcee4bb58e8d2228d53a9c452bdae",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR1Same",
+      "source_sha256": "f665c6c68b3c1e177ef11f090c943a9ec6469e188c584a4a9d0a3e6f5e3fe948",
+      "public_git_blob": "db055dbef5e476dbeeb0ebd7f21b3ee5482d007f",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1Core",
+          "sha256": "5df30bbab1ceef560c12587856da13bef5ef2c3dbf2d42dbe7029d99068d209d"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Same.olean",
+          "sha256": "e459f246740971ae47ac49279116ea04c6fa475bcfc14f0558c288fc2cdefa35",
+          "bytes": 1754544
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Same.olean.hash",
+          "sha256": "3573690384aa208e13592a1cc612e8174dcb5eb9520e2775fece5b613673280c",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Same.ilean",
+          "sha256": "bf530fffe36ed19f2c0b3524a5bb82525390e1f0a56d360904603e94d3e554ab",
+          "bytes": 32049
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Same.ilean.hash",
+          "sha256": "55f3d3b6e7ac8a740f33638f631d673b2063d6f204ccee239049762e26dbdd6f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1Same.trace",
+          "sha256": "0c2f6d7e3b79a20cb977970174ae14d126c6ed016a82c2b20eb4c65477838b2f",
+          "bytes": 2753
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1Same.c",
+          "sha256": "7e9c8a68ed8be22bf25d62bbe051adf14c1aafaa2c348e07964a4d7b06a757a1",
+          "bytes": 1421
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1Same.c.hash",
+          "sha256": "9f798f89231e74ff509fa56497c51d3d4dd8ac93e8c3a7199f49aed5c77a614f",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR1M",
+      "source_sha256": "ceeade7c68a510aa7623a5172d4182a0ef9caa08d846e901535502fe21803eaa",
+      "public_git_blob": "87fd174fc50d71360fc2f555b5340e9dd1033307",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1Same",
+          "sha256": "e459f246740971ae47ac49279116ea04c6fa475bcfc14f0558c288fc2cdefa35"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1M.olean",
+          "sha256": "70dde73b2569fde3e1e0c1c06e2d5d6bb5f2c7f7e95c512f9355690c8f4bee06",
+          "bytes": 1832288
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1M.olean.hash",
+          "sha256": "9181f9e74adbf40ee424594ee4c9a6a2f75e8bfc1dbe896731c59023b50533ea",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1M.ilean",
+          "sha256": "8a9c2dd3df25fde74ec8f0197a5cd3ca2327aad1a8d7e3a7680130ae5cd2a8a2",
+          "bytes": 55270
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1M.ilean.hash",
+          "sha256": "6f87da7b118d315b86eeb6725ae9584c83e69bae91deaf75fa3cc95d4a70040f",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1M.trace",
+          "sha256": "26ad6614729493fd35e79779391ed9bf8072ca4074beb889be387b786b3bbf8a",
+          "bytes": 2732
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1M.c",
+          "sha256": "91bb2272744b9f93561781176cb15048a13623ba58fdbdc85219285c6cd9cb17",
+          "bytes": 4449
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1M.c.hash",
+          "sha256": "cd8b396ffb6c55772ba1d9be3c6683d02dff2d79405de949894d2064d97db143",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR1H",
+      "source_sha256": "e9dca1500b377156826697743f67d02685b4d3673e4f66db6bf3e5fc5c294cee",
+      "public_git_blob": "470c1f7fdcdc48c6039a49076742b7595092f902",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1M",
+          "sha256": "70dde73b2569fde3e1e0c1c06e2d5d6bb5f2c7f7e95c512f9355690c8f4bee06"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1H.olean",
+          "sha256": "ea52ed5ba2fbb8f7ea940fd817cb8ca6a3a18cd548790e9ced35b2b5007d5d75",
+          "bytes": 2575640
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1H.olean.hash",
+          "sha256": "b36da403a04fed1e5c99d92047671c32e13b0dd396a4010729f94bd367f1e139",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1H.ilean",
+          "sha256": "bae4de057cf6b82d19feaa6bfd6b3627a3b17bafb8b424bafb68e508adc260f1",
+          "bytes": 51765
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1H.ilean.hash",
+          "sha256": "9da66a9f0b91662499163a95ac296b9f06c609286afb42a5334020e05c5ded5d",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR1H.trace",
+          "sha256": "11519cf7d3306a652aa6e1c3bfa9addb95aaac0ba1d282d1104196d3d226477e",
+          "bytes": 2726
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1H.c",
+          "sha256": "bd6e4a27e445ceb216658b85846230b7832b28f83564866d393bcb5bb384a1df",
+          "bytes": 1406
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR1H.c.hash",
+          "sha256": "a4b0d27ed679c7e113335a514578089ec317001c189091dfd8617f2f32ddcebc",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR0Far",
+      "source_sha256": "0b43a629059f77fd0fa1bc6cda43320bfcbbe01fd2fa37e68d45084db23b5f46",
+      "public_git_blob": "d17915f13d63f9cb6b1385c7499416c27423bfdc",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR0Tools",
+          "sha256": "7d7340b067525949130e77e170394bee6a0137a850aaef974a645ca1ce19cf7c"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR1H",
+          "sha256": "ea52ed5ba2fbb8f7ea940fd817cb8ca6a3a18cd548790e9ced35b2b5007d5d75"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Far.olean",
+          "sha256": "7899712a873dc64f0655cbe6744f092819b93f73cf94e2b56bfa03e0d7d7607f",
+          "bytes": 1695544
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Far.olean.hash",
+          "sha256": "9a607d607e6e27576e337b885d8a5e8a8e3f1d5805193edb7192fea1578730fb",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Far.ilean",
+          "sha256": "6b27c383765c6613caceba1002c1f705146e012427ad80d9e54338069c9c4d37",
+          "bytes": 47767
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Far.ilean.hash",
+          "sha256": "e65d8ac238e29fc25fd6b595690284fc355956fd43817a92efb5b411c21780d9",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Far.trace",
+          "sha256": "8299ba9bdfec79f59ea615838c8eec8bfc4ad1dc2f73db05966679bbe49ea13a",
+          "bytes": 2936
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR0Far.c",
+          "sha256": "e4944caaaf8e2f642cfd4f20b240442b9df8906d4a5f23ff881264153363c570",
+          "bytes": 19904
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR0Far.c.hash",
+          "sha256": "a393d48756fb5446887fc3ac54acf282801354c5c9e889099033ed52de048c12",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairR0Def",
+      "source_sha256": "b97d56881740f9a42be271046ceefae1c64e6792911150f8299f08290fde5bfe",
+      "public_git_blob": "8351ef67c5718581589642c7cf2d4aadc55acdfb",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR0Far",
+          "sha256": "7899712a873dc64f0655cbe6744f092819b93f73cf94e2b56bfa03e0d7d7607f"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Def.olean",
+          "sha256": "0194bc638c37410007cf589d21a9f3b18121ec143dc9d2a362413f17a7aeb0ad",
+          "bytes": 1509304
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Def.olean.hash",
+          "sha256": "4f9bea0ec1b84eab2ae34ae803fe4c16d9c913d85fcc01ad39a36fb1c7419e16",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Def.ilean",
+          "sha256": "d28c5731e4b61fd763711a2a7628d9fa98312ac113dc598560c77ba3abe8e1fb",
+          "bytes": 37815
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Def.ilean.hash",
+          "sha256": "38ae93d3cb1440bb8c36d531fd308116cadb187b02f70c1cf6ca1ad0e2acb1c7",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairR0Def.trace",
+          "sha256": "8c99e950b4be00bceb4d5990cb2b81c2d3fb9063971fd5de71a42a274cbd1feb",
+          "bytes": 2744
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR0Def.c",
+          "sha256": "223812a9e34f896f75d2b3aacf4bc6eac7c9c6200c131f204b87e1fe677d7970",
+          "bytes": 390910
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairR0Def.c.hash",
+          "sha256": "eb94adabef654bb1ab827b0f06d3ffc39c70285d64a4ce74f1965f3cce577859",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PairED",
+      "source_sha256": "3808f3776fafa7a661fcdb664755bbd08d31c6ab9338d905eb27c1cdf814523d",
+      "public_git_blob": "544bb5968ac69e7825423b6e6c9935a522f75b40",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairEC",
+          "sha256": "9d7c2547beae3b36c6cadd059bcd85cd11164e6a065c52d538d31cd758f564ea"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairR0Def",
+          "sha256": "0194bc638c37410007cf589d21a9f3b18121ec143dc9d2a362413f17a7aeb0ad"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairED.olean",
+          "sha256": "5f916ed114f13e958fe64a33b5b37caf3e07d319f3d70bc5cfa2e358fca428b9",
+          "bytes": 7785704
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairED.olean.hash",
+          "sha256": "049374914f14b936c8b286db8f5dfa6db70e2296541337678a6c03ee4ba977c3",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairED.ilean",
+          "sha256": "d800b2fb4c9cb9f183d769551c629cbd2657c43babcf91ec19e3f8dc1e52d227",
+          "bytes": 337916
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairED.ilean.hash",
+          "sha256": "8293d40b8474b358ab4c848a15b7a0e3afd8fd22682ccb6e1df08e24ba3beb02",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PairED.trace",
+          "sha256": "67de489429651fca7e18d3f80afeb757fb1e9ebd4312293c7fd80ce414f89c65",
+          "bytes": 2902
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairED.c",
+          "sha256": "0c90680199bfa2301a4ba5117ec9ff811ed11ec22dc67dfbf2ea67ebdeae3c1f",
+          "bytes": 694700
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PairED.c.hash",
+          "sha256": "c21fbab52b3f1ad3a9549bdc663cd835d6b1c11c0565fb3762574620112c2fcd",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathCode",
+      "source_sha256": "470e17cf26e3a1cde80d6a793fabb208fb12e73c35f01dabae8ae0758ac17f1c",
+      "public_git_blob": "5669f9721a9bcb9372a18540212a0b7fc4719f07",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathOwn",
+          "sha256": "61f211a0a3c7e81c63a358a028d6910f6421946db42b1999ccabecd89cd22ce4"
+        },
+        {
+          "module": "ShrincsGolfCandidate.S2795.PairED",
+          "sha256": "5f916ed114f13e958fe64a33b5b37caf3e07d319f3d70bc5cfa2e358fca428b9"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCode.olean",
+          "sha256": "47c6e537fffaf193ca61bd2b59266be0ff742af8da3ed57b0293826ce0e05aee",
+          "bytes": 843256
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCode.olean.hash",
+          "sha256": "a34119344c4ab1c3ccf0eeb094b623ab288eb84e2172c44c5d2bf9476ecd7159",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCode.ilean",
+          "sha256": "31e8f1b3101eb29d8fea7c648cba880f124ceba240abb05b2e08847b7a72cd20",
+          "bytes": 34503
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCode.ilean.hash",
+          "sha256": "82862c3ab8349de3a7c6fdfc79673dee3e9190247f1823fbada828f1b9350722",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCode.trace",
+          "sha256": "245c5d4a3f2d5c9a130ac25296aff1ffdda41197516882751e55085eb50299a4",
+          "bytes": 2912
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathCode.c",
+          "sha256": "3fd2a57866f35c8f040565ed2283a7f899deedec882e2a19f19b82be52b1e724",
+          "bytes": 7689
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathCode.c.hash",
+          "sha256": "ce935a927c9aab755ff63f7ae41090635d4b637e6a98eccd697faba3085710a2",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathLawN",
+      "source_sha256": "8e0d2b1cd575c9d5eb25e080ba0e98fc8320386b00edd2b05293245a98d85652",
+      "public_git_blob": "6da05faf0507f7a32e4dffeb6d8dd4c84c203d87",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathCode",
+          "sha256": "47c6e537fffaf193ca61bd2b59266be0ff742af8da3ed57b0293826ce0e05aee"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawN.olean",
+          "sha256": "10c0f73680b89eb66930edd78a804e81b0a33e0fd30ed302326ba27dbce7e426",
+          "bytes": 809192
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawN.olean.hash",
+          "sha256": "76de71941d74dfe56efad7eae9f77000db0d0e705680992b9ab37a46b009bc22",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawN.ilean",
+          "sha256": "18a7e411859ba63fdd33ee344af85b661fc7ef442d782a932738010d9bce42ad",
+          "bytes": 30196
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawN.ilean.hash",
+          "sha256": "8724d5f5f028560e9128f250408d9fc64341040ef06a4b9dcff28b08dcdbb0fd",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawN.trace",
+          "sha256": "6ff7618e8fe285ded6bbcf99b55eaec1a3f82a899f57432884510a2371ec383d",
+          "bytes": 3899
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathLawN.c",
+          "sha256": "5c07351f6cf8513415b12f3c2a3a9d4b2d8cbbc3d4a77a48ff060978db1e5a8f",
+          "bytes": 4113
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathLawN.c.hash",
+          "sha256": "557c7e37024fe3b7f1febc229ed3da3c2aaf1a8bea1dbfd5187a346c0f261b92",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathLawK",
+      "source_sha256": "91978edb6d8c8eecacb25dcfd4e06d5bd7d54674517a43df8f7cf083df61cd7b",
+      "public_git_blob": "321ed96ab81700e9a503d9da1afac01ae25bd107",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathLawN",
+          "sha256": "10c0f73680b89eb66930edd78a804e81b0a33e0fd30ed302326ba27dbce7e426"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawK.olean",
+          "sha256": "f7ad2494c57490f61fbca02a4b9d88b8ca0dd2148f836746b17e3506cb1c4e85",
+          "bytes": 1270968
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawK.olean.hash",
+          "sha256": "b456794ebf18e6cf0e1ce7a241ea1f6fb55276c7b2af712a4f7aa5d4750915f7",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawK.ilean",
+          "sha256": "6e857e4b1319e32d955ce33f7d658f804c6b50ce997787e293129a9ca9dccb4b",
+          "bytes": 37776
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawK.ilean.hash",
+          "sha256": "6d1d7d5f4e3d7016e310560a03517b3cfea6dabe4ca7bf2c68dc10316fd422d5",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathLawK.trace",
+          "sha256": "34158a580343ae00f6c6705adf2da43bb8fa212513ddc076ca5615501d5dddb4",
+          "bytes": 2735
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathLawK.c",
+          "sha256": "b8a3108c426e931dc71220887922223c67f979c6c758df884160f97baac2a3ce",
+          "bytes": 8108
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathLawK.c.hash",
+          "sha256": "c7eb247cd0419e4143ca71c8d62c34004274a39c954becb6c4cca395a8dd205b",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathCk",
+      "source_sha256": "c93992496bc37d0b5aa2113ab2a16ba3609844cf8f25c88498db49378021d817",
+      "public_git_blob": "3aa6c7aab0d7e8a9de5da2e0c23b94a9cb22c640",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathProg",
+          "sha256": "7009e1f3ffc4a01c275a2b1356e7265639ef824913bdf78f193d347a86668a55"
+        },
+        {
+          "module": "Lean.Elab.Term",
+          "sha256": "8817b7dff9d9763397dd1f726a605cb77b0f2a5cb0817f86c89504d8d45bf571"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCk.olean",
+          "sha256": "5ea5ce65a369c0e71f6364ca2cc474a5c3d02afb9d2beda0df6cd976914f9e52",
+          "bytes": 278768
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCk.olean.hash",
+          "sha256": "b66a4282e8bff7b0879964806113fbb915619ae0ebfebff66d83c9693687efff",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCk.ilean",
+          "sha256": "0b67716d4f6b573c2176e4c38568995590c54b2270597b6aa0bf9bddead81746",
+          "bytes": 6614
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCk.ilean.hash",
+          "sha256": "1e56c193eaa905043292990e6c48c996b747d61a61b64fee9b5981a7b44fbc1a",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathCk.trace",
+          "sha256": "3ef886992209b21e2825c62b943683d96a0f35e91e2d0823f53e46f478ff43af",
+          "bytes": 2721
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathCk.c",
+          "sha256": "be107591aa70f8d28d2afdba63d2ceed8ec0ed41b8a8a0f58aa5c19d75f9c3c6",
+          "bytes": 93358
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathCk.c.hash",
+          "sha256": "6a6b5ae2e3b1ce8f42c33236ac39b43ff1862f5ce4fd7e6537238d67dbd3bc37",
+          "bytes": 16
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.S2795.PathOT",
+      "source_sha256": "667b07be5300f7a3a3134316af04877fc5245898072a7a450d0fcf504b094128",
+      "public_git_blob": "75e9534cb12c5c0cf7a473879e7746b2ba0e22b2",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.S2795.PathCk",
+          "sha256": "5ea5ce65a369c0e71f6364ca2cc474a5c3d02afb9d2beda0df6cd976914f9e52"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOT.olean",
+          "sha256": "3445ed21f3668203141dcd55b78b91a1f546a9007fe13840fd8a17515e5a3ac1",
+          "bytes": 5651208
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOT.olean.hash",
+          "sha256": "4f8a8544fa2558323b22e11848dc7129893c09e7da8a0387976a7a98638dabfd",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOT.ilean",
+          "sha256": "d5ee9e6d7a9db1d0fa4ec99919783ef5465cbcc8897d368af8dd8a8883ec93ab",
+          "bytes": 3344
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOT.ilean.hash",
+          "sha256": "47351939abafe9d8acd194e4b50389dc4c47050e6696583a866fd542364a29e2",
+          "bytes": 16
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/S2795/PathOT.trace",
+          "sha256": "d0ab62f7776f242ddc67895ab770f3c305605f90b1d32643f07e9d9ecd050072",
+          "bytes": 2717
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathOT.c",
+          "sha256": "49e87a9c3164b20fc09045f03904e895b21d2785719ce9887a3a4ef3e6494cfb",
+          "bytes": 1401
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/S2795/PathOT.c.hash",
+          "sha256": "019a02788f56ff824d2354c4c16f254bfd6a8fb70f5b138a9f70f69261fdfd7b",
+          "bytes": 16
+        }
+      ]
+    }
+  ],
+  "complete_target_built": false,
+  "mode": "full624",
+  "state": {
+    "kind": "PUBLIC_COMPONENT_PREBUILD_NOT_CERTIFICATE",
+    "public_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+    "trusted_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "mode": "full624",
+    "toolchain_bin": "/srv/sig/.elan/toolchains/leanprover--lean4---v4.33.1/bin",
+    "started": 1796979905.383955,
+    "seed_modules": [
+      "ShrincsGolfCandidate.Bgs4.Ext2899.AdaptivePoissonDom",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.BlindBoundMaxForm",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.BlindGameR97",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.BlindGameR97Inv",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.DetFMBridge2899",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.DetFMDigestElim",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.DetFMLazyEager",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.DetachedGameR97",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.EarlyChernoff2899",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.EarlyFresh2899",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.EarlyTailBridge2899",
+      "ShrincsGolfCandidate.Bgs4.Ext2899.R97ProbBase",
+      "ShrincsGolfCandidate.Bgs4.Security.WaveD.HitMult",
+      "ShrincsGolfCandidate.Bgs4.Security.WaveD.R2925Fallback",
+      "ShrincsGolfCandidate.Bgs4.Security.WaveD.ShortR",
+      "ShrincsGolfCandidate.Bgs4.Security.WaveD.ShortRAdaptive",
+      "ShrincsGolfCandidate.Bgs4.Security.WaveD.WaveDKernel",
+      "ShrincsGolfCandidate.M167_2832.SplitData",
+      "ShrincsGolfCandidate.M167_2832.SplitLocalProg",
+      "ShrincsGolfCandidate.M167_2832.SplitPack",
+      "ShrincsGolfCandidate.M167_2832.SplitProg",
+      "ShrincsGolfCandidate.Match.BudGen",
+      "ShrincsGolfCandidate.Match.CodeWBase",
+      "ShrincsGolfCandidate.Match.CodeWBig",
+      "ShrincsGolfCandidate.Match.CodeWDig",
+      "ShrincsGolfCandidate.Match.SearchChernoff",
+      "ShrincsGolfCandidate.Match.SearchNode",
+      "ShrincsGolfCandidate.Match.SearchP",
+      "ShrincsGolfCandidate.Match.SearchProb",
+      "ShrincsGolfCandidate.Match.SearchRaw",
+      "ShrincsGolfCandidate.Match.SearchShape",
+      "ShrincsGolfCandidate.Match.SearchUP",
+      "ShrincsGolfCandidate.Match.SkelCodec",
+      "ShrincsGolfCandidate.Match.SkelParams",
+      "ShrincsGolfCandidate.Match.SkelScheme",
+      "ShrincsGolfCandidate.Match.SkelSearch",
+      "ShrincsGolfCandidate.S2795.BudVDigest",
+      "ShrincsGolfCandidate.S2795.BudVNum",
+      "ShrincsGolfCandidate.S2795.BudVSearch",
+      "ShrincsGolfCandidate.S2795.BudVSkip",
+      "ShrincsGolfCandidate.S2795.CenBound",
+      "ShrincsGolfCandidate.S2795.CenCount",
+      "ShrincsGolfCandidate.S2795.CenGame",
+      "ShrincsGolfCandidate.S2795.CenLoad",
+      "ShrincsGolfCandidate.S2795.CenPath",
+      "ShrincsGolfCandidate.S2795.CenSecond",
+      "ShrincsGolfCandidate.S2795.CenSplit",
+      "ShrincsGolfCandidate.S2795.CenStrong",
+      "ShrincsGolfCandidate.S2795.CenThin",
+      "ShrincsGolfCandidate.S2795.CenValue",
+      "ShrincsGolfCandidate.S2795.Closing",
+      "ShrincsGolfCandidate.S2795.Codec",
+      "ShrincsGolfCandidate.S2795.CodecProof",
+      "ShrincsGolfCandidate.S2795.Cost",
+      "ShrincsGolfCandidate.S2795.Counts",
+      "ShrincsGolfCandidate.S2795.Cover",
+      "ShrincsGolfCandidate.S2795.CrossCount",
+      "ShrincsGolfCandidate.S2795.CrossFact",
+      "ShrincsGolfCandidate.S2795.Digest",
+      "ShrincsGolfCandidate.S2795.DigestProof",
+      "ShrincsGolfCandidate.S2795.FireAct",
+      "ShrincsGolfCandidate.S2795.FireChain",
+      "ShrincsGolfCandidate.S2795.FireCount",
+      "ShrincsGolfCandidate.S2795.FireD",
+      "ShrincsGolfCandidate.S2795.FireF4",
+      "ShrincsGolfCandidate.S2795.FireLoad",
+      "ShrincsGolfCandidate.S2795.FireNum",
+      "ShrincsGolfCandidate.S2795.FireR0",
+      "ShrincsGolfCandidate.S2795.FireR1",
+      "ShrincsGolfCandidate.S2795.FireR1s",
+      "ShrincsGolfCandidate.S2795.FireSt",
+      "ShrincsGolfCandidate.S2795.FireTab",
+      "ShrincsGolfCandidate.S2795.FireY",
+      "ShrincsGolfCandidate.S2795.FireYs",
+      "ShrincsGolfCandidate.S2795.FracCodec",
+      "ShrincsGolfCandidate.S2795.HalfBound",
+      "ShrincsGolfCandidate.S2795.HalfCover",
+      "ShrincsGolfCandidate.S2795.HalfHit",
+      "ShrincsGolfCandidate.S2795.Infra",
+      "ShrincsGolfCandidate.S2795.Layers",
+      "ShrincsGolfCandidate.S2795.PairCross",
+      "ShrincsGolfCandidate.S2795.PairD0",
+      "ShrincsGolfCandidate.S2795.PairD0Prog",
+      "ShrincsGolfCandidate.S2795.PairD0Sound",
+      "ShrincsGolfCandidate.S2795.PairD0a",
+      "ShrincsGolfCandidate.S2795.PairD0b",
+      "ShrincsGolfCandidate.S2795.PairD0c",
+      "ShrincsGolfCandidate.S2795.PairD0e",
+      "ShrincsGolfCandidate.S2795.PairDef",
+      "ShrincsGolfCandidate.S2795.PairEA",
+      "ShrincsGolfCandidate.S2795.PairEB",
+      "ShrincsGolfCandidate.S2795.PairInd",
+      "ShrincsGolfCandidate.S2795.PairLastDef",
+      "ShrincsGolfCandidate.S2795.PairLastLaw",
+      "ShrincsGolfCandidate.S2795.PairLastMom",
+      "ShrincsGolfCandidate.S2795.PairLastNum",
+      "ShrincsGolfCandidate.S2795.PairLastReal",
+      "ShrincsGolfCandidate.S2795.PairLaw1",
+      "ShrincsGolfCandidate.S2795.PairLaw2",
+      "ShrincsGolfCandidate.S2795.PairLaw3",
+      "ShrincsGolfCandidate.S2795.PairLaw4",
+      "ShrincsGolfCandidate.S2795.PairLawProg",
+      "ShrincsGolfCandidate.S2795.PairM1Def",
+      "ShrincsGolfCandidate.S2795.PairM1Step",
+      "ShrincsGolfCandidate.S2795.PairM2Def",
+      "ShrincsGolfCandidate.S2795.PairM2Step",
+      "ShrincsGolfCandidate.S2795.PairModel",
+      "ShrincsGolfCandidate.S2795.PairOld",
+      "ShrincsGolfCandidate.S2795.PairProg",
+      "ShrincsGolfCandidate.S2795.PairR1Tools",
+      "ShrincsGolfCandidate.S2795.PairSlots",
+      "ShrincsGolfCandidate.S2795.PairSound",
+      "ShrincsGolfCandidate.S2795.PairStep",
+      "ShrincsGolfCandidate.S2795.PairTable",
+      "ShrincsGolfCandidate.S2795.PairTgt",
+      "ShrincsGolfCandidate.S2795.PairTwo",
+      "ShrincsGolfCandidate.S2795.Params",
+      "ShrincsGolfCandidate.S2795.PathLawA",
+      "ShrincsGolfCandidate.S2795.PathLawB",
+      "ShrincsGolfCandidate.S2795.PathLawC",
+      "ShrincsGolfCandidate.S2795.PathModel",
+      "ShrincsGolfCandidate.S2795.PathOwner",
+      "ShrincsGolfCandidate.S2795.PathStep",
+      "ShrincsGolfCandidate.S2795.Pos",
+      "ShrincsGolfCandidate.S2795.RedBias",
+      "ShrincsGolfCandidate.S2795.RedBiasGen",
+      "ShrincsGolfCandidate.S2795.RedBillGen",
+      "ShrincsGolfCandidate.S2795.RedBillMass",
+      "ShrincsGolfCandidate.S2795.RedCircuit",
+      "ShrincsGolfCandidate.S2795.RedCircuitEval",
+      "ShrincsGolfCandidate.S2795.RedField",
+      "ShrincsGolfCandidate.S2795.RedFieldGen",
+      "ShrincsGolfCandidate.S2795.RedFieldLucas",
+      "ShrincsGolfCandidate.S2795.RedFieldPrime",
+      "ShrincsGolfCandidate.S2795.RedFrame",
+      "ShrincsGolfCandidate.S2795.RedOverGen",
+      "ShrincsGolfCandidate.S2795.RedOverWots",
+      "ShrincsGolfCandidate.S2795.Scheme",
+      "ShrincsGolfCandidate.S2795.Security",
+      "ShrincsGolfCandidate.S2795.Shape",
+      "ShrincsGolfCandidate.S2795.Sheet",
+      "ShrincsGolfCandidate.S2795.Starts",
+      "ShrincsGolfCandidate.S2795.Tail",
+      "ShrincsGolfCandidate.S2795.TailNum",
+      "ShrincsGolfCandidate.S2795.Targets",
+      "ShrincsGolfCandidate.S2795.Transfer",
+      "ShrincsGolfCandidate.S2795.Umean",
+      "ShrincsGolfCandidate.S2795.Wire",
+      "ShrincsGolfCandidate.S2795.Wots",
+      "ShrincsGolfCandidate.S2795.WotsProof"
+    ],
+    "completed": [
+      "ShrincsGolfCandidate.Match.SearchAll",
+      "ShrincsGolfCandidate.Match.SignerScan",
+      "ShrincsGolfCandidate.S2795.RedCircuitFts",
+      "ShrincsGolfCandidate.S2795.RedCircuitSign",
+      "ShrincsGolfCandidate.S2795.RedDiscFts",
+      "ShrincsGolfCandidate.S2795.RedDisc",
+      "ShrincsGolfCandidate.S2795.RedDiscUse",
+      "ShrincsGolfCandidate.S2795.RedFts",
+      "ShrincsGolfCandidate.Match.SignerSearch",
+      "ShrincsGolfCandidate.Match.SignerLazy",
+      "ShrincsGolfCandidate.Match.SignerBatch",
+      "ShrincsGolfCandidate.Match.SignerLog",
+      "ShrincsGolfCandidate.Match.Bind2Codec",
+      "ShrincsGolfCandidate.Match.Bind2Wire",
+      "ShrincsGolfCandidate.S2795.RedHt",
+      "ShrincsGolfCandidate.Match.Bind",
+      "ShrincsGolfCandidate.Match.Bind2Ht",
+      "ShrincsGolfCandidate.S2795.CorrectHt",
+      "ShrincsGolfCandidate.Match.SkelCorrTree",
+      "ShrincsGolfCandidate.Match.SkelCorrBits",
+      "ShrincsGolfCandidate.Match.SkelCorrWire",
+      "ShrincsGolfCandidate.S2795.CorrectFts",
+      "ShrincsGolfCandidate.S2795.CorrectSign",
+      "ShrincsGolfCandidate.Match.SkelCorrHt",
+      "ShrincsGolfCandidate.Match.Bind2Fts",
+      "ShrincsGolfCandidate.Match.SkelCorrFts",
+      "ShrincsGolfCandidate.Match.SignerUnsent",
+      "ShrincsGolfCandidate.Match.SkelCorrLay",
+      "ShrincsGolfCandidate.Match.SkelCorrRange",
+      "ShrincsGolfCandidate.Match.Bind2",
+      "ShrincsGolfCandidate.Match.SkelCorrOut",
+      "ShrincsGolfCandidate.Match.Bind2Dec",
+      "ShrincsGolfCandidate.Match.SkelCorrect",
+      "ShrincsGolfCandidate.Match.RedPlantSite1",
+      "ShrincsGolfCandidate.Match.RedPlantTree1",
+      "ShrincsGolfCandidate.Match.RedPlantUp",
+      "ShrincsGolfCandidate.S2795.RedOver",
+      "ShrincsGolfCandidate.S2795.RedBillLaw",
+      "ShrincsGolfCandidate.S2795.RedOverLaw",
+      "ShrincsGolfCandidate.Match.RedPlantOver1",
+      "ShrincsGolfCandidate.Match.NumParam",
+      "ShrincsGolfCandidate.Match.NumSheet",
+      "ShrincsGolfCandidate.Match.CodeWSheet",
+      "ShrincsGolfCandidate.Match.CodeWSheetP",
+      "ShrincsGolfCandidate.Match.CodeWSplitDef",
+      "ShrincsGolfCandidate.S2795.PairEC",
+      "ShrincsGolfCandidate.S2795.PathProg",
+      "ShrincsGolfCandidate.S2795.PathRnd",
+      "ShrincsGolfCandidate.S2795.PathSlot",
+      "ShrincsGolfCandidate.S2795.PathCnt",
+      "ShrincsGolfCandidate.S2795.PathOwn",
+      "ShrincsGolfCandidate.S2795.PairR1Def",
+      "ShrincsGolfCandidate.S2795.PairR1Core",
+      "ShrincsGolfCandidate.S2795.PairR0Tools",
+      "ShrincsGolfCandidate.S2795.PairR1Same",
+      "ShrincsGolfCandidate.S2795.PairR1M",
+      "ShrincsGolfCandidate.S2795.PairR1H",
+      "ShrincsGolfCandidate.S2795.PairR0Far",
+      "ShrincsGolfCandidate.S2795.PairR0Def",
+      "ShrincsGolfCandidate.S2795.PairED",
+      "ShrincsGolfCandidate.S2795.PathCode",
+      "ShrincsGolfCandidate.S2795.PathLawN",
+      "ShrincsGolfCandidate.S2795.PathLawK",
+      "ShrincsGolfCandidate.S2795.PathCk",
+      "ShrincsGolfCandidate.S2795.PathOT"
+    ],
+    "exported": [],
+    "source_manifest_sha256": "f844107e7d4da6157d5a9ca0ca240d605e15273e132b46503db871bd59a7781e",
+    "seed_archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
+    "full_certificate": false,
+    "official_verification": false,
+    "stop_reason": null,
+    "targets": [
+      "ShrincsGolfCandidate.Match.SearchAll",
+      "ShrincsGolfCandidate.Match.SignerScan",
+      "ShrincsGolfCandidate.S2795.RedCircuitFts",
+      "ShrincsGolfCandidate.S2795.RedCircuitSign",
+      "ShrincsGolfCandidate.S2795.RedDiscFts",
+      "ShrincsGolfCandidate.S2795.RedDisc",
+      "ShrincsGolfCandidate.S2795.RedDiscUse",
+      "ShrincsGolfCandidate.S2795.RedFts",
+      "ShrincsGolfCandidate.Match.SignerSearch",
+      "ShrincsGolfCandidate.Match.SignerLazy",
+      "ShrincsGolfCandidate.Match.SignerBatch",
+      "ShrincsGolfCandidate.Match.SignerLog",
+      "ShrincsGolfCandidate.Match.Bind2Codec",
+      "ShrincsGolfCandidate.Match.Bind2Wire",
+      "ShrincsGolfCandidate.S2795.RedHt",
+      "ShrincsGolfCandidate.Match.Bind",
+      "ShrincsGolfCandidate.Match.Bind2Ht",
+      "ShrincsGolfCandidate.S2795.CorrectHt",
+      "ShrincsGolfCandidate.Match.SkelCorrTree",
+      "ShrincsGolfCandidate.Match.SkelCorrBits",
+      "ShrincsGolfCandidate.Match.SkelCorrWire",
+      "ShrincsGolfCandidate.S2795.CorrectFts",
+      "ShrincsGolfCandidate.S2795.CorrectSign",
+      "ShrincsGolfCandidate.Match.SkelCorrHt",
+      "ShrincsGolfCandidate.Match.Bind2Fts",
+      "ShrincsGolfCandidate.Match.SkelCorrFts",
+      "ShrincsGolfCandidate.Match.SignerUnsent",
+      "ShrincsGolfCandidate.Match.SkelCorrLay",
+      "ShrincsGolfCandidate.Match.SkelCorrRange",
+      "ShrincsGolfCandidate.Match.Bind2",
+      "ShrincsGolfCandidate.Match.SkelCorrOut",
+      "ShrincsGolfCandidate.Match.Bind2Dec",
+      "ShrincsGolfCandidate.Match.SkelCorrect",
+      "ShrincsGolfCandidate.Match.RedPlantSite1",
+      "ShrincsGolfCandidate.Match.RedPlantTree1",
+      "ShrincsGolfCandidate.Match.RedPlantUp",
+      "ShrincsGolfCandidate.S2795.RedOver",
+      "ShrincsGolfCandidate.S2795.RedBillLaw",
+      "ShrincsGolfCandidate.S2795.RedOverLaw",
+      "ShrincsGolfCandidate.Match.RedPlantOver1",
+      "ShrincsGolfCandidate.Match.NumParam",
+      "ShrincsGolfCandidate.Match.NumSheet",
+      "ShrincsGolfCandidate.Match.CodeWSheet",
+      "ShrincsGolfCandidate.Match.CodeWSheetP",
+      "ShrincsGolfCandidate.Match.CodeWSplitDef",
+      "ShrincsGolfCandidate.S2795.PairEC",
+      "ShrincsGolfCandidate.S2795.PathProg",
+      "ShrincsGolfCandidate.S2795.PathRnd",
+      "ShrincsGolfCandidate.S2795.PathSlot",
+      "ShrincsGolfCandidate.S2795.PathCnt",
+      "ShrincsGolfCandidate.S2795.PathOwn",
+      "ShrincsGolfCandidate.S2795.PairR1Def",
+      "ShrincsGolfCandidate.S2795.PairR1Core",
+      "ShrincsGolfCandidate.S2795.PairR0Tools",
+      "ShrincsGolfCandidate.S2795.PairR1Same",
+      "ShrincsGolfCandidate.S2795.PairR1M",
+      "ShrincsGolfCandidate.S2795.PairR1H",
+      "ShrincsGolfCandidate.S2795.PairR0Far",
+      "ShrincsGolfCandidate.S2795.PairR0Def",
+      "ShrincsGolfCandidate.S2795.PairED",
+      "ShrincsGolfCandidate.S2795.PathCode",
+      "ShrincsGolfCandidate.S2795.PathLawN",
+      "ShrincsGolfCandidate.S2795.PathLawK",
+      "ShrincsGolfCandidate.S2795.PathCk",
+      "ShrincsGolfCandidate.S2795.PathOT",
+      "ShrincsGolfCandidate.S2795.PathOC",
+      "ShrincsGolfCandidate.S2795.PathKin",
+      "ShrincsGolfCandidate.S2795.PathLw",
+      "ShrincsGolfCandidate.S2795.PathChain",
+      "ShrincsGolfCandidate.S2795.PathStart",
+      "ShrincsGolfCandidate.S2795.PathMidGen",
+      "ShrincsGolfCandidate.S2795.PathMidK",
+      "ShrincsGolfCandidate.S2795.PathMid",
+      "ShrincsGolfCandidate.S2795.PathFin",
+      "ShrincsGolfCandidate.Match.CodeWTA",
+      "ShrincsGolfCandidate.Match.CodeWPathG",
+      "ShrincsGolfCandidate.Match.CodeWTB",
+      "ShrincsGolfCandidate.Match.CodeWTC",
+      "ShrincsGolfCandidate.Match.CodeWTP",
+      "ShrincsGolfCandidate.Match.CodeWPathFrac",
+      "ShrincsGolfCandidate.Match.CodeWPathFracTab",
+      "ShrincsGolfCandidate.Match.CodeWPathCut",
+      "ShrincsGolfCandidate.Match.CodeWP0",
+      "ShrincsGolfCandidate.Match.CodeWPFrac0",
+      "ShrincsGolfCandidate.Match.CodeWPFrac1",
+      "ShrincsGolfCandidate.Match.CodeWP17a",
+      "ShrincsGolfCandidate.Match.CodeWP19a",
+      "ShrincsGolfCandidate.Match.CodeWP21a",
+      "ShrincsGolfCandidate.Match.CodeWP22a",
+      "ShrincsGolfCandidate.Match.CodeWP23a0",
+      "ShrincsGolfCandidate.Match.CodeWP23a",
+      "ShrincsGolfCandidate.Match.CodeWP24a0",
+      "ShrincsGolfCandidate.Match.CodeWP24a1",
+      "ShrincsGolfCandidate.Match.CodeWP24ak",
+      "ShrincsGolfCandidate.Match.CodeWP24a2",
+      "ShrincsGolfCandidate.Match.CodeWP24aj",
+      "ShrincsGolfCandidate.Match.CodeWP24a",
+      "ShrincsGolfCandidate.Match.CodeWP25a0",
+      "ShrincsGolfCandidate.Match.CodeWP25a1",
+      "ShrincsGolfCandidate.Match.CodeWP25ak",
+      "ShrincsGolfCandidate.Match.CodeWP25a2",
+      "ShrincsGolfCandidate.Match.CodeWP25aj",
+      "ShrincsGolfCandidate.Match.CodeWP25a",
+      "ShrincsGolfCandidate.Match.CodeWP26a0",
+      "ShrincsGolfCandidate.Match.CodeWP26a1",
+      "ShrincsGolfCandidate.Match.CodeWP26a2",
+      "ShrincsGolfCandidate.Match.CodeWP26ak",
+      "ShrincsGolfCandidate.Match.CodeWP26a3",
+      "ShrincsGolfCandidate.Match.CodeWP26a4",
+      "ShrincsGolfCandidate.Match.CodeWP26aj",
+      "ShrincsGolfCandidate.Match.CodeWP26a",
+      "ShrincsGolfCandidate.Match.CodeWP27a0",
+      "ShrincsGolfCandidate.Match.CodeWP27a1",
+      "ShrincsGolfCandidate.Match.CodeWP27a2",
+      "ShrincsGolfCandidate.Match.CodeWP27ak",
+      "ShrincsGolfCandidate.Match.CodeWP27a3",
+      "ShrincsGolfCandidate.Match.CodeWP27a4",
+      "ShrincsGolfCandidate.Match.CodeWP27aj",
+      "ShrincsGolfCandidate.Match.CodeWP27a",
+      "ShrincsGolfCandidate.Match.CodeWP28a0",
+      "ShrincsGolfCandidate.Match.CodeWP28a1",
+      "ShrincsGolfCandidate.Match.CodeWP28a2",
+      "ShrincsGolfCandidate.Match.CodeWP28a3",
+      "ShrincsGolfCandidate.Match.CodeWP28ak",
+      "ShrincsGolfCandidate.Match.CodeWP28a4",
+      "ShrincsGolfCandidate.Match.CodeWP28a5",
+      "ShrincsGolfCandidate.Match.CodeWP28aj",
+      "ShrincsGolfCandidate.Match.CodeWP28a",
+      "ShrincsGolfCandidate.Match.CodeWPFracA",
+      "ShrincsGolfCandidate.Match.CodeWP17b",
+      "ShrincsGolfCandidate.Match.CodeWP19b",
+      "ShrincsGolfCandidate.Match.CodeWP21b",
+      "ShrincsGolfCandidate.Match.CodeWP22b",
+      "ShrincsGolfCandidate.Match.CodeWP23b0",
+      "ShrincsGolfCandidate.Match.CodeWP23b",
+      "ShrincsGolfCandidate.Match.CodeWP24b0",
+      "ShrincsGolfCandidate.Match.CodeWP24b1",
+      "ShrincsGolfCandidate.Match.CodeWP24bk",
+      "ShrincsGolfCandidate.Match.CodeWP24b2",
+      "ShrincsGolfCandidate.Match.CodeWP24bj",
+      "ShrincsGolfCandidate.Match.CodeWP24b",
+      "ShrincsGolfCandidate.Match.CodeWP25b0",
+      "ShrincsGolfCandidate.Match.CodeWP25b1",
+      "ShrincsGolfCandidate.Match.CodeWP25bk",
+      "ShrincsGolfCandidate.Match.CodeWP25b2",
+      "ShrincsGolfCandidate.Match.CodeWP25bj",
+      "ShrincsGolfCandidate.Match.CodeWP25b",
+      "ShrincsGolfCandidate.Match.CodeWP26b0",
+      "ShrincsGolfCandidate.Match.CodeWP26b1",
+      "ShrincsGolfCandidate.Match.CodeWP26b2",
+      "ShrincsGolfCandidate.Match.CodeWP26bk",
+      "ShrincsGolfCandidate.Match.CodeWP26b3",
+      "ShrincsGolfCandidate.Match.CodeWP26b4",
+      "ShrincsGolfCandidate.Match.CodeWP26bj",
+      "ShrincsGolfCandidate.Match.CodeWP26b",
+      "ShrincsGolfCandidate.Match.CodeWP27b0",
+      "ShrincsGolfCandidate.Match.CodeWP27b1",
+      "ShrincsGolfCandidate.Match.CodeWP27b2",
+      "ShrincsGolfCandidate.Match.CodeWP27bk",
+      "ShrincsGolfCandidate.Match.CodeWP27b3",
+      "ShrincsGolfCandidate.Match.CodeWP27b4",
+      "ShrincsGolfCandidate.Match.CodeWP27bj",
+      "ShrincsGolfCandidate.Match.CodeWP27b",
+      "ShrincsGolfCandidate.Match.CodeWP28b0",
+      "ShrincsGolfCandidate.Match.CodeWP28b1",
+      "ShrincsGolfCandidate.Match.CodeWP28b2",
+      "ShrincsGolfCandidate.Match.CodeWP28b3",
+      "ShrincsGolfCandidate.Match.CodeWP28bk",
+      "ShrincsGolfCandidate.Match.CodeWP28b4",
+      "ShrincsGolfCandidate.Match.CodeWP28b5",
+      "ShrincsGolfCandidate.Match.CodeWP28bj",
+      "ShrincsGolfCandidate.Match.CodeWP28b",
+      "ShrincsGolfCandidate.Match.CodeWPFracB",
+      "ShrincsGolfCandidate.Match.CodeWPathFracAll",
+      "ShrincsGolfCandidate.Match.CodeWSheetSplit",
+      "ShrincsGolfCandidate.Match.NumSec",
+      "ShrincsGolfCandidate.Match.CodeWFireAct",
+      "ShrincsGolfCandidate.Match.CodeWFireSt",
+      "ShrincsGolfCandidate.Match.CodeWFireCount",
+      "ShrincsGolfCandidate.Match.CodeWFireF4",
+      "ShrincsGolfCandidate.Match.CodeWCen",
+      "ShrincsGolfCandidate.Match.CodeWFireY",
+      "ShrincsGolfCandidate.Match.CodeWFireYs",
+      "ShrincsGolfCandidate.Match.CodeWFireR1",
+      "ShrincsGolfCandidate.Match.CodeWFireR1s",
+      "ShrincsGolfCandidate.Match.CodeWFireR0",
+      "ShrincsGolfCandidate.Match.CodeWFireD",
+      "ShrincsGolfCandidate.Match.CodeWFireChain",
+      "ShrincsGolfCandidate.Match.CodeWFireTab",
+      "ShrincsGolfCandidate.Match.CodeWFireNum",
+      "ShrincsGolfCandidate.Match.CodeWLaw",
+      "ShrincsGolfCandidate.Match.CodeWHalf",
+      "ShrincsGolfCandidate.Match.CodeWCovLoad",
+      "ShrincsGolfCandidate.Match.CovLoad",
+      "ShrincsGolfCandidate.Match.CodeWCovGame",
+      "ShrincsGolfCandidate.Match.CovGame",
+      "ShrincsGolfCandidate.Match.CodeWCovValue",
+      "ShrincsGolfCandidate.Match.CovValue",
+      "ShrincsGolfCandidate.Match.CodeWCovSecond",
+      "ShrincsGolfCandidate.Match.CovSecond",
+      "ShrincsGolfCandidate.Match.CodeWCovFire",
+      "ShrincsGolfCandidate.Match.CovFire",
+      "ShrincsGolfCandidate.Match.CodeWCovHalf",
+      "ShrincsGolfCandidate.Match.CovHalf",
+      "ShrincsGolfCandidate.Match.CodeWCovTail",
+      "ShrincsGolfCandidate.Match.CovTail",
+      "ShrincsGolfCandidate.Match.CodeWCovClose",
+      "ShrincsGolfCandidate.Match.CodeWMeanThy",
+      "ShrincsGolfCandidate.Match.CodeWMeanDef",
+      "ShrincsGolfCandidate.Match.CodeWMeanLawH",
+      "ShrincsGolfCandidate.Match.CodeWMeanLawM",
+      "ShrincsGolfCandidate.Match.CodeWMeanLawO",
+      "ShrincsGolfCandidate.Match.CodeWMeanLoad",
+      "ShrincsGolfCandidate.Match.CodeWMeanSplit",
+      "ShrincsGolfCandidate.Match.CodeWMeanA",
+      "ShrincsGolfCandidate.Match.CodeWMeanB",
+      "ShrincsGolfCandidate.Match.CodeWMeanC",
+      "ShrincsGolfCandidate.Match.CodeWMeanD",
+      "ShrincsGolfCandidate.Match.CodeWMeanE",
+      "ShrincsGolfCandidate.Match.CodeWMeanG",
+      "ShrincsGolfCandidate.Match.CodeWMeanH",
+      "ShrincsGolfCandidate.Match.CodeWMeanTables",
+      "ShrincsGolfCandidate.S2795.PairEF",
+      "ShrincsGolfCandidate.S2795.PairEO1",
+      "ShrincsGolfCandidate.S2795.PairEO2",
+      "ShrincsGolfCandidate.S2795.PairEO3",
+      "ShrincsGolfCandidate.S2795.PairET1",
+      "ShrincsGolfCandidate.S2795.PairET2",
+      "ShrincsGolfCandidate.S2795.PairET3",
+      "ShrincsGolfCandidate.S2795.PairET4",
+      "ShrincsGolfCandidate.S2795.PairEL1",
+      "ShrincsGolfCandidate.S2795.PairES1",
+      "ShrincsGolfCandidate.S2795.PairEJ3",
+      "ShrincsGolfCandidate.S2795.PairES2",
+      "ShrincsGolfCandidate.S2795.PairEL2",
+      "ShrincsGolfCandidate.S2795.PairEL3",
+      "ShrincsGolfCandidate.S2795.PairEL4",
+      "ShrincsGolfCandidate.S2795.PairEJ1",
+      "ShrincsGolfCandidate.S2795.PairEJ2",
+      "ShrincsGolfCandidate.S2795.PairEJ4",
+      "ShrincsGolfCandidate.S2795.PairEJ5",
+      "ShrincsGolfCandidate.S2795.PairEAll",
+      "ShrincsGolfCandidate.S2795.PairKPs",
+      "ShrincsGolfCandidate.S2795.PairKPk",
+      "ShrincsGolfCandidate.S2795.PairKGen",
+      "ShrincsGolfCandidate.S2795.PairKProg",
+      "ShrincsGolfCandidate.S2795.PairKPrg2",
+      "ShrincsGolfCandidate.S2795.PairProgB",
+      "ShrincsGolfCandidate.S2795.PairM2Prog",
+      "ShrincsGolfCandidate.S2795.PairM2Sound",
+      "ShrincsGolfCandidate.S2795.PairM1Prog",
+      "ShrincsGolfCandidate.S2795.PairM1Sound",
+      "ShrincsGolfCandidate.S2795.PairMDef",
+      "ShrincsGolfCandidate.S2795.PairMStep",
+      "ShrincsGolfCandidate.S2795.PairMProg",
+      "ShrincsGolfCandidate.S2795.PairMCtr",
+      "ShrincsGolfCandidate.S2795.PairMCtv",
+      "ShrincsGolfCandidate.S2795.PairMLoc",
+      "ShrincsGolfCandidate.S2795.PairMSound",
+      "ShrincsGolfCandidate.S2795.PairMFin",
+      "ShrincsGolfCandidate.S2795.PairChain",
+      "ShrincsGolfCandidate.S2795.PairKRun",
+      "ShrincsGolfCandidate.S2795.PairKLa",
+      "ShrincsGolfCandidate.S2795.PairKLb",
+      "ShrincsGolfCandidate.S2795.PairKLs",
+      "ShrincsGolfCandidate.S2795.PairKLt",
+      "ShrincsGolfCandidate.S2795.PairGen",
+      "ShrincsGolfCandidate.S2795.PairKT",
+      "ShrincsGolfCandidate.S2795.PairKLk",
+      "ShrincsGolfCandidate.S2795.PairKTb",
+      "ShrincsGolfCandidate.S2795.PairKVd",
+      "ShrincsGolfCandidate.S2795.PairR0Own",
+      "ShrincsGolfCandidate.S2795.PairR0Grp",
+      "ShrincsGolfCandidate.S2795.PairR0Cell",
+      "ShrincsGolfCandidate.S2795.PairR0Two",
+      "ShrincsGolfCandidate.S2795.PairR0Main",
+      "ShrincsGolfCandidate.S2795.PairR0Fin",
+      "ShrincsGolfCandidate.S2795.PairR1D",
+      "ShrincsGolfCandidate.S2795.PairR0Chain",
+      "ShrincsGolfCandidate.S2795.PairR0Load",
+      "ShrincsGolfCandidate.S2795.PairLinkA",
+      "ShrincsGolfCandidate.S2795.PairKSa",
+      "ShrincsGolfCandidate.S2795.PairKSb",
+      "ShrincsGolfCandidate.S2795.PairKVa",
+      "ShrincsGolfCandidate.S2795.PairKSc",
+      "ShrincsGolfCandidate.S2795.PairKZa",
+      "ShrincsGolfCandidate.S2795.PairKStA",
+      "ShrincsGolfCandidate.S2795.PairKRa",
+      "ShrincsGolfCandidate.S2795.PairKRb",
+      "ShrincsGolfCandidate.S2795.PairKRc",
+      "ShrincsGolfCandidate.S2795.PairKVb",
+      "ShrincsGolfCandidate.S2795.PairKVc",
+      "ShrincsGolfCandidate.S2795.PairKVe",
+      "ShrincsGolfCandidate.S2795.PairKZb",
+      "ShrincsGolfCandidate.S2795.PairKZc",
+      "ShrincsGolfCandidate.S2795.PairKZd",
+      "ShrincsGolfCandidate.S2795.PairKZe",
+      "ShrincsGolfCandidate.S2795.PairKZf",
+      "ShrincsGolfCandidate.S2795.PairLinkB",
+      "ShrincsGolfCandidate.S2795.PairKCtA",
+      "ShrincsGolfCandidate.S2795.PairLastInv",
+      "ShrincsGolfCandidate.Match.CodeWTD",
+      "ShrincsGolfCandidate.S2795.PairSQ",
+      "ShrincsGolfCandidate.S2795.PairK2Gen",
+      "ShrincsGolfCandidate.S2795.PairTSGen",
+      "ShrincsGolfCandidate.S2795.PairTS",
+      "ShrincsGolfCandidate.S2795.PairK2Law",
+      "ShrincsGolfCandidate.S2795.PairK2Tab",
+      "ShrincsGolfCandidate.S2795.PairLoc",
+      "ShrincsGolfCandidate.Match.CodeWPair0",
+      "ShrincsGolfCandidate.S2795.PairKDLaw",
+      "ShrincsGolfCandidate.S2795.PairKDProg",
+      "ShrincsGolfCandidate.S2795.PairKDSound",
+      "ShrincsGolfCandidate.S2795.PairTSLaw",
+      "ShrincsGolfCandidate.S2795.PairTSCnt",
+      "ShrincsGolfCandidate.S2795.PairTSProg",
+      "ShrincsGolfCandidate.S2795.PairTSSnd",
+      "ShrincsGolfCandidate.S2795.PairTSCf",
+      "ShrincsGolfCandidate.S2795.PairTSVal",
+      "ShrincsGolfCandidate.S2795.PairTSOk",
+      "ShrincsGolfCandidate.S2795.PairKSLaw",
+      "ShrincsGolfCandidate.S2795.PairKSProg",
+      "ShrincsGolfCandidate.S2795.PairKSSound",
+      "ShrincsGolfCandidate.S2795.PairKSRoot",
+      "ShrincsGolfCandidate.S2795.PairTJLaw",
+      "ShrincsGolfCandidate.S2795.PairTJProg",
+      "ShrincsGolfCandidate.S2795.PairTJSound",
+      "ShrincsGolfCandidate.Match.CodeWTE",
+      "ShrincsGolfCandidate.Match.CodeWTF",
+      "ShrincsGolfCandidate.S2795.PairKSGen",
+      "ShrincsGolfCandidate.S2795.PairKS",
+      "ShrincsGolfCandidate.Match.CodeWTG",
+      "ShrincsGolfCandidate.Match.CodeWLocA",
+      "ShrincsGolfCandidate.Match.CodeWLocB",
+      "ShrincsGolfCandidate.Match.CodeWLocC",
+      "ShrincsGolfCandidate.Match.CodeWLocD",
+      "ShrincsGolfCandidate.Match.CodeWLocE",
+      "ShrincsGolfCandidate.Match.CodeWLocF",
+      "ShrincsGolfCandidate.Match.CodeWTL",
+      "ShrincsGolfCandidate.Match.CodeWTQ",
+      "ShrincsGolfCandidate.S2795.PairSmall",
+      "ShrincsGolfCandidate.Match.CodeWSmall",
+      "ShrincsGolfCandidate.S2795.PairCk",
+      "ShrincsGolfCandidate.Match.CodeWL2",
+      "ShrincsGolfCandidate.Match.CodeWL2c0",
+      "ShrincsGolfCandidate.Match.CodeWL10c0",
+      "ShrincsGolfCandidate.Match.CodeWL14c0",
+      "ShrincsGolfCandidate.Match.CodeWL18",
+      "ShrincsGolfCandidate.Match.CodeWL18c0",
+      "ShrincsGolfCandidate.Match.CodeWL18c1",
+      "ShrincsGolfCandidate.Match.CodeWL19",
+      "ShrincsGolfCandidate.Match.CodeWL19c0",
+      "ShrincsGolfCandidate.Match.CodeWL19c1",
+      "ShrincsGolfCandidate.Match.CodeWL20",
+      "ShrincsGolfCandidate.Match.CodeWL20c0",
+      "ShrincsGolfCandidate.Match.CodeWL20c1",
+      "ShrincsGolfCandidate.Match.CodeWL21",
+      "ShrincsGolfCandidate.Match.CodeWL21c0",
+      "ShrincsGolfCandidate.Match.CodeWL21c1",
+      "ShrincsGolfCandidate.Match.CodeWL22",
+      "ShrincsGolfCandidate.Match.CodeWL22c0",
+      "ShrincsGolfCandidate.Match.CodeWL22c1",
+      "ShrincsGolfCandidate.Match.CodeWL23",
+      "ShrincsGolfCandidate.Match.CodeWL23c0",
+      "ShrincsGolfCandidate.Match.CodeWL23c1",
+      "ShrincsGolfCandidate.Match.CodeWL24",
+      "ShrincsGolfCandidate.Match.CodeWL24c0",
+      "ShrincsGolfCandidate.Match.CodeWL24c1",
+      "ShrincsGolfCandidate.Match.CodeWL24c2",
+      "ShrincsGolfCandidate.Match.CodeWL25",
+      "ShrincsGolfCandidate.Match.CodeWL25c0",
+      "ShrincsGolfCandidate.Match.CodeWL25c1",
+      "ShrincsGolfCandidate.Match.CodeWL25c2",
+      "ShrincsGolfCandidate.Match.CodeWL26",
+      "ShrincsGolfCandidate.Match.CodeWL26c0",
+      "ShrincsGolfCandidate.Match.CodeWL26c1",
+      "ShrincsGolfCandidate.Match.CodeWL26c2",
+      "ShrincsGolfCandidate.Match.CodeWL27",
+      "ShrincsGolfCandidate.Match.CodeWL27c0",
+      "ShrincsGolfCandidate.Match.CodeWL27c1",
+      "ShrincsGolfCandidate.Match.CodeWL27c2",
+      "ShrincsGolfCandidate.Match.CodeWL27c3",
+      "ShrincsGolfCandidate.Match.CodeWL28",
+      "ShrincsGolfCandidate.Match.CodeWL28c0",
+      "ShrincsGolfCandidate.Match.CodeWL28c1",
+      "ShrincsGolfCandidate.Match.CodeWL28c2",
+      "ShrincsGolfCandidate.Match.CodeWL28c3",
+      "ShrincsGolfCandidate.Match.CodeWS2",
+      "ShrincsGolfCandidate.Match.CodeWMid",
+      "ShrincsGolfCandidate.Match.CodeWTR",
+      "ShrincsGolfCandidate.S2795.PairKCut",
+      "ShrincsGolfCandidate.Match.CodeWQ2",
+      "ShrincsGolfCandidate.Match.CodeWQ9",
+      "ShrincsGolfCandidate.Match.CodeWQ13",
+      "ShrincsGolfCandidate.Match.CodeWQ16",
+      "ShrincsGolfCandidate.Match.CodeWQ18",
+      "ShrincsGolfCandidate.Match.CodeWQ20",
+      "ShrincsGolfCandidate.Match.CodeWQ21",
+      "ShrincsGolfCandidate.Match.CodeWQ21a",
+      "ShrincsGolfCandidate.Match.CodeWQ21c",
+      "ShrincsGolfCandidate.Match.CodeWQ22",
+      "ShrincsGolfCandidate.Match.CodeWQ22a",
+      "ShrincsGolfCandidate.Match.CodeWQ22c",
+      "ShrincsGolfCandidate.Match.CodeWQ23",
+      "ShrincsGolfCandidate.Match.CodeWQ23a",
+      "ShrincsGolfCandidate.Match.CodeWQ23c",
+      "ShrincsGolfCandidate.Match.CodeWQ24",
+      "ShrincsGolfCandidate.Match.CodeWQ24a",
+      "ShrincsGolfCandidate.Match.CodeWQ24c",
+      "ShrincsGolfCandidate.Match.CodeWQ25",
+      "ShrincsGolfCandidate.Match.CodeWQ25a",
+      "ShrincsGolfCandidate.Match.CodeWQ25b",
+      "ShrincsGolfCandidate.Match.CodeWQ25c",
+      "ShrincsGolfCandidate.Match.CodeWQ25d",
+      "ShrincsGolfCandidate.Match.CodeWQ25e",
+      "ShrincsGolfCandidate.Match.CodeWQ26",
+      "ShrincsGolfCandidate.Match.CodeWQ26a",
+      "ShrincsGolfCandidate.Match.CodeWQ26b",
+      "ShrincsGolfCandidate.Match.CodeWQ26c",
+      "ShrincsGolfCandidate.Match.CodeWQ26d",
+      "ShrincsGolfCandidate.Match.CodeWQ26e",
+      "ShrincsGolfCandidate.Match.CodeWQ27",
+      "ShrincsGolfCandidate.Match.CodeWQ27a",
+      "ShrincsGolfCandidate.Match.CodeWQ27b",
+      "ShrincsGolfCandidate.Match.CodeWQ27c",
+      "ShrincsGolfCandidate.Match.CodeWQ27d",
+      "ShrincsGolfCandidate.Match.CodeWQ27e",
+      "ShrincsGolfCandidate.Match.CodeWQ28",
+      "ShrincsGolfCandidate.Match.CodeWQ28a",
+      "ShrincsGolfCandidate.Match.CodeWQ28b",
+      "ShrincsGolfCandidate.Match.CodeWQ28c",
+      "ShrincsGolfCandidate.Match.CodeWQ28d",
+      "ShrincsGolfCandidate.Match.CodeWQ28e",
+      "ShrincsGolfCandidate.Match.CodeWPairAll",
+      "ShrincsGolfCandidate.Match.CodeWSplitLo",
+      "ShrincsGolfCandidate.Match.CodeWSplitThy",
+      "ShrincsGolfCandidate.Match.CodeWSB13_16",
+      "ShrincsGolfCandidate.Match.CodeWSB17_23",
+      "ShrincsGolfCandidate.Match.CodeWSB24",
+      "ShrincsGolfCandidate.Match.CodeWSB25",
+      "ShrincsGolfCandidate.Match.CodeWSB26",
+      "ShrincsGolfCandidate.Match.CodeWSB27",
+      "ShrincsGolfCandidate.Match.CodeWSB28",
+      "ShrincsGolfCandidate.Match.CodeWS2L",
+      "ShrincsGolfCandidate.Match.CodeWSL13_16",
+      "ShrincsGolfCandidate.Match.CodeWSL17_19",
+      "ShrincsGolfCandidate.Match.CodeWSL20_22",
+      "ShrincsGolfCandidate.Match.CodeWSL23",
+      "ShrincsGolfCandidate.Match.CodeWSL24",
+      "ShrincsGolfCandidate.Match.CodeWSL25",
+      "ShrincsGolfCandidate.Match.CodeWSL26",
+      "ShrincsGolfCandidate.Match.CodeWSL27",
+      "ShrincsGolfCandidate.Match.CodeWSL28",
+      "ShrincsGolfCandidate.Match.CodeWSplitAll",
+      "ShrincsGolfCandidate.Match.CodeWTables",
+      "ShrincsGolfCandidate.Match.CodeWBill",
+      "ShrincsGolfCandidate.Match.CovClose",
+      "ShrincsGolfCandidate.Match.RedBillLaw1",
+      "ShrincsGolfCandidate.S2795.RedHtLayer",
+      "ShrincsGolfCandidate.S2795.RedFtsStrike",
+      "ShrincsGolfCandidate.S2795.RedHtMain",
+      "ShrincsGolfCandidate.Match.RedBillDet1",
+      "ShrincsGolfCandidate.Match.RedPkA",
+      "ShrincsGolfCandidate.Match.RedPlantSite2",
+      "ShrincsGolfCandidate.Match.RedPkB1",
+      "ShrincsGolfCandidate.Match.RedPkB2",
+      "ShrincsGolfCandidate.Match.RedPkB3",
+      "ShrincsGolfCandidate.Match.RedPkB4",
+      "ShrincsGolfCandidate.Match.RedPkC",
+      "ShrincsGolfCandidate.Match.RedPlantTree2",
+      "ShrincsGolfCandidate.Match.Unsent4",
+      "ShrincsGolfCandidate.Match.UnsentPlantCalls",
+      "ShrincsGolfCandidate.Match.UnsentPlantUp",
+      "ShrincsGolfCandidate.Match.RedPlantUp2",
+      "ShrincsGolfCandidate.Match.RedPkC2",
+      "ShrincsGolfCandidate.Match.NumPrime",
+      "ShrincsGolfCandidate.Match.RedPkD2",
+      "ShrincsGolfCandidate.Match.RedPlantOver2",
+      "ShrincsGolfCandidate.Match.RedPkEDisc",
+      "ShrincsGolfCandidate.Match.RedBillLaw2",
+      "ShrincsGolfCandidate.Match.RedPkKBill",
+      "ShrincsGolfCandidate.Match.RedBillDet2",
+      "ShrincsGolfCandidate.Match.RedPkLink",
+      "ShrincsGolfCandidate.Match.RedPlantOver3",
+      "ShrincsGolfCandidate.Match.RedPkFCalls",
+      "ShrincsGolfCandidate.Match.UnsentBill1",
+      "ShrincsGolfCandidate.Match.SignerModel",
+      "ShrincsGolfCandidate.Match.SignerRand",
+      "ShrincsGolfCandidate.Match.UnsentLeak1",
+      "ShrincsGolfCandidate.Match.SearchNum",
+      "ShrincsGolfCandidate.Match.SearchCaps",
+      "ShrincsGolfCandidate.Match.SignerCaps",
+      "ShrincsGolfCandidate.S2795.BudFPr",
+      "ShrincsGolfCandidate.Match.RedPkI1",
+      "ShrincsGolfCandidate.Match.UnsentLeak2",
+      "ShrincsGolfCandidate.Match.UnsentLeakNum",
+      "ShrincsGolfCandidate.Match.BudCount",
+      "ShrincsGolfCandidate.Match.BudCode",
+      "ShrincsGolfCandidate.Match.UnsentLeak3",
+      "ShrincsGolfCandidate.Match.RedPkELaw",
+      "ShrincsGolfCandidate.Match.RedPkESite",
+      "ShrincsGolfCandidate.Match.UnsentBill2",
+      "ShrincsGolfCandidate.Match.UnsentLeak4",
+      "ShrincsGolfCandidate.Match.Unsent0Num",
+      "ShrincsGolfCandidate.Match.RedPkD",
+      "ShrincsGolfCandidate.Match.UnsentPlantEval",
+      "ShrincsGolfCandidate.Match.UnsentSignBase",
+      "ShrincsGolfCandidate.Match.UnsentSignFts",
+      "ShrincsGolfCandidate.Match.UnsentSignTree",
+      "ShrincsGolfCandidate.S2795.BudFPat",
+      "ShrincsGolfCandidate.S2795.BudFLeaf",
+      "ShrincsGolfCandidate.S2795.BudFTab",
+      "ShrincsGolfCandidate.Match.UnsentFail",
+      "ShrincsGolfCandidate.Match.Unsent0Law",
+      "ShrincsGolfCandidate.Match.UnsentLeak5",
+      "ShrincsGolfCandidate.Match.RedPkFPrice",
+      "ShrincsGolfCandidate.Match.RedBillLaw3",
+      "ShrincsGolfCandidate.Match.RedPkI",
+      "ShrincsGolfCandidate.Match.RedPkKFloor",
+      "ShrincsGolfCandidate.Match.RedPkK",
+      "ShrincsGolfCandidate.Match.RedBillDet3",
+      "ShrincsGolfCandidate.Match.RedPlantOver4",
+      "ShrincsGolfCandidate.Match.RedPkEPot",
+      "ShrincsGolfCandidate.Match.RedBillLaw4",
+      "ShrincsGolfCandidate.Match.RedPkHTree",
+      "ShrincsGolfCandidate.Match.UnsentBind",
+      "ShrincsGolfCandidate.Match.RedPkGCalls",
+      "ShrincsGolfCandidate.Match.UnsentGame",
+      "ShrincsGolfCandidate.Match.RedPkGAns",
+      "ShrincsGolfCandidate.Match.RedPkGSig",
+      "ShrincsGolfCandidate.Match.RedBillDet5",
+      "ShrincsGolfCandidate.Match.RedPkJRun",
+      "ShrincsGolfCandidate.Match.RedBillDet6",
+      "ShrincsGolfCandidate.Match.UnsentCapPat",
+      "ShrincsGolfCandidate.Match.BudDig",
+      "ShrincsGolfCandidate.Match.UnsentCapTab",
+      "ShrincsGolfCandidate.Match.UnsentSign",
+      "ShrincsGolfCandidate.Match.UnsentCapSign",
+      "ShrincsGolfCandidate.S2795.BudVCost",
+      "ShrincsGolfCandidate.S2795.BudVLayer",
+      "ShrincsGolfCandidate.S2795.BudVSign",
+      "ShrincsGolfCandidate.S2795.RedSign",
+      "ShrincsGolfCandidate.S2795.RedSignRun",
+      "ShrincsGolfCandidate.S2795.BudFRun",
+      "ShrincsGolfCandidate.S2795.BudF",
+      "ShrincsGolfCandidate.S2795.CorrectWire",
+      "ShrincsGolfCandidate.S2795.CorrectProof",
+      "ShrincsGolfCandidate.S2795.Correct",
+      "ShrincsGolfCandidate.S2795.Budgets",
+      "ShrincsGolfCandidate.S2795.RedSignSent",
+      "ShrincsGolfCandidate.S2795.RedBillSite",
+      "ShrincsGolfCandidate.M167_2832.RepeatCore",
+      "ShrincsGolfCandidate.S2795.RedBillRep",
+      "ShrincsGolfCandidate.S2795.RedDetFact",
+      "ShrincsGolfCandidate.S2795.RedDetDef",
+      "ShrincsGolfCandidate.S2795.RedSignPlant",
+      "ShrincsGolfCandidate.S2795.RedDetCall",
+      "ShrincsGolfCandidate.S2795.RedDetRun",
+      "ShrincsGolfCandidate.S2795.RedDetStep",
+      "ShrincsGolfCandidate.S2795.RedHtBill",
+      "ShrincsGolfCandidate.S2795.RedSignHt",
+      "ShrincsGolfCandidate.S2795.RedDetWin",
+      "ShrincsGolfCandidate.S2795.RedDetMain",
+      "ShrincsGolfCandidate.Match.UnsentCap",
+      "ShrincsGolfCandidate.Match.RedBillDet7",
+      "ShrincsGolfCandidate.Match.RedPkJStep",
+      "ShrincsGolfCandidate.Match.RedPkJMain",
+      "ShrincsGolfCandidate.Match.RedPkJReal",
+      "ShrincsGolfCandidate.Match.RedBillDet9",
+      "ShrincsGolfCandidate.S2795.RedProjEager",
+      "ShrincsGolfCandidate.S2795.RedProjEagerInv",
+      "ShrincsGolfCandidate.S2795.RedProjGen",
+      "ShrincsGolfCandidate.S2795.RedProjKey",
+      "ShrincsGolfCandidate.S2795.RedProjRun",
+      "ShrincsGolfCandidate.S2795.RedProjGame",
+      "ShrincsGolfCandidate.S2795.RedProjHalf",
+      "ShrincsGolfCandidate.S2795.RedFail",
+      "ShrincsGolfCandidate.S2795.RedProjMain",
+      "ShrincsGolfCandidate.Match.RedPkJKey",
+      "ShrincsGolfCandidate.Match.RedPkJProj",
+      "ShrincsGolfCandidate.Match.RedPkJFail",
+      "ShrincsGolfCandidate.Match.RedPkJBill",
+      "ShrincsGolfCandidate.Match.RedBillDet10",
+      "ShrincsGolfCandidate.Match.RedMain",
+      "ShrincsGolfCandidate.Match.SkelTop",
+      "ShrincsGolfCandidate.Match.BudHard",
+      "ShrincsGolfCandidate.Match.UnsentBudCost",
+      "ShrincsGolfCandidate.Match.UnsentBudFail",
+      "ShrincsGolfCandidate.Match.NumMoment",
+      "ShrincsGolfCandidate.Match.UnsentBudGen",
+      "ShrincsGolfCandidate.Match.Next60Num",
+      "ShrincsGolfCandidate.Match.UnsentBud60Sheet",
+      "ShrincsGolfCandidate.Match.UnsentBud60Gen",
+      "ShrincsGolfCandidate.Match.UnsentBud60Layer",
+      "ShrincsGolfCandidate.Match.UnsentBud60Sign",
+      "ShrincsGolfCandidate.Match.PairLaw",
+      "ShrincsGolfCandidate.Match.PairEval",
+      "ShrincsGolfCandidate.Match.PairTab",
+      "ShrincsGolfCandidate.Match.PairStop",
+      "ShrincsGolfCandidate.Match.PairUse",
+      "ShrincsGolfCandidate.Match.CostEval",
+      "ShrincsGolfCandidate.Match.CostSound",
+      "ShrincsGolfCandidate.Match.CostLevel",
+      "ShrincsGolfCandidate.Match.CostRoot",
+      "ShrincsGolfCandidate.Match.UnsentTab1",
+      "ShrincsGolfCandidate.Match.Unsent60Tab1",
+      "ShrincsGolfCandidate.Match.Unsent60Tab2",
+      "ShrincsGolfCandidate.Match.UnsentTab60",
+      "ShrincsGolfCandidate.Match.Unsent3",
+      "ShrincsGolfCandidate.Match.UnsentBudJoint",
+      "ShrincsGolfCandidate.Match.UnsentTab2",
+      "ShrincsGolfCandidate.Match.CostSearch",
+      "ShrincsGolfCandidate.Match.Unsent60Cost",
+      "ShrincsGolfCandidate.Match.UnsentBud60Main",
+      "ShrincsGolfCandidate.Match.UnsentBudMain",
+      "ShrincsGolfCandidate.Match.SearchP1",
+      "ShrincsGolfCandidate.Match.SearchP2",
+      "ShrincsGolfCandidate.Match.SearchP3",
+      "ShrincsGolfCandidate.Match.SearchP4",
+      "ShrincsGolfCandidate.Match.SearchP5",
+      "ShrincsGolfCandidate.Match.UnsentProg",
+      "ShrincsGolfCandidate.Match.UnsentProgCost",
+      "ShrincsGolfCandidate.Match.UnsentAgain",
+      "ShrincsGolfCandidate.Match.TopP"
+    ],
+    "seed_normal_lake_validated": true
+  },
+  "source_manifest_sha256": "f844107e7d4da6157d5a9ca0ca240d605e15273e132b46503db871bd59a7781e",
+  "traces_modified": false,
+  "private_engine_included": false,
+  "redistribution_notices": [
+    {
+      "path": "LICENSE",
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    }
+  ],
+  "attribution_plan_sha256": "7d54d6e29d9f6005855a69ed378240bb194c977b22f3920adf71a79c9e312c05",
+  "archive_sha256": "085b6068104e3071c5e1f7ee8127bbe4ebc845ec07e3e4e127e5027322bc0549",
+  "archive_bytes": 28179204
+}

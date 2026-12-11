@@ -1,0 +1,11 @@
+{
+  "kind": "CURRENT_NATIVE_PLAN_CLARIFICATION_WITH_ORIGINAL_SEED_PRESERVED",
+  "before_sha256": "a9aee6489cb5e767643916cdb232a8f0285441b469360c07ba79fbb9e4a5e607",
+  "current_sha256": "7f201ac8ac811133abd9fed672be8cc50e50b93795700882ce7451857eaae27d",
+  "change": "Clarifies that every unlocker remains common-owned; native build allowlist stays exactly107.",
+  "original_seed_archive_sha256": "6f518fdc2d9446f435c8ed8436ce9712d65d0da574781ed842176485742fae21",
+  "original_seed_archive_modified": false,
+  "seed_embedded_plan_is_historical_packaging_snapshot": true,
+  "current_runner_request_is_authoritative": true,
+  "sources_artifacts_traces_changed": false
+}

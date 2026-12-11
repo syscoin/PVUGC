@@ -1,0 +1,88 @@
+{
+  "source": "run_public_common.py",
+  "source_sha256": "e7077ed67ff81a444cf47d323729b592db4d0246cdd6c8e4f46d3f916c3a69a6",
+  "destination_sha256": "f84994f2a9a1538c50e2e1e3fdb2e914e60e6f83dd29c3f57c1ca1d847de67d5",
+  "functions": [
+    {
+      "function": "sha",
+      "sha256": "76c73ff0ba087765e4b76c22227ec0163bd4283d4909a92ccd70b9687723c396",
+      "source_lines": [
+        29,
+        30
+      ]
+    },
+    {
+      "function": "assert_trusted",
+      "sha256": "ec636a543a0f31165f5261ef9b3029f2916fee65ae0f872149b79a96f6e394a4",
+      "source_lines": [
+        32,
+        48
+      ]
+    },
+    {
+      "function": "sources_unchanged",
+      "sha256": "80aad7d2bd9bb64eeec0e81601afd5bb7b536c5eab580010697c4eb15e4ce8e1",
+      "source_lines": [
+        75,
+        76
+      ]
+    },
+    {
+      "function": "clean_env",
+      "sha256": "a8a428675dd51d43cff8eec74f605083d4f848142e9551d7d3192f2d917d4ed2",
+      "source_lines": [
+        84,
+        86
+      ]
+    },
+    {
+      "function": "group_live",
+      "sha256": "b3883e3334e456dc42a16209d9b782d15e99f91195e4358ce73c8a2f720a2335",
+      "source_lines": [
+        87,
+        93
+      ]
+    },
+    {
+      "function": "stop_group",
+      "sha256": "17c679ee03f91aa63d009951b24229ad19099e864355148a27992b3586e24c04",
+      "source_lines": [
+        94,
+        101
+      ]
+    },
+    {
+      "function": "run_guarded",
+      "sha256": "a1657ee46421b0b6ba04c78300b76dddcf0e1723280a2c2595c0a229935e5146",
+      "source_lines": [
+        102,
+        130
+      ]
+    },
+    {
+      "function": "roots_for_imports",
+      "sha256": "85d69a6c637f20bae0d4bacd061065f6749c3b87bd80f063dfb3dc0b88a2ad78",
+      "source_lines": [
+        131,
+        132
+      ]
+    },
+    {
+      "function": "external_inventory",
+      "sha256": "1f13caa9174970c994ac206bb083a8dc5919b28c5aba7b02884239286200bb88",
+      "source_lines": [
+        133,
+        142
+      ]
+    },
+    {
+      "function": "module_record",
+      "sha256": "f54afa287ff37b08106495e40a6d3a6b45bb8d8b2f900cc44920737bb539a080",
+      "source_lines": [
+        176,
+        191
+      ]
+    }
+  ],
+  "all_selected_function_bodies_byte_identical": true
+}

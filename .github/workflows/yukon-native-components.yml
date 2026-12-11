@@ -1,0 +1,939 @@
+name: Prebuild Yukon derivative native proof components
+
+on:
+  push:
+    branches:
+      - ci/yukon-r42-verify-20261210
+    paths:
+      - .github/workflows/yukon-native-components.yml
+      - research/yukon-stateless/ci/r50-native/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: yukon-native809-guestv4-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  native:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 360
+    env:
+      PACKAGE: ${{ github.workspace }}/research-checkout/research/yukon-stateless/ci/r50-native
+      COMMON_PACKAGE: ${{ github.workspace }}/research-checkout/research/yukon-stateless/ci/r50-common
+      EVIDENCE: ${{ github.workspace }}/native-evidence
+      PROJECT: /srv/sig-benchmark
+    steps:
+      - name: Check out the reviewed native component instructions
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: research-checkout
+          persist-credentials: false
+      - name: Check out the unchanged trusted contract
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+          path: contract
+          persist-credentials: false
+      - name: Check out the exact public809 source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 54398711633e6cc4ed9c821c6c32f5474100f076
+          path: public-source
+          persist-credentials: false
+      - name: Restore previously saved trusted dependencies
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/trusted.tar.zst
+          key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+          fail-on-cache-miss: true
+      - name: Prepare the existing trusted cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$EVIDENCE"
+          uname -a > "$EVIDENCE/host.txt"
+          free -m >> "$EVIDENCE/host.txt"
+          df -h / >> "$EVIDENCE/host.txt"
+          test -f .cache/trusted.tar.zst
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends zstd python3-zstandard
+          sudo cp -a contract "$PROJECT"
+          sudo tar --zstd -xf .cache/trusted.tar.zst -C /srv
+          sudo chown -R "$(id -u):$(id -g)" /srv/sig "$PROJECT"
+          python3 -m py_compile "$PACKAGE/run_native_proofs.py" "$PACKAGE/fetch_common_inputs.py"
+          test "$(git -C "$PROJECT" rev-parse HEAD)" = 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+          git -C "$PROJECT" diff --exit-code HEAD
+      - name: Fetch exact public checkpoint01 in a separate trusted metadata step
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 "$PACKAGE/fetch_common_inputs.py" --phase initial             --package "$PACKAGE" --evidence "$EVIDENCE" --timeout-seconds 900
+      - name: Validate derivative source and all312 authentic seed modules
+        id: prepare
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 "$PACKAGE/run_native_proofs.py" prepare             --package "$PACKAGE" --common-package "$COMMON_PACKAGE"             --project "$PROJECT" --evidence "$EVIDENCE"             --public-source "$GITHUB_WORKSPACE/public-source"
+      - name: Build native phase1-01
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-01 outputs
+        id: freeze_phase1_01
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-01 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-01
+        id: upload_phase1_01
+        if: ${{ always() && steps.freeze_phase1_01.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-01-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-01
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-01
+        if: ${{ always() && steps.upload_phase1_01.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-01 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-02
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-02 outputs
+        id: freeze_phase1_02
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-02 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-02
+        id: upload_phase1_02
+        if: ${{ always() && steps.freeze_phase1_02.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-02-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-02
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-02
+        if: ${{ always() && steps.upload_phase1_02.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-02 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-03
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-03 outputs
+        id: freeze_phase1_03
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-03 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-03
+        id: upload_phase1_03
+        if: ${{ always() && steps.freeze_phase1_03.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-03-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-03
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-03
+        if: ${{ always() && steps.upload_phase1_03.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-03 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-04
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-04 outputs
+        id: freeze_phase1_04
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-04 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-04
+        id: upload_phase1_04
+        if: ${{ always() && steps.freeze_phase1_04.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-04-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-04
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-04
+        if: ${{ always() && steps.upload_phase1_04.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-04 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-05
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-05 outputs
+        id: freeze_phase1_05
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-05 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-05
+        id: upload_phase1_05
+        if: ${{ always() && steps.freeze_phase1_05.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-05-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-05
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-05
+        if: ${{ always() && steps.upload_phase1_05.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-05 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-06
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-06 outputs
+        id: freeze_phase1_06
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-06 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-06
+        id: upload_phase1_06
+        if: ${{ always() && steps.freeze_phase1_06.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-06-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-06
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-06
+        if: ${{ always() && steps.upload_phase1_06.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-06 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-07
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-07 outputs
+        id: freeze_phase1_07
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-07 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-07
+        id: upload_phase1_07
+        if: ${{ always() && steps.freeze_phase1_07.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-07-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-07
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-07
+        if: ${{ always() && steps.upload_phase1_07.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-07 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-08
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-08 outputs
+        id: freeze_phase1_08
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-08 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-08
+        id: upload_phase1_08
+        if: ${{ always() && steps.freeze_phase1_08.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-08-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-08
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-08
+        if: ${{ always() && steps.upload_phase1_08.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-08 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-09
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-09 outputs
+        id: freeze_phase1_09
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-09 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-09
+        id: upload_phase1_09
+        if: ${{ always() && steps.freeze_phase1_09.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-09-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-09
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-09
+        if: ${{ always() && steps.upload_phase1_09.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-09 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-10
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-10 outputs
+        id: freeze_phase1_10
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-10 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-10
+        id: upload_phase1_10
+        if: ${{ always() && steps.freeze_phase1_10.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-10-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-10
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-10
+        if: ${{ always() && steps.upload_phase1_10.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-10 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-11
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-11 outputs
+        id: freeze_phase1_11
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-11 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-11
+        id: upload_phase1_11
+        if: ${{ always() && steps.freeze_phase1_11.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-11-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-11
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-11
+        if: ${{ always() && steps.upload_phase1_11.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-11 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase1-12
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase1 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase1-12 outputs
+        id: freeze_phase1_12
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase1-12 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase1-12
+        id: upload_phase1_12
+        if: ${{ always() && steps.freeze_phase1_12.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase1-12-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase1-12
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase1-12
+        if: ${{ always() && steps.upload_phase1_12.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase1-12 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Require all62 phase1 targets to have passed
+        id: phase1_done
+        if: ${{ always() && steps.prepare.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" phase1-done             --package "$PACKAGE" --common-package "$COMMON_PACKAGE"             --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Fetch six completed common unlockers in a separate trusted metadata step
+        id: fetch_unlockers
+        if: ${{ always() && steps.phase1_done.outcome == 'success' }}
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 "$PACKAGE/fetch_common_inputs.py" --phase unlockers             --package "$PACKAGE" --evidence "$EVIDENCE" --timeout-seconds 7200
+      - name: Validate and import six genuine common unlockers without rebuilding them
+        id: unlockers
+        if: ${{ always() && steps.fetch_unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" unlockers             --package "$PACKAGE" --common-package "$COMMON_PACKAGE"             --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-01
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-01 outputs
+        id: freeze_phase2_01
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-01 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-01
+        id: upload_phase2_01
+        if: ${{ always() && steps.freeze_phase2_01.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-01-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-01
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-01
+        if: ${{ always() && steps.upload_phase2_01.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-01 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-02
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-02 outputs
+        id: freeze_phase2_02
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-02 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-02
+        id: upload_phase2_02
+        if: ${{ always() && steps.freeze_phase2_02.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-02-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-02
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-02
+        if: ${{ always() && steps.upload_phase2_02.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-02 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-03
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-03 outputs
+        id: freeze_phase2_03
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-03 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-03
+        id: upload_phase2_03
+        if: ${{ always() && steps.freeze_phase2_03.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-03-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-03
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-03
+        if: ${{ always() && steps.upload_phase2_03.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-03 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-04
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-04 outputs
+        id: freeze_phase2_04
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-04 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-04
+        id: upload_phase2_04
+        if: ${{ always() && steps.freeze_phase2_04.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-04-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-04
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-04
+        if: ${{ always() && steps.upload_phase2_04.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-04 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-05
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-05 outputs
+        id: freeze_phase2_05
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-05 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-05
+        id: upload_phase2_05
+        if: ${{ always() && steps.freeze_phase2_05.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-05-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-05
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-05
+        if: ${{ always() && steps.upload_phase2_05.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-05 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-06
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-06 outputs
+        id: freeze_phase2_06
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-06 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-06
+        id: upload_phase2_06
+        if: ${{ always() && steps.freeze_phase2_06.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-06-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-06
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-06
+        if: ${{ always() && steps.upload_phase2_06.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-06 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-07
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-07 outputs
+        id: freeze_phase2_07
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-07 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-07
+        id: upload_phase2_07
+        if: ${{ always() && steps.freeze_phase2_07.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-07-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-07
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-07
+        if: ${{ always() && steps.upload_phase2_07.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-07 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-08
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-08 outputs
+        id: freeze_phase2_08
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-08 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-08
+        id: upload_phase2_08
+        if: ${{ always() && steps.freeze_phase2_08.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-08-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-08
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-08
+        if: ${{ always() && steps.upload_phase2_08.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-08 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-09
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-09 outputs
+        id: freeze_phase2_09
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-09 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-09
+        id: upload_phase2_09
+        if: ${{ always() && steps.freeze_phase2_09.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-09-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-09
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-09
+        if: ${{ always() && steps.upload_phase2_09.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-09 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-10
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-10 outputs
+        id: freeze_phase2_10
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-10 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-10
+        id: upload_phase2_10
+        if: ${{ always() && steps.freeze_phase2_10.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-10-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-10
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-10
+        if: ${{ always() && steps.upload_phase2_10.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-10 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-11
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-11 outputs
+        id: freeze_phase2_11
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-11 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-11
+        id: upload_phase2_11
+        if: ${{ always() && steps.freeze_phase2_11.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-11-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-11
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-11
+        if: ${{ always() && steps.upload_phase2_11.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-11 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Build native phase2-12
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" batch --phase phase2 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Freeze genuine native phase2-12 outputs
+        id: freeze_phase2_12
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" export --batch-id phase2-12 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve native phase2-12
+        id: upload_phase2_12
+        if: ${{ always() && steps.freeze_phase2_12.outputs.has_modules == 'true' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-phase2-12-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-evidence/checkpoint-phase2-12
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+      - name: Acknowledge preserved native phase2-12
+        if: ${{ always() && steps.upload_phase2_12.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" acknowledge --batch-id phase2-12 \
+            --package "$PACKAGE" --common-package "$COMMON_PACKAGE" \
+            --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Require all107 native targets and the final normal-Lake gate
+        if: ${{ always() && steps.unlockers.outcome == 'success' }}
+        shell: bash
+        run: |
+          python3 "$PACKAGE/run_native_proofs.py" finalize             --package "$PACKAGE" --common-package "$COMMON_PACKAGE"             --project "$PROJECT" --evidence "$EVIDENCE"
+      - name: Preserve bounded native preparation and build evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-proof-run-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            native-evidence/host.txt
+            native-evidence/*.json
+            native-evidence/*.log
+          compression-level: 0
+          retention-days: 14
+          if-no-files-found: warn

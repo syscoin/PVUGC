@@ -1,0 +1,258 @@
+{
+  "kind": "NATIVE107_PROOF_COMPONENT_CI_REQUEST",
+  "source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c",
+  "native_seed_archive_sha256": "6f518fdc2d9446f435c8ed8436ce9712d65d0da574781ed842176485742fae21",
+  "public_seed_archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
+  "native_build_targets": [
+    "ShrincsGolfCandidate.Match.Machine.NibbleTail",
+    "ShrincsGolfCandidate.Match.Machine.Rodec",
+    "ShrincsGolfCandidate.Match.Machine.MtExpand",
+    "ShrincsGolfCandidate.Match.Machine.VfBoot",
+    "ShrincsGolfCandidate.Match.Machine.Iface",
+    "ShrincsGolfCandidate.Match.CodeWDigBud",
+    "ShrincsGolfCandidate.Match.Machine.DigCwModel",
+    "ShrincsGolfCandidate.S2795.Machine.Field",
+    "ShrincsGolfCandidate.S2795.Machine.FieldRunPoly",
+    "ShrincsGolfCandidate.S2795.Machine.FieldRunDiv",
+    "ShrincsGolfCandidate.S2795.Machine.FieldRunPrf",
+    "ShrincsGolfCandidate.S2795.Machine.FieldRunCoef",
+    "ShrincsGolfCandidate.Match.Machine.DigCw",
+    "ShrincsGolfCandidate.Match.Machine.CodeWDigA",
+    "ShrincsGolfCandidate.Match.Machine.CodeWDigB",
+    "ShrincsGolfCandidate.Match.Machine.Dig",
+    "ShrincsGolfCandidate.Match.Machine.Slot",
+    "ShrincsGolfCandidate.Match.Machine.FtsVerBase",
+    "ShrincsGolfCandidate.Match.Machine.FtsVerClimb",
+    "ShrincsGolfCandidate.Match.Machine.FtsVerLevel",
+    "ShrincsGolfCandidate.Match.Machine.FtsVerRound",
+    "ShrincsGolfCandidate.Match.Machine.FtsVerTree",
+    "ShrincsGolfCandidate.Match.Machine.FtsVer",
+    "ShrincsGolfCandidate.Match.Machine.VerifyTopBase",
+    "ShrincsGolfCandidate.Match.Machine.WotsDpMath",
+    "ShrincsGolfCandidate.Match.Machine.WotsDpTab",
+    "ShrincsGolfCandidate.Match.Machine.WotsDpRows",
+    "ShrincsGolfCandidate.Match.Machine.WotsDpHalf",
+    "ShrincsGolfCandidate.Match.Machine.WotsDpWord",
+    "ShrincsGolfCandidate.S2795.Machine.LeafMathSpecs",
+    "ShrincsGolfCandidate.Match.Machine.WotsDpUnrank",
+    "ShrincsGolfCandidate.Match.Machine.WotsDp",
+    "ShrincsGolfCandidate.Match.Machine.VerifyTopRun",
+    "ShrincsGolfCandidate.Match.Machine.VerifyTopStart",
+    "ShrincsGolfCandidate.Match.Machine.PathBits",
+    "ShrincsGolfCandidate.Match.Machine.PathSlots",
+    "ShrincsGolfCandidate.S2795.Machine.LeafByteSpecs",
+    "ShrincsGolfCandidate.S2795.Machine.DivLimbs",
+    "ShrincsGolfCandidate.S2795.Machine.WindowReader",
+    "ShrincsGolfCandidate.Match.Machine.UnpackBase",
+    "ShrincsGolfCandidate.Match.Machine.UnpackTri",
+    "ShrincsGolfCandidate.Match.Machine.UnpackHead",
+    "ShrincsGolfCandidate.Match.Machine.UnpackSlots",
+    "ShrincsGolfCandidate.Match.Machine.UnpackTail",
+    "ShrincsGolfCandidate.Match.Machine.UnpackSig",
+    "ShrincsGolfCandidate.Match.Machine.Unpack",
+    "ShrincsGolfCandidate.Match.Machine.LeafMathSpecs",
+    "ShrincsGolfCandidate.Match.Machine.TreeFrameOld",
+    "ShrincsGolfCandidate.Match.Machine.TreeFrameSG",
+    "ShrincsGolfCandidate.Match.Machine.TreeAllAt",
+    "ShrincsGolfCandidate.Match.Machine.TreeAll",
+    "ShrincsGolfCandidate.Match.Machine.HtSignPre",
+    "ShrincsGolfCandidate.Match.Machine.SgGen",
+    "ShrincsGolfCandidate.Match.Machine.SignBoot",
+    "ShrincsGolfCandidate.Match.Machine.SignTopEnv",
+    "ShrincsGolfCandidate.Match.Machine.SignTopTry",
+    "ShrincsGolfCandidate.Match.Machine.SignTopAtt",
+    "ShrincsGolfCandidate.Match.Machine.SignTopInv",
+    "ShrincsGolfCandidate.Match.Machine.UOffer",
+    "ShrincsGolfCandidate.Match.Machine.PackBase",
+    "ShrincsGolfCandidate.Match.Machine.PackBody",
+    "ShrincsGolfCandidate.Match.Machine.Pack",
+    "ShrincsGolfCandidate.Match.Machine.HtVerBase",
+    "ShrincsGolfCandidate.Match.Machine.HtVerChains",
+    "ShrincsGolfCandidate.Match.Machine.HtVerHead",
+    "ShrincsGolfCandidate.Match.Machine.HtVerLeaf",
+    "ShrincsGolfCandidate.Match.Machine.HtVerPath",
+    "ShrincsGolfCandidate.Match.Machine.HtVerClimb",
+    "ShrincsGolfCandidate.Match.Machine.HtVerTail",
+    "ShrincsGolfCandidate.Match.Machine.HtVerRun",
+    "ShrincsGolfCandidate.Match.Machine.HtSignNum",
+    "ShrincsGolfCandidate.Match.Machine.HtSignBase",
+    "ShrincsGolfCandidate.Match.Machine.HtSignGrind",
+    "ShrincsGolfCandidate.Match.Machine.HtTreeU",
+    "ShrincsGolfCandidate.Match.Machine.HtSignSearch",
+    "ShrincsGolfCandidate.Match.Machine.HtSignOpen",
+    "ShrincsGolfCandidate.Match.Machine.HtSignEnv",
+    "ShrincsGolfCandidate.Match.Machine.HtSignStep",
+    "ShrincsGolfCandidate.Match.Machine.HtSignRest",
+    "ShrincsGolfCandidate.Match.Machine.HtSignBlk",
+    "ShrincsGolfCandidate.Match.Machine.HtSignPath",
+    "ShrincsGolfCandidate.Match.Machine.HtSignTreeR",
+    "ShrincsGolfCandidate.Match.Machine.HtSignAgain",
+    "ShrincsGolfCandidate.Match.Machine.SignTopLoop",
+    "ShrincsGolfCandidate.Match.Machine.SignTopInit",
+    "ShrincsGolfCandidate.Match.Machine.HtSignGate",
+    "ShrincsGolfCandidate.Match.Machine.HtSignSib",
+    "ShrincsGolfCandidate.Match.Machine.HtSignCtr",
+    "ShrincsGolfCandidate.Match.Machine.HtSignKeep",
+    "ShrincsGolfCandidate.Match.Machine.HtSignTop3",
+    "ShrincsGolfCandidate.Match.Machine.FtsOwnerSpec",
+    "ShrincsGolfCandidate.Match.Machine.FtsSignBase",
+    "ShrincsGolfCandidate.Match.Machine.FtsSignRound",
+    "ShrincsGolfCandidate.Match.Machine.FtsSignOwn",
+    "ShrincsGolfCandidate.Match.Machine.FtsSignAll",
+    "ShrincsGolfCandidate.Match.Machine.FtsSignPath",
+    "ShrincsGolfCandidate.Match.Machine.FtsSignTop",
+    "ShrincsGolfCandidate.Match.Machine.FtsSign",
+    "ShrincsGolfCandidate.Match.Machine.FtsOwner1",
+    "ShrincsGolfCandidate.Match.Machine.FtsOwner2",
+    "ShrincsGolfCandidate.Match.Machine.SignPre0",
+    "ShrincsGolfCandidate.Match.Machine.UOne",
+    "ShrincsGolfCandidate.Match.Machine.ULoop",
+    "ShrincsGolfCandidate.Match.Machine.UJoin",
+    "ShrincsGolfCandidate.Match.Machine.UPhase2",
+    "ShrincsGolfCandidate.Match.Machine.USearch",
+    "ShrincsGolfCandidate.Match.Machine.UFts"
+  ],
+  "public_unlockers": [
+    "ShrincsGolfCandidate.Match.SignerModel",
+    "ShrincsGolfCandidate.Match.SignerRand",
+    "ShrincsGolfCandidate.Match.BudCount",
+    "ShrincsGolfCandidate.Match.BudCode",
+    "ShrincsGolfCandidate.Match.BudHard",
+    "ShrincsGolfCandidate.Match.UnsentBudCost"
+  ],
+  "public_unlocker_builds_allowed": false,
+  "private_VM2_source_included": false,
+  "full_Solution_included": false,
+  "official_verification": false,
+  "full_certificate": false,
+  "compiler_processes": 1,
+  "public_common_run_id": 48750398977,
+  "public_common_workflow_head": "ff3563d3fddf2fe77517b14acccb3917fb824921",
+  "initial_public_artifact_id": 16503334698,
+  "initial_public_artifact_bytes": 28521981,
+  "initial_public_artifact_sha256": "5a106a98a2a480767b9a598879b237f9c6493668a29c4c9e4ec3f54d5b84805c",
+  "active_shared_compiler_changes": false,
+  "file_pins": {
+    "CLOSURE-NATIVE.json": {
+      "bytes": 463574,
+      "sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c"
+    },
+    "TRUSTED-MANIFEST.json": {
+      "bytes": 14352,
+      "sha256": "056a370e9502c5e8ee29eb6acd2af62c9590b64079b9d6a3fa1996f953d3dc99"
+    },
+    "EXTERNAL-IMPORTS-NATIVE.json": {
+      "bytes": 16490,
+      "sha256": "4d9f46d449ee2cd02fa7261e753a54ed11955ec8bb2a9844185ee3fa802ad235"
+    },
+    "NATIVE-SEED-MANIFEST.json": {
+      "bytes": 399794,
+      "sha256": "ab2f2fa958655e2525c3008653abd9817f8f4db1737ad9238e3f85f2f68e9f2c"
+    },
+    "SOURCE-OVERLAY.json": {
+      "bytes": 19621,
+      "sha256": "f7acfe108e55e0f94545d5bca992ee9d0983706c321d57043ac2ac78b555f8af"
+    },
+    "SEED-PREPARATION-RECEIPT.json": {
+      "bytes": 739,
+      "sha256": "a4e9ab2ccf77fd767243f89418bcebe78bbb711bdd9cd2e8e8241a8526455009"
+    },
+    "PUBLIC-SEED-MANIFEST.json": {
+      "bytes": 597302,
+      "sha256": "d407de0b37faee2bdeb9a864a6e7cdfa8ea7a126f806edb28bf54bac49cbadec"
+    },
+    "PUBLIC-CHECKPOINT01-MANIFEST.json": {
+      "bytes": 176958,
+      "sha256": "01700b2787dd1395c25c15565157597bdf9ba963248cc7908903a45073271520"
+    },
+    "INITIAL-SEED-MODULES.json": {
+      "bytes": 14037,
+      "sha256": "d680fd47edd11dad48400dd0c7f2f224dd7b36b2f9aa29205558faf2c9acb9ce"
+    },
+    "NATIVE-OUTPUT-SCHEMA.json": {
+      "bytes": 6077,
+      "sha256": "3f157b48aa9739d45cf9e1689d0326534ec831478dbbdc37063188c70fa7e497"
+    },
+    "NATIVE-PREBUILD-PLAN.md": {
+      "bytes": 2812,
+      "sha256": "7f201ac8ac811133abd9fed672be8cc50e50b93795700882ce7451857eaae27d"
+    },
+    "PLAN-CLARIFICATION.json": {
+      "bytes": 666,
+      "sha256": "0d09b3b0efe635a9f6ef957d425ea576c0746ebcc083111619520e5a0711b016"
+    },
+    "LICENSE": {
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 895,
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    },
+    "REUSED-RUNNER-FUNCTIONS.json": {
+      "bytes": 2165,
+      "sha256": "65ec9c3cf42e75758515df91b001420352bc9e5534fefb722ccdd54ebfb51d14"
+    },
+    "native_seed_validation.py": {
+      "bytes": 7221,
+      "sha256": "3cb0e5b2a2c5f69951713677e2ae190e3693a7a4280189f2e526f5f6bb4d22b6"
+    },
+    "native_runner_functions.py": {
+      "bytes": 6549,
+      "sha256": "f84994f2a9a1538c50e2e1e3fdb2e914e60e6f83dd29c3f57c1ca1d847de67d5"
+    },
+    "public_delta_validation.py": {
+      "bytes": 51848,
+      "sha256": "5d9e8ea97725041bb2faa6a143c83e5723bfba87362d29a23c3f673e3acce249"
+    },
+    "run_native_proofs.py": {
+      "bytes": 25586,
+      "sha256": "4c2548c5fb3b7cfc87dafb1cc3b8d1af9f49b18a143473da9fe257e0264bc389"
+    },
+    "fetch_common_inputs.py": {
+      "bytes": 18739,
+      "sha256": "bfef2c94fd7fdd8a53ed0473c8a3c028c6eeb865fc61ac15638102d0697e3d7f"
+    },
+    "test_fetch_common_inputs.py": {
+      "bytes": 7751,
+      "sha256": "e7d0164062cd664c6178fdd2ff6eb867ea6428b31bd67395e263fffc176e3e8e"
+    },
+    "test_run_native_proofs.py": {
+      "bytes": 7419,
+      "sha256": "24e5381af412f239823325a6d95d6d14dcde8952b45346b51cacb8336348a8ce"
+    },
+    "validate_native_delta.py": {
+      "bytes": 41283,
+      "sha256": "21722bc8bc0607d16d4c7b1dcaa60396a2357b555d004b86d832fc5c49856c51"
+    },
+    "test_validate_native_delta.py": {
+      "bytes": 6678,
+      "sha256": "5ca290c0f71f59cc1a583c213746463c8b10504af556a0bb84da2e82767e1b3d"
+    },
+    "test_native_fatal_latch.py": {
+      "bytes": 2427,
+      "sha256": "0792e7c24c18fe3edb310de688b4cd7045cccf3590ec1832576169210a89d8c9"
+    },
+    "native-source-overlay.tar.zst": {
+      "bytes": 451327,
+      "sha256": "619852e248e08365f1c3e83c6312bed7431149026b0a6d44e8b1a132c99e1fc4"
+    },
+    "SEED-CHUNKS.json": {
+      "bytes": 54459,
+      "sha256": "f5319e20340ecfd692b75736bf68a3226178e296279ccd47f5ae9861d98ab291"
+    },
+    "yukon-native-components.yml": {
+      "bytes": 45245,
+      "sha256": "9242df7f2e2021fb1557c34f885eaa05afc8b33bfdba48da8c738a1b084eae64"
+    },
+    "render_native_workflow.py": {
+      "bytes": 7899,
+      "sha256": "d07e89422926c08bcbf72063f947c1f42e9b497bad054eca713cd4689f101cae"
+    },
+    "freeze_native_request.py": {
+      "bytes": 5161,
+      "sha256": "1f20985cf3a749339082a629740ba2a559fe1ea2f20626ad6b1d1b1012e94ac8"
+    }
+  },
+  "acceptance_scope": "Genuine component source/artifact receipts only; normal owner adoption and final full certificate remain separate."
+}
