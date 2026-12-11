@@ -2,7 +2,7 @@
 
 ## R50 — active continuation toward qualification
 
-Both private research archives recovered and hash checked. Construction analysis, implementation and proof-runtime recovery are active; existing R42/R43 verification jobs preserved. #798 is now verified S2758/A25874. No new qualified result yet. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
+Both private research archives recovered and hash checked. The exact experimental material program has passed full differential executions and initial native block proofs. Scoped construction and query-preserving transport components passed pinned Lean with permitted axioms. Universal memory access, full executable simulation, whole Solution and official verification remain unfinished. Existing R42/R43 jobs are preserved; R51 independently screens native factoring. #798 remains verified S2758/A25874. No new qualified result yet. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
 
 ## R49 — joint material-improvement research (unqualified)
 

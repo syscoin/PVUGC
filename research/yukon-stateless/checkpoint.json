@@ -1,24 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T04:51:37Z",
-  "run_id": "runs/20261211T0401Z-r49-joint-screen-f3c2",
+  "updated_at": "2026-12-11T05:01:40Z",
+  "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "material_improvement_screens_complete",
+  "phase": "active_material_candidate_component_proofs",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T04:51:37Z"
+    "heartbeat_utc": "2026-12-11T05:01:40Z"
   },
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
     "priority": "signature_bytes_then_program_bytes",
-    "stretch_maximum_signature_bytes": 2499,
-    "upstream_submission_authorized_after_qualification": true
+    "upstream_submission_authorized_after_qualification": true,
+    "material_research_objectives": {
+      "signature_bytes": 16,
+      "program_bytes": "hundreds",
+      "admission_threshold": false
+    },
+    "historical_stretch_maximum_signature_bytes": 2499
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
@@ -70,11 +75,12 @@
     "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
-    "archive_integrity": "locally hashed; original ZIP and nine extracted files preserved",
-    "prior_test_outputs": "imported_not_rerun",
-    "new_research_experiments_run": true,
-    "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin",
-    "new_research_scope": "Exact integer coefficient/DP screen, six brute crosschecks, no Lean or cryptographic signer."
+    "scope": "Current R50 experimental source",
+    "independent_full_program_differential": "passed on ordinary and degenerate oracle cases",
+    "exact_native_component_Lean": "passed",
+    "generic_simulation_component_Lean": "passed with explicit unresolved image and invariant premises",
+    "whole_certificate": false,
+    "official_acceptance": false
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -96,8 +102,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "material_improvement_construction",
-    "action": "Resume private archive's exact cursor and near-frontier candidate; full adaptive security, digest, resource and Lean obligations outstanding; do not release detailed research before qualification.",
+    "kind": "material_candidate_qualification",
+    "action": "Complete exact native engine, decoder and every-access memory invariants; compose the existing full security certificate; inspect active R42 receipt without duplicate jobs; submit through authorized CI only after exact qualification gates pass.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -114,23 +120,20 @@
     ]
   },
   "current_search": {
-    "partition": "R47 joint signature topology/load redesign; conditional keygen interpreter",
-    "active_owner": null,
-    "status": "restartable_screen_checkpoint",
-    "next_cursor": "Follow R47 REPORT.md. Fixed-book weighting alone was screened out. Structural target about48bytes; full-security/digest/moment gates unproved. Keygen engine mustfit887bytes for500netbytes beyondpending#804."
+    "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
+    "active_owner": "/root",
+    "status": "active",
+    "next_cursor": "Continue private R50 exact native executable proof and every-access memory invariant. R51 owns an independent native factoring feasibility partition; preserve its work."
   },
   "current_proof": {
-    "id": "R38",
-    "S": 2759,
-    "A": 22756,
-    "C": 551800,
-    "score": 185153378532,
-    "sourceCommit": "8ab6feb6a7f4b698063930a247ff5714413bd5ed",
-    "manifestCommit": "8f5d0fa424dae2d9e611329081011df1cf03d48d",
-    "sourcePolicy": "pending",
-    "fullSolution": "pending",
-    "finalAxiomAudit": "pending",
-    "officialSubmission": false
+    "id": "R50",
+    "status": "scoped_components_passed_whole_candidate_unqualified",
+    "pinned_trusted_core_build": "passed",
+    "component_allowed_axiom_audits": "passed for completed components",
+    "fullSolution": false,
+    "finalAxiomAudit": false,
+    "officialSubmission": false,
+    "officialAcceptance": false
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -2366,7 +2369,44 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T04:51:37Z",
-    "progress": "Private material-improvement research continues. A complete experimental program has passed independent instruction and full keygen differential execution. Three reusable proof components are checked or checking under pinned Lean. Exact executable simulation, universal memory footprint, complete certificate, and official acceptance remain open."
+    "heartbeat_utc": "2026-12-11T05:01:40Z",
+    "progress": "Exact experimental executable has independent full execution passes and initial native block proofs. Three construction components and a bounded query-preserving execution transport have passed pinned Lean with permitted axioms. Full native simulation, memory footprint, whole Solution, final audit and official acceptance remain open. Private source recovery snapshot saved.",
+    "private_checkpoint": {
+      "filename": "yukon-r50-private-milestone1.zip",
+      "sha256": "fa9a0ca0fb924acc61388a87657afdcedeb73394b0919cb7ef8de2d7aabd39a4",
+      "bytes": 381680,
+      "saved": true
+    }
+  },
+  "historical_active_fields_before_r50": {
+    "run_id": "runs/20261211T0401Z-r49-joint-screen-f3c2",
+    "phase": "material_improvement_screens_complete",
+    "current_search": {
+      "partition": "R47 joint signature topology/load redesign; conditional keygen interpreter",
+      "active_owner": null,
+      "status": "restartable_screen_checkpoint",
+      "next_cursor": "Follow R47 REPORT.md. Fixed-book weighting alone was screened out. Structural target about48bytes; full-security/digest/moment gates unproved. Keygen engine mustfit887bytes for500netbytes beyondpending#804."
+    },
+    "current_proof": {
+      "id": "R38",
+      "S": 2759,
+      "A": 22756,
+      "C": 551800,
+      "score": 185153378532,
+      "sourceCommit": "8ab6feb6a7f4b698063930a247ff5714413bd5ed",
+      "manifestCommit": "8f5d0fa424dae2d9e611329081011df1cf03d48d",
+      "sourcePolicy": "pending",
+      "fullSolution": "pending",
+      "finalAxiomAudit": "pending",
+      "officialSubmission": false
+    },
+    "verification": {
+      "archive_integrity": "locally hashed; original ZIP and nine extracted files preserved",
+      "prior_test_outputs": "imported_not_rerun",
+      "new_research_experiments_run": true,
+      "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin",
+      "new_research_scope": "Exact integer coefficient/DP screen, six brute crosschecks, no Lean or cryptographic signer."
+    },
+    "latest_qualification_run": "runs/20261210T1803Z-r38-split-prefix-7c2e/"
   }
 }
