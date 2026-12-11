@@ -26,7 +26,7 @@ Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 
 
 ## R50 — active exact-program qualification
 
-The corrected, noticed original guest core has now passed its complete128-module normal-Lake gate: exit0 in2830.409seconds, source manifest unchanged. This completes the earlier three JAL and three caller-cost proof repairs for the selected images. Frozen S2758/A19300/C551600 remains516 own program bytes below accepted/promoted#809 (508 keygen+8 fold). Exact VM2 boot/runtime/ImageLink and fresh source60fa policy pass remain valid; full original KeygenTop/TopP, native sign/verify, final VM2 instantiation, bundle/Solution and five-export audit are still pending. At11:38:44Z #809 remains promoted; #813/#814 have only dispatch receipts. No upstream upload occurred. Public common CI has preserved13 successful batches;224 new modules+150seeds were last strictly staged. A disjoint107-target public native lane is being prepared, not dispatched. A bounded441-case hybrid-signer screen finds566gross bytes with120bytes of native owner helpers retained, before all gateways/maps/new handlers. Its300net objective has266bytes for those additions; no hybrid image, universal cost pass or proof is claimed. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1142.md).
+Accepted/promoted #813 is now S2758/A19332/C551600 (receipt 7619525679); unchanged R50 S2758/A19300 remains32 program bytes lower. Its own contribution remains 516 bytes against pristine #809 (508 keygen +8 fold), with no signature-byte reduction. The complete corrected original guest core has passed its 128-module normal-Lake gate. All four early keygen diagnostics now pass, and the exact VM2 component export/allowed-axiom/fresh-kernel replay passed: 112.909 seconds / 4.600 GiB export and 452.982 seconds / 1.803 GiB replay. These are component results; full original TopP/KeygenTop, native sign/verify, final full-keygen leaves, mandatory bundle/Solution and five-export audit remain pending. The derivative 107-target hosted native lane and strict return/downloader are prepared and tested offline, without dispatch or real credential use. Public common stage 11 validates275 new modules + 150 seeds; its owner move/replay is active. #814/#815 remain pending forecasts. No upstream upload occurred. The isolated hybrid signer assembly is checkpointed while this bounded qualification preparation completes. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1210.md).
 
 ## R51 — independent native program fallback (scoped screen complete)
 
@@ -326,7 +326,3 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## Independent R24 — keygen stream screen and portability triage
 
 [Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
-
-
-
-
