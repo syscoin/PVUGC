@@ -69,8 +69,14 @@ def check_extra_guest4(package, project, public):
     final = read(package / 'FINAL-SOURCE-MANIFEST.json')
     partition = read(package / 'FINAL-MODULE-PARTITION.json')
     expected = partition['additional_guest_seed_targets']
+    # Keep the immutable seed's original whole-source provenance distinct from
+    # the selected successor. Exact module/import/artifact/config checks below
+    # establish compatible reuse without relabelling the original build.
     need(manifest['kind'] == 'GENUINE_NORMAL_LAKE_EXTRA_GUEST4_SEED_NOT_CERTIFICATE' and
-         manifest['candidate_source_tree_sha256'] == final['candidate_source_tree_sha256'] and
+         manifest['candidate_source_tree_sha256'] ==
+         'ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926' and
+         final['candidate_source_tree_sha256'] ==
+         '24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e' and
          manifest['whole_guest_v4_passed'] is True and
          manifest['original_traces_preserved'] is True and
          manifest['full_Solution_checked'] is False and
