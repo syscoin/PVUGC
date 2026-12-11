@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T08:44:00Z",
+  "updated_at": "2026-12-11T08:57:39Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -2386,8 +2386,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T08:44:00Z",
-    "progress": "The frozen S2758/A19300 candidate remains unqualified: no full Solution or official acceptance. Its 516-byte own reduction is unchanged. Ten VM2 modules and116 audited declarations passed; the original guest job continues with91 completed modules durably preserved and further modules genuinely building. Three exact source-only proof relocations and the VM2 memory-frame repair await the sole compiler. The public common-proof CI was dispatched; the first run exposed a quoted dependency-directory mapping error, and the second passed stock source policy before a GitHub metadata rate limit. Both actual failure logs are preserved. A scoped automatic-token metadata step is now published separately from compilation; replacement run48747370547 is in progress. No Yukon credential or private VM2 code enters this public component job.",
+    "heartbeat_utc": "2026-12-11T08:57:39Z",
+    "progress": "Qualification remains active on frozen S2758/A19300; no full Solution or official acceptance. The latest durable normal-Lake guest snapshot has97 completed modules, with additional execution lemmas continuing to pass. VM2 batch02 has25 pinned targets, and the disjoint46-target boot continuation is prepared with exact dependencies. Ten VM2 components/116 declaration audits remain the actual completed VM2 evidence. Hosted run48747370547 passed metadata, stock policy and all117 seed chunks, then stopped before seed installation at the strict external-object gate for VCVio.EvalDist.Expectation. Existing genuine local evidence explains the omitted stock-cache prerequisite; the explicit missing-dependency normal-build fix is staged and awaits a genuine no-build trace validation before another hosted attempt.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone7.zip",
       "bytes": 61376581,
@@ -2478,7 +2478,7 @@
     },
     "guest_core": {
       "status": "partial_real_passes_then_exact_proof_literal_failure",
-      "completed_new_modules": 91,
+      "completed_new_modules": 97,
       "three_source_only_relocations": [
         {
           "module": "TreeLeafFieldPoly",
@@ -2507,11 +2507,11 @@
       "whole_certificate": false
     },
     "guest_compiled_recovery": {
-      "filename": "peer-partial-normal-cache-20261211T083310Z.tar.zst",
-      "bytes": 58062149,
-      "sha256": "4bc3d594208f67c3654572cbe862f8361fdd5503dbf45360b06a2248fb45c55c",
-      "completed_modules": 91,
-      "members_verified": 735,
+      "filename": "peer-partial-normal-cache-20261211T084545Z.tar.zst",
+      "bytes": 61056603,
+      "sha256": "32faac590f04ca3704b33739f19e110f5181c4babf9bc6f03547387e678b02ef",
+      "completed_modules": 97,
+      "members_verified": 783,
       "genuine_normal_lake_traces": true,
       "source_object_import_stability_checked": true,
       "saved": true,
@@ -2574,7 +2574,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "replacement_workflow_in_progress_no_component_result_yet",
+      "status": "third_preparation_failure_exact_external_prerequisite_fix_staged",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2623,7 +2623,19 @@
         }
       ],
       "automatic_github_token": "separate trusted fixed-URL metadata step only; actions:read; never compiler",
-      "yukon_secret_used": false
+      "yukon_secret_used": false,
+      "latest_conclusion": "failure",
+      "seed_installed": false,
+      "candidate_compilation_started": false,
+      "third_preparation_failure": {
+        "run": 48747370547,
+        "job": 149854290624,
+        "metadata_policy_seed_chunks_passed": true,
+        "module": "VCVio.EvalDist.Expectation",
+        "actual_local_normal_rebuild_seconds": 9.011,
+        "all_eight_rebuilt_dependency_artifacts_match": true,
+        "repair": "Build only absent pinned external prerequisites normally, retain strict mismatch gate; validate original seed traces through normal no-build Lake before retry."
+      }
     },
     "baseline_keygen_reproduction_804": {
       "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
@@ -2669,7 +2681,47 @@
         "backup_sha256": "b6fa9f0bfef2b9f70cf7e5f24f12628391d3937b07e5b04c85bffdd115c99446",
         "durable_backup_verified": true,
         "sources_objects_traces_preserved": true
+      },
+      "redundant_guest_archives": {
+        "local_archive_duplicates_retired": 6,
+        "bytes_freed": 280605455,
+        "newest_durable_archive_covers_all_source_object_trace_members": true,
+        "unique_earlier_logs_status_manifests_retained": true,
+        "original_archives_durably_recoverable": true,
+        "sources_objects_traces_untouched": true
       }
+    },
+    "vm2_boot_prepared": {
+      "file": "vm2-batch-03-boot-request.prepared.json",
+      "sha256": "840ac448f8b23634f2a638faa6612f483798c660136ca1b34b65b4753b4eb738",
+      "target": "VmFullBoot",
+      "closure": 73,
+      "new_targets": 46,
+      "compatible_common": 13,
+      "vm2_passed": 10,
+      "batch02_prerequisites": 4,
+      "executed": false
+    },
+    "latest_frontier_observation": {
+      "observed_utc": "2026-12-11T08:49:17Z",
+      "verified_pr": 804,
+      "S": 2758,
+      "A": 20140,
+      "C": 551600,
+      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+      "pending_813_receipt": false,
+      "new_805_accepted_A": 21245,
+      "new_805_promoted": false,
+      "trusted_rules_pins_unchanged": true
+    },
+    "final_qualification_preparation": {
+      "complete_source_interface_review": true,
+      "producer_consumer_schema_agrees": true,
+      "exact_source_hash_implementations_agree": true,
+      "actual_expected_trusted_tree_checked": true,
+      "executed_full_solution": false,
+      "executed_final_axiom_audit": false,
+      "qualification_file_created": false
     }
   },
   "historical_active_fields_before_r50": {
