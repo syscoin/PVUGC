@@ -1,13 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T02:00:00Z",
-  "run_id": "runs/20261211T0200Z-r46-memory-5df1",
+  "updated_at": "2026-12-11T02:15:00Z",
+  "run_id": "runs/20261211T0210Z-r47-large-gain-82ac",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "verified_base_trim_and_comparator_memory_repair",
-  "active_research_run": null,
+  "phase": "large_gain_research_and_reuse_audit",
+  "active_research_run": {
+    "run_id": "20261211T0210Z-r47-large-gain-82ac",
+    "owner": "/root",
+    "status": "active",
+    "heartbeat_utc": "2026-12-11T02:15:00Z"
+  },
   "target": {
     "genuinely_stateless": true,
     "goal": "beat_live_official_verified_score",
@@ -117,8 +122,8 @@
     "A structurally different composition reaching at most 2499 bytes"
   ],
   "next_step": {
-    "kind": "qualify_exact_candidate",
-    "action": "R46 exact four-file #790 overlay; full Lean/audit/policy then compare live. Preserve R45 memory repair and R42/R43 jobs; no unqualified upload.",
+    "kind": "large_gain_screen",
+    "action": "Read R47 plan and publish exact structural screen; preserve maintenance drafts and existing jobs.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -135,10 +140,10 @@
     ]
   },
   "current_search": {
-    "partition": "R38 exact accepted-775 prefix decoder and caller proof port",
-    "active_owner": "20261210T1803Z-r38-split-prefix-7c2e",
-    "status": "distinct independent isolated CI running",
-    "next_cursor": "Inspect exact CI source-policy and Lean diagnostics; no duplicate R38 job; compare current verified floor and use authenticated CLI only after gates pass."
+    "partition": "R47 material signature/program improvement",
+    "active_owner": "20261211T0210Z-r47-large-gain-82ac",
+    "status": "active",
+    "next_cursor": "Quantified structural screen plus source reuse evidence; no more repeated two-byte ports."
   },
   "current_proof": {
     "id": "R38",
@@ -2285,5 +2290,12 @@
     "policy": false,
     "official": false,
     "next": "Build exact four-file overlay on #790 on supported host; R45 smaller pending lane preserved; check live score before any upload."
+  },
+  "r47": {
+    "run": "runs/20261211T0210Z-r47-large-gain-82ac",
+    "status": "active",
+    "user_priority": "material_improvement",
+    "verified_gain": false,
+    "plan": "research/yukon-stateless/runs/20261211T0210Z-r47-large-gain-82ac/PLAN.md"
   }
 }

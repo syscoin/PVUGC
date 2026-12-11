@@ -1,5 +1,9 @@
 # Current research status
 
+## R47 — material improvement priority (active)
+
+The user requested larger creative gains. The scheduled research directive now prioritizes whole signature elements and substantial new program reductions, stops repeated two-byte ports to each leader, and retains smaller drafts as maintenance work. Three independent partitions are inspecting provenance, current construction limits and structural co-design. No new verified candidate is claimed. [Plan](runs/20261211T0210Z-r47-large-gain-82ac/PLAN.md).
+
 ## R46 — verified #790 zero-suffix trim (draft)
 
 #790 remains verified S2758/A37944; exact keygen trim 768→753 data bytes, all 16MiB initial memory and 96 words match, unchanged SP and code. Candidate S2758/A37929, 15 program bytes, score185086284841. Four-file uncompiled overlay; no policy/kernel/axiom/official pass. #800 pending smaller, R45 preserved. R39 cancelled, R42/R43 queued. [Report](runs/20261211T0200Z-r46-memory-5df1/REPORT.md).

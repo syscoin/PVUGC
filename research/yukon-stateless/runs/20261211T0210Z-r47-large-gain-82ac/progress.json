@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "run_id": "20261211T0210Z-r47-large-gain-82ac",
+  "phase": "large_gain_research_and_reuse_audit",
+  "status": "active",
+  "source_head": "32ea35fd974dc3a4f528f69ed8f3733edf20b90f",
+  "heartbeat_utc": "2026-12-11T02:15:00Z",
+  "owner": "/root",
+  "partitions": [
+    "upstream_workflow:source_reuse",
+    "submission_sanity:implementation_and_frontier",
+    "structural_search:signature_co_design",
+    "root:durable_strategy_and_quantified_selection"
+  ],
+  "next_checkpoint": "Publish source-reuse evidence and initial quantitative experiment.",
+  "requires_live_process": false,
+  "expensive_jobs_started": []
+}
