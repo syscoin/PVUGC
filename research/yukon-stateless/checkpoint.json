@@ -2365,7 +2365,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "active_exact_program_qualification_native_job_running_and_common_artifacts_adopted",
+    "status": "active_exact_program_qualification_common545_native_partial_failure_repaired_locally",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2379,8 +2379,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T12:29:20Z",
-    "progress": "Native107 job published and running; public common through12 has487 ready after normal-Lake adoption; frozen A19300 full certificate and upstream upload remain pending.",
+    "heartbeat_utc": "2026-12-11T12:53:29Z",
+    "progress": "Common through19 has545 genuine ready modules; native3 adopted, actual VfBoot proof failure repaired and checked; hybrid complete32-byte result rejected for material objective. Full certificate/upload remain pending.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2637,7 +2637,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "thirteen_checkpoint_batches_preserved_batch14_active_last_read",
+      "status": "through19_genuine_normal_Lake_adopted",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2708,10 +2708,10 @@
       "whole_certificate": false,
       "no_yukon_secret_or_private_engine": true,
       "artifact_validator_sha256": "c82eec33e94faba5b7959153996bcb6936e6a519ddc03b288fc84b78f40dfe12",
-      "ready_delta_modules": 337,
+      "ready_delta_modules": 395,
       "ready_seed_modules": 150,
       "blocked_delta_modules": 0,
-      "remaining_modules": 287,
+      "remaining_modules": 229,
       "adopted": true,
       "checkpoint_artifacts": [
         16503334698,
@@ -2723,7 +2723,7 @@
         16511297819,
         16511454699
       ],
-      "latest_staged_manifest_sha256": "daad03dfcbfb7cc452416a48bd7d2afcb2b267e7643d17e88b84edd9263524c0",
+      "latest_staged_manifest_sha256": "cf28bfa787e6e422dafc5e112a8341525494c8df2c691e117010858ffa8549cc",
       "last_observed_utc": "2026-12-11T11:30:09Z",
       "successful_preserved_batches": 13
     },
@@ -2848,34 +2848,32 @@
     "public_common_checkpoint": {
       "run_id": 48750398977,
       "workflow_commit": "ff3563d3fddf2fe77517b14acccb3917fb824921",
-      "delta_modules": 337,
+      "delta_modules": 395,
       "seed_modules": 150,
-      "remaining_modules": 287,
+      "remaining_modules": 229,
       "latest_validated_artifact": 16517101417,
       "stage05_sha256": "08519b92b3ddea451e5da1fc8e85f04aa0eda4d3eca7aeb8516bc4cf6fab078f",
       "adopted": true,
       "stage06_sha256": "ebddf9f26aeb7c3a9cd7821e3679dcb996ea30f73685e0b79f021d174aa399fd",
-      "uploaded_not_staged": [
-        {
-          "checkpoint": 13,
-          "artifact_id": 16516123583,
-          "bytes": 19532706,
-          "sha256": "c6c5fe416912a89193ddb4a40a57f5402f8b0842706c4ab29468fb0829d10899",
-          "strict_staging_pending": true
-        }
-      ],
+      "uploaded_not_staged": [],
       "actual_active_steps": [
-        "Build public components in checkpoint batch14"
+        "Not refreshed in this checkpoint; through19 completed/adopted evidence is the counted result."
       ],
       "stage08_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5",
-      "observed_utc": "2026-12-11T11:30:09Z",
+      "observed_utc": "2026-12-11T12:53:29Z",
       "stage11_sha256": "14b5fab73a17d406902b69b2fb42ba5a946a70cbbfccbf56b60e84f6ef6d16ea",
       "latest_stage_owner_adoption_pending": false,
-      "owner_boundary_state": "Through12 normal-Lake adoption actually passed; later checkpoint strict staging is separate.",
+      "owner_boundary_state": "Through19 strict validation and owner normal-Lake adoption actually passed.",
       "stage12_sha256": "daad03dfcbfb7cc452416a48bd7d2afcb2b267e7643d17e88b84edd9263524c0",
       "owner_handoff12_sha256": "8db1758bba28e59cde9a882b53a9bb41c8336358b10b48dbc0d32b56afb8a16b",
       "owner_normal_lake12_receipt_sha256": "a838a4df47daf63598a218aa07a03390f3081662080f9e5e60972351deb00821",
-      "owner_normal_lake12_seconds": 20.069
+      "owner_normal_lake12_seconds": 20.069,
+      "total_ready_modules": 545,
+      "through_checkpoint": 19,
+      "stage19_sha256": "cf28bfa787e6e422dafc5e112a8341525494c8df2c691e117010858ffa8549cc",
+      "owner_handoff19_sha256": "d40a5faca80c1d888ecd402603011ef5df2d1f69cf39c1d233ce46acd607a0fd",
+      "owner_normal_lake19_receipt_sha256": "cdcf138b6c74d0757e205da9c80f446af523e94653306705983af591039f9665",
+      "owner_normal_lake19_seconds": 17.531
     },
     "live_frontier_checked_utc": "2026-12-11T11:56Z",
     "vm2_boot": {
@@ -2945,7 +2943,7 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "83fc2ca3ef7fbbf901c5ce4bc54cd928ebe99f48",
+      "fresh_parent": "aed742ea9fdb468ef5b0445b345ffe7d6988d136",
       "all_non_r50_top_level_values_preserved": true,
       "other_status_sections_preserved": true,
       "all_other_files_preserved": true,
@@ -2990,7 +2988,7 @@
       "root_recipe_review_sha256": "f639287cb298d519df768d6a395bb7a2f54309a15bcf99ff92d638253a821873"
     },
     "next_native_queues": {
-      "status": "107_disjoint_native_targets_hosted_job_running",
+      "status": "three_hosted_native_targets_passed_VfBoot_repair_prepared_for_corrected_continuation",
       "phase1_native_modules": 62,
       "public_unlockers": 6,
       "public_unlocker_candidate_closure": 83,
@@ -3005,9 +3003,9 @@
       "phase2_request_sha256": "c7e7a5824c4f551f8120edde6b091e10aadc1444e854c8b2a8bfef55a3e58563",
       "hosted_native_modules": 107,
       "hosted_dispatched": true,
-      "local_next": "Continue mandatory full common TopP/KeygenTop and native hosted gates, then final leaves/bundle/Solution and exact five-export audit; no new local native duplication.",
-      "actual_run_id": 48782402666,
-      "actual_workflow_head": "24063e7b36b2edab2a5926830f6d849ed40a166f"
+      "local_next": "Finish observed SignBoot diagnostic and coherent VfBoot-only package freeze; continue reviewed native source-only correction and mandatory complete gates without image changes.",
+      "actual_run_id": 48783453452,
+      "actual_workflow_head": "066a595a9c663b842d69e3012b9c0858b53b4b8e"
     },
     "vm2_image_link": {
       "status": "genuine_component_pass",
@@ -3085,7 +3083,7 @@
       "report_sha256": "37c24469b5eb4290591af8d0e63724692e95ac0d51a10432d6204019ec6640b0",
       "traces_sha256": "63fe576785318cc6fbb1b2b0c3874f012feda9079575c9de9111048b62145ab1",
       "ledger_sha256": "2cef8c024e3d51939c1934d3e13c5b5de060d22182e396415fac7d335c637afe",
-      "next": "Continue isolated complete gateway/PC-map/handler assembly. The exact direct-table Huffman startup alternative has been rejected by a775-byte lower-bound loss before engine costs.",
+      "next": "Stop this32-byte hybrid qualification lane. Screen joint position/load allocation with the35-field663552-build topology, avoiding R58 seed-pair caps and R59 canonical seed-cut duplication; no full proof job.",
       "implementation_checkpoint_sha256": "8fda6e1159097112705e048beb4f211507c8a92491a9f5df92fa6f1ab4419e57"
     },
     "previous_verified_floor_809": {
@@ -3160,7 +3158,7 @@
       "whole_Solution_or_official_comparator": false
     },
     "native_ci_return_preparation": {
-      "status": "published_exact_native_job_return_validation_pending",
+      "status": "corrected_job_three_native_modules_adopted_actual_VfBoot_failure_and_local_repair",
       "source_modules": 978,
       "native_build_targets": 107,
       "guest_seed": 97,
@@ -3180,16 +3178,125 @@
       "real_artifact01_reuse_test_passed": true,
       "network_or_real_credentials_used_in_preparation": false,
       "native_ci_dispatched": true,
-      "native_artifacts_received": false,
-      "cache_adopted": false,
+      "native_artifacts_received": true,
+      "cache_adopted": true,
       "future_actual_run_head_authorization_required": true,
       "fatal_latch_tests": 10,
-      "actual_run_id": 48782402666,
-      "actual_workflow_head": "24063e7b36b2edab2a5926830f6d849ed40a166f",
+      "actual_run_id": 48783453452,
+      "actual_workflow_head": "066a595a9c663b842d69e3012b9c0858b53b4b8e",
       "actual_run_attempt": 1,
-      "root_return_authorization_sha256": "49b0c95cbd55b51de71ff916610aacb31e3b5c0e261aeae95b911d8bf29cb879"
+      "root_return_authorization_sha256": "49b0c95cbd55b51de71ff916610aacb31e3b5c0e261aeae95b911d8bf29cb879",
+      "native_modules_adopted": 3,
+      "full_native_pass": false
     },
     "native_ci_launch": {
+      "observed_utc": "2026-12-11T12:53:29Z",
+      "status": "PARTIAL_GENUINE_COMPONENT_PASSES_WITH_ACTUAL_NATIVE_PROOF_FAILURE_REPAIRED_LOCALLY",
+      "native_initial_run": {
+        "run_id": 48782402666,
+        "workflow_head": "24063e7b36b2edab2a5926830f6d849ed40a166f",
+        "status": "completed",
+        "conclusion": "failure",
+        "candidate_compilation_started": false,
+        "cause": "Missing local mirror of unchanged common workflow YAML; original failure preserved."
+      },
+      "native_corrected_run": {
+        "run_id": 48783453452,
+        "workflow_head": "066a595a9c663b842d69e3012b9c0858b53b4b8e",
+        "job_id": 149977578558,
+        "attempt": 1,
+        "preparation_passed": true,
+        "seed_modules_checked": 312,
+        "native_modules_passed": [
+          "ShrincsGolfCandidate.Match.Machine.NibbleTail",
+          "ShrincsGolfCandidate.Match.Machine.Rodec",
+          "ShrincsGolfCandidate.Match.Machine.MtExpand"
+        ],
+        "native_modules_strictly_staged_and_adopted": 3,
+        "strict_stage_sha256": "4f01b2002462bfe08121b6708653cb0e76b7efe6ab2636e1361e610caffaaf3a",
+        "owner_no_build_seconds": 37.597,
+        "owner_no_build_receipt_sha256": "2577bd3261a6c5caad9574960a99f452e8ada3d125d702df55c52cf46a7d1059",
+        "actual_failure": "stale proof JAL immediate 0x1058/4184, actual unchanged instruction decodes to0x1054/4180; target PC8276",
+        "failed_module": "ShrincsGolfCandidate.Match.Machine.VfBoot",
+        "failure_receipt_sha256": "9df4682622a2db797bed003582ae8e90c62d0770764e16561478eef4c39651c0",
+        "resource_failure": false,
+        "all_107_passed": false
+      },
+      "vfboot_repair": {
+        "old_source_sha256": "df917bcd8eaeecbeea953dac57e77216e296fa800d266a1593ba4611ea0e94c5",
+        "new_source_sha256": "63b772aa40dd7e70deb4b4512105fbf49e6aee068b00c099adc94aab4aa01b33",
+        "replacement": {
+          "from": "0x1058#21",
+          "to": "0x1054#21",
+          "occurrences": 2
+        },
+        "actual_local_normal_lake_pass": true,
+        "seconds": 138.137,
+        "minimum_available_memory_mib": 7508,
+        "receipt_sha256": "81de065d7e8d7c00ecad154be7bda49b24f021ef12952a6636460529e35a5038",
+        "log_sha256": "896ef5f3d87c2525a42ca3383d6a28d4a862242f1a6401f58686dd11ebed9a0d",
+        "executable_changed": false,
+        "prospective_final_package_freeze_pending": true
+      },
+      "signboot_targeted_check": {
+        "status": "running_at_root_observation_no_result_claimed"
+      },
+      "public_common": {
+        "run_id": 48750398977,
+        "workflow_head": "ff3563d3fddf2fe77517b14acccb3917fb824921",
+        "through_checkpoint": 19,
+        "ready_delta_modules": 395,
+        "ready_seed_modules": 150,
+        "total_ready_modules": 545,
+        "remaining_common_modules": 229,
+        "blocked_modules": 0,
+        "owner_adopted": true,
+        "handoff_sha256": "d40a5faca80c1d888ecd402603011ef5df2d1f69cf39c1d233ce46acd607a0fd",
+        "stage_manifest_sha256": "cf28bfa787e6e422dafc5e112a8341525494c8df2c691e117010858ffa8549cc",
+        "normal_lake_seconds": 17.531,
+        "normal_lake_exit_code": 0,
+        "normal_lake_receipt_sha256": "cdcf138b6c74d0757e205da9c80f446af523e94653306705983af591039f9665",
+        "original_source_and_trace_bytes_changed": false
+      },
+      "frozen_previous_source_tree_sha256": "60fae2efd96b4650414afcbcc54c23cbd5905b6af93d5e7468336200bfd975e7",
+      "selected_images_changed": false,
+      "full_solution": false,
+      "final_five_export_audit": false,
+      "upstream_submission": false,
+      "official_acceptance": false
+    },
+    "hybrid_constant_startup_screen": {
+      "observed_utc": "2026-12-11T12:22:12.446181+00:00",
+      "scope": "Exact deterministic startup and lossless Huffman size experiment; no new executable image or Lean certificate",
+      "original_sign_bytes": 10912,
+      "source_code_sha256": "ab6c0ec482965899cd0bd42b314450d66223e190973e43c105c5a14b5b711c8d",
+      "source_data_sha256": "0a62bab0e3a6e2c37259f7c40e87875700c86eb0b99c7903b4dd13e4ace1fcd1",
+      "actual_boot_steps": 17184,
+      "actual_boot_cycles": 17328,
+      "actual_boot_queries": 0,
+      "decoded_table_bytes": 6928,
+      "decoded_table_sha256": "88ff25a51edbea0721cbab221e557c9c986c2784d407bb5b91c98d5ed595624a",
+      "direct_huffman_table_bytes_including_book": 3228,
+      "table_exact_roundtrip": true,
+      "native_kernel_bytes": 6080,
+      "cold_without_boot_container_and_metadata_bytes": 2379,
+      "minimum_full_image_with_engine_gateway_setup_map_padding_free": 11687,
+      "minimum_growth_over_original_signer": 775,
+      "full_table_route_rejected_even_with_free_engine": true,
+      "original_688_data_huffman_bytes": 814,
+      "partial_phase_optimistic_additional_savings": {
+        "descriptor_generation": -848,
+        "prefix_tables": -887,
+        "word_dictionary": -176,
+        "tail_lz": -73
+      },
+      "raw_result_sha256": "2dcb6245f25ec4701e697c24c89b4655f2cab07b8fe71bedb20c5ccdc744c161",
+      "experiment_script_sha256": "c78e26583e74af8f8ccf55eac306518a1aac4126ffbf0c20e80db11e8bae3fc7",
+      "selected_images_changed": false,
+      "new_Lean_checked": false,
+      "next_experiment": "Continue isolated assembly of complete hybrid gateways, return maps, added handlers and padding; no net saving is asserted until complete byte accounting."
+    },
+    "previous_native_ci_launch_1230": {
       "observed_utc": "2026-12-11T12:29:20Z",
       "status": "PUBLIC_NATIVE_PROOF_JOB_RUNNING_NOT_A_SUBMISSION_OR_CERTIFICATE",
       "native_job": {
@@ -3242,36 +3349,67 @@
       "upstream_submission": false,
       "official_acceptance": false
     },
-    "hybrid_constant_startup_screen": {
-      "observed_utc": "2026-12-11T12:22:12.446181+00:00",
-      "scope": "Exact deterministic startup and lossless Huffman size experiment; no new executable image or Lean certificate",
+    "hybrid_assembled_negative": {
+      "observed_utc": "2026-12-11T12:45:51.294002+00:00",
+      "status": "COMPLETE_ASSEMBLED_NEGATIVE_RESEARCH_EXPERIMENT_QUALIFICATION_STOPPED",
       "original_sign_bytes": 10912,
-      "source_code_sha256": "ab6c0ec482965899cd0bd42b314450d66223e190973e43c105c5a14b5b711c8d",
-      "source_data_sha256": "0a62bab0e3a6e2c37259f7c40e87875700c86eb0b99c7903b4dd13e4ace1fcd1",
-      "actual_boot_steps": 17184,
-      "actual_boot_cycles": 17328,
-      "actual_boot_queries": 0,
-      "decoded_table_bytes": 6928,
-      "decoded_table_sha256": "88ff25a51edbea0721cbab221e557c9c986c2784d407bb5b91c98d5ed595624a",
-      "direct_huffman_table_bytes_including_book": 3228,
-      "table_exact_roundtrip": true,
-      "native_kernel_bytes": 6080,
-      "cold_without_boot_container_and_metadata_bytes": 2379,
-      "minimum_full_image_with_engine_gateway_setup_map_padding_free": 11687,
-      "minimum_growth_over_original_signer": 775,
-      "full_table_route_rejected_even_with_free_engine": true,
-      "original_688_data_huffman_bytes": 814,
-      "partial_phase_optimistic_additional_savings": {
-        "descriptor_generation": -848,
-        "prefix_tables": -887,
-        "word_dictionary": -176,
-        "tail_lz": -73
+      "complete_hybrid_sign_bytes": 10880,
+      "additional_saving_bytes": 32,
+      "conditional_total_A": 19268,
+      "objective_additional_bytes": 300,
+      "objective_met": false,
+      "byte_ledger": {
+        "native_kernel_bytes": 6080,
+        "native_engine_before_gateways_bytes": 800,
+        "native_kernel_gateway_bytes": 180,
+        "native_to_vm_entry_bytes": 88,
+        "vm_to_native_exit_bytes": 52,
+        "boot_exit_bytes": 24,
+        "native_entry_stub_bytes": 72,
+        "compressed_stream_total_bytes": 2815,
+        "descriptor_bytes": 34,
+        "handler_map_bytes": 34,
+        "padding_bytes": 13,
+        "old_data_bytes": 688
       },
-      "raw_result_sha256": "2dcb6245f25ec4701e697c24c89b4655f2cab07b8fe71bedb20c5ccdc744c161",
-      "experiment_script_sha256": "c78e26583e74af8f8ccf55eac306518a1aac4126ffbf0c20e80db11e8bae3fc7",
+      "complete_code_sha256": "603a9b71204facdbd2a6104c2f20027ce47bad48f10f163d763490ef14099b0d",
+      "complete_data_sha256": "e259895e3f84b64d350fb72a05b08f9d6b136938a28d8350acdcfaafa5f6046b",
+      "actual_boot_replay": {
+        "passed": true,
+        "original_steps": 17184,
+        "original_cycles": 17328,
+        "hybrid_steps": 809361,
+        "hybrid_cycles": 809505,
+        "all_memory_outside_vm_reserve_equal": true,
+        "sp_gp_tp_equal": true,
+        "queries_equal": true
+      },
+      "actual_owner_replay_cases": 30,
+      "oracle": "SHA256",
+      "all_observed_ordered_queries_equal": true,
+      "all_observed_memory_outside_VM_and_owner_frame_equal": true,
+      "all_observed_native_preserved_registers_equal": true,
+      "initial_failure_preserved": "The first complete image exposed an actual round14 inactive-owner x25 mismatch after28 earlier cases. Explicit x25 transfer and use of preserved x24 repaired it at4 bytes; revised30-case replay passed.",
+      "all_oracle_trace_or_cycle_proof": false,
+      "full_signer_functional_proof": false,
+      "Lean_checked": false,
       "selected_images_changed": false,
-      "new_Lean_checked": false,
-      "next_experiment": "Continue isolated assembly of complete hybrid gateways, return maps, added handlers and padding; no net saving is asserted until complete byte accounting."
+      "ledger_sha256": "7438e825a668bbf8a20be9c4a175bd16f4887afc00e11871f44f55bc61bc9faa",
+      "replay_sha256": "6736561132ba5357c36342fb8121bf4a5a7e4361061d04637fce7174745906c5",
+      "report_sha256": "a44efa7c18d3d3065ca05fd0c4476938c11d84d9d26c3db8c7dcd4f8176a8d5e",
+      "next": "Stop this32-byte hybrid qualification lane. Screen joint position/load allocation with the35-field663552-build topology, avoiding R58 seed-pair caps and R59 canonical seed-cut duplication; no full proof job."
+    },
+    "structural_position_allocation": {
+      "status": "bounded_exact_screen_started_not_a_secure_construction",
+      "signature_target": 2742,
+      "middle_build": 663552,
+      "hypothesis": "Joint position/load weights for unchanged real35-field topology; lower-bound direct mean charge before full path/pair/firewall work.",
+      "prior_concurrent_work_read": [
+        "R58 heterogeneous seed-pair caps",
+        "R59 canonical seed cuts"
+      ],
+      "full_game_security": false,
+      "Lean_certificate": false
     }
   },
   "historical_active_fields_before_r50": {
