@@ -1,0 +1,8 @@
+{
+  "status": "active",
+  "base": "4ad1bc6c66b13524db36372ae60fc4f2f3e977d0",
+  "verifiedPR": 795,
+  "contract": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
+  "promoted": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+  "plan": "Resume recovered R48 private experiments; joint structural resource/security screen, no new stale build, retain details privately until qualified."
+}
