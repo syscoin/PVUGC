@@ -1,11 +1,10 @@
 # Current research status
 
-## Active R50 recovery facts — 2026-12-11 13:22 UTC
+## Active R50 recovery facts — 2026-12-11 13:47 UTC
 
-Verified/promoted#813 remains S2758/A19332/C551600. Selected sourceae01 retains S2758/A19300/C551600,32 bytes below the verified score and516 own bytes versus pristine#809. Exact VM2 boot/runtime/simulation, guest v4, startup repairs and source policy have passed; full Solution and the final five-export audit remain pending. Native run48790572671 passed preparation and is actually compiling; common602 modules are strictly staged, with575 last recorded owner-adopted. No new competition submission or accepted result exists.
+Verified/promoted#813 remains S2758/A19332/C551600; pending#814/#815/#816 still have only dispatch comments. Selected sourceae01 retains A19300,32 bytes below the verified result and516 own bytes versus pristine#809. Exact VM2/guest/startup components and source policy have passed; full Solution/final audit/upload remain pending. Common602 modules are genuinely owner-adopted through23. The current native run's last parent-confirmed state is preparation passed and phase1-01 compiling; no additional proof result is inferred.
 
-The exact accepted whole-security arithmetic was independently reproduced: billA0.9999849837871108911. Replacing only the new topology's q1–q4 means yields an incomplete sensitivity0.99998663974961833, still below1. Therefore the prior baseline-domination negatives and four-disclosure witness do not alone reject the construction. The16-byte signature lane is reopened for high-load/full-bill evaluation; no new security claim is made. Top-level checkpoint facts and heartbeat are refreshed, with old values preserved under history. [Current milestone](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1325.md).
-
+Allq1–28 direct means now show the fixed two-field graph's accumulated mean3.50889335 versus the accepted0.57586097. An exact downward-rounded six-load floor is1.53044961 and remains1.03273600 at the existing completeness acceptance floor; this excludes that inherited bill route, not every possible construction or an adversary's actual success probability. The26 accepted moment inequalities were reproduced, and126 conditional radix/cost/wire profiles were screened. A27-book×3-position load17 geometry/topology screen completed under explicit budgets; its best48-word geometry still has +2.618bits versus acceptedq17. This is a scoped numerical diagnostic, not a complete new security bound. [Current milestone](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1348.md).
 
 ## R59 — canonical seed-cut screen and native path diagnosis (completed)
 
@@ -337,5 +336,6 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## Independent R24 — keygen stream screen and portability triage
 
 [Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
+
 
 
