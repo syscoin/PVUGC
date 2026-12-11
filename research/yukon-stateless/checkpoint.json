@@ -28,16 +28,16 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "3dc6b80aaa36d7f705ade67877332897bd537c56",
-    "promoted_source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+    "promoted_source": "37d62fe56ff01637edbed77731c43916ed240058",
     "verified": {
-      "pr": 804,
+      "pr": 809,
       "S": 2758,
-      "A": 20140,
+      "A": 19816,
       "C": 551600,
-      "score": 185086267052,
-      "contract": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
-      "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/804#issuecomment-7613592291",
+      "score": 185086266728,
+      "contract": "54398711633e6cc4ed9c821c6c32f5474100f076",
+      "promoted": "37d62fe56ff01637edbed77731c43916ed240058",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "pending": [
@@ -48,13 +48,6 @@
         "C": 551600,
         "verified": false,
         "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
-      },
-      {
-        "pr": 809,
-        "S": 2758,
-        "A": 19816,
-        "C": 551600,
-        "verified": false
       }
     ],
     "verified_source": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
@@ -2947,5 +2940,22 @@
     "qualification": false,
     "report": "runs/20261211T0858Z-r55-width-screen-8d21/REPORT.md",
     "next": "Change local books/depth/position charging, use nonmerging floor first; do not duplicate R50."
+  },
+  "independent_r56": {
+    "run": "runs/20261211T1001Z-r56-depth-codes-c724",
+    "status": "complete_scoped_negative",
+    "codebooks": 151,
+    "orderedSchedules": 23733,
+    "exactReferenceChecks": 6,
+    "verifiedObserved": {
+      "pr": 809,
+      "S": 2758,
+      "A": 19816,
+      "C": 551600,
+      "score": 185086266728,
+      "promoted": "37d62fe56ff01637edbed77731c43916ed240058",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126"
+    },
+    "next": "change disclosure primitive; correlated ranks with explicit digest map; retain R50 active qualification"
   }
 }
