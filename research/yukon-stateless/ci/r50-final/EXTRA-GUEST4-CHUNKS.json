@@ -1,0 +1,79 @@
+{
+  "archive_name": "extra-guest4-seed.tar.zst",
+  "archive_bytes": 4254132,
+  "archive_sha256": "da9076d93ce08b3353e0fdb9b5f851a7c764c6aa5453cea2b9605e858a892ab8",
+  "chunks": [
+    {
+      "index": 0,
+      "offset": 0,
+      "path": "extra-guest4-chunks/0000.bin",
+      "bytes": 524288,
+      "sha256": "ccc418094cd69d17c4c303f79384c97d5c6e90a4a0ab9c9748155401b76353a8",
+      "git_blob": "8a1723be491fac7174f57f3d1d9cc67b50e97efb"
+    },
+    {
+      "index": 1,
+      "offset": 524288,
+      "path": "extra-guest4-chunks/0001.bin",
+      "bytes": 524288,
+      "sha256": "a94f5afd10c260f8e141b7e7bdaacc3e9de977667576b86f6e4d73b9ecd82a32",
+      "git_blob": "92200936f37679ee8eb7c74346e5d7c3a96e0e5b"
+    },
+    {
+      "index": 2,
+      "offset": 1048576,
+      "path": "extra-guest4-chunks/0002.bin",
+      "bytes": 524288,
+      "sha256": "0a5b7b7672109112fa6be58243d6410d4f9d56d4913e775fadcfde0fbd6a1e7a",
+      "git_blob": "7bcfca20a3288c340bffe808f78c43cb52df5285"
+    },
+    {
+      "index": 3,
+      "offset": 1572864,
+      "path": "extra-guest4-chunks/0003.bin",
+      "bytes": 524288,
+      "sha256": "2dc4cfed8c589ed41e4a6e1e2539d15049bddec46104feef0a803ae652a984cc",
+      "git_blob": "8229c45b088dd15530874876726c936baf8b88f3"
+    },
+    {
+      "index": 4,
+      "offset": 2097152,
+      "path": "extra-guest4-chunks/0004.bin",
+      "bytes": 524288,
+      "sha256": "461605e8c842e1f361820f072dd0ca94122fa55f616867269b154e13ae404d6d",
+      "git_blob": "9a67c78901bcc1557c47e8c086e2366e9fb326a2"
+    },
+    {
+      "index": 5,
+      "offset": 2621440,
+      "path": "extra-guest4-chunks/0005.bin",
+      "bytes": 524288,
+      "sha256": "b93d846feeb14afff5de541ae286208d831c38fc69675a6eaaae1ef1b8302a98",
+      "git_blob": "2f76f124703b6d46fe074386a53888209661ede3"
+    },
+    {
+      "index": 6,
+      "offset": 3145728,
+      "path": "extra-guest4-chunks/0006.bin",
+      "bytes": 524288,
+      "sha256": "658f5e58049a160874b0eda41719a4dd304724226b79b529d891bc33725b5d8b",
+      "git_blob": "b49ab09856f3b2aa56378984a729bab419fb0549"
+    },
+    {
+      "index": 7,
+      "offset": 3670016,
+      "path": "extra-guest4-chunks/0007.bin",
+      "bytes": 524288,
+      "sha256": "9a87b3d3a01d5d31cdc493aefc4cf0cc62a5bdfe227a665e7b2ad1649125f2e7",
+      "git_blob": "41329c33ccbd459895058063c95df22fed416a9a"
+    },
+    {
+      "index": 8,
+      "offset": 4194304,
+      "path": "extra-guest4-chunks/0008.bin",
+      "bytes": 59828,
+      "sha256": "0996de495eb4e2797b6ac3960470a733876b3554325aa3fa988e0b75e2a443aa",
+      "git_blob": "785d6a4fe0e4277ced0ca48c61b55bef5286cb9e"
+    }
+  ]
+}

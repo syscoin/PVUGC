@@ -1,0 +1,184 @@
+name: Qualify exact Yukon final Solution and exported certificate
+
+on:
+  push:
+    branches:
+      - ci/yukon-r50-final-20261211
+    paths:
+      - .github/workflows/yukon-final-qualification.yml
+      - research/yukon-stateless/ci/r50-final/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: yukon-r50-final-qualification-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  final:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 360
+    env:
+      FINAL_PACKAGE: ${{ github.workspace }}/research-checkout/research/yukon-stateless/ci/r50-final
+      NATIVE_PACKAGE: ${{ github.workspace }}/research-checkout/research/yukon-stateless/ci/r50-native
+      COMMON_PACKAGE: ${{ github.workspace }}/research-checkout/research/yukon-stateless/ci/r50-common
+      PROJECT: /srv/sig-benchmark
+      TRUSTED: ${{ github.workspace }}/contract
+      PUBLIC_SOURCE: ${{ github.workspace }}/public-source
+      EVIDENCE: ${{ github.workspace }}/final-evidence
+      DRIVER_ROOT: ${{ github.workspace }}/final-runtime
+      CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+    steps:
+      - name: Check out the exact reviewed final request
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: research-checkout
+          persist-credentials: false
+      - name: Reject incomplete component input lists before expensive work
+        shell: bash
+        run: |
+          set -euo pipefail
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 "$FINAL_PACKAGE/check_final_request.py" \
+            --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE"
+      - name: Check out the unchanged trusted contract
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+          path: contract
+          persist-credentials: false
+      - name: Check out the exact public809 source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 54398711633e6cc4ed9c821c6c32f5474100f076
+          path: public-source
+          persist-credentials: false
+      - name: Restore previously saved trusted dependencies
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: .cache/trusted.tar.zst
+          key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+          fail-on-cache-miss: true
+      - name: Prepare a fresh trusted host and unchanged dependency cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$EVIDENCE"
+          uname -a > "$EVIDENCE/host.txt"
+          free -m >> "$EVIDENCE/host.txt"
+          df -h / >> "$EVIDENCE/host.txt"
+          test -f .cache/trusted.tar.zst
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends zstd python3-zstandard
+          git -C "$TRUSTED" fetch --no-tags --depth=1 origin "$CONTRACT_HEAD"
+          test "$(git -C "$TRUSTED" rev-parse HEAD)" = 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+          sudo cp -a "$TRUSTED" "$PROJECT"
+          sudo tar --zstd -xf .cache/trusted.tar.zst -C /srv
+          sudo chown -R "$(id -u):$(id -g)" /srv/sig "$PROJECT"
+          cp "$GITHUB_WORKSPACE/research-checkout/.github/workflows/yukon-public-common.yml" "$COMMON_PACKAGE/yukon-public-common.yml"
+          printf '%s  %s\n' '8d9dd3717b85faf0f13bdf83eab92cc45160a7c6aab78dae8435f20ea899da75' "$COMMON_PACKAGE/yukon-public-common.yml" | sha256sum --check --status
+          git -C "$PROJECT" diff --exit-code HEAD
+      - name: Fetch only the reviewed original component ZIPs
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 "$FINAL_PACKAGE/fetch_final_inputs.py" \
+            --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \
+            --evidence "$EVIDENCE" --timeout-seconds 3600
+      - name: Strictly validate and reuse genuine component artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            GITHUB_RUN_ID="$GITHUB_RUN_ID" GITHUB_SHA="$GITHUB_SHA" \
+            GITHUB_RUN_ATTEMPT="$GITHUB_RUN_ATTEMPT" \
+            python3 "$FINAL_PACKAGE/hydrate_final_inputs.py" \
+            --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \
+            --common-package "$COMMON_PACKAGE" --project "$PROJECT" \
+            --evidence "$EVIDENCE" --public-source "$PUBLIC_SOURCE"
+      - name: Reconstruct the exact ae01 final source
+        shell: bash
+        run: |
+          set -euo pipefail
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 "$FINAL_PACKAGE/final_driver_adapter.py" reconstruct \
+            --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \
+            --public-source "$PUBLIC_SOURCE" \
+            --output "$EVIDENCE/final-source/submission" \
+            --receipt "$EVIDENCE/final-source-reconstruction.json"
+      - name: Configure only the stock final Challenge and Solution target
+        shell: bash
+        run: |
+          set -euo pipefail
+          toolchain=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["toolchain_root"])' "$EVIDENCE/HYDRATED-FINAL-COMPONENTS.json")
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 - "$FINAL_PACKAGE" "$DRIVER_ROOT" "$toolchain" <<'PY'
+          from pathlib import Path
+          import hashlib,json,sys
+          package,root,toolchain=map(Path,sys.argv[1:])
+          def sha(path):
+              with path.open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
+          assert not root.exists()
+          assert sha(toolchain/'bin/lean')=='e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550'
+          assert sha(toolchain/'bin/lake')=='60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3'
+          rows=json.loads((package/'FINAL-DRIVERS.json').read_text())
+          assert len(rows)==5 and len({Path(row['path']).name for row in rows})==5
+          root.mkdir()
+          for row in rows:
+              source=package/row['path'];assert source.stat().st_size==row['bytes'] and sha(source)==row['sha256']
+              target=root/Path(row['path']).name;target.write_bytes(source.read_bytes())
+              assert sha(target)==row['sha256']
+          (root/'lean-4.33.1-linux').symlink_to(toolchain,target_is_directory=True)
+          PY
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 "$FINAL_PACKAGE/final_driver_adapter.py" configure \
+            --package "$FINAL_PACKAGE" --candidate "$EVIDENCE/final-source/submission" \
+            --project "$PROJECT" --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \
+            --toolchain "$toolchain" --contract-head "$CONTRACT_HEAD" --evidence "$EVIDENCE"
+      - name: Build complete Solution and audit all five exact exported declarations
+        shell: bash
+        run: |
+          set -euo pipefail
+          toolchain=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["toolchain_root"])' "$EVIDENCE/HYDRATED-FINAL-COMPONENTS.json")
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 "$FINAL_PACKAGE/final_driver_adapter.py" qualify \
+            --package "$FINAL_PACKAGE" --candidate "$EVIDENCE/final-source/submission" \
+            --project "$PROJECT" --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \
+            --toolchain "$toolchain" --contract-head "$CONTRACT_HEAD" \
+            --evidence "$EVIDENCE" --label final-ae01
+      - name: Copy original final-target outputs into the evidence return tree
+        if: ${{ always() }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 "$FINAL_PACKAGE/stage_final_returns.py" \
+            --package "$FINAL_PACKAGE" --project "$PROJECT" \
+            --driver-root "$DRIVER_ROOT" --evidence "$EVIDENCE"
+      - name: Preserve exact final proof and qualification evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: final-qualification-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            final-evidence/*.json
+            final-evidence/*.log
+            final-evidence/host.txt
+            final-evidence/component-preparation/*.json
+            final-evidence/component-preparation/*.log
+            final-evidence/configuration/**
+            final-evidence/final-ae01/**
+            final-evidence/final-source/submission/**
+            final-evidence/returned-originals/**
+          compression-level: 0
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error

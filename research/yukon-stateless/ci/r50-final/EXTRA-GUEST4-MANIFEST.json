@@ -1,0 +1,529 @@
+{
+  "kind": "GENUINE_NORMAL_LAKE_EXTRA_GUEST4_SEED_NOT_CERTIFICATE",
+  "candidate_source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "modules": [
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.KgDec",
+      "source_sha256": "c07074c40968f2b946909f553e278330a1b695596a1835d7f7746c8cf44ec1b4",
+      "selected_git_blob": "f22ca29fdbb5e50a0913d29c65adc99089aed661",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.IfaceSign",
+          "sha256": "3f6a28818cd8c7f1df26532d2fbdefa0c74fd6586326f4d396014932bf390ffe"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.VmSafe",
+          "sha256": "2d386e3bb5561179d83873dbac4afbd3425bd8e5dc6d94ff0b5bf9b2a3bea5ad"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.olean",
+          "bytes": 3567440,
+          "sha256": "0ca0aeaba6dd653689c2daad34d782ac6638f3b46cf17704aec746aa805fe9eb"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.olean.hash",
+          "bytes": 16,
+          "sha256": "9e0d51b678ee462fa785adb7b827d6632c3ffa16ac959ee90178487c578f71c3"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.ilean",
+          "bytes": 149071,
+          "sha256": "9721598465a8a6f0c69ffe12fde30c9037ff39f0dd4ae3e324f91a8f2506f5f0"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.ilean.hash",
+          "bytes": 16,
+          "sha256": "8f917a3986337e092197e2fb3d0e7707a704217be60ced510bb0d5976a0d8e0d"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.trace",
+          "bytes": 4154,
+          "sha256": "aee112bfcdfa097997b8fe4cafb723d523fec57bf0f544ddaf1c011d45debb79"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KgDec.c",
+          "bytes": 268691,
+          "sha256": "7a5f8f54dd309225047b9c48f6e3a2f3381e6474ff52c5e2922f31ee562f71cc"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KgDec.c.hash",
+          "bytes": 16,
+          "sha256": "a21628f0b6f61c4dc70a021d79175645692a22fc52145a40225794152222b139"
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.RodInit",
+      "source_sha256": "af71a7b0768889dfdb6d72307f05b4412cea7c8f8eecf70969875b2948099d38",
+      "selected_git_blob": "6bdafd9b13c0fbc64ade7a5fecf8baf3118520ab",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.KgDec",
+          "sha256": "0ca0aeaba6dd653689c2daad34d782ac6638f3b46cf17704aec746aa805fe9eb"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.olean",
+          "bytes": 191016,
+          "sha256": "42c8c141680100dc78b119dc92415abe6ff2e687316ffb594ae50084fe097038"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.olean.hash",
+          "bytes": 16,
+          "sha256": "83401803fd3b697468b1b2a6da72021652ff6866fa4c99fd86b271b5ed379758"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.ilean",
+          "bytes": 18765,
+          "sha256": "f3a4f593f59e0e00015706ac422f6fc7f89fc4ccd8a420e8389c1cd7ae38ab45"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.ilean.hash",
+          "bytes": 16,
+          "sha256": "f86327f93bae68aea333851ed0ce4eac2aeb917f68a94a8795287803341d514e"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.trace",
+          "bytes": 3961,
+          "sha256": "a00e7fbf0ea82ebbfb9226fbb9994f1caa7860b553dcf2207147983e2bcc2327"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/RodInit.c",
+          "bytes": 1927,
+          "sha256": "6589671574500419b57c6feac29dfa1e069f24b60680dc1dc82d8ce9d2219fcc"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/RodInit.c.hash",
+          "bytes": 16,
+          "sha256": "cd009f4d35f27e0c5c7c65369c1c17dd6a4da102ce03361444009f9e27a16f8f"
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.SrAll",
+      "source_sha256": "66427d7cff8b22578c0c56470a2e099f3f93112ef5df6621c5071515ae890fa4",
+      "selected_git_blob": "097fc06e618743b34dc0d39de804477db98c4c69",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.SrTopEnd",
+          "sha256": "ccbc5a33fa45c7d8dded38a91592fe352ff340b5f7ed3c63b07abd51f45133c0"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.olean",
+          "bytes": 65192,
+          "sha256": "7dcd0f6fef6229d57e42cf5e76d8981b94ead93b934b956084abeec190923289"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.olean.hash",
+          "bytes": 16,
+          "sha256": "823cc7bf2f8941d6c3c196b3537dfee9617ccefbd2767c5d702af895d47ef867"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.ilean",
+          "bytes": 4508,
+          "sha256": "e19f3619db9baaf2a6841bd13802a4b15dacaf1842b6f28eeae6960f0905c867"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.ilean.hash",
+          "bytes": 16,
+          "sha256": "599df588d48ec8d798356106b3b29b179af490558d0be98d8c0c83074993fb0b"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.trace",
+          "bytes": 3950,
+          "sha256": "8ba875edd4a9dd328397ab1eec2a7bd3daa4c84291caf6960a0c8f09f2038b99"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/SrAll.c",
+          "bytes": 1445,
+          "sha256": "afe87859ffd13fe582d69960dbcbb222a91747a6380aa846717bb54f0ddb67f2"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/SrAll.c.hash",
+          "bytes": 16,
+          "sha256": "b946cfe5bb143f79a95c1b6f12dee5a974268d08880854ad2a63baaf4c857473"
+        }
+      ]
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.KeygenTree",
+      "source_sha256": "e3373c9c553ec4d59ec3997f10a54ae929d8e7111b4cbf99dc894ea157df0e97",
+      "selected_git_blob": "f0d0cb879106d7151324640e83dbdada56a575c9",
+      "imports": [
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.ImgKeygen",
+          "sha256": "d60e3edf695a1b21f35147ed522c39a9d0fbee2c2b901e33b0d0cc46701dc9cf"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.FoldImg",
+          "sha256": "880ff6474e8a21bc0f52e28277d3637e3df1172284aab079ddd496aea4097fb4"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.TreeLeafFieldPrf",
+          "sha256": "29b7f215def8cfbd985d56787fe3c4d4be26db3b494a3c00bc9ab18eaef87367"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.TreeAllRun",
+          "sha256": "5a03a67b8e8a7d13a56c78e4350ac08217b738dd2cdb90b9732222cba55ed88e"
+        },
+        {
+          "module": "ShrincsGolfCandidate.Match.Machine.SrAll",
+          "sha256": "7dcd0f6fef6229d57e42cf5e76d8981b94ead93b934b956084abeec190923289"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.olean",
+          "bytes": 10133128,
+          "sha256": "0c48e50e495936c62a17c1443416697e73f64925fd9b2e0f7f1976bcd79fcbeb"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.olean.hash",
+          "bytes": 16,
+          "sha256": "8895149113b5a6922936395fba430c6a1963ca8a46f52f87cadf309e28d81a70"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.ilean",
+          "bytes": 617336,
+          "sha256": "06323cfe86e1b7892d4b8fdec9797e2823ee051214ff62332b060cc63d91e794"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.ilean.hash",
+          "bytes": 16,
+          "sha256": "23cdc622589fc6ef304958decc3cbbe503d31812479c275df130180feeddb8a8"
+        },
+        {
+          "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.trace",
+          "bytes": 7293,
+          "sha256": "2abe1b8355b0bfc7fc49efd8dcbea391616676f2289adfc7e2464cf487be336f"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KeygenTree.c",
+          "bytes": 508033,
+          "sha256": "a8fd70e5ac7f8a72c68031aaf28687a5b51414ef6563a98188328aef9dfbd093"
+        },
+        {
+          "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KeygenTree.c.hash",
+          "bytes": 16,
+          "sha256": "fc46fcb91e228218318f95c3139d2119e3e71826c4687ef335efa5e98cccf35b"
+        }
+      ]
+    }
+  ],
+  "configs": [
+    {
+      "path": "config/lean-toolchain",
+      "bytes": 25,
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    {
+      "path": "config/lake-manifest.json",
+      "bytes": 5825,
+      "sha256": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996"
+    },
+    {
+      "path": "config/lakefile.lean",
+      "bytes": 534,
+      "sha256": "577d22515c002ad3f1d72a5a0050e9f3d43fe342ab5d7af375bf1d03e897e7ea"
+    }
+  ],
+  "compiler": {
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "lake_sha256": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+    "commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6"
+  },
+  "receipt_sha256": "06632ab190204da860c4c7e85722ad6a7498cdcdc981a1957165e9111e1e2d50",
+  "request_sha256": "4b34c28ae38598ad22e0c93032a895452b908a70c9b3f66650315acde5d0bcfa",
+  "log_sha256": "4cd22fcc06fdfe6deb0720987796d4a349ce78aea696f446a3ca4c252662c8bd",
+  "original_traces_preserved": true,
+  "whole_guest_v4_passed": true,
+  "full_Solution_checked": false,
+  "private_VM2_source_included": false,
+  "members": [
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KeygenTree.c",
+      "bytes": 508033,
+      "sha256": "a8fd70e5ac7f8a72c68031aaf28687a5b51414ef6563a98188328aef9dfbd093",
+      "mtime_ns": 1796989042937821355,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KeygenTree.c.hash",
+      "bytes": 16,
+      "sha256": "fc46fcb91e228218318f95c3139d2119e3e71826c4687ef335efa5e98cccf35b",
+      "mtime_ns": 1796989043242124892,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KgDec.c",
+      "bytes": 268691,
+      "sha256": "7a5f8f54dd309225047b9c48f6e3a2f3381e6474ff52c5e2922f31ee562f71cc",
+      "mtime_ns": 1796980658074154709,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/KgDec.c.hash",
+      "bytes": 16,
+      "sha256": "a21628f0b6f61c4dc70a021d79175645692a22fc52145a40225794152222b139",
+      "mtime_ns": 1796980658396203651,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/RodInit.c",
+      "bytes": 1927,
+      "sha256": "6589671574500419b57c6feac29dfa1e069f24b60680dc1dc82d8ce9d2219fcc",
+      "mtime_ns": 1796981058311362575,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/RodInit.c.hash",
+      "bytes": 16,
+      "sha256": "cd009f4d35f27e0c5c7c65369c1c17dd6a4da102ce03361444009f9e27a16f8f",
+      "mtime_ns": 1796981058550366820,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/SrAll.c",
+      "bytes": 1445,
+      "sha256": "afe87859ffd13fe582d69960dbcbb222a91747a6380aa846717bb54f0ddb67f2",
+      "mtime_ns": 1796985381444602790,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/ir/ShrincsGolfCandidate/Match/Machine/SrAll.c.hash",
+      "bytes": 16,
+      "sha256": "b946cfe5bb143f79a95c1b6f12dee5a974268d08880854ad2a63baaf4c857473",
+      "mtime_ns": 1796985381705201110,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.ilean",
+      "bytes": 617336,
+      "sha256": "06323cfe86e1b7892d4b8fdec9797e2823ee051214ff62332b060cc63d91e794",
+      "mtime_ns": 1796989042903633915,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.ilean.hash",
+      "bytes": 16,
+      "sha256": "23cdc622589fc6ef304958decc3cbbe503d31812479c275df130180feeddb8a8",
+      "mtime_ns": 1796989043241759824,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.olean",
+      "bytes": 10133128,
+      "sha256": "0c48e50e495936c62a17c1443416697e73f64925fd9b2e0f7f1976bcd79fcbeb",
+      "mtime_ns": 1796989038973762797,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.olean.hash",
+      "bytes": 16,
+      "sha256": "8895149113b5a6922936395fba430c6a1963ca8a46f52f87cadf309e28d81a70",
+      "mtime_ns": 1796989043241375588,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KeygenTree.trace",
+      "bytes": 7293,
+      "sha256": "2abe1b8355b0bfc7fc49efd8dcbea391616676f2289adfc7e2464cf487be336f",
+      "mtime_ns": 1796989043242516919,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.ilean",
+      "bytes": 149071,
+      "sha256": "9721598465a8a6f0c69ffe12fde30c9037ff39f0dd4ae3e324f91a8f2506f5f0",
+      "mtime_ns": 1796980658058871277,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.ilean.hash",
+      "bytes": 16,
+      "sha256": "8f917a3986337e092197e2fb3d0e7707a704217be60ced510bb0d5976a0d8e0d",
+      "mtime_ns": 1796980658396018333,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.olean",
+      "bytes": 3567440,
+      "sha256": "0ca0aeaba6dd653689c2daad34d782ac6638f3b46cf17704aec746aa805fe9eb",
+      "mtime_ns": 1796980657078138882,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.olean.hash",
+      "bytes": 16,
+      "sha256": "9e0d51b678ee462fa785adb7b827d6632c3ffa16ac959ee90178487c578f71c3",
+      "mtime_ns": 1796980658395847386,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/KgDec.trace",
+      "bytes": 4154,
+      "sha256": "aee112bfcdfa097997b8fe4cafb723d523fec57bf0f544ddaf1c011d45debb79",
+      "mtime_ns": 1796980658396724222,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.ilean",
+      "bytes": 18765,
+      "sha256": "f3a4f593f59e0e00015706ac422f6fc7f89fc4ccd8a420e8389c1cd7ae38ab45",
+      "mtime_ns": 1796981058310396426,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.ilean.hash",
+      "bytes": 16,
+      "sha256": "f86327f93bae68aea333851ed0ce4eac2aeb917f68a94a8795287803341d514e",
+      "mtime_ns": 1796981058550333911,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.olean",
+      "bytes": 191016,
+      "sha256": "42c8c141680100dc78b119dc92415abe6ff2e687316ffb594ae50084fe097038",
+      "mtime_ns": 1796981058208288170,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.olean.hash",
+      "bytes": 16,
+      "sha256": "83401803fd3b697468b1b2a6da72021652ff6866fa4c99fd86b271b5ed379758",
+      "mtime_ns": 1796981058550274492,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/RodInit.trace",
+      "bytes": 3961,
+      "sha256": "a00e7fbf0ea82ebbfb9226fbb9994f1caa7860b553dcf2207147983e2bcc2327",
+      "mtime_ns": 1796981058551014301,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.ilean",
+      "bytes": 4508,
+      "sha256": "e19f3619db9baaf2a6841bd13802a4b15dacaf1842b6f28eeae6960f0905c867",
+      "mtime_ns": 1796985381442498064,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.ilean.hash",
+      "bytes": 16,
+      "sha256": "599df588d48ec8d798356106b3b29b179af490558d0be98d8c0c83074993fb0b",
+      "mtime_ns": 1796985381705024545,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.olean",
+      "bytes": 65192,
+      "sha256": "7dcd0f6fef6229d57e42cf5e76d8981b94ead93b934b956084abeec190923289",
+      "mtime_ns": 1796985381424601347,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.olean.hash",
+      "bytes": 16,
+      "sha256": "823cc7bf2f8941d6c3c196b3537dfee9617ccefbd2767c5d702af895d47ef867",
+      "mtime_ns": 1796985381704980579,
+      "mode": 420
+    },
+    {
+      "path": ".lake/build/lib/lean/ShrincsGolfCandidate/Match/Machine/SrAll.trace",
+      "bytes": 3950,
+      "sha256": "8ba875edd4a9dd328397ab1eec2a7bd3daa4c84291caf6960a0c8f09f2038b99",
+      "mtime_ns": 1796985381706168941,
+      "mode": 420
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "mtime_ns": 1796994888306407752,
+      "mode": 420
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 895,
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621",
+      "mtime_ns": 1796994888306461232,
+      "mode": 420
+    },
+    {
+      "path": "config/lake-manifest.json",
+      "bytes": 5825,
+      "sha256": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+      "mtime_ns": 1796970446903193715,
+      "mode": 420
+    },
+    {
+      "path": "config/lakefile.lean",
+      "bytes": 534,
+      "sha256": "577d22515c002ad3f1d72a5a0050e9f3d43fe342ab5d7af375bf1d03e897e7ea",
+      "mtime_ns": 1796970446903193715,
+      "mode": 420
+    },
+    {
+      "path": "config/lean-toolchain",
+      "bytes": 25,
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+      "mtime_ns": 1796970446903193715,
+      "mode": 420
+    },
+    {
+      "path": "evidence/peer-guest-core-dependencies-v4-request.json",
+      "bytes": 61999,
+      "sha256": "4b34c28ae38598ad22e0c93032a895452b908a70c9b3f66650315acde5d0bcfa",
+      "mtime_ns": 1796986208177893516,
+      "mode": 420
+    },
+    {
+      "path": "evidence/peer-guest-core-dependencies-v4.json",
+      "bytes": 2236,
+      "sha256": "06632ab190204da860c4c7e85722ad6a7498cdcdc981a1957165e9111e1e2d50",
+      "mtime_ns": 1796989043836657689,
+      "mode": 420
+    },
+    {
+      "path": "evidence/peer-guest-core-dependencies-v4.log",
+      "bytes": 46995,
+      "sha256": "4cd22fcc06fdfe6deb0720987796d4a349ce78aea696f446a3ca4c252662c8bd",
+      "mtime_ns": 1796989043835458631,
+      "mode": 420
+    },
+    {
+      "path": "source/ShrincsGolfCandidate/Match/Machine/KeygenTree.lean",
+      "bytes": 114482,
+      "sha256": "e3373c9c553ec4d59ec3997f10a54ae929d8e7111b4cbf99dc894ea157df0e97",
+      "mtime_ns": 1796986206403752735,
+      "mode": 420
+    },
+    {
+      "path": "source/ShrincsGolfCandidate/Match/Machine/KgDec.lean",
+      "bytes": 28758,
+      "sha256": "c07074c40968f2b946909f553e278330a1b695596a1835d7f7746c8cf44ec1b4",
+      "mtime_ns": 1796969763769031205,
+      "mode": 420
+    },
+    {
+      "path": "source/ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+      "bytes": 4874,
+      "sha256": "af71a7b0768889dfdb6d72307f05b4412cea7c8f8eecf70969875b2948099d38",
+      "mtime_ns": 1796969763773031264,
+      "mode": 420
+    },
+    {
+      "path": "source/ShrincsGolfCandidate/Match/Machine/SrAll.lean",
+      "bytes": 639,
+      "sha256": "66427d7cff8b22578c0c56470a2e099f3f93112ef5df6621c5071515ae890fa4",
+      "mtime_ns": 1796969763773031264,
+      "mode": 420
+    }
+  ]
+}

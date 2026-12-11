@@ -1,0 +1,214 @@
+{
+  "kind": "EXACT_HOSTED_FINAL_QUALIFICATION_REQUEST",
+  "launchable": true,
+  "root_reviewed": true,
+  "preparation_status": "READY_FOR_ACTUAL_COMPONENT_VALIDATION",
+  "candidate_source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "candidate_regular_files": 989,
+  "candidate_source_bytes": 17042264,
+  "claim": {
+    "S": 2758,
+    "C": 551600,
+    "A": 19300,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "source_policy_entries": 1000,
+  "trusted_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+  "requested_contract_commit": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+  "public_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "native_package_commit": "005388644864ab88209b16a8dfc1368992314c88",
+  "native_request_sha256": "4f06fb15e5a209260cfcae4335acc9fcaf137555cbbbb18254db4f66be23810b",
+  "native_source_manifest_sha256": "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32",
+  "original_guest_seed_source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c",
+  "common_package_files": {
+    "CLOSURE-809.json": {
+      "bytes": 405773,
+      "sha256": "f844107e7d4da6157d5a9ca0ca240d605e15273e132b46503db871bd59a7781e"
+    },
+    "TRUSTED-MANIFEST.json": {
+      "bytes": 14352,
+      "sha256": "056a370e9502c5e8ee29eb6acd2af62c9590b64079b9d6a3fa1996f953d3dc99"
+    },
+    "SEED-MANIFEST.json": {
+      "bytes": 597302,
+      "sha256": "d407de0b37faee2bdeb9a864a6e7cdfa8ea7a126f806edb28bf54bac49cbadec"
+    },
+    "EXTERNAL-IMPORTS.json": {
+      "bytes": 13508,
+      "sha256": "4bab389d11009b80669e60ab6fdb1b83bbfe823e5e625eacd1436917ee8cda5b"
+    },
+    "REVIEW-MANIFEST.json": {
+      "bytes": 3833,
+      "sha256": "2976f69bd705956c7944a401e2397e62356574f1d5962ca52bc904a52df3312d"
+    }
+  },
+  "file_pins": {
+    "FINAL-SOURCE-MANIFEST.json": {
+      "bytes": 238303,
+      "sha256": "67e92db4d3d2201ab5bcdc5270ca9fd19ed41a4487082182d9dbeb3a95801ede"
+    },
+    "FINAL-SOURCE-OVERLAY.json": {
+      "bytes": 2508,
+      "sha256": "f95b2371163fd0aa1c0171b4774915a0742f1540f1791a1450c356d1bf9e6631"
+    },
+    "FINAL-MODULE-PARTITION.json": {
+      "bytes": 6056,
+      "sha256": "264e8d99cebc0988586fe55108282ae304a0691a2d62a73a35bc8fe4eb22b237"
+    },
+    "FINAL-DRIVERS.json": {
+      "bytes": 904,
+      "sha256": "689b145c8a97e8bc9a8e6dfe3f1c35f57c2efa99cc8a6ff97de60c5d3161acbc"
+    },
+    "final-source-overlay.tar.zst": {
+      "bytes": 163282,
+      "sha256": "da0aff572cba19ed17e2efbb9abd631856b2ce553eb54177b8b7b6082c90df5f"
+    },
+    "EXTRA-GUEST4-MANIFEST.json": {
+      "bytes": 20411,
+      "sha256": "511ec7c88ec5862dc47e4142445f5075b2ab2e7ad6d6f61557368bf0f74f40d0"
+    },
+    "EXTRA-GUEST4-CHUNKS.json": {
+      "bytes": 2606,
+      "sha256": "af06792909a7f06891fe772bc65dc7464b8936de07a06eb7b0c7c82bf9c7a9b6"
+    },
+    "NATIVE-RETURN-AUTHORIZATION.json": {
+      "bytes": 4190,
+      "sha256": "05d7735386bea3df375df9feebdcee24fab02db452fb1b9c51e250dc5f8358d2"
+    },
+    "COMPONENT-INPUTS.json": {
+      "bytes": 8960,
+      "sha256": "a8d92c1dfcd90533cca3827f50bf3e17a55a4c4613393acd8410cc04a7d6cb86"
+    },
+    "HOSTED-FINAL-PLAN.md": {
+      "bytes": 8899,
+      "sha256": "8406fa18d69e7b9d2ab3ee75e5283666e6a4b3f98c861d41fd10aa83a137db53"
+    },
+    "fetch_final_inputs.py": {
+      "bytes": 10166,
+      "sha256": "bcc532edd1f1430d9b10912617b4247ea1df6c93ac4bf1412424c233055bca3d"
+    },
+    "hydrate_final_inputs.py": {
+      "bytes": 14472,
+      "sha256": "b61d46dfbfde8dc1572df23843c234c704105d668f87f76af61b3bcb1412f5e3"
+    },
+    "check_final_request.py": {
+      "bytes": 794,
+      "sha256": "01a120583e549083cea1d343b85d7cbc30913549d423c6de6e195c3a34868060"
+    },
+    "final_driver_adapter.py": {
+      "bytes": 28078,
+      "sha256": "a435e13bbd8fafb2f35563d11d61f20410e855d29e41a591a25018f1c3e4727e"
+    },
+    "freeze_final_request.py": {
+      "bytes": 4899,
+      "sha256": "d8b085bb06da08a643bd30e799584acd57c5fd582b5ed732a43c0dffc0ec9bf7"
+    },
+    "test_final_input_gates.py": {
+      "bytes": 5351,
+      "sha256": "ec35e7552cfe8c0c1c99246974ce9ad90a7b959b0ab646e040fb94575e41a878"
+    },
+    "test_final_driver_adapter.py": {
+      "bytes": 7360,
+      "sha256": "b8d8f8fc6af0ff251df384dc882853c1bf523c480fbe64a005740445b240f082"
+    },
+    "stage_final_returns.py": {
+      "bytes": 8074,
+      "sha256": "571efd8035f99c80d9a9909226c3b89604c1122c17926308403c34afbc876f6e"
+    },
+    "test_stage_final_returns.py": {
+      "bytes": 4778,
+      "sha256": "d904cd358c367700c35bd36485b6a4b825c6942297f08783dcfc1e1997900a6d"
+    },
+    "yukon-final-qualification.yml": {
+      "bytes": 9110,
+      "sha256": "bfa31f81f6f29adbd5a1909895e9761d6410aac3b7faa4755f7309d4c424320f"
+    },
+    "drivers/run_guarded.py": {
+      "bytes": 10021,
+      "sha256": "013746ebdd06b22a7321907ebf3d8a3e7be37e7d4fe99978a2f25ddc2be6631b"
+    },
+    "drivers/final_qualification_common.py": {
+      "bytes": 12391,
+      "sha256": "86cd8687f3f17a864b8c9996b540684846307dfed55b9c26f474c81f1a3b8b7c"
+    },
+    "drivers/run_final_solution.py": {
+      "bytes": 3904,
+      "sha256": "ba4f2be6b3bea6c125e01da58189bf3c90e25ab213ead2351277b6e2e5671c47"
+    },
+    "drivers/run_final_axiom_audit.py": {
+      "bytes": 5287,
+      "sha256": "6a26ac50489e66f7d235667ad4c6f08954b112d078b00d9a62d5758dee91ba7d"
+    },
+    "drivers/assemble_final_qualification.py": {
+      "bytes": 6345,
+      "sha256": "79adc7ad009b62b991e074fd218a1cfc7773f35ecbfc4af0ec3be8afbb7c00a6"
+    },
+    "extra-guest4-chunks/0000.bin": {
+      "bytes": 524288,
+      "sha256": "ccc418094cd69d17c4c303f79384c97d5c6e90a4a0ab9c9748155401b76353a8"
+    },
+    "extra-guest4-chunks/0001.bin": {
+      "bytes": 524288,
+      "sha256": "a94f5afd10c260f8e141b7e7bdaacc3e9de977667576b86f6e4d73b9ecd82a32"
+    },
+    "extra-guest4-chunks/0002.bin": {
+      "bytes": 524288,
+      "sha256": "0a5b7b7672109112fa6be58243d6410d4f9d56d4913e775fadcfde0fbd6a1e7a"
+    },
+    "extra-guest4-chunks/0003.bin": {
+      "bytes": 524288,
+      "sha256": "2dc4cfed8c589ed41e4a6e1e2539d15049bddec46104feef0a803ae652a984cc"
+    },
+    "extra-guest4-chunks/0004.bin": {
+      "bytes": 524288,
+      "sha256": "461605e8c842e1f361820f072dd0ca94122fa55f616867269b154e13ae404d6d"
+    },
+    "extra-guest4-chunks/0005.bin": {
+      "bytes": 524288,
+      "sha256": "b93d846feeb14afff5de541ae286208d831c38fc69675a6eaaae1ef1b8302a98"
+    },
+    "extra-guest4-chunks/0006.bin": {
+      "bytes": 524288,
+      "sha256": "658f5e58049a160874b0eda41719a4dd304724226b79b529d891bc33725b5d8b"
+    },
+    "extra-guest4-chunks/0007.bin": {
+      "bytes": 524288,
+      "sha256": "9a87b3d3a01d5d31cdc493aefc4cf0cc62a5bdfe227a665e7b2ad1649125f2e7"
+    },
+    "extra-guest4-chunks/0008.bin": {
+      "bytes": 59828,
+      "sha256": "0996de495eb4e2797b6ac3960470a733876b3554325aa3fa988e0b75e2a443aa"
+    }
+  },
+  "expected_total_Lean_modules": 988,
+  "component_modules": {
+    "common": 774,
+    "guest97": 97,
+    "native": 107,
+    "extra_guest4": 4
+  },
+  "final_integration_targets": [
+    "ShrincsGolfCandidate.Match.SearchP6",
+    "ShrincsGolfCandidate.Match.Machine.KeygenTop",
+    "ShrincsGolfCandidate.Match.Machine.SignTop",
+    "ShrincsGolfCandidate.Match.SkelSolution",
+    "ShrincsGolfCandidate.R50Vm",
+    "Solution"
+  ],
+  "compiler_processes": 1,
+  "memory_floor_mib": 1536,
+  "disk_floor_mib": 512,
+  "concurrent_disk_reserve_mib": 128,
+  "required_allowed_cpu": 0,
+  "proof_environment_has_credentials": false,
+  "Yukon_secret_used": false,
+  "official_submission_performed": false,
+  "full_certificate": false,
+  "official_acceptance": false,
+  "publication_requires_concrete_root_review": true
+}
