@@ -2,7 +2,7 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T05:31:04Z",
+  "heartbeat_utc": "2026-12-11T05:49:18Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
     "pr": 798,
@@ -31,11 +31,11 @@
   "progress": {
     "trusted_core": "passed",
     "experimental_execution": "passed independent full-program checks; not official verification",
-    "component_Lean": "passed scoped native handlers/fetch, query/cost transport, complete symbolic access recorder, memory bridges, exact decoded streams and instruction reconstruction",
+    "component_Lean": "passed exact control/dispatch and reconstructed operation correspondence, alongside earlier arithmetic/transport/decoder components",
     "whole_candidate": "not qualified",
     "existing_R42": "in progress at last check",
     "concurrency": "R51 completed independent negative screens; preserved",
-    "memory_footprint": "generic trace/relocation/HASH bridges and first actual query-bearing routine passed; full original keygen footprint remains",
+    "memory_footprint": "actual hash routine and repeated-chain core passed; recursive/full-routine closure continues",
     "comparator": {
       "status": "passed",
       "scope": "development component closure only; not isolated full comparison",
@@ -48,6 +48,7 @@
       "replay_seconds": 20.089,
       "full_solution": false,
       "official_acceptance": false
-    }
+    },
+    "resource_repair": "oversized Word model interrupted; bounded cursor chunks and native loop proof in progress"
   }
 }

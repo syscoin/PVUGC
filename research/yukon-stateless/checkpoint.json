@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:31:04Z",
+  "updated_at": "2026-12-11T05:49:18Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T05:31:04Z"
+    "heartbeat_utc": "2026-12-11T05:49:18Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -2372,8 +2372,8 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T05:31:04Z",
-    "progress": "Material proof work remains active. Exact native and decoder/record components passed; complete symbolic intermediate-access recorder and first query-bearing original routine passed. Pinned development export/axiom/fresh-kernel replay passed for 108 audited declarations across 13 components. Full native boot, full original keygen access invariant, composed Solution and official verification remain unfinished.",
+    "heartbeat_utc": "2026-12-11T05:49:18Z",
+    "progress": "Material qualification remains active. Exact arithmetic, control/dispatch and reconstructed operation correspondence passed. Pinned component export/axiom/kernel replay passed its resource screen. Original query-bearing routine and repeated-chain core footprint proofs passed. Promoted #798 keygen matched the original guest public output and ordered oracle transcript on the recorded seed. One large model calculation was interrupted for resource growth and is being replaced by bounded chunks; incomplete proofs remain incomplete. Full boot, full keygen memory invariant and complete Solution remain outstanding.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone2.zip",
       "sha256": "aff9a15a336ddcb438ccf64d70d47e1fbd6e820fb57719e6a4f27c584c82d478",
@@ -2392,6 +2392,26 @@
       "replay_seconds": 20.089,
       "full_solution": false,
       "official_acceptance": false
+    },
+    "baseline_keygen_reproduction": {
+      "pr": 798,
+      "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+      "oracle": "sha256",
+      "seed": 50,
+      "hash_calls": 394241,
+      "verified798_cycles": 74906291,
+      "guest809_cycles": 74066565,
+      "exact_query_transcript_equal": true,
+      "public_output_equal": true,
+      "scope": "independent empirical keygen only; not full isolated verification"
+    },
+    "compiled_recovery": {
+      "filename": "component-cache-20261211T054259Z.tar.zst",
+      "sha256": "93b4b2b6e8124336791a5f7663b9940be3152e8a8587af28a0e32546fee987da",
+      "bytes": 6829085,
+      "checked_modules": 22,
+      "saved": true,
+      "whole_certificate": false
     }
   },
   "historical_active_fields_before_r50": {
