@@ -1,8 +1,8 @@
 {
   "kind": "EXACT_R50_FINAL_SOURCE_NOT_YET_QUALIFIED",
-  "candidate_source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+  "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
   "regular_files": 989,
-  "source_bytes": 17042274,
+  "source_bytes": 17042364,
   "files": [
     {
       "path": "ShrincsGolfCandidate/Bgs4/Ext2899/AdaptivePoissonDom.lean",
@@ -5928,9 +5928,9 @@
     },
     {
       "path": "Solution.lean",
-      "bytes": 2170,
-      "sha256": "29eae1a7c988e3162a410983fc03af7e4bd88ed9a344ff917f7335824a62ae6e",
-      "git_blob": "179b93f937f10b96d0050d4b85b7c895966d3959"
+      "bytes": 2260,
+      "sha256": "91400719f9f1d3bb7b35b5c93f10578cd68eeca566916633ae85a704b9e228da",
+      "git_blob": "be9a3417eb5530061b9bb24fedc58fd69056fb1b"
     },
     {
       "path": "claim.json",

@@ -76,7 +76,7 @@ def check_extra_guest4(package, project, public):
          manifest['candidate_source_tree_sha256'] ==
          'ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926' and
          final['candidate_source_tree_sha256'] ==
-         '24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e' and
+         '96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef' and
          manifest['whole_guest_v4_passed'] is True and
          manifest['original_traces_preserved'] is True and
          manifest['full_Solution_checked'] is False and

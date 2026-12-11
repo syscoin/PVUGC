@@ -129,8 +129,8 @@
     },
     {
       "module": "Solution",
-      "bytes": 2170,
-      "sha256": "29eae1a7c988e3162a410983fc03af7e4bd88ed9a344ff917f7335824a62ae6e",
+      "bytes": 2260,
+      "sha256": "91400719f9f1d3bb7b35b5c93f10578cd68eeca566916633ae85a704b9e228da",
       "candidate_imports": [
         "ShrincsGolfCandidate.Match.SkelSolution",
         "ShrincsGolfCandidate.Match.Machine.USearch",

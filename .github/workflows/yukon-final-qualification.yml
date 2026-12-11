@@ -93,6 +93,9 @@ jobs:
           python3 "$FINAL_PACKAGE/fetch_final_inputs.py" \
             --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \
             --evidence "$EVIDENCE" --timeout-seconds 3600
+          python3 "$FINAL_PACKAGE/fetch_final_prefix.py" \
+            --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \
+            --evidence "$EVIDENCE"
       - name: Strictly validate and reuse genuine component artifacts
         shell: bash
         run: |
@@ -143,6 +146,13 @@ jobs:
             --package "$FINAL_PACKAGE" --candidate "$EVIDENCE/final-source/submission" \
             --project "$PROJECT" --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \
             --toolchain "$toolchain" --contract-head "$CONTRACT_HEAD" --evidence "$EVIDENCE"
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 "$FINAL_PACKAGE/reuse_final_prefix.py" \
+            --zip "$EVIDENCE/original-final-prefix/artifact16538915638.zip" \
+            --metadata "$EVIDENCE/original-final-prefix/artifact16538915638.metadata.json" \
+            --candidate "$EVIDENCE/final-source/submission" --project "$PROJECT" \
+            --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \
+            --native-package "$NATIVE_PACKAGE" --evidence "$EVIDENCE/final-prefix-reuse"
       - name: Build complete Solution and audit all five exact exported declarations
         shell: bash
         run: |
@@ -175,6 +185,7 @@ jobs:
             final-evidence/component-preparation/*.json
             final-evidence/component-preparation/*.log
             final-evidence/configuration/**
+            final-evidence/final-prefix-reuse/**
             final-evidence/final-ae01/**
             final-evidence/final-source/submission/**
             final-evidence/returned-originals/**

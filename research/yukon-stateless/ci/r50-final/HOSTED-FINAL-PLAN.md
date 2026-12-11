@@ -8,7 +8,7 @@ Status: source-only normalization repair prepared for the next concrete root rev
 
 ## Exact source and required result
 
-The selected source is `24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e`: 989 regular files, 17,042,274 source bytes and 1,000 policy entries. Its claim is S2758/A19300/C551600. Relative to public809 plus the corrected native overlay, eight files totaling 1,012,675 bytes form the final overlay. Its Zstandard raw-block archive is 1,024,033 bytes. These are transport sizes, not further contest savings.
+The selected source is `96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef`: 989 regular files, 17,042,364 source bytes and 1,000 policy entries. Its claim is S2758/A19300/C551600. Relative to public809 plus the corrected native overlay, eight files totaling 1,012,765 bytes form the final overlay. Its Zstandard raw-block archive is 1,024,033 bytes. These are transport sizes, not further contest savings.
 
 All 978 source modules in the common/guest/native partition exactly match the selected final tree. The ten additional modules comprise four genuine guest-v4 modules and six remaining integration builds. The four reusable modules are KgDec, RodInit, SrAll and KeygenTree. The six final targets are SearchP6, KeygenTop, SignTop, SkelSolution, R50Vm and Solution. No early VM development object can stand in for R50Vm or Solution.
 
@@ -73,3 +73,19 @@ This correction changes only that helper's scope condition: require the seed's e
 The full candidate source24334, all989 source files, the one-line `ite_true` proof repair, image bytes, claim, eight-file source archive, five final drivers, adapter, workflow and all982 component inputs remain unchanged. Only `hydrate_final_inputs.py`, this plan and their two regenerated request pins differ. This successor remains a proposed qualification rerun until the actual hosted gates complete.
 
 Failed-run artifact16535372050 is1,464,183bytes with SHA256`b407698fa60a0b6720d36a4ab5cb9d06d7465b9c237a1c4964163e1b19b4f7c3`; the decoded job log has SHA256`afca14aa4a9b7bfe88d981c082c5ac76687c0761b8981745039b0e18678d4de5`. The failure is preserved separately from the earlier actual Lean error. No proof result is inferred from source-level compatibility checks.
+
+
+## Controlled image-projection proof repair
+
+Run48811190033 atca88db6dd98ed78f1f04bdc696c3db903e59f95b passed all982 component reuse gates, exact source reconstruction and driver configuration. Its full build reached Solution after the complete R50Vm module, including the repaired keygen_ok declaration with permitted axioms. Its only reported error was maximum recursion depth at Solution.lean37:2 in algorithm_bytes' change tactic. Build exit1 after733.244seconds, minimum available RAM11577MiB, no resource stop. The complete certificate and final five-export audit remain pending.
+
+The only candidate-source repair replaces that change/rw block with three explicit Image projection equalities proved by rfl, followed by the same image-size theorems. No option, theorem statement, executable byte, layout or claim changes. Solution becomes2260bytes/SHA256`91400719f9f1d3bb7b35b5c93f10578cd68eeca566916633ae85a704b9e228da`; the selected989-file aggregate is`96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef`, totaling17,042,364bytes and1000policy entries. The complete850955-byte R50Vm source remains SHA256`313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28`. The eight-member archive changes only Solution and retains1,024,033bytes, SHA256`e8438f49e98b09d0b0a5c42e55e76ec8714fd8d07d1a7cbc69197a5c097e8840`.
+
+All original982 component records remain unchanged. The adapter, freezer, metadata and selected-side guest4 predicate follow the new final identity; the original guest4 ae01 provenance remains unchanged. All five proof drivers and the normal Lake build remain unchanged. The proposed repair is not yet Lean-checked.
+
+Original partial-final artifact16538915638 is90,661,590bytes/SHA256`c04fdfadceeb4411fcefc05d441841c340b4ed25a0957203d1e43ec9a60ca7e3`; its decoded job log is SHA256`251f909bc24e13880f9f9a6f2f9554229f8f2abb215f059114bc98b938b8a2ea`. Reuse of any completed predecessor output requires exact source/import/trace/artifact checks and normal Lake. Failed Solution outputs are excluded; the failed whole build is not relabelled as a success.
+
+
+## Bounded reuse of the five genuine predecessor modules
+
+A separate credential-only download retrieves exactly artifact16538915638 from failed run48811190033/headca88/attempt1/job150074687635, preserving its exact metadata and90,661,590-byte SHA256. After the new source is configured, reuse_final_prefix.py checks the original failed build request/log, old24334 versus new96fe source rows (only Solution differs), trusted sources and all toolchain/dependency pins. It validates the five unchanged source files,35 original artifact bytes/sidecars/nonsynthetic traces and original mtimes, then stages only SearchP6, KeygenTop, SignTop, SkelSolution and R50Vm. It excludes failed Solution and does not call Lean or manufacture a module/certificate pass. The unchanged ordinary full Lake build must validate their dependency compatibility and may rebuild missing trusted external prerequisites. All five final drivers remain byte-identical. Actual reuse is pending the hosted check.
