@@ -1,5 +1,12 @@
 # Current research status
 
+## Active R50 recovery facts — 2026-12-11 13:22 UTC
+
+Verified/promoted#813 remains S2758/A19332/C551600. Selected sourceae01 retains S2758/A19300/C551600,32 bytes below the verified score and516 own bytes versus pristine#809. Exact VM2 boot/runtime/simulation, guest v4, startup repairs and source policy have passed; full Solution and the final five-export audit remain pending. Native run48790572671 passed preparation and is actually compiling; common602 modules are strictly staged, with575 last recorded owner-adopted. No new competition submission or accepted result exists.
+
+The exact accepted whole-security arithmetic was independently reproduced: billA0.9999849837871108911. Replacing only the new topology's q1–q4 means yields an incomplete sensitivity0.99998663974961833, still below1. Therefore the prior baseline-domination negatives and four-disclosure witness do not alone reject the construction. The16-byte signature lane is reopened for high-load/full-bill evaluation; no new security claim is made. Top-level checkpoint facts and heartbeat are refreshed, with old values preserved under history. [Current milestone](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1325.md).
+
+
 ## R59 — canonical seed-cut screen and native path diagnosis (completed)
 
 #813 verified/promoted S2758/A19332/C551600; R50 A19300 is32 bytes lower, own516 vs #809; #814/#815 pending A19034/A19030. Forty exact profiles,131884 cut checks,127780 seed-order checks: maximum one-disclosure antichain widths2/4/12/40 for2/3/4/5 fields, below47 existing middle ranks even with five fields. Exact seed availability improves q2 in five and q3 in seven profiles over leaf union; no qualifying reduction. R50 common CI18 preserved batches,19 active; native run48782402666 failed before compilation on missing pinned workflow file in staging path. Identical actual workflow Git blob located, pin-preserving copy repair documented for owner. No duplicate or upstream submission. [Report](runs/20261211T1230Z-r59-seed-cut-7c81/REPORT.md).
@@ -330,4 +337,5 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## Independent R24 — keygen stream screen and portability triage
 
 [Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
+
 

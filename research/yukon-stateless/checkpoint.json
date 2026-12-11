@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:47:50Z",
+  "updated_at": "2026-12-11T13:22:55Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "active_material_candidate_component_proofs",
+  "phase": "active_exact_ae01_qualification_and_whole_bill_signature_research",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T09:47:50Z"
+    "heartbeat_utc": "2026-12-11T13:22:55Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -27,30 +27,52 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "3dc6b80aaa36d7f705ade67877332897bd537c56",
-    "promoted_source": "37d62fe56ff01637edbed77731c43916ed240058",
+    "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "promoted_source": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
     "verified": {
-      "pr": 809,
+      "pr": 813,
       "S": 2758,
-      "A": 19816,
+      "A": 19332,
       "C": 551600,
-      "score": 185086266728,
-      "contract": "54398711633e6cc4ed9c821c6c32f5474100f076",
-      "promoted": "37d62fe56ff01637edbed77731c43916ed240058",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126",
+      "score": 185086266244,
+      "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+      "promoted": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "pending": [
       {
-        "pr": 813,
+        "pr": 814,
         "S": 2758,
-        "A": 19332,
+        "A": 19034,
         "C": 551600,
         "verified": false,
-        "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
+        "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+        "dispatch_comment": 7617389451,
+        "observed_at": "2026-12-11T13:05:12Z"
+      },
+      {
+        "pr": 815,
+        "S": 2758,
+        "A": 19030,
+        "C": 551600,
+        "verified": false,
+        "source": "9b239789fd90ddce6308da8ccabe72149211d764",
+        "dispatch_comment": 7619592935,
+        "observed_at": "2026-12-11T13:05:12Z"
+      },
+      {
+        "pr": 816,
+        "S": 2758,
+        "A": 19320,
+        "C": 551600,
+        "verified": false,
+        "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
+        "dispatch_comment": 7620917904,
+        "observed_at": "2026-12-11T13:05:12Z"
       }
     ],
-    "verified_source": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
+    "verified_source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -58,7 +80,10 @@
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     },
-    "accepted_submission_commit": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e"
+    "accepted_submission_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
+    "last_live_master_read": "2026-12-11T13:22:55Z",
+    "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97"
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
@@ -72,13 +97,24 @@
     "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
-    "scope": "Distinct frozen VM1 proof closure and separate exact VM2 experimental candidate",
-    "independent_full_program_differential": "passed on ordinary and degenerate oracle cases",
-    "exact_native_component_Lean": "VM1 full native boot/runtime passed; changed VM2 proof port checking",
-    "generic_simulation_component_Lean": "VM1 full native simulation and boot relation passed; original guest safe-trace/full certificate remain separate",
+    "scope": "Exact selected VM2 candidate and noticed guest components; final whole Solution remains pending",
+    "source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+    "image_sizes": {
+      "keygen": 3346,
+      "sign": 10912,
+      "verify": 5042,
+      "sum_A": 19300
+    },
+    "exact_VM2_boot_runtime_simulation": "passed, genuine component receipts",
+    "original_guest_128_closure": "v4 genuine normal-Lake pass",
+    "early_keygen_diagnostic": "four checked early-namespace components; not interchangeable with final full KeygenTop route",
+    "fresh_kernel_component_replay": "exact VM2 export112.909s/4.600GiB and fresh kernel452.982s/1.803GiB; component only",
+    "source_policy": "ae01 exact source passed unchanged checker,989files/1000entries",
+    "VfBoot_and_SignBoot": "actual normal-Lake passes, images unchanged",
     "whole_certificate": false,
-    "official_acceptance": false,
-    "fresh_kernel_component_replay": "passed for complete VM1 component closure, not full Solution or official isolation"
+    "five_export_type_and_axiom_audit": false,
+    "new_official_submission": false,
+    "official_acceptance": false
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -92,15 +128,16 @@
     "Constructed non-reconvergent fixed-root forest wire/cost model and exact 192-profile/6384-row conditional coverage screen with 6 exhaustive small cross-checks. Optimistic exponent upper bound 107.375 over scanned family; independent digest-gate repair contradicts completeness in this model."
   ],
   "unresolved": [
-    "Compose exact native initial state, all decoder books, normalizer, erasure and runtime entry",
-    "Complete compatible original all-oracle keygen safety closure",
-    "Whole exact-source Solution and allowed-axiom audit",
-    "Source policy and official isolated verification",
-    "Live verified record comparison immediately before authorized publication"
+    "Complete public TopP and exact KeygenTop closures with genuine compatible artifacts",
+    "Complete native sign/verify closure after the actual VfBoot repair",
+    "Build final full GuestKeygenTrace/VmKeygen, bundled R50Vm and exact Solution",
+    "Check five exact export types and allowed axioms, repeat exact source policy and fresh live score comparison",
+    "Submit through authorized protected official Yukon CLI route; official comparator and isolation verification occur after hosted submission",
+    "For the16-byte signature research lane, recompute high-load mean, path, pair, firewall and second moments plus digest/completeness/resource proofs"
   ],
   "next_step": {
     "kind": "material_candidate_qualification",
-    "action": "Complete the sole local guest/VM2 proof queue while the disjoint public common-security closure builds in checkpointed CI. Validate genuine compatible component artifacts, compose and build the exact full Solution, check exact export types/allowed axioms/source policy/live score, then use authorized official CLI submission for hosted verification.",
+    "action": "Finish disjoint public common/native proof queues, exact final leaves, bundle/Solution and required export/axiom/policy/live comparison gates, then use the authorized normal CLI for hosted verification. In parallel evaluate the new two-field topology against the actual combined security bill; baseline domination is not an admission requirement.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -117,21 +154,22 @@
     ]
   },
   "current_search": {
-    "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
+    "partition": "Frozen516-byte own program reduction qualification plus new16-byte signature topology evaluated against whole security bill",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Check VM2 normalization-memory repair and remaining runtime/boot; apply3 exact JAL proof-literal repairs and resume genuine guest-core gate. Preserve completed52-module cache. Then complete full security/sign/verify closure, final bundle/Solution, final axiom/policy/live comparison and authorized protected upload. Full comparator memory remains a separate gate from passed VM1 component replay."
+    "next_cursor": "Preserve sourceae01 and fixed images. Consume genuine common/native checkpoints without overlap, finish final certificate gates; continue polynomial high-load recurrence for two-field topology, then path/pair/firewall/tail terms. Do not reject solely because q1/q2 exceed baseline."
   },
   "current_proof": {
     "id": "R50",
-    "status": "vm2_exact_port_and_original_guest_source_repairs_in_progress",
+    "status": "VM2_components_and_guest_v4_passed_full_Solution_pending",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
     "finalAxiomAudit": false,
     "officialSubmission": false,
     "officialAcceptance": false,
-    "initial_relation": "VM1 complete native boot passed; VM2 bound707246 drafted and checking"
+    "initial_relation": "Exact VM2 full native boot, runtime and simulation passed; full KeygenTop-based final wrapper still awaits complete common closure",
+    "source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926"
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -140,7 +178,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "8f5d0fa424dae2d9e611329081011df1cf03d48d",
+  "previous_verified_checkpoint": "1e53f2dcc1633fa2076d8afb947090d11e012b8d",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -2365,7 +2403,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "active_exact_program_qualification_common575_startup_passes_native_setup_repair",
+    "status": "active_ae01_component_qualification_and_reopened_whole_bill_topology",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2379,8 +2417,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T13:06:42Z",
-    "progress": "Common575 genuinely adopted; VfBoot and SgGen/SignBoot pass; repaired sourceae01 passes policy; third native job failed source-pin preparation before compiler. Two distinct signature screens negative. Full certificate/upload pending.",
+    "heartbeat_utc": "2026-12-11T13:22:55Z",
+    "progress": "VM2/guest/startup components and ae01 source policy pass; native run5 passed preparation and is compiling;602 common strictly staged,575 last recorded adopted. Exact accepted whole bill reproduced; low-load deterioration alone does not reject two-field topology. Full certificate/upload pending.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2873,9 +2911,17 @@
       "stage21_sha256": "827d467b9038c2adb83afad37d45da2c7ea668d5a164bdfd80d5758bcd1cde8d",
       "owner_handoff21_sha256": "9e0a02c2bc8fa3427574fd0cafa4fc3f69fa41021c2be0917ca827fc38d5d66d",
       "owner_normal_lake21_receipt_sha256": "23eb2115f2a31f4c7a1544580ca5d6273f9a638b3a5cf534faa166aa7d946c19",
-      "owner_normal_lake21_seconds": 24.074
+      "owner_normal_lake21_seconds": 24.074,
+      "latest_root_observed_strict_stage": {
+        "through_checkpoint": 23,
+        "delta_modules": 452,
+        "seed_modules": 150,
+        "ready": 602,
+        "remaining": 172,
+        "owner_adoption": "pending at observation; last independently recorded adoption is through21,575ready"
+      }
     },
-    "live_frontier_checked_utc": "2026-12-11T13:05:12Z",
+    "live_frontier_checked_utc": "2026-12-11T13:22:55Z",
     "vm2_boot": {
       "all46_passed": true,
       "bound_steps_cycles": 707246,
@@ -2943,10 +2989,22 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "7a5b02e6b9e85edbb6a7d652ec26b7d66de00dde",
-      "all_non_r50_top_level_values_preserved": true,
-      "other_status_sections_preserved": true,
-      "all_other_files_preserved": true,
+      "fresh_parent": "1e53f2dcc1633fa2076d8afb947090d11e012b8d",
+      "stale_top_level_active_fields_refreshed": [
+        "updated_at",
+        "phase",
+        "active_research_run",
+        "upstream",
+        "verification",
+        "unresolved",
+        "next_step",
+        "current_search",
+        "current_proof",
+        "previous_verified_checkpoint"
+      ],
+      "old_active_values_preserved_in_history": true,
+      "every_other_non_r50_value_preserved": true,
+      "historical_status_sections_preserved": true,
       "expected_head_required": true,
       "force": false
     },
@@ -2988,7 +3046,7 @@
       "root_recipe_review_sha256": "f639287cb298d519df768d6a395bb7a2f54309a15bcf99ff92d638253a821873"
     },
     "next_native_queues": {
-      "status": "source_pin_consistency_repair_after_third_precompiler_failure",
+      "status": "current_run5_phase1_01_in_progress",
       "phase1_native_modules": 62,
       "public_unlockers": 6,
       "public_unlocker_candidate_closure": 83,
@@ -3004,8 +3062,8 @@
       "hosted_native_modules": 107,
       "hosted_dispatched": true,
       "local_next": "Retain completed startup proofs; finish reviewed selected-source manifest consistency repair, then normal native/common completion and final certificate gates without image changes.",
-      "actual_run_id": 48788098950,
-      "actual_workflow_head": "865e888c31152c1c53aaf9068a9ed60b20e48e23"
+      "actual_run_id": 48790572671,
+      "actual_workflow_head": "005388644864ab88209b16a8dfc1368992314c88"
     },
     "vm2_image_link": {
       "status": "genuine_component_pass",
@@ -3158,7 +3216,7 @@
       "whole_Solution_or_official_comparator": false
     },
     "native_ci_return_preparation": {
-      "status": "third_job_precompiler_source_pin_consistency_failure",
+      "status": "current_run5_passed_preparation_compiling",
       "source_modules": 978,
       "native_build_targets": 107,
       "guest_seed": 97,
@@ -3182,8 +3240,8 @@
       "cache_adopted": true,
       "future_actual_run_head_authorization_required": true,
       "fatal_latch_tests": 10,
-      "actual_run_id": 48788098950,
-      "actual_workflow_head": "865e888c31152c1c53aaf9068a9ed60b20e48e23",
+      "actual_run_id": 48790572671,
+      "actual_workflow_head": "005388644864ab88209b16a8dfc1368992314c88",
       "actual_run_attempt": 1,
       "root_return_authorization_sha256": "49b0c95cbd55b51de71ff916610aacb31e3b5c0e261aeae95b911d8bf29cb879",
       "native_modules_adopted": 3,
@@ -3999,7 +4057,7 @@
       "extension_script_sha256": "6b4f25d18f3921a77e0bf01ecc68fde056a73a429e679e167ba838194e184b37"
     },
     "latest_component_milestone": {
-      "observed_utc": "2026-12-11T13:06:42Z",
+      "observed_utc": "2026-12-11T13:22:55Z",
       "live_verified": {
         "pr": 813,
         "S": 2758,
@@ -4095,12 +4153,56 @@
         "handoff_sha256": "9e0a02c2bc8fa3427574fd0cafa4fc3f69fa41021c2be0917ca827fc38d5d66d",
         "stage_manifest_sha256": "827d467b9038c2adb83afad37d45da2c7ea668d5a164bdfd80d5758bcd1cde8d",
         "candidate_compiler_ran_for_adoption": false,
-        "source_trace_artifact_bytes_changed": false
+        "source_trace_artifact_bytes_changed": false,
+        "last_owner_adopted_checkpoint": 21,
+        "latest_root_observed_strict_stage": {
+          "through_checkpoint": 23,
+          "delta_modules": 452,
+          "seed_modules": 150,
+          "ready": 602,
+          "remaining": 172,
+          "owner_adoption": "pending at observation; last independently recorded adoption is through21,575ready"
+        }
       },
       "full_Solution_build": false,
       "five_export_audit": false,
       "upstream_submission": false,
-      "official_acceptance": false
+      "official_acceptance": false,
+      "current_native_job": {
+        "run_id": 48790572671,
+        "workflow_head": "005388644864ab88209b16a8dfc1368992314c88",
+        "attempt": 1,
+        "job_id": 150002218581,
+        "status": "in_progress",
+        "source_policy_and_312_seed_gate_passed": true,
+        "current_phase": "phase1-01 actually compiling, as observed by root",
+        "new_complete_native_certificate": false
+      },
+      "absolute_security_bill": {
+        "exact_arithmetic_reproduced": true,
+        "root_independent_replay": true,
+        "billA": "0.99998498378711089110046876901389298",
+        "billB": "0.99982223801463821224989285115844946",
+        "remaining_capacity_A": "0.000015016212889108899531230986107020787",
+        "q1_q4_sensitivity": {
+          "changed_loads": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "delta_acc_muLo_scaled": "0.000021517382143210694880335933100619034",
+          "billA_held_other_terms": "0.99998663974961833039394740176668977",
+          "delta_billA": "0.0000016559625074392934786327527967918897",
+          "still_below_one_in_incomplete_sensitivity": true
+        },
+        "sensitivity_is_candidate_bound": false,
+        "baseline_domination_is_admission_gate": false,
+        "new_high_load_recurrence": "implementation in progress; no result claimed",
+        "script_sha256": "c161a908bf1043653cef8b36f620ced115105f4710cc36818859d7d0444114c0",
+        "root_replay_sha256": "4a5e7c8d96c1dfb075e9ffc3e9a982d68dc715ea8bb5c29845a85f1bb1a52216",
+        "v2_replay_sha256": "f0e177c008f4b9880804cd4c0b2d2548e9920b0637b433177f34d194e5899294"
+      }
     },
     "pending816_forecast": {
       "pr": 816,
@@ -4133,6 +4235,40 @@
       "source_policy_seconds": 3.548,
       "source_policy_stdout_sha256": "2e2f121090f55a42f81ff0b648bff0730f520d3da2e629c9fe577d51746a18b4",
       "images_changed": false
+    },
+    "absolute_security_bill": {
+      "exact_arithmetic_reproduced": true,
+      "root_independent_replay": true,
+      "billA": "0.99998498378711089110046876901389298",
+      "billB": "0.99982223801463821224989285115844946",
+      "remaining_capacity_A": "0.000015016212889108899531230986107020787",
+      "q1_q4_sensitivity": {
+        "changed_loads": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "delta_acc_muLo_scaled": "0.000021517382143210694880335933100619034",
+        "billA_held_other_terms": "0.99998663974961833039394740176668977",
+        "delta_billA": "0.0000016559625074392934786327527967918897",
+        "still_below_one_in_incomplete_sensitivity": true
+      },
+      "sensitivity_is_candidate_bound": false,
+      "baseline_domination_is_admission_gate": false,
+      "new_high_load_recurrence": "implementation in progress; no result claimed",
+      "script_sha256": "c161a908bf1043653cef8b36f620ced115105f4710cc36818859d7d0444114c0",
+      "root_replay_sha256": "4a5e7c8d96c1dfb075e9ffc3e9a982d68dc715ea8bb5c29845a85f1bb1a52216",
+      "v2_replay_sha256": "f0e177c008f4b9880804cd4c0b2d2548e9920b0637b433177f34d194e5899294"
+    },
+    "structural_admission_clarification": {
+      "observed_utc": "2026-12-11T13:22:55Z",
+      "supersedes_stopping_rationale_in_MILESTONE_1310": true,
+      "baseline_domination_not_required": true,
+      "known_unopened_witness_not_whole_game_break": true,
+      "q1_q4_only_sensitivity_below_contract": true,
+      "full_candidate_security_bound_available": false,
+      "next": "actual high-load mean recurrence, then combined path/pair/firewall and remaining game/resource obligations"
     }
   },
   "historical_active_fields_before_r50": {
@@ -4380,5 +4516,97 @@
       "repair": "copy exact regular root workflow to expected staging path and verify unchanged SHA256; owner to coordinate"
     },
     "next": "Screen canonical zero-prefix omission with independent search choices; preserve R50 owner and check actual native failure repair."
-  }
+  },
+  "active_state_history": [
+    {
+      "preserved_at": "2026-12-11T13:22:55Z",
+      "source_head": "1e53f2dcc1633fa2076d8afb947090d11e012b8d",
+      "reason": "Replace stale top-level active facts; retain all former values here and preserve every other concurrent record.",
+      "facts": {
+        "updated_at": "2026-12-11T09:47:50Z",
+        "phase": "active_material_candidate_component_proofs",
+        "active_research_run": {
+          "run_id": "20261211T0426Z-r50-continuous-6f3d",
+          "owner": "/root",
+          "status": "active",
+          "heartbeat_utc": "2026-12-11T09:47:50Z"
+        },
+        "upstream": {
+          "repository": "Layr-Labs/shrincs.golf",
+          "contract_commit": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+          "promoted_source": "37d62fe56ff01637edbed77731c43916ed240058",
+          "verified": {
+            "pr": 809,
+            "S": 2758,
+            "A": 19816,
+            "C": 551600,
+            "score": 185086266728,
+            "contract": "54398711633e6cc4ed9c821c6c32f5474100f076",
+            "promoted": "37d62fe56ff01637edbed77731c43916ed240058",
+            "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126",
+            "promotion_status": "officially_accepted_and_promoted"
+          },
+          "pending": [
+            {
+              "pr": 813,
+              "S": 2758,
+              "A": 19332,
+              "C": 551600,
+              "verified": false,
+              "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
+            }
+          ],
+          "verified_source": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e",
+          "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+          "peer811_failure": {
+            "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
+            "run": 48715158710,
+            "status": "official_benchmark_failed",
+            "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
+          },
+          "accepted_submission_commit": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e"
+        },
+        "verification": {
+          "scope": "Distinct frozen VM1 proof closure and separate exact VM2 experimental candidate",
+          "independent_full_program_differential": "passed on ordinary and degenerate oracle cases",
+          "exact_native_component_Lean": "VM1 full native boot/runtime passed; changed VM2 proof port checking",
+          "generic_simulation_component_Lean": "VM1 full native simulation and boot relation passed; original guest safe-trace/full certificate remain separate",
+          "whole_certificate": false,
+          "official_acceptance": false,
+          "fresh_kernel_component_replay": "passed for complete VM1 component closure, not full Solution or official isolation"
+        },
+        "unresolved": [
+          "Compose exact native initial state, all decoder books, normalizer, erasure and runtime entry",
+          "Complete compatible original all-oracle keygen safety closure",
+          "Whole exact-source Solution and allowed-axiom audit",
+          "Source policy and official isolated verification",
+          "Live verified record comparison immediately before authorized publication"
+        ],
+        "next_step": {
+          "kind": "material_candidate_qualification",
+          "action": "Complete the sole local guest/VM2 proof queue while the disjoint public common-security closure builds in checkpointed CI. Validate genuine compatible component artifacts, compose and build the exact full Solution, check exact export types/allowed axioms/source policy/live score, then use authorized official CLI submission for hosted verification.",
+          "restartable": true,
+          "requires_live_process": false
+        },
+        "current_search": {
+          "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
+          "active_owner": "/root",
+          "status": "active",
+          "next_cursor": "Check VM2 normalization-memory repair and remaining runtime/boot; apply3 exact JAL proof-literal repairs and resume genuine guest-core gate. Preserve completed52-module cache. Then complete full security/sign/verify closure, final bundle/Solution, final axiom/policy/live comparison and authorized protected upload. Full comparator memory remains a separate gate from passed VM1 component replay."
+        },
+        "current_proof": {
+          "id": "R50",
+          "status": "vm2_exact_port_and_original_guest_source_repairs_in_progress",
+          "pinned_trusted_core_build": "passed",
+          "component_allowed_axiom_audits": "passed for completed components",
+          "fullSolution": false,
+          "finalAxiomAudit": false,
+          "officialSubmission": false,
+          "officialAcceptance": false,
+          "initial_relation": "VM1 complete native boot passed; VM2 bound707246 drafted and checking"
+        },
+        "previous_verified_checkpoint": "8f5d0fa424dae2d9e611329081011df1cf03d48d"
+      }
+    }
+  ]
 }
