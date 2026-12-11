@@ -2,7 +2,7 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T05:21:31Z",
+  "heartbeat_utc": "2026-12-11T05:31:04Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
     "pr": 798,
@@ -35,7 +35,19 @@
     "whole_candidate": "not qualified",
     "existing_R42": "in progress at last check",
     "concurrency": "R51 completed independent negative screens; preserved",
-    "memory_footprint": "generic trace/relocation/HASH bridge checked; complete original keygen footprint remains",
-    "comparator": "pinned component replay diagnostic preparing; not official verification"
+    "memory_footprint": "generic trace/relocation/HASH bridges and first actual query-bearing routine passed; full original keygen footprint remains",
+    "comparator": {
+      "status": "passed",
+      "scope": "development component closure only; not isolated full comparison",
+      "audited_declarations": 108,
+      "components": 13,
+      "export_bytes": 30629152,
+      "export_sha256": "65c8bdb2bf9650651525c15d767b79b91e7cdc66e2779b1cbf5f528aacfa2516",
+      "export_peak_rss_kib": 3347328,
+      "replay_peak_rss_kib": 1984612,
+      "replay_seconds": 20.089,
+      "full_solution": false,
+      "official_acceptance": false
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:21:31Z",
+  "updated_at": "2026-12-11T05:31:04Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T05:21:31Z"
+    "heartbeat_utc": "2026-12-11T05:31:04Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -2086,9 +2086,10 @@
     "branch": "ci/yukon-r42-verify-20261210",
     "runId": 48658563887,
     "jobId": 149552946991,
-    "status": "queued",
+    "status": "in_progress",
     "url": "https://github.com/syscoin/PVUGC/actions/runs/48658563887",
-    "qualification": false
+    "qualification": false,
+    "last_observed": "2026-12-11T05:31:04Z"
   },
   "r43": {
     "status": "draft_qualification_queued",
@@ -2141,12 +2142,13 @@
     "verification": {
       "run": 48669512933,
       "job": 149591505046,
-      "status": "queued",
+      "status": "in_progress",
       "workflow": "4bc43f08829af82402b110fe9a36d5bb163cc9e2",
       "fullLean": "pending",
       "sourcePolicy": "pending",
       "finalAxioms": "pending",
-      "official": "not submitted"
+      "official": "not submitted",
+      "last_observed": "2026-12-11T05:31:04Z"
     },
     "next": "Inspect R43 exact verifier and R42/R39/#792, repair genuine diagnostics, complete exact five-export axiom audit, source policy and full certificate; refresh live floor before authenticated Yukon submission."
   },
@@ -2370,13 +2372,26 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T05:21:31Z",
-    "progress": "Scoped component checks have passed for the expanded exact native blocks, executable query/cost transport, complete intermediate-access recorder and relocation/bridges, and exact decoder/record reconstruction. Full boot execution, all original keygen accesses, full executable composition, complete Solution and official acceptance remain outstanding. Pinned component export/kernel-replay memory diagnostic is being prepared.",
+    "heartbeat_utc": "2026-12-11T05:31:04Z",
+    "progress": "Material proof work remains active. Exact native and decoder/record components passed; complete symbolic intermediate-access recorder and first query-bearing original routine passed. Pinned development export/axiom/fresh-kernel replay passed for 108 audited declarations across 13 components. Full native boot, full original keygen access invariant, composed Solution and official verification remain unfinished.",
     "private_checkpoint": {
-      "filename": "yukon-r50-private-milestone1.zip",
-      "sha256": "fa9a0ca0fb924acc61388a87657afdcedeb73394b0919cb7ef8de2d7aabd39a4",
-      "bytes": 381680,
+      "filename": "yukon-r50-private-milestone2.zip",
+      "sha256": "aff9a15a336ddcb438ccf64d70d47e1fbd6e820fb57719e6a4f27c584c82d478",
+      "bytes": 6912184,
       "saved": true
+    },
+    "component_memory_diagnostic": {
+      "status": "passed",
+      "scope": "development component closure only; not isolated full comparison",
+      "audited_declarations": 108,
+      "components": 13,
+      "export_bytes": 30629152,
+      "export_sha256": "65c8bdb2bf9650651525c15d767b79b91e7cdc66e2779b1cbf5f528aacfa2516",
+      "export_peak_rss_kib": 3347328,
+      "replay_peak_rss_kib": 1984612,
+      "replay_seconds": 20.089,
+      "full_solution": false,
+      "official_acceptance": false
     }
   },
   "historical_active_fields_before_r50": {

@@ -1,12 +1,12 @@
 # Current research status
 
+## R50 — active exact-program qualification
+
+Material proof work remains active. Exact native and decoder/record components passed; complete symbolic intermediate-access recorder and first query-bearing original routine passed. Pinned development export/axiom/fresh-kernel replay passed for 108 audited declarations across 13 components. Full native boot, full original keygen access invariant, composed Solution and official verification remain unfinished. The replay peak was about 1.9 GiB and export peak about 3.3 GiB; this is a component resource result, not an accepted contest result. #798 remains the verified floor S2758/A25874. Existing R42/R43 verifiers are still running; no duplicate job or new upload was launched. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
+
 ## R51 — independent native program fallback (scoped screen complete)
 
 #798 remains verified S2758/A25874. Literal native factoring yields only 32 gross bytes on pending #804; 45 LZ and 3825 semantic codec profiles executed, all chosen semantic streams round-trip all 4676 words. Direct keygen bitstream costs 2563 bytes including charged metadata, leaving 701 bytes for the complete runtime engine to achieve 500 net bytes; no engine or executable replacement exists. Both R42/R43 in unchanged verifier; R50 material work and private source preserved. No new qualified score or upload. [Report](runs/20261211T0459Z-r51-native-factor-4b8e/REPORT.md).
-
-## R50 — active continuation toward qualification
-
-Both private research archives recovered and hash checked. The exact experimental material program has passed full differential executions and initial native block proofs. Scoped construction and query-preserving transport components passed pinned Lean with permitted axioms. Universal memory access, full executable simulation, whole Solution and official verification remain unfinished. Existing R42/R43 jobs are preserved; R51 independently screens native factoring. #798 remains verified S2758/A25874. No new qualified result yet. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
 
 ## R49 — joint material-improvement research (unqualified)
 
