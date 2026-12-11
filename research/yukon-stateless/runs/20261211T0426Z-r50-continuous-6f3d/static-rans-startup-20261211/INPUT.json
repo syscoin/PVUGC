@@ -1,0 +1,16 @@
+{
+  "source": {
+    "repository": "syscoin/PVUGC",
+    "blob": "48c3a71922c8e8ac805058576ac8b5b5475c73d6",
+    "bytes": 850955,
+    "sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+    "guestPublicCommit": "54398711633e6cc4ed9c821c6c32f5474100f076"
+  },
+  "selectedWholeSourceSha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "baselineCodeSha256": "5a1dc320f10a351b19b59770c3b3a8430b69e348c29e1a1f7a000751c5f2ae1a",
+  "baselineDataSha256": "24059d9a508c5fa443ec11e43be61ded005499f74efed395d751fd3e8e337391",
+  "deterministic": true,
+  "randomSeeds": [],
+  "ordinaryCompilerStarted": false,
+  "selectedSourceChanged": false
+}

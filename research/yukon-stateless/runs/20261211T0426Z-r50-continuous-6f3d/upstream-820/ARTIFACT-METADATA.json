@@ -1,0 +1,25 @@
+{
+  "total_count": 1,
+  "artifacts": [
+    {
+      "id": 16543116123,
+      "node_id": "MDg6QXJ0aWZhY3QxNjU0MzExNjEyMw==",
+      "name": "yukon-r50-publication-evidence",
+      "size_in_bytes": 2306115,
+      "url": "https://api.github.com/repos/syscoin/PVUGC/actions/artifacts/16543116123",
+      "archive_download_url": "https://api.github.com/repos/syscoin/PVUGC/actions/artifacts/16543116123/zip",
+      "expired": false,
+      "digest": "sha256:33679fd68b9051e4888af470c62a1199884fc2f7e8368474588150a5adac9d01",
+      "created_at": "2026-12-11T16:08:08Z",
+      "updated_at": "2026-12-11T16:08:08Z",
+      "expires_at": "2027-03-11T16:06:13Z",
+      "workflow_run": {
+        "id": 48821117974,
+        "repository_id": 1079938350,
+        "head_repository_id": 1079938350,
+        "head_branch": "ci/yukon-r50-publish-20261211",
+        "head_sha": "4f0c5cb5eb25cf521cb3d472d3c7398c7d49958f"
+      }
+    }
+  ]
+}
