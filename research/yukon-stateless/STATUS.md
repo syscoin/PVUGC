@@ -1,5 +1,9 @@
 # Current research status
 
+## R69 — exact last-leaf coupling floor (completed, unqualified)
+
+#818 verified/promoted S2758/A18970/C551600, score185086265882; #820 remains in benchmark 330 bytes behind; #825 A18598 dispatch-only. 9834757 word-pair masks, 18 exhaustive tiny checks, five balanced coordinate cuts and 112 exact cut-improving swaps. New pointwise inclusion lemma: with unchanged word/first-four-prefix tuples, fixed fifth route bit minimizes all direct union coverage over arbitrary last-bit assignments. Exact q1/q2/q3/q6 floors versus old =0.3674/2.2493/2.5846/2.3790; no last-bit-only coupling can restore old q2..6 at this distribution. Fixed bit loses one independent route bit; no whole-game or executable proof. Next: prefix/rank coupling or alternate primitive. [Report](runs/20261211T2204Z-r69-prefix-coupling-4f26/REPORT.md).
+
 ## R68 — fixed-sum five-coordinate count feasible; routed coverage fails screen (completed, unqualified)
 
 #815 verified/promoted S2758/A19030/C551600, score185086265942. #820 A19300 still in benchmark; #822 A18630 and new #824 A18898 dispatch-only. At cost55 (13 fewer than old two middle rounds), unique sorted fixed-sum caps(7,7,7,7,7),sum15 give2226 words vs2209 required; conditional S2742 hash budget exactly paid, no wire/image proof. Exact 4,972,073 profiles, 34,817,464 word comparisons, 51 tiny checks; routed comparison14,789,833 main pairs and16 tiny checks gives q1/q2/q6 multipliers10.815/4.774/3.519. Prefix bound over near-uniform2209-subsets gives q1>=10.244x old. Next screen prefix-structured weighting or leaf/rank coupling, not full-route antichain alone. No new qualifying candidate or submission. [Report](runs/20261211T2104Z-r68-five-coordinate-6d21/REPORT.md).

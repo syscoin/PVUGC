@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "r68_five_coordinate_count_feasible_routed_coverage_obstruction",
+  "phase": "r69_last_leaf_coupling_pointwise_floor_complete_unqualified",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -31,52 +31,20 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "promoted_source": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+    "promoted_source": "fc39c908af1abcb191b30e38ada3f092def068c9",
     "verified": {
-      "pr": 815,
+      "pr": 818,
       "S": 2758,
-      "A": 19030,
+      "A": 18970,
       "C": 551600,
-      "score": 185086265942,
-      "source_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
-      "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/815#issuecomment-7631236104",
+      "score": 185086265882,
+      "contract_commit": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+      "source_commit": "fc39c908af1abcb191b30e38ada3f092def068c9",
+      "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/818#issuecomment-7636291540",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "pending": [
-      {
-        "pr": 816,
-        "S": 2758,
-        "A": 19320,
-        "C": 551600,
-        "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
-        "dispatch_comment": 7620917904,
-        "verified": false,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:02:34Z"
-      },
-      {
-        "pr": 817,
-        "S": 2758,
-        "A": 18990,
-        "C": 551600,
-        "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
-        "dispatch_comment": 7623111372,
-        "verified": false,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:02:34Z"
-      },
-      {
-        "pr": 818,
-        "S": 2758,
-        "A": 18970,
-        "C": 551600,
-        "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
-        "dispatch_comment": 7623459818,
-        "verified": false,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:02:34Z"
-      },
       {
         "pr": 820,
         "S": 2758,
@@ -115,9 +83,26 @@
         "verified": false,
         "run_id": 48852571491,
         "observation": "dispatch_only"
+      },
+      {
+        "pr": 824,
+        "S": 2758,
+        "A": 18898,
+        "verified": false,
+        "run_id": 48865023461,
+        "observation": "dispatch_only"
+      },
+      {
+        "pr": 825,
+        "S": 2758,
+        "A": 18598,
+        "score": 185086265510,
+        "verified": false,
+        "run_id": 48878839119,
+        "observation": "dispatch_only"
       }
     ],
-    "verified_source": "9b239789fd90ddce6308da8ccabe72149211d764",
+    "verified_source": "fc39c908af1abcb191b30e38ada3f092def068c9",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -125,7 +110,7 @@
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     },
-    "accepted_submission_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
+    "accepted_submission_commit": "fc39c908af1abcb191b30e38ada3f092def068c9",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
     "last_live_master_read": "2026-12-11T16:25:52Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
@@ -263,7 +248,7 @@
       "observation_note": "Existing lowest verified813 unchanged; PR820 added by actual normal publication and direct PR/comment/run reads. Earlier814–819 entries remain forecasts."
     },
     "latest_official820_observation": {
-      "master": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+      "master": "fc39c908af1abcb191b30e38ada3f092def068c9",
       "run": 48821545734,
       "head": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
       "status": "in_progress",
@@ -272,7 +257,7 @@
         7626675955
       ],
       "official_acceptance": false,
-      "scope": "R66 fresh read; overtaken by 270 bytes."
+      "scope": "R69 fresh read; 330 bytes behind promoted #818"
     },
     "previous_verified_before_r65": {
       "pr": 813,
@@ -333,6 +318,56 @@
         "S": 2758
       },
       "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28"
+    },
+    "previous_verified_before_r69": {
+      "pr": 815,
+      "S": 2758,
+      "A": 19030,
+      "C": 551600,
+      "score": 185086265942,
+      "source_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
+      "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/815#issuecomment-7631236104",
+      "promotion_status": "officially_accepted_and_promoted"
+    },
+    "latest_open_entry_scan_r69": {
+      "date": "2026-12-11",
+      "master": "fc39c908af1abcb191b30e38ada3f092def068c9",
+      "verified": {
+        "pr": 818,
+        "S": 2758,
+        "A": 18970,
+        "C": 551600,
+        "score": 185086265882,
+        "contract_commit": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+        "source_commit": "fc39c908af1abcb191b30e38ada3f092def068c9",
+        "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/818#issuecomment-7636291540",
+        "promotion_status": "officially_accepted_and_promoted"
+      },
+      "open_entry_numbers": [
+        825,
+        824,
+        823,
+        822,
+        821,
+        820,
+        756,
+        51
+      ],
+      "other_scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "lowest_pending": {
+        "pr": 825,
+        "S": 2758,
+        "A": 18598,
+        "score": 185086265510
+      },
+      "read_rules": true
     }
   },
   "artifacts": {
@@ -528,8 +563,8 @@
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
   "next_step": {
-    "kind": "structural_verifier_cost_screen",
-    "action": "Use common mask 15360 and 16256 to recompute exact signing search/exponential moment and whole adaptive pair/path/firewall bounds only if a new verifier primitive first clears the 73-compression necessary deficit for nominal S2742; otherwise pivot to structurally cheaper disclosure. Keep PR820 immutable and inspect official receipt.",
+    "kind": "structural_prefix_coupling_screen",
+    "action": "Screen coupling of the first four route bits with rank or a different prefix-local antichain; changing only the last bit cannot reduce direct q2..6 below the fixed-bit floor at the inherited word distribution. Account for lost independent digest bits and changed path probability, all cost/completeness bounds and full adaptive game before implementation. If no repair, pursue a different structural primitive or material program-size reduction. Keep PR820 immutable and observe official receipt.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -605,7 +640,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "a6c36d3b255c9107336897132703b6171cf676e5",
+  "previous_verified_checkpoint": "f27378b8395cb3c1b1a9e3a9f75d6c15d30397ab",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -6589,5 +6624,44 @@
     "q6_ratio": 3.5186961214182975,
     "near_uniform_q1_ratio_lower": 10.244003832534599,
     "next": "screen prefix-structured rank allocation or coupled leaf/rank distribution; no complete candidate"
+  },
+  "r69": {
+    "run": "runs/20261211T2204Z-r69-prefix-coupling-4f26",
+    "status": "complete_unqualified",
+    "baseline": {
+      "pr": 818,
+      "S": 2758,
+      "A": 18970,
+      "C": 551600,
+      "score": 185086265882,
+      "contract_commit": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+      "source_commit": "fc39c908af1abcb191b30e38ada3f092def068c9",
+      "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/818#issuecomment-7636291540",
+      "promotion_status": "officially_accepted_and_promoted"
+    },
+    "ordered_pair_masks": 9834757,
+    "tiny_checks": 18,
+    "offdiag_edges": 126705,
+    "cut_swaps": 112,
+    "fixed_bit_floor_ratios": [
+      0.367406399218873,
+      2.2493381540080986,
+      2.584620329725008,
+      2.5643059938215953,
+      2.4764476643953417,
+      2.3790042588161624
+    ],
+    "balanced_cut_ratios": [
+      4.068527683429316,
+      4.56439058326673,
+      4.340795556792038,
+      4.017300716233344,
+      3.7363137748243345,
+      3.5025255880650135
+    ],
+    "pointwise_inclusion": true,
+    "next": "Screen coupling of the first four route bits with rank or a different prefix-local antichain; changing only the last bit cannot reduce direct q2..6 below the fixed-bit floor at the inherited word distribution. Account for lost independent digest bits and changed path probability, all cost/completeness bounds and full adaptive game before implementation. If no repair, pursue a different structural primitive or material program-size reduction. Keep PR820 immutable and observe official receipt.",
+    "submission": false
   }
 }

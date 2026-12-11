@@ -1,6 +1,6 @@
 {
   "run": "R69",
-  "status": "active",
+  "status": "complete_unqualified",
   "base": "27facf5770b0967438f4393c9fa26285a851bff3",
   "contract": "fc39c908af1abcb191b30e38ada3f092def068c9",
   "verified": {
@@ -12,5 +12,8 @@
   },
   "candidate": "R68 conditional five-coordinate block",
   "plan": "Derive exact routed coverage with last-leaf coupling, quantify entropy and support loss, evaluate balanced partition and biased assignments, compare q1..6 and retain only as conditional model. Check #820 without duplicate job.",
-  "next_checkpoint": "after exact coverage screen"
+  "next_checkpoint": "Screen coupling of the first four route bits with rank or a different prefix-local antichain; changing only the last bit cannot reduce direct q2..6 below the fixed-bit floor at the inherited word distribution. Account for lost independent digest bits and changed path probability, all cost/completeness bounds and full adaptive game before implementation. If no repair, pursue a different structural primitive or material program-size reduction. Keep PR820 immutable and observe official receipt.",
+  "results": "results.json",
+  "report": "REPORT.md",
+  "official_acceptance": false
 }
