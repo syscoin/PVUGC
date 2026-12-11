@@ -1,5 +1,9 @@
 # Current research status
 
+## R68 — fixed-sum five-coordinate count feasible; routed coverage fails screen (completed, unqualified)
+
+#815 verified/promoted S2758/A19030/C551600, score185086265942. #820 A19300 still in benchmark; #822 A18630 and new #824 A18898 dispatch-only. At cost55 (13 fewer than old two middle rounds), unique sorted fixed-sum caps(7,7,7,7,7),sum15 give2226 words vs2209 required; conditional S2742 hash budget exactly paid, no wire/image proof. Exact 4,972,073 profiles, 34,817,464 word comparisons, 51 tiny checks; routed comparison14,789,833 main pairs and16 tiny checks gives q1/q2/q6 multipliers10.815/4.774/3.519. Prefix bound over near-uniform2209-subsets gives q1>=10.244x old. Next screen prefix-structured weighting or leaf/rank coupling, not full-route antichain alone. No new qualifying candidate or submission. [Report](runs/20261211T2104Z-r68-five-coordinate-6d21/REPORT.md).
+
 ## R67 — selective owner widths (completed, unqualified)
 
 #815 verified/promoted S2758/A19030/C551600, score185086265942, contract9b239789fd90ddce6308da8ccabe72149211d764. #820 remains pending, 270 bytes behind. 3,932,160 variable-transition checks, 98,304 exact q2 profiles, 1,890 selected q2–q6 profiles; all30 R66 anchors agree. Halve only rounds11–14, keep initial U: refund123904 construction compressions, worst q6 direct penalty1.05705 bits. Conditional funding exceeds prior112128 minimum, but at least73 other verification calls must be removed for nominal S2742. No full security/cost proof, new candidate or upload. [Report](runs/20261211T2000Z-r67-variable-width-9f3c/REPORT.md).

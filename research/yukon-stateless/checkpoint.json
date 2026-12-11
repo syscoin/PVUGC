@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "r67_variable_width_screen_complete_820_pending_overtaken",
+  "phase": "r68_five_coordinate_count_feasible_routed_coverage_obstruction",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -6572,5 +6572,22 @@
     "upload": false,
     "artifact_commit": "a6c36d3b255c9107336897132703b6171cf676e5",
     "next": "Use common mask 15360 and 16256 to recompute exact signing search/exponential moment and whole adaptive pair/path/firewall bounds only if a new verifier primitive first clears the 73-compression necessary deficit for nominal S2742; otherwise pivot to structurally cheaper disclosure. Keep PR820 immutable and inspect official receipt."
+  },
+  "r68": {
+    "run": "runs/20261211T2104Z-r68-five-coordinate-6d21",
+    "status": "complete_unqualified",
+    "baseline_pr": 815,
+    "baseline_score": 185086265942,
+    "conditional_target_S": 2742,
+    "serial_calls": 55,
+    "word_count": 2226,
+    "profiles": 4972073,
+    "word_comparisons": 34817464,
+    "routed_main_pairs": 14789833,
+    "q1_ratio": 10.814572082466599,
+    "q2_ratio": 4.773652229234969,
+    "q6_ratio": 3.5186961214182975,
+    "near_uniform_q1_ratio_lower": 10.244003832534599,
+    "next": "screen prefix-structured rank allocation or coupled leaf/rank distribution; no complete candidate"
   }
 }
