@@ -1,0 +1,4422 @@
+{
+  "observed_utc": "2026-12-11T13:51:10.446759+00:00",
+  "status": "COMPLETE_EXACT_RESOURCE_COUNT_SCREEN",
+  "examined": 512618,
+  "retained": 34494,
+  "frontier": [
+    {
+      "caps": [
+        15,
+        14,
+        9
+      ],
+      "E": 19,
+      "words": 130,
+      "build_per_owner": 172,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        17,
+        13,
+        9
+      ],
+      "E": 19,
+      "words": 131,
+      "build_per_owner": 172,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        17,
+        15,
+        8
+      ],
+      "E": 20,
+      "words": 132,
+      "build_per_owner": 172,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        16,
+        12,
+        10
+      ],
+      "E": 18,
+      "words": 130,
+      "build_per_owner": 174,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        16,
+        14,
+        9
+      ],
+      "E": 18,
+      "words": 132,
+      "build_per_owner": 174,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        16,
+        14,
+        9
+      ],
+      "E": 19,
+      "words": 134,
+      "build_per_owner": 174,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        18,
+        15,
+        8
+      ],
+      "E": 20,
+      "words": 135,
+      "build_per_owner": 174,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        15,
+        13,
+        10
+      ],
+      "E": 17,
+      "words": 130,
+      "build_per_owner": 176,
+      "verify": 58,
+      "round0_outer_cuts_needed": 32,
+      "round1_outer_cuts_needed": 34
+    },
+    {
+      "caps": [
+        15,
+        13,
+        10
+      ],
+      "E": 18,
+      "words": 133,
+      "build_per_owner": 176,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        15,
+        13,
+        10
+      ],
+      "E": 19,
+      "words": 134,
+      "build_per_owner": 176,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        15,
+        15,
+        9
+      ],
+      "E": 19,
+      "words": 135,
+      "build_per_owner": 176,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        17,
+        14,
+        9
+      ],
+      "E": 19,
+      "words": 137,
+      "build_per_owner": 176,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        17,
+        14,
+        9
+      ],
+      "E": 20,
+      "words": 138,
+      "build_per_owner": 176,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        14,
+        12,
+        11
+      ],
+      "E": 18,
+      "words": 131,
+      "build_per_owner": 178,
+      "verify": 58,
+      "round0_outer_cuts_needed": 32,
+      "round1_outer_cuts_needed": 34
+    },
+    {
+      "caps": [
+        14,
+        14,
+        10
+      ],
+      "E": 18,
+      "words": 134,
+      "build_per_owner": 178,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        16,
+        13,
+        10
+      ],
+      "E": 18,
+      "words": 136,
+      "build_per_owner": 178,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        16,
+        13,
+        10
+      ],
+      "E": 19,
+      "words": 138,
+      "build_per_owner": 178,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        16,
+        15,
+        9
+      ],
+      "E": 19,
+      "words": 139,
+      "build_per_owner": 178,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        16,
+        15,
+        9
+      ],
+      "E": 20,
+      "words": 140,
+      "build_per_owner": 178,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        18,
+        14,
+        9
+      ],
+      "E": 20,
+      "words": 141,
+      "build_per_owner": 178,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        13,
+        13,
+        11
+      ],
+      "E": 17,
+      "words": 130,
+      "build_per_owner": 180,
+      "verify": 57,
+      "round0_outer_cuts_needed": 31,
+      "round1_outer_cuts_needed": 33
+    },
+    {
+      "caps": [
+        13,
+        13,
+        11
+      ],
+      "E": 18,
+      "words": 132,
+      "build_per_owner": 180,
+      "verify": 58,
+      "round0_outer_cuts_needed": 32,
+      "round1_outer_cuts_needed": 34
+    },
+    {
+      "caps": [
+        15,
+        12,
+        11
+      ],
+      "E": 18,
+      "words": 135,
+      "build_per_owner": 180,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        15,
+        14,
+        10
+      ],
+      "E": 18,
+      "words": 138,
+      "build_per_owner": 180,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        15,
+        14,
+        10
+      ],
+      "E": 19,
+      "words": 140,
+      "build_per_owner": 180,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        17,
+        13,
+        10
+      ],
+      "E": 19,
+      "words": 141,
+      "build_per_owner": 180,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        17,
+        13,
+        10
+      ],
+      "E": 20,
+      "words": 142,
+      "build_per_owner": 180,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        17,
+        15,
+        9
+      ],
+      "E": 20,
+      "words": 144,
+      "build_per_owner": 180,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        14,
+        13,
+        11
+      ],
+      "E": 17,
+      "words": 134,
+      "build_per_owner": 182,
+      "verify": 58,
+      "round0_outer_cuts_needed": 32,
+      "round1_outer_cuts_needed": 34
+    },
+    {
+      "caps": [
+        14,
+        13,
+        11
+      ],
+      "E": 18,
+      "words": 137,
+      "build_per_owner": 182,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        16,
+        14,
+        10
+      ],
+      "E": 18,
+      "words": 141,
+      "build_per_owner": 182,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        16,
+        14,
+        10
+      ],
+      "E": 19,
+      "words": 144,
+      "build_per_owner": 182,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        16,
+        14,
+        10
+      ],
+      "E": 20,
+      "words": 145,
+      "build_per_owner": 182,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        18,
+        15,
+        9
+      ],
+      "E": 20,
+      "words": 147,
+      "build_per_owner": 182,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        18,
+        15,
+        9
+      ],
+      "E": 21,
+      "words": 148,
+      "build_per_owner": 182,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        13,
+        12,
+        12
+      ],
+      "E": 17,
+      "words": 131,
+      "build_per_owner": 184,
+      "verify": 57,
+      "round0_outer_cuts_needed": 31,
+      "round1_outer_cuts_needed": 33
+    },
+    {
+      "caps": [
+        15,
+        13,
+        11
+      ],
+      "E": 18,
+      "words": 141,
+      "build_per_owner": 184,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        15,
+        13,
+        11
+      ],
+      "E": 19,
+      "words": 143,
+      "build_per_owner": 184,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        15,
+        15,
+        10
+      ],
+      "E": 19,
+      "words": 145,
+      "build_per_owner": 184,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        17,
+        14,
+        10
+      ],
+      "E": 19,
+      "words": 147,
+      "build_per_owner": 184,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        17,
+        14,
+        10
+      ],
+      "E": 20,
+      "words": 149,
+      "build_per_owner": 184,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        17,
+        16,
+        9
+      ],
+      "E": 21,
+      "words": 150,
+      "build_per_owner": 184,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        19,
+        15,
+        9
+      ],
+      "E": 21,
+      "words": 151,
+      "build_per_owner": 184,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        14,
+        12,
+        12
+      ],
+      "E": 17,
+      "words": 135,
+      "build_per_owner": 186,
+      "verify": 58,
+      "round0_outer_cuts_needed": 32,
+      "round1_outer_cuts_needed": 34
+    },
+    {
+      "caps": [
+        14,
+        12,
+        12
+      ],
+      "E": 18,
+      "words": 138,
+      "build_per_owner": 186,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        14,
+        14,
+        11
+      ],
+      "E": 18,
+      "words": 142,
+      "build_per_owner": 186,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        14,
+        14,
+        11
+      ],
+      "E": 19,
+      "words": 144,
+      "build_per_owner": 186,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        16,
+        13,
+        11
+      ],
+      "E": 19,
+      "words": 147,
+      "build_per_owner": 186,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        16,
+        15,
+        10
+      ],
+      "E": 19,
+      "words": 149,
+      "build_per_owner": 186,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        16,
+        15,
+        10
+      ],
+      "E": 20,
+      "words": 151,
+      "build_per_owner": 186,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        18,
+        14,
+        10
+      ],
+      "E": 20,
+      "words": 152,
+      "build_per_owner": 186,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        18,
+        14,
+        10
+      ],
+      "E": 21,
+      "words": 153,
+      "build_per_owner": 186,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        18,
+        16,
+        9
+      ],
+      "E": 21,
+      "words": 154,
+      "build_per_owner": 186,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        13,
+        13,
+        12
+      ],
+      "E": 17,
+      "words": 136,
+      "build_per_owner": 188,
+      "verify": 58,
+      "round0_outer_cuts_needed": 32,
+      "round1_outer_cuts_needed": 34
+    },
+    {
+      "caps": [
+        13,
+        13,
+        12
+      ],
+      "E": 18,
+      "words": 139,
+      "build_per_owner": 188,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        15,
+        14,
+        11
+      ],
+      "E": 18,
+      "words": 146,
+      "build_per_owner": 188,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        15,
+        14,
+        11
+      ],
+      "E": 19,
+      "words": 149,
+      "build_per_owner": 188,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        15,
+        14,
+        11
+      ],
+      "E": 20,
+      "words": 150,
+      "build_per_owner": 188,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        17,
+        13,
+        11
+      ],
+      "E": 20,
+      "words": 152,
+      "build_per_owner": 188,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        17,
+        15,
+        10
+      ],
+      "E": 20,
+      "words": 155,
+      "build_per_owner": 188,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        17,
+        15,
+        10
+      ],
+      "E": 21,
+      "words": 156,
+      "build_per_owner": 188,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        19,
+        16,
+        9
+      ],
+      "E": 21,
+      "words": 157,
+      "build_per_owner": 188,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        19,
+        16,
+        9
+      ],
+      "E": 22,
+      "words": 158,
+      "build_per_owner": 188,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        14,
+        13,
+        12
+      ],
+      "E": 17,
+      "words": 140,
+      "build_per_owner": 190,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        14,
+        13,
+        12
+      ],
+      "E": 18,
+      "words": 144,
+      "build_per_owner": 190,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        16,
+        14,
+        11
+      ],
+      "E": 19,
+      "words": 153,
+      "build_per_owner": 190,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        16,
+        14,
+        11
+      ],
+      "E": 20,
+      "words": 155,
+      "build_per_owner": 190,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        16,
+        16,
+        10
+      ],
+      "E": 20,
+      "words": 156,
+      "build_per_owner": 190,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        18,
+        15,
+        10
+      ],
+      "E": 20,
+      "words": 158,
+      "build_per_owner": 190,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        18,
+        15,
+        10
+      ],
+      "E": 21,
+      "words": 160,
+      "build_per_owner": 190,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        20,
+        16,
+        9
+      ],
+      "E": 22,
+      "words": 161,
+      "build_per_owner": 190,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        15,
+        13,
+        12
+      ],
+      "E": 18,
+      "words": 148,
+      "build_per_owner": 192,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        15,
+        13,
+        12
+      ],
+      "E": 19,
+      "words": 151,
+      "build_per_owner": 192,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        15,
+        15,
+        11
+      ],
+      "E": 19,
+      "words": 154,
+      "build_per_owner": 192,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        15,
+        15,
+        11
+      ],
+      "E": 20,
+      "words": 156,
+      "build_per_owner": 192,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        17,
+        14,
+        11
+      ],
+      "E": 20,
+      "words": 159,
+      "build_per_owner": 192,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        17,
+        14,
+        11
+      ],
+      "E": 21,
+      "words": 160,
+      "build_per_owner": 192,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        17,
+        16,
+        10
+      ],
+      "E": 21,
+      "words": 162,
+      "build_per_owner": 192,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        19,
+        15,
+        10
+      ],
+      "E": 21,
+      "words": 163,
+      "build_per_owner": 192,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        19,
+        15,
+        10
+      ],
+      "E": 22,
+      "words": 164,
+      "build_per_owner": 192,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        14,
+        14,
+        12
+      ],
+      "E": 18,
+      "words": 149,
+      "build_per_owner": 194,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        14,
+        14,
+        12
+      ],
+      "E": 19,
+      "words": 152,
+      "build_per_owner": 194,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        16,
+        13,
+        12
+      ],
+      "E": 19,
+      "words": 155,
+      "build_per_owner": 194,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        16,
+        15,
+        11
+      ],
+      "E": 19,
+      "words": 158,
+      "build_per_owner": 194,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        16,
+        15,
+        11
+      ],
+      "E": 20,
+      "words": 161,
+      "build_per_owner": 194,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        16,
+        15,
+        11
+      ],
+      "E": 21,
+      "words": 162,
+      "build_per_owner": 194,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        18,
+        14,
+        11
+      ],
+      "E": 21,
+      "words": 164,
+      "build_per_owner": 194,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        18,
+        16,
+        10
+      ],
+      "E": 21,
+      "words": 166,
+      "build_per_owner": 194,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        18,
+        16,
+        10
+      ],
+      "E": 22,
+      "words": 167,
+      "build_per_owner": 194,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        20,
+        17,
+        9
+      ],
+      "E": 23,
+      "words": 168,
+      "build_per_owner": 194,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        13,
+        13,
+        13
+      ],
+      "E": 17,
+      "words": 141,
+      "build_per_owner": 196,
+      "verify": 59,
+      "round0_outer_cuts_needed": 33,
+      "round1_outer_cuts_needed": 35
+    },
+    {
+      "caps": [
+        13,
+        13,
+        13
+      ],
+      "E": 18,
+      "words": 145,
+      "build_per_owner": 196,
+      "verify": 60,
+      "round0_outer_cuts_needed": 34,
+      "round1_outer_cuts_needed": 36
+    },
+    {
+      "caps": [
+        15,
+        14,
+        12
+      ],
+      "E": 18,
+      "words": 153,
+      "build_per_owner": 196,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        15,
+        14,
+        12
+      ],
+      "E": 19,
+      "words": 157,
+      "build_per_owner": 196,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        15,
+        14,
+        12
+      ],
+      "E": 20,
+      "words": 159,
+      "build_per_owner": 196,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        17,
+        15,
+        11
+      ],
+      "E": 20,
+      "words": 165,
+      "build_per_owner": 196,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        17,
+        15,
+        11
+      ],
+      "E": 21,
+      "words": 167,
+      "build_per_owner": 196,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        19,
+        16,
+        10
+      ],
+      "E": 21,
+      "words": 169,
+      "build_per_owner": 196,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        19,
+        16,
+        10
+      ],
+      "E": 22,
+      "words": 171,
+      "build_per_owner": 196,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        14,
+        13,
+        13
+      ],
+      "E": 18,
+      "words": 150,
+      "build_per_owner": 198,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    {
+      "caps": [
+        16,
+        14,
+        12
+      ],
+      "E": 19,
+      "words": 161,
+      "build_per_owner": 198,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        16,
+        14,
+        12
+      ],
+      "E": 20,
+      "words": 164,
+      "build_per_owner": 198,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        16,
+        16,
+        11
+      ],
+      "E": 20,
+      "words": 166,
+      "build_per_owner": 198,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        16,
+        16,
+        11
+      ],
+      "E": 21,
+      "words": 168,
+      "build_per_owner": 198,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        18,
+        15,
+        11
+      ],
+      "E": 21,
+      "words": 171,
+      "build_per_owner": 198,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        18,
+        15,
+        11
+      ],
+      "E": 22,
+      "words": 172,
+      "build_per_owner": 198,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        18,
+        17,
+        10
+      ],
+      "E": 22,
+      "words": 173,
+      "build_per_owner": 198,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        20,
+        16,
+        10
+      ],
+      "E": 22,
+      "words": 174,
+      "build_per_owner": 198,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        20,
+        16,
+        10
+      ],
+      "E": 23,
+      "words": 175,
+      "build_per_owner": 198,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        15,
+        13,
+        13
+      ],
+      "E": 18,
+      "words": 154,
+      "build_per_owner": 200,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        15,
+        13,
+        13
+      ],
+      "E": 19,
+      "words": 158,
+      "build_per_owner": 200,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        15,
+        15,
+        12
+      ],
+      "E": 19,
+      "words": 162,
+      "build_per_owner": 200,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        15,
+        15,
+        12
+      ],
+      "E": 20,
+      "words": 165,
+      "build_per_owner": 200,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        17,
+        14,
+        12
+      ],
+      "E": 20,
+      "words": 168,
+      "build_per_owner": 200,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        17,
+        14,
+        12
+      ],
+      "E": 21,
+      "words": 170,
+      "build_per_owner": 200,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        17,
+        16,
+        11
+      ],
+      "E": 21,
+      "words": 173,
+      "build_per_owner": 200,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        17,
+        16,
+        11
+      ],
+      "E": 22,
+      "words": 174,
+      "build_per_owner": 200,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        19,
+        15,
+        11
+      ],
+      "E": 22,
+      "words": 176,
+      "build_per_owner": 200,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        19,
+        17,
+        10
+      ],
+      "E": 22,
+      "words": 177,
+      "build_per_owner": 200,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        19,
+        17,
+        10
+      ],
+      "E": 23,
+      "words": 178,
+      "build_per_owner": 200,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        14,
+        14,
+        13
+      ],
+      "E": 18,
+      "words": 155,
+      "build_per_owner": 202,
+      "verify": 62,
+      "round0_outer_cuts_needed": 36,
+      "round1_outer_cuts_needed": 38
+    },
+    {
+      "caps": [
+        14,
+        14,
+        13
+      ],
+      "E": 19,
+      "words": 159,
+      "build_per_owner": 202,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        16,
+        15,
+        12
+      ],
+      "E": 19,
+      "words": 166,
+      "build_per_owner": 202,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        16,
+        15,
+        12
+      ],
+      "E": 20,
+      "words": 170,
+      "build_per_owner": 202,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        16,
+        15,
+        12
+      ],
+      "E": 21,
+      "words": 172,
+      "build_per_owner": 202,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        18,
+        14,
+        12
+      ],
+      "E": 21,
+      "words": 174,
+      "build_per_owner": 202,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        18,
+        16,
+        11
+      ],
+      "E": 21,
+      "words": 177,
+      "build_per_owner": 202,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        18,
+        16,
+        11
+      ],
+      "E": 22,
+      "words": 179,
+      "build_per_owner": 202,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        20,
+        15,
+        11
+      ],
+      "E": 23,
+      "words": 180,
+      "build_per_owner": 202,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        20,
+        17,
+        10
+      ],
+      "E": 23,
+      "words": 182,
+      "build_per_owner": 202,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        15,
+        14,
+        13
+      ],
+      "E": 19,
+      "words": 164,
+      "build_per_owner": 204,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        15,
+        14,
+        13
+      ],
+      "E": 20,
+      "words": 167,
+      "build_per_owner": 204,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        17,
+        15,
+        12
+      ],
+      "E": 20,
+      "words": 174,
+      "build_per_owner": 204,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        17,
+        15,
+        12
+      ],
+      "E": 21,
+      "words": 177,
+      "build_per_owner": 204,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        17,
+        15,
+        12
+      ],
+      "E": 22,
+      "words": 178,
+      "build_per_owner": 204,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        17,
+        17,
+        11
+      ],
+      "E": 22,
+      "words": 180,
+      "build_per_owner": 204,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        19,
+        16,
+        11
+      ],
+      "E": 22,
+      "words": 183,
+      "build_per_owner": 204,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        19,
+        16,
+        11
+      ],
+      "E": 23,
+      "words": 184,
+      "build_per_owner": 204,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        21,
+        17,
+        10
+      ],
+      "E": 23,
+      "words": 185,
+      "build_per_owner": 204,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        21,
+        17,
+        10
+      ],
+      "E": 24,
+      "words": 186,
+      "build_per_owner": 204,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        16,
+        14,
+        13
+      ],
+      "E": 19,
+      "words": 168,
+      "build_per_owner": 206,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        16,
+        14,
+        13
+      ],
+      "E": 20,
+      "words": 172,
+      "build_per_owner": 206,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        16,
+        16,
+        12
+      ],
+      "E": 20,
+      "words": 175,
+      "build_per_owner": 206,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        16,
+        16,
+        12
+      ],
+      "E": 21,
+      "words": 178,
+      "build_per_owner": 206,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        18,
+        15,
+        12
+      ],
+      "E": 21,
+      "words": 181,
+      "build_per_owner": 206,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        18,
+        15,
+        12
+      ],
+      "E": 22,
+      "words": 183,
+      "build_per_owner": 206,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        18,
+        17,
+        11
+      ],
+      "E": 22,
+      "words": 185,
+      "build_per_owner": 206,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        18,
+        17,
+        11
+      ],
+      "E": 23,
+      "words": 186,
+      "build_per_owner": 206,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        20,
+        16,
+        11
+      ],
+      "E": 23,
+      "words": 188,
+      "build_per_owner": 206,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        20,
+        18,
+        10
+      ],
+      "E": 24,
+      "words": 189,
+      "build_per_owner": 206,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        15,
+        15,
+        13
+      ],
+      "E": 19,
+      "words": 169,
+      "build_per_owner": 208,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        15,
+        15,
+        13
+      ],
+      "E": 20,
+      "words": 173,
+      "build_per_owner": 208,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        17,
+        14,
+        13
+      ],
+      "E": 20,
+      "words": 176,
+      "build_per_owner": 208,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        17,
+        14,
+        13
+      ],
+      "E": 21,
+      "words": 179,
+      "build_per_owner": 208,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        17,
+        16,
+        12
+      ],
+      "E": 21,
+      "words": 183,
+      "build_per_owner": 208,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        17,
+        16,
+        12
+      ],
+      "E": 22,
+      "words": 185,
+      "build_per_owner": 208,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        19,
+        15,
+        12
+      ],
+      "E": 22,
+      "words": 187,
+      "build_per_owner": 208,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        19,
+        17,
+        11
+      ],
+      "E": 22,
+      "words": 189,
+      "build_per_owner": 208,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        19,
+        17,
+        11
+      ],
+      "E": 23,
+      "words": 191,
+      "build_per_owner": 208,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        21,
+        16,
+        11
+      ],
+      "E": 24,
+      "words": 192,
+      "build_per_owner": 208,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        21,
+        18,
+        10
+      ],
+      "E": 24,
+      "words": 193,
+      "build_per_owner": 208,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        14,
+        14,
+        14
+      ],
+      "E": 18,
+      "words": 160,
+      "build_per_owner": 210,
+      "verify": 63,
+      "round0_outer_cuts_needed": 37,
+      "round1_outer_cuts_needed": 39
+    },
+    {
+      "caps": [
+        14,
+        14,
+        14
+      ],
+      "E": 19,
+      "words": 165,
+      "build_per_owner": 210,
+      "verify": 64,
+      "round0_outer_cuts_needed": 38,
+      "round1_outer_cuts_needed": 40
+    },
+    {
+      "caps": [
+        16,
+        15,
+        13
+      ],
+      "E": 20,
+      "words": 178,
+      "build_per_owner": 210,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        16,
+        15,
+        13
+      ],
+      "E": 21,
+      "words": 181,
+      "build_per_owner": 210,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        18,
+        16,
+        12
+      ],
+      "E": 21,
+      "words": 187,
+      "build_per_owner": 210,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        18,
+        16,
+        12
+      ],
+      "E": 22,
+      "words": 190,
+      "build_per_owner": 210,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        18,
+        16,
+        12
+      ],
+      "E": 23,
+      "words": 191,
+      "build_per_owner": 210,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        18,
+        18,
+        11
+      ],
+      "E": 23,
+      "words": 192,
+      "build_per_owner": 210,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        20,
+        17,
+        11
+      ],
+      "E": 23,
+      "words": 195,
+      "build_per_owner": 210,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        20,
+        17,
+        11
+      ],
+      "E": 24,
+      "words": 196,
+      "build_per_owner": 210,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        22,
+        18,
+        10
+      ],
+      "E": 25,
+      "words": 197,
+      "build_per_owner": 210,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        15,
+        14,
+        14
+      ],
+      "E": 19,
+      "words": 170,
+      "build_per_owner": 212,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    {
+      "caps": [
+        15,
+        14,
+        14
+      ],
+      "E": 20,
+      "words": 174,
+      "build_per_owner": 212,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        17,
+        15,
+        13
+      ],
+      "E": 20,
+      "words": 182,
+      "build_per_owner": 212,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        17,
+        15,
+        13
+      ],
+      "E": 21,
+      "words": 186,
+      "build_per_owner": 212,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        17,
+        15,
+        13
+      ],
+      "E": 22,
+      "words": 188,
+      "build_per_owner": 212,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        17,
+        17,
+        12
+      ],
+      "E": 22,
+      "words": 191,
+      "build_per_owner": 212,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        19,
+        16,
+        12
+      ],
+      "E": 22,
+      "words": 194,
+      "build_per_owner": 212,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        19,
+        16,
+        12
+      ],
+      "E": 23,
+      "words": 196,
+      "build_per_owner": 212,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        19,
+        18,
+        11
+      ],
+      "E": 23,
+      "words": 197,
+      "build_per_owner": 212,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        19,
+        18,
+        11
+      ],
+      "E": 24,
+      "words": 198,
+      "build_per_owner": 212,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        21,
+        17,
+        11
+      ],
+      "E": 24,
+      "words": 200,
+      "build_per_owner": 212,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        16,
+        14,
+        14
+      ],
+      "E": 20,
+      "words": 179,
+      "build_per_owner": 214,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        16,
+        16,
+        13
+      ],
+      "E": 20,
+      "words": 183,
+      "build_per_owner": 214,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        16,
+        16,
+        13
+      ],
+      "E": 21,
+      "words": 187,
+      "build_per_owner": 214,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        18,
+        15,
+        13
+      ],
+      "E": 21,
+      "words": 190,
+      "build_per_owner": 214,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        18,
+        15,
+        13
+      ],
+      "E": 22,
+      "words": 193,
+      "build_per_owner": 214,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        18,
+        17,
+        12
+      ],
+      "E": 22,
+      "words": 196,
+      "build_per_owner": 214,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        18,
+        17,
+        12
+      ],
+      "E": 23,
+      "words": 198,
+      "build_per_owner": 214,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        20,
+        16,
+        12
+      ],
+      "E": 23,
+      "words": 200,
+      "build_per_owner": 214,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        20,
+        16,
+        12
+      ],
+      "E": 24,
+      "words": 201,
+      "build_per_owner": 214,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        20,
+        18,
+        11
+      ],
+      "E": 24,
+      "words": 203,
+      "build_per_owner": 214,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        22,
+        17,
+        11
+      ],
+      "E": 25,
+      "words": 204,
+      "build_per_owner": 214,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        15,
+        15,
+        14
+      ],
+      "E": 19,
+      "words": 175,
+      "build_per_owner": 216,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    {
+      "caps": [
+        15,
+        15,
+        14
+      ],
+      "E": 20,
+      "words": 180,
+      "build_per_owner": 216,
+      "verify": 67,
+      "round0_outer_cuts_needed": 41,
+      "round1_outer_cuts_needed": 43
+    },
+    {
+      "caps": [
+        17,
+        16,
+        13
+      ],
+      "E": 21,
+      "words": 192,
+      "build_per_owner": 216,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        17,
+        16,
+        13
+      ],
+      "E": 22,
+      "words": 195,
+      "build_per_owner": 216,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        19,
+        15,
+        13
+      ],
+      "E": 22,
+      "words": 197,
+      "build_per_owner": 216,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        19,
+        17,
+        12
+      ],
+      "E": 22,
+      "words": 200,
+      "build_per_owner": 216,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        19,
+        17,
+        12
+      ],
+      "E": 23,
+      "words": 203,
+      "build_per_owner": 216,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        19,
+        17,
+        12
+      ],
+      "E": 24,
+      "words": 204,
+      "build_per_owner": 216,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        21,
+        16,
+        12
+      ],
+      "E": 24,
+      "words": 205,
+      "build_per_owner": 216,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        21,
+        18,
+        11
+      ],
+      "E": 24,
+      "words": 207,
+      "build_per_owner": 216,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        21,
+        18,
+        11
+      ],
+      "E": 25,
+      "words": 208,
+      "build_per_owner": 216,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        16,
+        15,
+        14
+      ],
+      "E": 20,
+      "words": 185,
+      "build_per_owner": 218,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        16,
+        15,
+        14
+      ],
+      "E": 21,
+      "words": 189,
+      "build_per_owner": 218,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        18,
+        16,
+        13
+      ],
+      "E": 21,
+      "words": 196,
+      "build_per_owner": 218,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        18,
+        16,
+        13
+      ],
+      "E": 22,
+      "words": 200,
+      "build_per_owner": 218,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        18,
+        16,
+        13
+      ],
+      "E": 23,
+      "words": 202,
+      "build_per_owner": 218,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        18,
+        18,
+        12
+      ],
+      "E": 23,
+      "words": 204,
+      "build_per_owner": 218,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        20,
+        17,
+        12
+      ],
+      "E": 23,
+      "words": 207,
+      "build_per_owner": 218,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        20,
+        17,
+        12
+      ],
+      "E": 24,
+      "words": 209,
+      "build_per_owner": 218,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        20,
+        19,
+        11
+      ],
+      "E": 25,
+      "words": 210,
+      "build_per_owner": 218,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        22,
+        18,
+        11
+      ],
+      "E": 25,
+      "words": 212,
+      "build_per_owner": 218,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        17,
+        15,
+        14
+      ],
+      "E": 21,
+      "words": 194,
+      "build_per_owner": 220,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        17,
+        15,
+        14
+      ],
+      "E": 22,
+      "words": 197,
+      "build_per_owner": 220,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        17,
+        17,
+        13
+      ],
+      "E": 22,
+      "words": 201,
+      "build_per_owner": 220,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        19,
+        16,
+        13
+      ],
+      "E": 22,
+      "words": 204,
+      "build_per_owner": 220,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        19,
+        16,
+        13
+      ],
+      "E": 23,
+      "words": 207,
+      "build_per_owner": 220,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        19,
+        18,
+        12
+      ],
+      "E": 23,
+      "words": 209,
+      "build_per_owner": 220,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        19,
+        18,
+        12
+      ],
+      "E": 24,
+      "words": 211,
+      "build_per_owner": 220,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        21,
+        17,
+        12
+      ],
+      "E": 24,
+      "words": 213,
+      "build_per_owner": 220,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        21,
+        17,
+        12
+      ],
+      "E": 25,
+      "words": 214,
+      "build_per_owner": 220,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        21,
+        19,
+        11
+      ],
+      "E": 25,
+      "words": 215,
+      "build_per_owner": 220,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        16,
+        16,
+        14
+      ],
+      "E": 20,
+      "words": 190,
+      "build_per_owner": 222,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        16,
+        16,
+        14
+      ],
+      "E": 21,
+      "words": 195,
+      "build_per_owner": 222,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        16,
+        16,
+        14
+      ],
+      "E": 22,
+      "words": 198,
+      "build_per_owner": 222,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        18,
+        15,
+        14
+      ],
+      "E": 22,
+      "words": 202,
+      "build_per_owner": 222,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        18,
+        17,
+        13
+      ],
+      "E": 22,
+      "words": 206,
+      "build_per_owner": 222,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        18,
+        17,
+        13
+      ],
+      "E": 23,
+      "words": 209,
+      "build_per_owner": 222,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        20,
+        16,
+        13
+      ],
+      "E": 23,
+      "words": 211,
+      "build_per_owner": 222,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        20,
+        16,
+        13
+      ],
+      "E": 24,
+      "words": 213,
+      "build_per_owner": 222,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        20,
+        18,
+        12
+      ],
+      "E": 24,
+      "words": 216,
+      "build_per_owner": 222,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        20,
+        18,
+        12
+      ],
+      "E": 25,
+      "words": 217,
+      "build_per_owner": 222,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        22,
+        17,
+        12
+      ],
+      "E": 25,
+      "words": 218,
+      "build_per_owner": 222,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        22,
+        19,
+        11
+      ],
+      "E": 25,
+      "words": 219,
+      "build_per_owner": 222,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        15,
+        15,
+        15
+      ],
+      "E": 20,
+      "words": 186,
+      "build_per_owner": 224,
+      "verify": 68,
+      "round0_outer_cuts_needed": 42,
+      "round1_outer_cuts_needed": 44
+    },
+    {
+      "caps": [
+        17,
+        16,
+        14
+      ],
+      "E": 21,
+      "words": 200,
+      "build_per_owner": 224,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        17,
+        16,
+        14
+      ],
+      "E": 22,
+      "words": 204,
+      "build_per_owner": 224,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        19,
+        17,
+        13
+      ],
+      "E": 22,
+      "words": 210,
+      "build_per_owner": 224,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        19,
+        17,
+        13
+      ],
+      "E": 23,
+      "words": 214,
+      "build_per_owner": 224,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        19,
+        17,
+        13
+      ],
+      "E": 24,
+      "words": 216,
+      "build_per_owner": 224,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        19,
+        19,
+        12
+      ],
+      "E": 24,
+      "words": 217,
+      "build_per_owner": 224,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        21,
+        18,
+        12
+      ],
+      "E": 24,
+      "words": 220,
+      "build_per_owner": 224,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        21,
+        18,
+        12
+      ],
+      "E": 25,
+      "words": 222,
+      "build_per_owner": 224,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        16,
+        15,
+        15
+      ],
+      "E": 20,
+      "words": 191,
+      "build_per_owner": 226,
+      "verify": 69,
+      "round0_outer_cuts_needed": 43,
+      "round1_outer_cuts_needed": 45
+    },
+    {
+      "caps": [
+        16,
+        15,
+        15
+      ],
+      "E": 21,
+      "words": 196,
+      "build_per_owner": 226,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    {
+      "caps": [
+        18,
+        16,
+        14
+      ],
+      "E": 22,
+      "words": 209,
+      "build_per_owner": 226,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        18,
+        16,
+        14
+      ],
+      "E": 23,
+      "words": 212,
+      "build_per_owner": 226,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        18,
+        18,
+        13
+      ],
+      "E": 23,
+      "words": 215,
+      "build_per_owner": 226,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        20,
+        17,
+        13
+      ],
+      "E": 23,
+      "words": 218,
+      "build_per_owner": 226,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        20,
+        17,
+        13
+      ],
+      "E": 24,
+      "words": 221,
+      "build_per_owner": 226,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        20,
+        17,
+        13
+      ],
+      "E": 25,
+      "words": 222,
+      "build_per_owner": 226,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        20,
+        19,
+        12
+      ],
+      "E": 25,
+      "words": 224,
+      "build_per_owner": 226,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        22,
+        18,
+        12
+      ],
+      "E": 25,
+      "words": 226,
+      "build_per_owner": 226,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        17,
+        15,
+        15
+      ],
+      "E": 21,
+      "words": 201,
+      "build_per_owner": 228,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        17,
+        15,
+        15
+      ],
+      "E": 22,
+      "words": 205,
+      "build_per_owner": 228,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        17,
+        17,
+        14
+      ],
+      "E": 22,
+      "words": 210,
+      "build_per_owner": 228,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        17,
+        17,
+        14
+      ],
+      "E": 23,
+      "words": 213,
+      "build_per_owner": 228,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        19,
+        16,
+        14
+      ],
+      "E": 23,
+      "words": 217,
+      "build_per_owner": 228,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        19,
+        18,
+        13
+      ],
+      "E": 23,
+      "words": 220,
+      "build_per_owner": 228,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        19,
+        18,
+        13
+      ],
+      "E": 24,
+      "words": 223,
+      "build_per_owner": 228,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        21,
+        17,
+        13
+      ],
+      "E": 24,
+      "words": 225,
+      "build_per_owner": 228,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        21,
+        17,
+        13
+      ],
+      "E": 25,
+      "words": 227,
+      "build_per_owner": 228,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        21,
+        19,
+        12
+      ],
+      "E": 25,
+      "words": 229,
+      "build_per_owner": 228,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        16,
+        16,
+        15
+      ],
+      "E": 21,
+      "words": 202,
+      "build_per_owner": 230,
+      "verify": 71,
+      "round0_outer_cuts_needed": 45,
+      "round1_outer_cuts_needed": 47
+    },
+    {
+      "caps": [
+        16,
+        16,
+        15
+      ],
+      "E": 22,
+      "words": 206,
+      "build_per_owner": 230,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        18,
+        17,
+        14
+      ],
+      "E": 22,
+      "words": 215,
+      "build_per_owner": 230,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        18,
+        17,
+        14
+      ],
+      "E": 23,
+      "words": 219,
+      "build_per_owner": 230,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        18,
+        17,
+        14
+      ],
+      "E": 24,
+      "words": 221,
+      "build_per_owner": 230,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        20,
+        16,
+        14
+      ],
+      "E": 24,
+      "words": 224,
+      "build_per_owner": 230,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        20,
+        18,
+        13
+      ],
+      "E": 24,
+      "words": 228,
+      "build_per_owner": 230,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        20,
+        18,
+        13
+      ],
+      "E": 25,
+      "words": 230,
+      "build_per_owner": 230,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        22,
+        17,
+        13
+      ],
+      "E": 25,
+      "words": 231,
+      "build_per_owner": 230,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        17,
+        16,
+        15
+      ],
+      "E": 21,
+      "words": 207,
+      "build_per_owner": 232,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        17,
+        16,
+        15
+      ],
+      "E": 22,
+      "words": 212,
+      "build_per_owner": 232,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        19,
+        17,
+        14
+      ],
+      "E": 23,
+      "words": 224,
+      "build_per_owner": 232,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        19,
+        17,
+        14
+      ],
+      "E": 24,
+      "words": 227,
+      "build_per_owner": 232,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        19,
+        19,
+        13
+      ],
+      "E": 24,
+      "words": 229,
+      "build_per_owner": 232,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        21,
+        18,
+        13
+      ],
+      "E": 24,
+      "words": 232,
+      "build_per_owner": 232,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        21,
+        18,
+        13
+      ],
+      "E": 25,
+      "words": 235,
+      "build_per_owner": 232,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        18,
+        16,
+        15
+      ],
+      "E": 22,
+      "words": 217,
+      "build_per_owner": 234,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        18,
+        16,
+        15
+      ],
+      "E": 23,
+      "words": 221,
+      "build_per_owner": 234,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        18,
+        18,
+        14
+      ],
+      "E": 23,
+      "words": 225,
+      "build_per_owner": 234,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        18,
+        18,
+        14
+      ],
+      "E": 24,
+      "words": 228,
+      "build_per_owner": 234,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        20,
+        17,
+        14
+      ],
+      "E": 24,
+      "words": 232,
+      "build_per_owner": 234,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        20,
+        17,
+        14
+      ],
+      "E": 25,
+      "words": 234,
+      "build_per_owner": 234,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        20,
+        19,
+        13
+      ],
+      "E": 25,
+      "words": 237,
+      "build_per_owner": 234,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        17,
+        17,
+        15
+      ],
+      "E": 22,
+      "words": 218,
+      "build_per_owner": 236,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        17,
+        17,
+        15
+      ],
+      "E": 23,
+      "words": 222,
+      "build_per_owner": 236,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        19,
+        16,
+        15
+      ],
+      "E": 23,
+      "words": 226,
+      "build_per_owner": 236,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        19,
+        18,
+        14
+      ],
+      "E": 23,
+      "words": 230,
+      "build_per_owner": 236,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        19,
+        18,
+        14
+      ],
+      "E": 24,
+      "words": 234,
+      "build_per_owner": 236,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        19,
+        18,
+        14
+      ],
+      "E": 25,
+      "words": 236,
+      "build_per_owner": 236,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        21,
+        17,
+        14
+      ],
+      "E": 25,
+      "words": 239,
+      "build_per_owner": 236,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        16,
+        16,
+        16
+      ],
+      "E": 21,
+      "words": 208,
+      "build_per_owner": 238,
+      "verify": 72,
+      "round0_outer_cuts_needed": 46,
+      "round1_outer_cuts_needed": 48
+    },
+    {
+      "caps": [
+        16,
+        16,
+        16
+      ],
+      "E": 22,
+      "words": 213,
+      "build_per_owner": 238,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    },
+    {
+      "caps": [
+        18,
+        17,
+        15
+      ],
+      "E": 22,
+      "words": 223,
+      "build_per_owner": 238,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        18,
+        17,
+        15
+      ],
+      "E": 23,
+      "words": 228,
+      "build_per_owner": 238,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        18,
+        17,
+        15
+      ],
+      "E": 24,
+      "words": 231,
+      "build_per_owner": 238,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        20,
+        18,
+        14
+      ],
+      "E": 24,
+      "words": 239,
+      "build_per_owner": 238,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        20,
+        18,
+        14
+      ],
+      "E": 25,
+      "words": 242,
+      "build_per_owner": 238,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        17,
+        16,
+        16
+      ],
+      "E": 22,
+      "words": 219,
+      "build_per_owner": 240,
+      "verify": 74,
+      "round0_outer_cuts_needed": 48,
+      "round1_outer_cuts_needed": 50
+    },
+    {
+      "caps": [
+        19,
+        17,
+        15
+      ],
+      "E": 23,
+      "words": 233,
+      "build_per_owner": 240,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        19,
+        17,
+        15
+      ],
+      "E": 24,
+      "words": 237,
+      "build_per_owner": 240,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        19,
+        19,
+        14
+      ],
+      "E": 24,
+      "words": 240,
+      "build_per_owner": 240,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        19,
+        19,
+        14
+      ],
+      "E": 25,
+      "words": 243,
+      "build_per_owner": 240,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        18,
+        16,
+        16
+      ],
+      "E": 22,
+      "words": 224,
+      "build_per_owner": 242,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        18,
+        16,
+        16
+      ],
+      "E": 23,
+      "words": 229,
+      "build_per_owner": 242,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        18,
+        18,
+        15
+      ],
+      "E": 23,
+      "words": 234,
+      "build_per_owner": 242,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        18,
+        18,
+        15
+      ],
+      "E": 24,
+      "words": 238,
+      "build_per_owner": 242,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        20,
+        17,
+        15
+      ],
+      "E": 24,
+      "words": 242,
+      "build_per_owner": 242,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        20,
+        17,
+        15
+      ],
+      "E": 25,
+      "words": 245,
+      "build_per_owner": 242,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        17,
+        17,
+        16
+      ],
+      "E": 22,
+      "words": 225,
+      "build_per_owner": 244,
+      "verify": 75,
+      "round0_outer_cuts_needed": 49,
+      "round1_outer_cuts_needed": 51
+    },
+    {
+      "caps": [
+        17,
+        17,
+        16
+      ],
+      "E": 23,
+      "words": 230,
+      "build_per_owner": 244,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        19,
+        18,
+        15
+      ],
+      "E": 23,
+      "words": 239,
+      "build_per_owner": 244,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        19,
+        18,
+        15
+      ],
+      "E": 24,
+      "words": 244,
+      "build_per_owner": 244,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        19,
+        18,
+        15
+      ],
+      "E": 25,
+      "words": 247,
+      "build_per_owner": 244,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        18,
+        17,
+        16
+      ],
+      "E": 23,
+      "words": 236,
+      "build_per_owner": 246,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        18,
+        17,
+        16
+      ],
+      "E": 24,
+      "words": 240,
+      "build_per_owner": 246,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        20,
+        18,
+        15
+      ],
+      "E": 24,
+      "words": 249,
+      "build_per_owner": 246,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        19,
+        17,
+        16
+      ],
+      "E": 23,
+      "words": 241,
+      "build_per_owner": 248,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        19,
+        17,
+        16
+      ],
+      "E": 24,
+      "words": 246,
+      "build_per_owner": 248,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        19,
+        19,
+        15
+      ],
+      "E": 24,
+      "words": 250,
+      "build_per_owner": 248,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        18,
+        18,
+        16
+      ],
+      "E": 23,
+      "words": 242,
+      "build_per_owner": 250,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        18,
+        18,
+        16
+      ],
+      "E": 24,
+      "words": 247,
+      "build_per_owner": 250,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    },
+    {
+      "caps": [
+        20,
+        17,
+        16
+      ],
+      "E": 24,
+      "words": 251,
+      "build_per_owner": 250,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        17,
+        17,
+        17
+      ],
+      "E": 22,
+      "words": 231,
+      "build_per_owner": 252,
+      "verify": 76,
+      "round0_outer_cuts_needed": 50,
+      "round1_outer_cuts_needed": 52
+    },
+    {
+      "caps": [
+        17,
+        17,
+        17
+      ],
+      "E": 23,
+      "words": 237,
+      "build_per_owner": 252,
+      "verify": 77,
+      "round0_outer_cuts_needed": 51,
+      "round1_outer_cuts_needed": 53
+    },
+    {
+      "caps": [
+        19,
+        18,
+        16
+      ],
+      "E": 24,
+      "words": 253,
+      "build_per_owner": 252,
+      "verify": 80,
+      "round0_outer_cuts_needed": 54,
+      "round1_outer_cuts_needed": 56
+    },
+    {
+      "caps": [
+        18,
+        17,
+        17
+      ],
+      "E": 23,
+      "words": 243,
+      "build_per_owner": 254,
+      "verify": 78,
+      "round0_outer_cuts_needed": 52,
+      "round1_outer_cuts_needed": 54
+    },
+    {
+      "caps": [
+        18,
+        17,
+        17
+      ],
+      "E": 24,
+      "words": 248,
+      "build_per_owner": 254,
+      "verify": 79,
+      "round0_outer_cuts_needed": 53,
+      "round1_outer_cuts_needed": 55
+    }
+  ],
+  "minimum_verifier_by_word_threshold": {
+    "130": {
+      "caps": [
+        13,
+        13,
+        11
+      ],
+      "E": 17,
+      "words": 130,
+      "build_per_owner": 180,
+      "verify": 57,
+      "round0_outer_cuts_needed": 31,
+      "round1_outer_cuts_needed": 33
+    },
+    "150": {
+      "caps": [
+        14,
+        13,
+        13
+      ],
+      "E": 18,
+      "words": 150,
+      "build_per_owner": 198,
+      "verify": 61,
+      "round0_outer_cuts_needed": 35,
+      "round1_outer_cuts_needed": 37
+    },
+    "167": {
+      "caps": [
+        15,
+        14,
+        13
+      ],
+      "E": 20,
+      "words": 167,
+      "build_per_owner": 204,
+      "verify": 65,
+      "round0_outer_cuts_needed": 39,
+      "round1_outer_cuts_needed": 41
+    },
+    "173": {
+      "caps": [
+        15,
+        15,
+        13
+      ],
+      "E": 20,
+      "words": 173,
+      "build_per_owner": 208,
+      "verify": 66,
+      "round0_outer_cuts_needed": 40,
+      "round1_outer_cuts_needed": 42
+    },
+    "192": {
+      "caps": [
+        17,
+        16,
+        13
+      ],
+      "E": 21,
+      "words": 192,
+      "build_per_owner": 216,
+      "verify": 70,
+      "round0_outer_cuts_needed": 44,
+      "round1_outer_cuts_needed": 46
+    },
+    "210": {
+      "caps": [
+        17,
+        17,
+        14
+      ],
+      "E": 22,
+      "words": 210,
+      "build_per_owner": 228,
+      "verify": 73,
+      "round0_outer_cuts_needed": 47,
+      "round1_outer_cuts_needed": 49
+    }
+  },
+  "seconds": 2.567953439000121,
+  "source_sha256": "c05c0198ebf28c225c1268f87096e8ee5dbf290222a1f7c4676432a4bdd70d18",
+  "selected_images_changed": false,
+  "security_proved": false,
+  "signing_moment_proved": false
+}

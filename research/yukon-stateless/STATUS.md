@@ -1,14 +1,14 @@
 # Current research status
 
+## Active R50 recovery facts — 2026-12-11 14:11 UTC
+
+The public common workflow completed successfully: all774 components are strictly validated, with0 blocked/0 missing. The disjoint native lane also completed all107 targets and its final normal-Lake gate;95 targets are strictly validated locally and the final12 strict return inputs are pending. Exact sourceae01 and3346/10912/5042 images remain unchanged (S2758/A19300/C551600). Full Solution, its final five-export type/axiom audit and normal upstream submission remain pending. Strict staging is kept distinct from the owner’s later normal-Lake handoff.
+
+Verified/promoted#813 remains A19332;#814/#815/#816 still show only dispatch comments on the fresh read. A19300 is32 bytes below the verified result and516 own bytes below pristine#809. The completed81-graph middle geometry screen,16 early-field/rank screens,18 tractable linear-routing screens and exact sorter-size screen produced no qualified new improvement. Their exact data and limits are retained in the [current milestone](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1405.md).
+
 ## R61 — canonical salt omission and packing screen (completed, negative)
 
 #813 verified/promoted S2758/A19332/C551600; #814/#815/#816 dispatch-only at read. R50 A19300 remains32 bytes ahead of verified813,516 own bytes vs #809. Common run48750398977 and native run48790572671 both completed successfully with artifacts listed; owner adoption and final exact Solution/audit remain separate. Independent exact salt screen:280 exhaustive ring/cap checks; fixed high prefix fails even single-message completeness, fixed low b>=2 fails simultaneous completeness under unchanged retry window/gate; striding preserves attempts but breaks inherited97-bit early-tail witness. Tightening all five carry remainder ranges yields only0.015824 bits. No new qualifying signature, no duplicate job or upstream upload. [Report](runs/20261211T1403Z-r61-omission-91e4/REPORT.md).
-
-## Active R50 recovery facts — 2026-12-11 13:47 UTC
-
-Verified/promoted#813 remains S2758/A19332/C551600; pending#814/#815/#816 still have only dispatch comments. Selected sourceae01 retains A19300,32 bytes below the verified result and516 own bytes versus pristine#809. Exact VM2/guest/startup components and source policy have passed; full Solution/final audit/upload remain pending. Common602 modules are genuinely owner-adopted through23. The current native run's last parent-confirmed state is preparation passed and phase1-01 compiling; no additional proof result is inferred.
-
-Allq1–28 direct means now show the fixed two-field graph's accumulated mean3.50889335 versus the accepted0.57586097. An exact downward-rounded six-load floor is1.53044961 and remains1.03273600 at the existing completeness acceptance floor; this excludes that inherited bill route, not every possible construction or an adversary's actual success probability. The26 accepted moment inequalities were reproduced, and126 conditional radix/cost/wire profiles were screened. A27-book×3-position load17 geometry/topology screen completed under explicit budgets; its best48-word geometry still has +2.618bits versus acceptedq17. This is a scoped numerical diagnostic, not a complete new security bound. [Current milestone](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1348.md).
 
 ## R59 — canonical seed-cut screen and native path diagnosis (completed)
 

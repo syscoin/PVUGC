@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T13:47:36Z",
+  "updated_at": "2026-12-11T14:11:24Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "active_exact_ae01_qualification_and_joint_geometry_load_research",
+  "phase": "active_exact_ae01_final_qualification_both_component_jobs_complete",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T13:47:36Z"
+    "heartbeat_utc": "2026-12-11T14:11:24Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -49,7 +49,7 @@
         "verified": false,
         "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
         "dispatch_comment": 7617389451,
-        "observed_at": "2026-12-11T13:47:36Z"
+        "observed_at": "2026-12-11T14:04:02Z"
       },
       {
         "pr": 815,
@@ -59,7 +59,7 @@
         "verified": false,
         "source": "9b239789fd90ddce6308da8ccabe72149211d764",
         "dispatch_comment": 7619592935,
-        "observed_at": "2026-12-11T13:47:36Z"
+        "observed_at": "2026-12-11T14:04:02Z"
       },
       {
         "pr": 816,
@@ -69,7 +69,7 @@
         "verified": false,
         "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
         "dispatch_comment": 7620917904,
-        "observed_at": "2026-12-11T13:47:36Z"
+        "observed_at": "2026-12-11T14:04:02Z"
       }
     ],
     "verified_source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
@@ -82,7 +82,7 @@
     },
     "accepted_submission_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
-    "last_live_master_read": "2026-12-11T13:40:36Z",
+    "last_live_master_read": "2026-12-11T14:04:02Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97"
   },
   "artifacts": {
@@ -114,7 +114,9 @@
     "whole_certificate": false,
     "five_export_type_and_axiom_audit": false,
     "new_official_submission": false,
-    "official_acceptance": false
+    "official_acceptance": false,
+    "public_TopP_components": "774/774 strictly validated from successful pinned common workflow; owner handoff for final inputs remains pending",
+    "native_components": "Hosted107-target normal-Lake gate passed14:05:54UTC;95 strictly validated locally and final12 strict return inputs pending. Whole Solution remains pending."
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -157,7 +159,7 @@
     "partition": "Frozen516-byte own program reduction qualification plus new16-byte signature topology evaluated against whole security bill",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Complete unchanged exact ae01 qualification using genuine common/native inputs; preserve602 owner-adopted public modules. The fixed two-field graph fails an inherited combined-bill necessary floor; The completed81-graph bounded screen has a best48-word geometry remains +2.618q17 bits versus the accepted graph; determine whether a changed collision/topology or digest/load proof route can materially reduce that accumulated bill, then all game/resource obligations for any promising result."
+    "next_cursor": "Complete exact ae01 qualification from both successful component jobs: common774 strictly ready; native107 hosted targets passed,95 strictly ready and final12 incoming. Preserve bounded negative screens and concurrent R61; no selected image change or new upstream upload."
   },
   "current_proof": {
     "id": "R50",
@@ -178,7 +180,7 @@
     "force_push": false,
     "require_expected_head": true
   },
-  "previous_verified_checkpoint": "161079ccd8ca632d170404b2152312b01aadc22a",
+  "previous_verified_checkpoint": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
   "research_pr": "https://github.com/syscoin/PVUGC/pull/2",
   "reference_candidate": {
     "id": "2761-counter-bundle-model",
@@ -2403,7 +2405,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "active_ae01_qualification_common602_and_joint_geometry_high_load_screen",
+    "status": "active_ae01_final_qualification_both_component_jobs_complete",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2417,8 +2419,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T13:47:36Z",
-    "progress": "Common602 now genuinely owner-adopted; exact selectedae01/full certificate pending. Completeq1–28 direct means and exact q15–20 fixed-point bill floor saved; root126 radix/cost profiles reproduce26 accepted moment inequalities. Joint27-book×3-positionq17 geometry screen completed, best+2.618bits atq17; no new security certificate or upload.",
+    "heartbeat_utc": "2026-12-11T14:11:24Z",
+    "progress": "Both component jobs completed successfully. Common774 strictly ready; native107 hosted targets passed,95 strictly ready and final12 strict return pending. Exactae01/A19300 unchanged; whole Solution/final audit/submission pending.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2676,7 +2678,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "through23_genuine_normal_Lake_adopted",
+      "status": "completed_success_all774_strictly_ready",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2747,11 +2749,11 @@
       "whole_certificate": false,
       "no_yukon_secret_or_private_engine": true,
       "artifact_validator_sha256": "c82eec33e94faba5b7959153996bcb6936e6a519ddc03b288fc84b78f40dfe12",
-      "ready_delta_modules": 452,
+      "ready_delta_modules": 624,
       "ready_seed_modules": 150,
       "blocked_delta_modules": 0,
-      "remaining_modules": 172,
-      "adopted": true,
+      "remaining_modules": 0,
+      "adopted": false,
       "checkpoint_artifacts": [
         16503334698,
         16504604349,
@@ -2762,7 +2764,7 @@
         16511297819,
         16511454699
       ],
-      "latest_staged_manifest_sha256": "19a194fd198f581f6857c3e107e88b3a42e1f227b3a0254eb4041053945e57eb",
+      "latest_staged_manifest_sha256": "212b7aea9b276e8164d9ed9e7b21ef771b4996fa19cb29f69b5ee8fc0ebaf471",
       "last_observed_utc": "2026-12-11T11:30:09Z",
       "successful_preserved_batches": 13
     },
@@ -2882,28 +2884,28 @@
     "public_common_checkpoint": {
       "run_id": 48750398977,
       "workflow_commit": "ff3563d3fddf2fe77517b14acccb3917fb824921",
-      "delta_modules": 452,
+      "delta_modules": 624,
       "seed_modules": 150,
-      "remaining_modules": 172,
+      "remaining_modules": 0,
       "latest_validated_artifact": 16517101417,
       "stage05_sha256": "08519b92b3ddea451e5da1fc8e85f04aa0eda4d3eca7aeb8516bc4cf6fab078f",
-      "adopted": true,
+      "adopted": false,
       "stage06_sha256": "ebddf9f26aeb7c3a9cd7821e3679dcb996ea30f73685e0b79f021d174aa399fd",
       "uploaded_not_staged": [],
       "actual_active_steps": [
         "Not refreshed in this checkpoint; through19 completed/adopted evidence is the counted result."
       ],
       "stage08_sha256": "647c4784264395190b2927b9f4e0867c95421c644c0dafbc2efd24f9151235f5",
-      "observed_utc": "2026-12-11T13:47:36Z",
+      "observed_utc": "2026-12-11T14:04:02Z",
       "stage11_sha256": "14b5fab73a17d406902b69b2fb42ba5a946a70cbbfccbf56b60e84f6ef6d16ea",
-      "latest_stage_owner_adoption_pending": false,
-      "owner_boundary_state": "Through23 strict replay and ordinary Lake no-build genuinely passed.",
+      "latest_stage_owner_adoption_pending": true,
+      "owner_boundary_state": "Through28 strict stage complete. Through23 remains last recorded owner normal-Lake handoff.",
       "stage12_sha256": "daad03dfcbfb7cc452416a48bd7d2afcb2b267e7643d17e88b84edd9263524c0",
       "owner_handoff12_sha256": "8db1758bba28e59cde9a882b53a9bb41c8336358b10b48dbc0d32b56afb8a16b",
       "owner_normal_lake12_receipt_sha256": "a838a4df47daf63598a218aa07a03390f3081662080f9e5e60972351deb00821",
       "owner_normal_lake12_seconds": 20.069,
-      "total_ready_modules": 602,
-      "through_checkpoint": 23,
+      "total_ready_modules": 774,
+      "through_checkpoint": 28,
       "stage19_sha256": "cf28bfa787e6e422dafc5e112a8341525494c8df2c691e117010858ffa8549cc",
       "owner_handoff19_sha256": "d40a5faca80c1d888ecd402603011ef5df2d1f69cf39c1d233ce46acd607a0fd",
       "owner_normal_lake19_receipt_sha256": "cdcf138b6c74d0757e205da9c80f446af523e94653306705983af591039f9665",
@@ -2923,9 +2925,10 @@
       "stage23_sha256": "19a194fd198f581f6857c3e107e88b3a42e1f227b3a0254eb4041053945e57eb",
       "owner_handoff23_sha256": "dd499b80657a0324e45851c624ba6b056daffd00b61989e4cad65d50b3954274",
       "owner_normal_lake23_receipt_sha256": "227bc36620d7614e09086bbf792f3d4a4fa2ce9aedc43532f90dac68a00f4553",
-      "owner_normal_lake23_seconds": 18.034
+      "owner_normal_lake23_seconds": 18.034,
+      "stage28_sha256": "212b7aea9b276e8164d9ed9e7b21ef771b4996fa19cb29f69b5ee8fc0ebaf471"
     },
-    "live_frontier_checked_utc": "2026-12-11T13:47:36Z",
+    "live_frontier_checked_utc": "2026-12-11T14:04:02Z",
     "vm2_boot": {
       "all46_passed": true,
       "bound_steps_cycles": 707246,
@@ -2993,20 +2996,27 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "161079ccd8ca632d170404b2152312b01aadc22a",
+      "fresh_parent": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
       "updated_active_top_fields": [
         "updated_at",
         "active_research_run",
         "phase",
         "previous_verified_checkpoint",
-        "upstream.last_live_master_read",
-        "upstream.pending.observed_at",
-        "current_search.next_cursor"
+        "upstream",
+        "current_search",
+        "verification"
       ],
       "all_other_concurrent_records_preserved": true,
       "historical_status_sections_preserved": true,
       "expected_head_required": true,
-      "force": false
+      "force": false,
+      "concurrent_checkpoint_parent": "ffc927d158b7487662c7ec9edc5f6316fc27e42a",
+      "concurrent_commit_preserved": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
+      "fresh_checkpoint_and_status_byte_identical": false,
+      "fresh_r50_unchanged": true,
+      "preserved_added_top_keys": [
+        "independent_r61"
+      ]
     },
     "vm2_compatible_inputs": 14,
     "vm2_component_count_scope": "Current complete component recovery inventory; not the separate101-module final transitive closure and not a whole Solution certificate.",
@@ -4057,7 +4067,7 @@
       "extension_script_sha256": "6b4f25d18f3921a77e0bf01ecc68fde056a73a429e679e167ba838194e184b37"
     },
     "latest_component_milestone": {
-      "observed_utc": "2026-12-11T13:47:36Z",
+      "observed_utc": "2026-12-11T14:11:24Z",
       "live_verified": {
         "pr": 813,
         "S": 2758,
@@ -4141,28 +4151,24 @@
       },
       "common": {
         "run_id": 48750398977,
-        "through_checkpoint": 23,
-        "delta_modules": 452,
+        "workflow_head": "ff3563d3fddf2fe77517b14acccb3917fb824921",
+        "workflow_status": "completed",
+        "workflow_conclusion": "success",
+        "through_checkpoint": 28,
+        "delta_modules": 624,
         "seed_modules": 150,
-        "ready": 602,
-        "remaining": 172,
-        "owner_adopted": true,
-        "normal_lake_exit_code": 0,
-        "normal_lake_seconds": 18.034,
-        "normal_lake_receipt_sha256": "227bc36620d7614e09086bbf792f3d4a4fa2ce9aedc43532f90dac68a00f4553",
-        "handoff_sha256": "dd499b80657a0324e45851c624ba6b056daffd00b61989e4cad65d50b3954274",
-        "stage_manifest_sha256": "19a194fd198f581f6857c3e107e88b3a42e1f227b3a0254eb4041053945e57eb",
-        "candidate_compiler_ran_for_adoption": false,
-        "source_trace_artifact_bytes_changed": false,
+        "ready": 774,
+        "remaining": 0,
+        "blocked": 0,
+        "strict_stage_seconds": 16.8798,
+        "stage_manifest_sha256": "212b7aea9b276e8164d9ed9e7b21ef771b4996fa19cb29f69b5ee8fc0ebaf471",
+        "complete_public_target": true,
+        "owner_adopted": false,
         "last_owner_adopted_checkpoint": 23,
-        "latest_root_observed_strict_stage": {
-          "through_checkpoint": 23,
-          "delta_modules": 452,
-          "seed_modules": 150,
-          "ready": 602,
-          "remaining": 172,
-          "owner_adoption": "completed; original artifact and trace hashes unchanged"
-        }
+        "last_owner_adopted_ready": 602,
+        "normal_lake_owner_handoff_pending": true,
+        "source_trace_artifact_bytes_changed": false,
+        "scope": "The public TopP component closure is complete; this is not the selected whole Solution."
       },
       "full_Solution_build": false,
       "five_export_audit": false,
@@ -4173,12 +4179,21 @@
         "workflow_head": "005388644864ab88209b16a8dfc1368992314c88",
         "attempt": 1,
         "job_id": 150002218581,
-        "status": "in_progress",
+        "status": "completed",
         "source_policy_and_312_seed_gate_passed": true,
-        "current_phase": "phase1-01 actually compiling, as observed by root",
+        "current_phase": "All107 targets and final normal-Lake gate passed; final12 strict return validation pending",
         "new_complete_native_certificate": false,
-        "last_observed_utc": "2026-12-11T13:21:00Z",
-        "status_scope": "Last parent-confirmed state: preparation passed and phase1-01 compiling. No new native result inferred at this checkpoint."
+        "last_observed_utc": "2026-12-11T14:05:54Z",
+        "status_scope": "Hosted component target complete;95 strictly validated locally,final12 strict return pending; whole Solution not complete",
+        "native_ready": 95,
+        "native_missing": 12,
+        "native_blocked": 0,
+        "through": "phase2-01",
+        "strict_stage_seconds": 12.487,
+        "stage_manifest_sha256": "e969c1d7791a6b2eb7641e30cf7e5c58094c03f2ee1c65b2dd500b2b0a37e399",
+        "owner_adopted": false,
+        "full_native_target_complete": true,
+        "conclusion": "success"
       },
       "absolute_security_bill": {
         "exact_arithmetic_reproduced": true,
@@ -4200,7 +4215,7 @@
         },
         "sensitivity_is_candidate_bound": false,
         "baseline_domination_is_admission_gate": false,
-        "new_high_load_recurrence": "implementation in progress; no result claimed",
+        "new_high_load_recurrence": "completedq1–28 numerical direct means and exactq15–20 downward-rounded floor; detailed1348 receipts retained, not a complete changed security certificate",
         "script_sha256": "c161a908bf1043653cef8b36f620ced115105f4710cc36818859d7d0444114c0",
         "root_replay_sha256": "4a5e7c8d96c1dfb075e9ffc3e9a982d68dc715ea8bb5c29845a85f1bb1a52216",
         "v2_replay_sha256": "f0e177c008f4b9880804cd4c0b2d2548e9920b0637b433177f34d194e5899294"
@@ -4391,6 +4406,162 @@
         "Lean_executed_for_research": false,
         "new_complete_certificate": false,
         "new_upstream_submission": false
+      },
+      "previous_owner_adopted_common": {
+        "run_id": 48750398977,
+        "through_checkpoint": 23,
+        "delta_modules": 452,
+        "seed_modules": 150,
+        "ready": 602,
+        "remaining": 172,
+        "owner_adopted": true,
+        "normal_lake_exit_code": 0,
+        "normal_lake_seconds": 18.034,
+        "normal_lake_receipt_sha256": "227bc36620d7614e09086bbf792f3d4a4fa2ce9aedc43532f90dac68a00f4553",
+        "handoff_sha256": "dd499b80657a0324e45851c624ba6b056daffd00b61989e4cad65d50b3954274",
+        "stage_manifest_sha256": "19a194fd198f581f6857c3e107e88b3a42e1f227b3a0254eb4041053945e57eb",
+        "candidate_compiler_ran_for_adoption": false,
+        "source_trace_artifact_bytes_changed": false,
+        "last_owner_adopted_checkpoint": 23,
+        "latest_root_observed_strict_stage": {
+          "through_checkpoint": 23,
+          "delta_modules": 452,
+          "seed_modules": 150,
+          "ready": 602,
+          "remaining": 172,
+          "owner_adoption": "completed; original artifact and trace hashes unchanged"
+        }
+      },
+      "latest_bounded_research": {
+        "observed_utc": "2026-12-11T14:04:02Z",
+        "kind": "BOUNDED_RESEARCH_SCREENS_NOT_SECURITY_CERTIFICATE",
+        "middle_geometry": {
+          "profiles": 27,
+          "graphs": 81,
+          "seconds": 256.9892569980002,
+          "best": {
+            "caps": [
+              8,
+              7,
+              7
+            ],
+            "E": 9,
+            "word_count": 48,
+            "two_field_position": 11,
+            "middle_build": 667648,
+            "middle_verify": 400,
+            "full_q17": [
+              {
+                "U": 16,
+                "mean": "2.5300697417211165762e-32",
+                "delta_bits": "2.6180481566657710763"
+              },
+              {
+                "U": 32,
+                "mean": "5.353481960254092452e-33",
+                "delta_bits": "2.6183346380404451468"
+              },
+              {
+                "U": 64,
+                "mean": "1.650738655544446707e-33",
+                "delta_bits": "2.6183273957708897031"
+              }
+            ]
+          },
+          "original_two_field_U16_q17": "2.5129253929911701214e-32",
+          "best_U16_q17": "2.5300697417211165762e-32",
+          "improved_original_two_field_q17": false,
+          "receipt_sha256": "3f26b838788c7f046e80a0d7d53b909bc7a1a67db08b2f2d1906a8b33027a476"
+        },
+        "early_field": {
+          "exact_count_profiles_examined": 512618,
+          "q17_profiles": 12,
+          "seconds": 21.352208225995128,
+          "best": {
+            "caps": [
+              17,
+              17,
+              14
+            ],
+            "E": 22,
+            "words": 210,
+            "changed_round": 1,
+            "verify": 73,
+            "outer_cuts_needed": 49,
+            "mean": "1.5100046349854746674e-32",
+            "delta_bits": "1.8734239810450957894"
+          },
+          "complete_bill_evaluated": false,
+          "receipt_sha256": "5f9754d770bca0b7bc9ef0a333f23fb0d9d929b718b9e9188df3cd3f8fc7098b"
+        },
+        "leaf_bit_to_rank": {
+          "mapping": {
+            "old_leaf_count": 16,
+            "old_rank_count": 255,
+            "new_leaf_count": 8,
+            "new_rank_count": 510,
+            "pairs_exhaustively_checked": 4080,
+            "formula": "(leaf,rank) -> (leaf >> 1, rank + 255*(leaf & 1))",
+            "inverse": "(newleaf,newrank) -> (2*newleaf + newrank//255, newrank%255)",
+            "new_message_rejection_introduced": false,
+            "complete_digest_implementation_proved": false
+          },
+          "profiles": 4,
+          "seconds": 5.765235410995956,
+          "best": {
+            "caps": [
+              24,
+              24,
+              24
+            ],
+            "E": 36,
+            "words": 469,
+            "rank_count": 510,
+            "verify": 111,
+            "outer_cuts_needed": 87,
+            "mean": "1.4125821840281633922e-32",
+            "delta_bits": "1.7772058090741626652"
+          },
+          "complete_bill_evaluated": false,
+          "receipt_sha256": "abf14bc17fed20b9cb5a6cdb5d7fd148d0751cfc0e32c78cdeabf66d4dc073bb"
+        },
+        "linear_owner_transitions": {
+          "exact_regular_schedules": 97,
+          "q17_four_class_shortlist": 18,
+          "validation_checks": 12,
+          "seconds": 48.69264562999888,
+          "strict_improvements": 0,
+          "best_ties_accepted_shift": true,
+          "untried_higher_class_schedules": 79,
+          "all_adaptive_coverage_charges_proved": false,
+          "receipt_sha256": "1bf807f67de7bd8248f3d6b5996f043272c809fba1c92fa2bc98c63b1c29e0b3"
+        },
+        "sorter_screen": {
+          "decision": "reject before implementation",
+          "replaceable_core_words": 48,
+          "replaceable_core_raw_bytes": 192,
+          "fixed_book_bits": 833,
+          "invalid_whole_routine_empty_deletion_container_saving": 166,
+          "worst_schedule_comparison_envelope": 295089688,
+          "new_assembler_or_Lean_run": false,
+          "report_sha256": "4b49e9f128d2529da7526b09620f1fe61e20872cc6c6a03864ee93e603215a20",
+          "result_sha256": "8619ddff4f2c3cbcbf553009645e2146899526c2dfa408e6314c59a689a9c45b"
+        },
+        "selected_candidate_images_changed": false,
+        "full_security_claim": false,
+        "new_competition_submission": false
+      },
+      "concurrent_R61": {
+        "results_source_commit": "79a4fc19aeb8fa1346b21832435b452b4ea61dcd",
+        "report_source_commit": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
+        "run_path": "research/yukon-stateless/runs/20261211T1403Z-r61-omission-91e4",
+        "status": "completed scoped negative, preserves R50",
+        "reusable_compiled_artifacts": false,
+        "new_candidate_images": false,
+        "proof_or_submission_job_in_records": false,
+        "exact_packing_saving_bits": 0.01582361287569256,
+        "toy_checks": 280,
+        "next_research": "joint authenticated matched-sibling search; a future proposal, no active proof job"
       }
     },
     "pending816_forecast": {
@@ -4645,6 +4816,137 @@
       "Lean_executed_for_research": false,
       "new_complete_certificate": false,
       "new_upstream_submission": false
+    },
+    "latest_bounded_research": {
+      "observed_utc": "2026-12-11T14:04:02Z",
+      "kind": "BOUNDED_RESEARCH_SCREENS_NOT_SECURITY_CERTIFICATE",
+      "middle_geometry": {
+        "profiles": 27,
+        "graphs": 81,
+        "seconds": 256.9892569980002,
+        "best": {
+          "caps": [
+            8,
+            7,
+            7
+          ],
+          "E": 9,
+          "word_count": 48,
+          "two_field_position": 11,
+          "middle_build": 667648,
+          "middle_verify": 400,
+          "full_q17": [
+            {
+              "U": 16,
+              "mean": "2.5300697417211165762e-32",
+              "delta_bits": "2.6180481566657710763"
+            },
+            {
+              "U": 32,
+              "mean": "5.353481960254092452e-33",
+              "delta_bits": "2.6183346380404451468"
+            },
+            {
+              "U": 64,
+              "mean": "1.650738655544446707e-33",
+              "delta_bits": "2.6183273957708897031"
+            }
+          ]
+        },
+        "original_two_field_U16_q17": "2.5129253929911701214e-32",
+        "best_U16_q17": "2.5300697417211165762e-32",
+        "improved_original_two_field_q17": false,
+        "receipt_sha256": "3f26b838788c7f046e80a0d7d53b909bc7a1a67db08b2f2d1906a8b33027a476"
+      },
+      "early_field": {
+        "exact_count_profiles_examined": 512618,
+        "q17_profiles": 12,
+        "seconds": 21.352208225995128,
+        "best": {
+          "caps": [
+            17,
+            17,
+            14
+          ],
+          "E": 22,
+          "words": 210,
+          "changed_round": 1,
+          "verify": 73,
+          "outer_cuts_needed": 49,
+          "mean": "1.5100046349854746674e-32",
+          "delta_bits": "1.8734239810450957894"
+        },
+        "complete_bill_evaluated": false,
+        "receipt_sha256": "5f9754d770bca0b7bc9ef0a333f23fb0d9d929b718b9e9188df3cd3f8fc7098b"
+      },
+      "leaf_bit_to_rank": {
+        "mapping": {
+          "old_leaf_count": 16,
+          "old_rank_count": 255,
+          "new_leaf_count": 8,
+          "new_rank_count": 510,
+          "pairs_exhaustively_checked": 4080,
+          "formula": "(leaf,rank) -> (leaf >> 1, rank + 255*(leaf & 1))",
+          "inverse": "(newleaf,newrank) -> (2*newleaf + newrank//255, newrank%255)",
+          "new_message_rejection_introduced": false,
+          "complete_digest_implementation_proved": false
+        },
+        "profiles": 4,
+        "seconds": 5.765235410995956,
+        "best": {
+          "caps": [
+            24,
+            24,
+            24
+          ],
+          "E": 36,
+          "words": 469,
+          "rank_count": 510,
+          "verify": 111,
+          "outer_cuts_needed": 87,
+          "mean": "1.4125821840281633922e-32",
+          "delta_bits": "1.7772058090741626652"
+        },
+        "complete_bill_evaluated": false,
+        "receipt_sha256": "abf14bc17fed20b9cb5a6cdb5d7fd148d0751cfc0e32c78cdeabf66d4dc073bb"
+      },
+      "linear_owner_transitions": {
+        "exact_regular_schedules": 97,
+        "q17_four_class_shortlist": 18,
+        "validation_checks": 12,
+        "seconds": 48.69264562999888,
+        "strict_improvements": 0,
+        "best_ties_accepted_shift": true,
+        "untried_higher_class_schedules": 79,
+        "all_adaptive_coverage_charges_proved": false,
+        "receipt_sha256": "1bf807f67de7bd8248f3d6b5996f043272c809fba1c92fa2bc98c63b1c29e0b3"
+      },
+      "sorter_screen": {
+        "decision": "reject before implementation",
+        "replaceable_core_words": 48,
+        "replaceable_core_raw_bytes": 192,
+        "fixed_book_bits": 833,
+        "invalid_whole_routine_empty_deletion_container_saving": 166,
+        "worst_schedule_comparison_envelope": 295089688,
+        "new_assembler_or_Lean_run": false,
+        "report_sha256": "4b49e9f128d2529da7526b09620f1fe61e20872cc6c6a03864ee93e603215a20",
+        "result_sha256": "8619ddff4f2c3cbcbf553009645e2146899526c2dfa408e6314c59a689a9c45b"
+      },
+      "selected_candidate_images_changed": false,
+      "full_security_claim": false,
+      "new_competition_submission": false
+    },
+    "concurrent_R61_review": {
+      "results_source_commit": "79a4fc19aeb8fa1346b21832435b452b4ea61dcd",
+      "report_source_commit": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
+      "run_path": "research/yukon-stateless/runs/20261211T1403Z-r61-omission-91e4",
+      "status": "completed scoped negative, preserves R50",
+      "reusable_compiled_artifacts": false,
+      "new_candidate_images": false,
+      "proof_or_submission_job_in_records": false,
+      "exact_packing_saving_bits": 0.01582361287569256,
+      "toy_checks": 280,
+      "next_research": "joint authenticated matched-sibling search; a future proposal, no active proof job"
     }
   },
   "historical_active_fields_before_r50": {
