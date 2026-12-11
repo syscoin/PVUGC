@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-11T02:23:47Z",
-  "run_id": "runs/20261211T0210Z-r47-large-gain-82ac",
+  "run_id": "runs/20261211T0401Z-r49-joint-screen-f3c2",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
@@ -17,66 +17,40 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
-    "promoted_source": "77365c73668d2ae7288bb1b7112b69157738baad",
+    "contract_commit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
+    "promoted_source": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
     "verified": {
-      "pr": 790,
+      "pr": 795,
       "S": 2758,
-      "A": 37944,
+      "A": 34256,
       "C": 551600,
-      "score": 185086284856,
-      "contractCommit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
-      "promoted": "77365c73668d2ae7288bb1b7112b69157738baad",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/790#issuecomment-7605933975",
+      "score": 185086281168,
+      "contractCommit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
+      "promoted": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299",
       "verified": true
     },
     "pending": [
       {
-        "pr": 799,
-        "S": 2759,
-        "A": 22532,
-        "verified": false
-      },
-      {
-        "pr": 798,
+        "pr": 806,
         "S": 2758,
-        "A": 25874,
+        "A": 19972,
         "verified": false
       },
       {
-        "pr": 797,
+        "pr": 804,
         "S": 2758,
-        "A": 33452,
+        "A": 20140,
         "verified": false
       },
       {
-        "pr": 795,
+        "pr": 805,
         "S": 2758,
-        "A": 34256,
-        "verified": false
-      },
-      {
-        "pr": 796,
-        "verified": false
-      },
-      {
-        "pr": 794,
-        "verified": false
-      },
-      {
-        "pr": 789,
-        "S": 2759,
-        "A": 21995,
-        "verified": false
-      },
-      {
-        "pr": 787,
-        "S": 2759,
-        "A": 22109,
+        "A": 21245,
         "verified": false
       }
     ],
-    "verified_source": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+    "verified_source": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
     "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
   },
   "artifacts": {
@@ -118,7 +92,7 @@
   ],
   "next_step": {
     "kind": "material_improvement_construction",
-    "action": "Change disclosure topology/primitive or co-design depth/owner-width/occupancy; retrieve detailed user-facing recovery archive if available; no stale prefix ports.",
+    "action": "Resume private archive's exact cursor and near-frontier candidate; full adaptive security, digest, resource and Lean obligations outstanding; do not release detailed research before qualification.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2344,5 +2318,32 @@
     "private_archive_sha256": "f118e1ae099c2b4b3fdb40effb9f6656d0ceeb41362fd964c25d41c955581f8d",
     "private_library_upload": "denied; recover from conversation artifact if available",
     "next": "Change disclosure topology/primitive or co-design depth/owner-width/occupancy; retrieve detailed user-facing recovery archive if available; no stale prefix ports."
+  },
+  "r49": {
+    "status": "completed_partial_research_not_qualified",
+    "run": "runs/20261211T0401Z-r49-joint-screen-f3c2",
+    "verified": {
+      "pr": 795,
+      "S": 2758,
+      "A": 34256,
+      "C": 551600,
+      "score": 185086281168,
+      "contractCommit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
+      "promoted": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299",
+      "verified": true
+    },
+    "privateArchiveSHA256": "21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8",
+    "archive": "yukon-r49-private.zip (conversation attachment)",
+    "profileTests": 2623,
+    "smallCrosschecks": 172,
+    "transferCrosschecks": 90,
+    "widthSchedules": 334611,
+    "projectionEvaluations": 7283,
+    "orderProfiles": 65536,
+    "officialSubmission": false,
+    "fullLean": false,
+    "privateArchiveRecoveredFromR48": true,
+    "next": "Resume private archive's exact cursor and near-frontier candidate; full adaptive security, digest, resource and Lean obligations outstanding; do not release detailed research before qualification."
   }
 }

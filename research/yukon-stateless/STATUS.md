@@ -1,5 +1,10 @@
 # Current research status
 
+## R49 — joint material-improvement research (unqualified)
+
+Official #795 is now verified S2758/A34256/C551600, score185086281168 ([receipt](https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299)); #806 claims S2758/A19972 but no scored receipt. Rules inspected at 6e85429c77fc58b12afc03c12d70e11ebd15906f. Recovered previous private attachment and carried out substantial exact graph/resource screens, 2623 profiles, 334611 completed width schedules and 65536 order profiles. A timeout interrupted one search after 43 completed groups; detailed exact logs, next cursor, source, and unqualified research results preserved in the private conversation archive (SHA256 21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8). No new full security/cost qualification, Lean run, or submission. R42 and R43 still executing at observation; no duplicate jobs. Public source disclosure is deferred until a qualifying candidate, without altering repository visibility or earlier records.
+[Checkpoint](runs/20261211T0401Z-r49-joint-screen-f3c2/REPORT.md).
+
 ## R48 — structural screening completed (not qualified)
 
 Verified #790 remains S2758/A37944/C551600, official score 185086284856. Pending #804 claims A20140, #805 A21245 at S2758; neither has a verified receipt. 25 topology profiles and 55,575 exact small capacity checks plus mixed-depth and pair-event screens completed. No full security/cost-feasible candidate yet; next research should change the disclosure primitive or co-design depth, owner width, and occupancy. R42 active, R43 queued, no duplicate build or upload. Exact unfinished research is retained in a user-facing recovery archive rather than publicly exposing novel intermediate details. Private persistent Library upload was denied; archive durability outside the conversation is not confirmed. No changes to public repository visibility. [Checkpoint](runs/20261211T0300Z-r48-structural-7b9e/REPORT.md).
