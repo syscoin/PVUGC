@@ -1,0 +1,97 @@
+{
+  "observed_utc": "2026-12-11T15:45:06Z",
+  "common": {
+    "ready": 774,
+    "missing": 0,
+    "blocked": 0,
+    "workflow_run": 48750398977,
+    "status": "completed_success"
+  },
+  "native": {
+    "ready": 107,
+    "missing": 0,
+    "blocked": 0,
+    "workflow_run": 48790572671,
+    "status": "completed_success"
+  },
+  "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+  "proposed_source": {
+    "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+    "status": "Solution-only projection repair being prepared; no successor job or pass observed at this checkpoint",
+    "images_changed": false,
+    "claim": {
+      "S": 2758,
+      "A": 19300,
+      "C": 551600
+    },
+    "full_Solution_pass": false,
+    "final_audit_pass": false
+  },
+  "claim": {
+    "S": 2758,
+    "A": 19300,
+    "C": 551600
+  },
+  "hosted_final": {
+    "run_id": 48811190033,
+    "attempt": 1,
+    "job_id": 150074687635,
+    "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+    "branch": "ci/yukon-r42-verify-20261210",
+    "request_sha256": "8ba14f04cbd89cebd81e1cbf59477169910446a446d9839436a6300fc197ca11",
+    "status": "completed",
+    "conclusion": "failure",
+    "created_utc": "2026-12-11T15:14:06Z",
+    "started_utc": "2026-12-11T15:14:09Z",
+    "latest_metadata_observation_utc": "2026-12-11T15:45:06Z",
+    "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+    "current_phase": "R50Vm compiled; Solution.lean:37:2 reached maximum recursion depth.",
+    "changed_paths_scope": "Hydration helper plus plan/request only; selected source and images unchanged from the reviewed one-line repair.",
+    "full_Solution_pass": false,
+    "final_five_export_audit_pass": false,
+    "official_submission": false,
+    "proof_only": true,
+    "Yukon_secret_used": false,
+    "root_review_blob": "7d49ce696697cc2496221e3baf8a486cc2a15e3a",
+    "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb",
+    "actual_run_updated_utc": "2026-12-11T15:31:04Z",
+    "exit_code": 1,
+    "seconds": 733.244,
+    "minimum_available_memory_mib": 11577,
+    "resource_guard_triggered": false,
+    "actual_failure": "Solution.lean:37:2 maximum recursion depth after R50Vm fully compiled.",
+    "R50Vm_compiled": true,
+    "keygen_ok_allowed_axioms_only": true,
+    "full_audit_not_implied": true,
+    "artifact_id": 16538915638,
+    "artifact_bytes": 90661590,
+    "artifact_sha256": "c04fdfadceeb4411fcefc05d441841c340b4ed25a0957203d1e43ec9a60ca7e3",
+    "evidence_scope": "Actual run and failed step independently read; detailed build/time/axiom/artifact receipt reported by the root and sole artifact owner."
+  },
+  "structural_research": {
+    "kind": "BOUNDED_EARLY_ROUTING_AND_JOINT_ALLOCATION_NEGATIVE",
+    "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/early-routing-allocation-20261211",
+    "map_pairs": 525,
+    "transition_checks": 409600,
+    "distinct_local_law_pairs": 24,
+    "loads": "q1 through28, all3 initial owner classes",
+    "whole_graph_rows": 672,
+    "position_profiles": 861,
+    "weights_best": [
+      25,
+      31,
+      38
+    ],
+    "mean_floor_best": "2.8223621243442984952983409523825865843035",
+    "optimistic_cost_ratio_best": "0.8074261233393931273502635356903523510223",
+    "combined_floor_best": "2.2788489087192511591096179911264661082531",
+    "all_tested_profiles_exceed_one": true,
+    "manifest_sha256": "65f73edf9d9daf87ef83cad419ce19a0e7b704ab46fff7aaa5c7f56136cc2513",
+    "script_sha256": "c6db3a16625a14c13958e6fefb1c4334815effc911a34550b98ca433c98f1c70",
+    "result_sha256": "aa69f59505875f541251efcdc934ca0f1f8b1d165577765b1ad6b9870f173306",
+    "scope": "Actual bounded cloud-V8 arithmetic; portable wrapper syntax checked, not executed as one Node process; no security/Lean/executable certificate.",
+    "next_question": "Five-field joint two-round codebook only after differentiating from completed R57 class-correlated book screen and detailed privateR49. No new implementation yet."
+  },
+  "full_certificate": false,
+  "new_official_submission": false
+}

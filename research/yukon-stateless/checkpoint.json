@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:16:52Z",
+  "updated_at": "2026-12-11T15:45:06Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "active_24334_final_qualification_retry_workspace_offline",
+  "phase": "active_solution_projection_repair_after_R50Vm_compiled",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T15:16:52Z"
+    "heartbeat_utc": "2026-12-11T15:45:06Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -50,7 +50,7 @@
         "dispatch_comment": 7617389451,
         "verified": false,
         "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T15:16:52Z"
+        "observed_at": "2026-12-11T15:45:06Z"
       },
       {
         "pr": 815,
@@ -61,7 +61,7 @@
         "dispatch_comment": 7619592935,
         "verified": false,
         "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T15:16:52Z"
+        "observed_at": "2026-12-11T15:45:06Z"
       },
       {
         "pr": 816,
@@ -72,7 +72,7 @@
         "dispatch_comment": 7620917904,
         "verified": false,
         "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T15:16:52Z"
+        "observed_at": "2026-12-11T15:45:06Z"
       },
       {
         "pr": 817,
@@ -83,7 +83,7 @@
         "dispatch_comment": 7623111372,
         "verified": false,
         "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T15:16:52Z"
+        "observed_at": "2026-12-11T15:45:06Z"
       },
       {
         "pr": 818,
@@ -94,7 +94,7 @@
         "dispatch_comment": 7623459818,
         "verified": false,
         "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T15:16:52Z"
+        "observed_at": "2026-12-11T15:45:06Z"
       },
       {
         "pr": 819,
@@ -106,7 +106,7 @@
         "run_id": 48811587258,
         "verified": false,
         "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T15:16:52Z"
+        "observed_at": "2026-12-11T15:45:06Z"
       }
     ],
     "verified_source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
@@ -119,11 +119,11 @@
     },
     "accepted_submission_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
-    "last_live_master_read": "2026-12-11T15:16:52Z",
+    "last_live_master_read": "2026-12-11T15:45:06Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
     "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
     "latest_open_entry_scan": {
-      "observed_utc": "2026-12-11T15:16:52Z",
+      "observed_utc": "2026-12-11T15:45:06Z",
       "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
       "verified": {
         "pr": 813,
@@ -165,7 +165,7 @@
           "dispatch_comment": 7617389451,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 815,
@@ -176,7 +176,7 @@
           "dispatch_comment": 7619592935,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 816,
@@ -187,7 +187,7 @@
           "dispatch_comment": 7620917904,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 817,
@@ -198,7 +198,7 @@
           "dispatch_comment": 7623111372,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 818,
@@ -209,7 +209,7 @@
           "dispatch_comment": 7623459818,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 819,
@@ -221,7 +221,7 @@
           "run_id": 48811587258,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         }
       ],
       "other_scored_open": [
@@ -236,8 +236,8 @@
       ],
       "manual756_scored_receipt_visible": false,
       "rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
-      "rules_last_read_utc": "2026-12-11T14:54:40Z",
-      "scope": "Actual promoted ref/claim, all open entry comments and new819 claim read; rules pin retained from earlier read in this execution."
+      "rules_last_read_utc": "2026-12-11T15:45:06Z",
+      "scope": "Actual promoted ref and claim, unchanged rules and all open entry comments independently read. Scored open51 is worse;814–819 remain dispatch-only."
     }
   },
   "artifacts": {
@@ -252,7 +252,7 @@
     "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
-    "scope": "Exact inherited component closures remain checked; repaired final source24334 awaits full hosted qualification.",
+    "scope": "Exact982-component reuse and full R50Vm compilation passed, but Solution.lean projection failed recursion depth. No whole certificate or final five-export audit yet.",
     "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
     "image_sizes": {
       "keygen": 3346,
@@ -279,13 +279,13 @@
       "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
       "branch": "ci/yukon-r42-verify-20261210",
       "request_sha256": "8ba14f04cbd89cebd81e1cbf59477169910446a446d9839436a6300fc197ca11",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "failure",
       "created_utc": "2026-12-11T15:14:06Z",
       "started_utc": "2026-12-11T15:14:09Z",
-      "latest_metadata_observation_utc": "2026-12-11T15:16:52Z",
+      "latest_metadata_observation_utc": "2026-12-11T15:45:06Z",
       "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
-      "current_phase": "Corrected provenance-aware hydration and final qualification pending; no new full Solution result yet.",
+      "current_phase": "R50Vm compiled; Solution.lean:37:2 reached maximum recursion depth.",
       "changed_paths_scope": "Hydration helper plus plan/request only; selected source and images unchanged from the reviewed one-line repair.",
       "full_Solution_pass": false,
       "final_five_export_audit_pass": false,
@@ -293,7 +293,33 @@
       "proof_only": true,
       "Yukon_secret_used": false,
       "root_review_blob": "7d49ce696697cc2496221e3baf8a486cc2a15e3a",
-      "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb"
+      "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb",
+      "actual_run_updated_utc": "2026-12-11T15:31:04Z",
+      "exit_code": 1,
+      "seconds": 733.244,
+      "minimum_available_memory_mib": 11577,
+      "resource_guard_triggered": false,
+      "actual_failure": "Solution.lean:37:2 maximum recursion depth after R50Vm fully compiled.",
+      "R50Vm_compiled": true,
+      "keygen_ok_allowed_axioms_only": true,
+      "full_audit_not_implied": true,
+      "artifact_id": 16538915638,
+      "artifact_bytes": 90661590,
+      "artifact_sha256": "c04fdfadceeb4411fcefc05d441841c340b4ed25a0957203d1e43ec9a60ca7e3",
+      "evidence_scope": "Actual run and failed step independently read; detailed build/time/axiom/artifact receipt reported by the root and sole artifact owner."
+    },
+    "R50Vm_compiled": true,
+    "proposed_repair": {
+      "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+      "status": "Solution-only projection repair being prepared; no successor job or pass observed at this checkpoint",
+      "images_changed": false,
+      "claim": {
+        "S": 2758,
+        "A": 19300,
+        "C": 551600
+      },
+      "full_Solution_pass": false,
+      "final_audit_pass": false
     }
   },
   "completed": [
@@ -336,19 +362,31 @@
     "partition": "Frozen516-byte own VM2 improvement qualification plus changed owner/position topology research",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Complete actual repaired-source full Solution, exact five-export type/axiom audit, source policy and fresh live comparison, then use the authorized normal Yukon route if qualifying. Keep failed attempts and immutable seed provenance distinct. Structural follow-up changes owner transitions jointly with position/load allocation; no repeated fixed-book tuning."
+    "next_cursor": "Complete the narrow Solution projection repair and actual full build/type/axiom/policy gates, then fresh live comparison and authorized normal Yukon submission. The completed525-map/861-allocation screen rejects its sufficient-certificate family; further structural work must change disclosure primitive and avoid R57/privateR49 duplication."
   },
   "current_proof": {
     "id": "R50",
-    "status": "one_line_normalization_repair_published_corrected_hosted_qualification_pending",
+    "status": "R50Vm_passed_Solution_recursion_depth_failed_projection_repair_pending",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
     "finalAxiomAudit": false,
     "officialSubmission": false,
     "officialAcceptance": false,
-    "initial_relation": "Historical ae01 reused982 exact inputs but failed final keygen_ok. Reviewed one-line24334 repair is published; first repaired-source hydration attempt failed before Lean; provenance-aware successor is in progress.",
-    "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e"
+    "initial_relation": "Exact source24334 passed982-input reuse and R50Vm compilation; Solution projection at line37 failed recursion depth. A source-only96fe projection repair is being prepared.",
+    "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+    "proposed_source": {
+      "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+      "status": "Solution-only projection repair being prepared; no successor job or pass observed at this checkpoint",
+      "images_changed": false,
+      "claim": {
+        "S": 2758,
+        "A": 19300,
+        "C": 551600
+      },
+      "full_Solution_pass": false,
+      "final_audit_pass": false
+    }
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -2582,7 +2620,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "active_24334_final_qualification_retry_workspace_offline",
+    "status": "active_solution_projection_repair_after_R50Vm_compiled",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2596,7 +2634,7 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T15:16:52Z",
+    "heartbeat_utc": "2026-12-11T15:45:06Z",
     "progress": "Common774/native107 remain strictly complete. The actual ae01 final theorem failure is preserved; one-line repaired source24334 is published. Its first hydration attempt failed before Lean on extra4 provenance; corrected successor48811190033 is now in progress. Exact new U8 cost tables and364 rational profiles leave a9.8186% mean-floor gap at the attainable acceptance boundary. No full certificate or upstream upload.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
@@ -3011,7 +3049,7 @@
       "executed": false
     },
     "latest_frontier_observation": {
-      "observed_utc": "2026-12-11T15:16:52Z",
+      "observed_utc": "2026-12-11T15:45:06Z",
       "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
       "verified": {
         "pr": 813,
@@ -3053,7 +3091,7 @@
           "dispatch_comment": 7617389451,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 815,
@@ -3064,7 +3102,7 @@
           "dispatch_comment": 7619592935,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 816,
@@ -3075,7 +3113,7 @@
           "dispatch_comment": 7620917904,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 817,
@@ -3086,7 +3124,7 @@
           "dispatch_comment": 7623111372,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 818,
@@ -3097,7 +3135,7 @@
           "dispatch_comment": 7623459818,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         },
         {
           "pr": 819,
@@ -3109,7 +3147,7 @@
           "run_id": 48811587258,
           "verified": false,
           "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T15:16:52Z"
+          "observed_at": "2026-12-11T15:45:06Z"
         }
       ],
       "other_scored_open": [
@@ -3124,8 +3162,8 @@
       ],
       "manual756_scored_receipt_visible": false,
       "rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
-      "rules_last_read_utc": "2026-12-11T14:54:40Z",
-      "scope": "Actual promoted ref/claim, all open entry comments and new819 claim read; rules pin retained from earlier read in this execution."
+      "rules_last_read_utc": "2026-12-11T15:45:06Z",
+      "scope": "Actual promoted ref and claim, unchanged rules and all open entry comments independently read. Scored open51 is worse;814–819 remain dispatch-only."
     },
     "final_qualification_preparation": {
       "complete_source_interface_review": true,
@@ -3214,7 +3252,7 @@
       "owner_normal_lake23_seconds": 18.034,
       "stage28_sha256": "212b7aea9b276e8164d9ed9e7b21ef771b4996fa19cb29f69b5ee8fc0ebaf471"
     },
-    "live_frontier_checked_utc": "2026-12-11T15:16:52Z",
+    "live_frontier_checked_utc": "2026-12-11T15:45:06Z",
     "vm2_boot": {
       "all46_passed": true,
       "bound_steps_cycles": 707246,
@@ -3282,27 +3320,11 @@
       "trusted_rules_pins_unchanged": true
     },
     "checkpoint_reconciliation": {
-      "fresh_parent": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
-      "updated_active_top_fields": [
-        "updated_at",
-        "active_research_run",
-        "phase",
-        "previous_verified_checkpoint",
-        "upstream",
-        "current_search",
-        "verification"
-      ],
-      "all_other_concurrent_records_preserved": true,
-      "historical_status_sections_preserved": true,
-      "expected_head_required": true,
-      "force": false,
-      "concurrent_checkpoint_parent": "ffc927d158b7487662c7ec9edc5f6316fc27e42a",
-      "concurrent_commit_preserved": "ae9e494d2af7b76bc389dcf5892843d7d7a021f7",
-      "fresh_checkpoint_and_status_byte_identical": false,
-      "fresh_r50_unchanged": true,
-      "preserved_added_top_keys": [
-        "independent_r61"
-      ]
+      "observed_utc": "2026-12-11T15:45:06Z",
+      "expected_parent": "550dd7cbdfec03545a703f8af9f60d1a8b87d390",
+      "preserve_concurrent_R61_R62": true,
+      "only_R50_and_current_active_fields_updated": true,
+      "force": false
     },
     "vm2_compatible_inputs": 14,
     "vm2_component_count_scope": "Current complete component recovery inventory; not the separate101-module final transitive closure and not a whole Solution certificate.",
@@ -4271,10 +4293,34 @@
       "extension_script_sha256": "6b4f25d18f3921a77e0bf01ecc68fde056a73a429e679e167ba838194e184b37"
     },
     "latest_component_milestone": {
-      "observed_utc": "2026-12-11T15:16:52Z",
-      "common_ready": 774,
-      "native_ready": 107,
+      "observed_utc": "2026-12-11T15:45:06Z",
+      "common": {
+        "ready": 774,
+        "missing": 0,
+        "blocked": 0,
+        "workflow_run": 48750398977,
+        "status": "completed_success"
+      },
+      "native": {
+        "ready": 107,
+        "missing": 0,
+        "blocked": 0,
+        "workflow_run": 48790572671,
+        "status": "completed_success"
+      },
       "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+      "proposed_source": {
+        "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+        "status": "Solution-only projection repair being prepared; no successor job or pass observed at this checkpoint",
+        "images_changed": false,
+        "claim": {
+          "S": 2758,
+          "A": 19300,
+          "C": 551600
+        },
+        "full_Solution_pass": false,
+        "final_audit_pass": false
+      },
       "claim": {
         "S": 2758,
         "A": 19300,
@@ -4287,13 +4333,13 @@
         "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
         "branch": "ci/yukon-r42-verify-20261210",
         "request_sha256": "8ba14f04cbd89cebd81e1cbf59477169910446a446d9839436a6300fc197ca11",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "failure",
         "created_utc": "2026-12-11T15:14:06Z",
         "started_utc": "2026-12-11T15:14:09Z",
-        "latest_metadata_observation_utc": "2026-12-11T15:16:52Z",
+        "latest_metadata_observation_utc": "2026-12-11T15:45:06Z",
         "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
-        "current_phase": "Corrected provenance-aware hydration and final qualification pending; no new full Solution result yet.",
+        "current_phase": "R50Vm compiled; Solution.lean:37:2 reached maximum recursion depth.",
         "changed_paths_scope": "Hydration helper plus plan/request only; selected source and images unchanged from the reviewed one-line repair.",
         "full_Solution_pass": false,
         "final_five_export_audit_pass": false,
@@ -4301,23 +4347,44 @@
         "proof_only": true,
         "Yukon_secret_used": false,
         "root_review_blob": "7d49ce696697cc2496221e3baf8a486cc2a15e3a",
-        "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb"
+        "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb",
+        "actual_run_updated_utc": "2026-12-11T15:31:04Z",
+        "exit_code": 1,
+        "seconds": 733.244,
+        "minimum_available_memory_mib": 11577,
+        "resource_guard_triggered": false,
+        "actual_failure": "Solution.lean:37:2 maximum recursion depth after R50Vm fully compiled.",
+        "R50Vm_compiled": true,
+        "keygen_ok_allowed_axioms_only": true,
+        "full_audit_not_implied": true,
+        "artifact_id": 16538915638,
+        "artifact_bytes": 90661590,
+        "artifact_sha256": "c04fdfadceeb4411fcefc05d441841c340b4ed25a0957203d1e43ec9a60ca7e3",
+        "evidence_scope": "Actual run and failed step independently read; detailed build/time/axiom/artifact receipt reported by the root and sole artifact owner."
       },
-      "prior_failed_repaired_attempt": {
-        "run_id": 48809695821,
-        "attempt": 1,
-        "job_id": 150069455629,
-        "head": "33ac129e39541dedc9e58ea077a7746ebbc2533b",
-        "status": "completed",
-        "conclusion": "failure",
-        "failed_utc": "2026-12-11T15:10:18Z",
-        "failure": "EXTRA_GUEST_SCOPE_CHANGED: unchanged four-module seed's ae01 provenance was compared to selected repaired-source24334.",
-        "Solution_compiler_started": false,
-        "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
-        "artifact_id": 16535372050,
-        "artifact_bytes": 1464183,
-        "artifact_sha256": "b407698fa60a0b6720d36a4ab5cb9d06d7465b9c237a1c4964163e1b19b4f7c3",
-        "observation_scope": "Actual failed job and artifact identities reported by the root and sole artifact owner; original evidence is preserved."
+      "structural_research": {
+        "kind": "BOUNDED_EARLY_ROUTING_AND_JOINT_ALLOCATION_NEGATIVE",
+        "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/early-routing-allocation-20261211",
+        "map_pairs": 525,
+        "transition_checks": 409600,
+        "distinct_local_law_pairs": 24,
+        "loads": "q1 through28, all3 initial owner classes",
+        "whole_graph_rows": 672,
+        "position_profiles": 861,
+        "weights_best": [
+          25,
+          31,
+          38
+        ],
+        "mean_floor_best": "2.8223621243442984952983409523825865843035",
+        "optimistic_cost_ratio_best": "0.8074261233393931273502635356903523510223",
+        "combined_floor_best": "2.2788489087192511591096179911264661082531",
+        "all_tested_profiles_exceed_one": true,
+        "manifest_sha256": "65f73edf9d9daf87ef83cad419ce19a0e7b704ab46fff7aaa5c7f56136cc2513",
+        "script_sha256": "c6db3a16625a14c13958e6fefb1c4334815effc911a34550b98ca433c98f1c70",
+        "result_sha256": "aa69f59505875f541251efcdc934ca0f1f8b1d165577765b1ad6b9870f173306",
+        "scope": "Actual bounded cloud-V8 arithmetic; portable wrapper syntax checked, not executed as one Node process; no security/Lean/executable certificate.",
+        "next_question": "Five-field joint two-round codebook only after differentiating from completed R57 class-correlated book screen and detailed privateR49. No new implementation yet."
       },
       "full_certificate": false,
       "new_official_submission": false
@@ -4357,7 +4424,8 @@
       "previous_ae01_preserved": true,
       "change": "One proof-normalization line adds ite_true simplification; no executable or claim change.",
       "published_source_review_blob": "edd1bd06280c47bd4adaf828d5abb27ba811a3f6",
-      "source_identity_observation": "Root and proof/artifact owners supplied exact reviewed public overlay identities."
+      "source_identity_observation": "Root and proof/artifact owners supplied exact reviewed public overlay identities.",
+      "status": "Source24334 actually built through R50Vm; full Solution failed. Historical exact source preserved."
     },
     "absolute_security_bill": {
       "exact_arithmetic_reproduced": true,
@@ -4898,13 +4966,13 @@
         "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
         "branch": "ci/yukon-r42-verify-20261210",
         "request_sha256": "8ba14f04cbd89cebd81e1cbf59477169910446a446d9839436a6300fc197ca11",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "failure",
         "created_utc": "2026-12-11T15:14:06Z",
         "started_utc": "2026-12-11T15:14:09Z",
-        "latest_metadata_observation_utc": "2026-12-11T15:16:52Z",
+        "latest_metadata_observation_utc": "2026-12-11T15:45:06Z",
         "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
-        "current_phase": "Corrected provenance-aware hydration and final qualification pending; no new full Solution result yet.",
+        "current_phase": "R50Vm compiled; Solution.lean:37:2 reached maximum recursion depth.",
         "changed_paths_scope": "Hydration helper plus plan/request only; selected source and images unchanged from the reviewed one-line repair.",
         "full_Solution_pass": false,
         "final_five_export_audit_pass": false,
@@ -4912,12 +4980,25 @@
         "proof_only": true,
         "Yukon_secret_used": false,
         "root_review_blob": "7d49ce696697cc2496221e3baf8a486cc2a15e3a",
-        "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb"
+        "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb",
+        "actual_run_updated_utc": "2026-12-11T15:31:04Z",
+        "exit_code": 1,
+        "seconds": 733.244,
+        "minimum_available_memory_mib": 11577,
+        "resource_guard_triggered": false,
+        "actual_failure": "Solution.lean:37:2 maximum recursion depth after R50Vm fully compiled.",
+        "R50Vm_compiled": true,
+        "keygen_ok_allowed_axioms_only": true,
+        "full_audit_not_implied": true,
+        "artifact_id": 16538915638,
+        "artifact_bytes": 90661590,
+        "artifact_sha256": "c04fdfadceeb4411fcefc05d441841c340b4ed25a0957203d1e43ec9a60ca7e3",
+        "evidence_scope": "Actual run and failed step independently read; detailed build/time/axiom/artifact receipt reported by the root and sole artifact owner."
       },
       "local_workspace": {
         "status": "offline",
         "local_process_owned_by_research_agent": false,
-        "remote_job_continues": true,
+        "remote_job_continues": false,
         "raw_half_top_research_files_pending_reconnection": true
       },
       "full_Solution_pass": false,
@@ -4964,6 +5045,18 @@
         "artifact_bytes": 1464183,
         "artifact_sha256": "b407698fa60a0b6720d36a4ab5cb9d06d7465b9c237a1c4964163e1b19b4f7c3",
         "observation_scope": "Actual failed job and artifact identities reported by the root and sole artifact owner; original evidence is preserved."
+      },
+      "proposed_projection_repair": {
+        "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+        "status": "Solution-only projection repair being prepared; no successor job or pass observed at this checkpoint",
+        "images_changed": false,
+        "claim": {
+          "S": 2758,
+          "A": 19300,
+          "C": 551600
+        },
+        "full_Solution_pass": false,
+        "final_audit_pass": false
       }
     },
     "half_top_owner_screen": {
@@ -5186,6 +5279,65 @@
       "selected_images_changed": false,
       "result_sha256": "46879241dfb91c3e7cac7786a1147cfa834cf3e0b65bfd0b3e1644004bf3ff83",
       "handoff_blob": "a93e607a04d03ecd48767be0157b14c84d393649"
+    },
+    "proposed_solution_projection_repair": {
+      "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+      "status": "Solution-only projection repair being prepared; no successor job or pass observed at this checkpoint",
+      "images_changed": false,
+      "claim": {
+        "S": 2758,
+        "A": 19300,
+        "C": 551600
+      },
+      "full_Solution_pass": false,
+      "final_audit_pass": false
+    },
+    "early_owner_routing_allocation": {
+      "kind": "BOUNDED_EARLY_ROUTING_AND_JOINT_ALLOCATION_NEGATIVE",
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/early-routing-allocation-20261211",
+      "map_pairs": 525,
+      "transition_checks": 409600,
+      "distinct_local_law_pairs": 24,
+      "loads": "q1 through28, all3 initial owner classes",
+      "whole_graph_rows": 672,
+      "position_profiles": 861,
+      "weights_best": [
+        25,
+        31,
+        38
+      ],
+      "mean_floor_best": "2.8223621243442984952983409523825865843035",
+      "optimistic_cost_ratio_best": "0.8074261233393931273502635356903523510223",
+      "combined_floor_best": "2.2788489087192511591096179911264661082531",
+      "all_tested_profiles_exceed_one": true,
+      "manifest_sha256": "65f73edf9d9daf87ef83cad419ce19a0e7b704ab46fff7aaa5c7f56136cc2513",
+      "script_sha256": "c6db3a16625a14c13958e6fefb1c4334815effc911a34550b98ca433c98f1c70",
+      "result_sha256": "aa69f59505875f541251efcdc934ca0f1f8b1d165577765b1ad6b9870f173306",
+      "scope": "Actual bounded cloud-V8 arithmetic; portable wrapper syntax checked, not executed as one Node process; no security/Lean/executable certificate.",
+      "next_question": "Five-field joint two-round codebook only after differentiating from completed R57 class-correlated book screen and detailed privateR49. No new implementation yet."
+    },
+    "full_codec_replacement_screen": {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/full-codec-replacement-20261211",
+      "status": "completed_native_component_empirical_negative",
+      "native_words": 156,
+      "native_bytes": 624,
+      "removed_old_bytes": 180,
+      "projected_keygen": 3554,
+      "existing_keygen": 3346,
+      "net_saving": -208,
+      "actual_instructions": 1071672,
+      "actual_model_cycles": 1334559,
+      "Lean_certificate": false,
+      "selected_candidate_changed": false,
+      "handoff_blob": "2a0cb99d1efe8839cdc5695f8067435f3f33020a"
+    },
+    "normal_publication_draft": {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/normal-publication-draft-24334",
+      "handoff_blob": "06d1ea892eb580d4b2de045adca5fe9cb18883ae",
+      "status": "UNLAUNCHABLE_NORMAL_PUBLICATION_DRAFTS_PENDING_ACTUAL_QUALIFICATION",
+      "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+      "dispatch_performed": false,
+      "note": "Preserved exact draft for source24334; update source/actual qualification bindings only after the projection repair is qualified. No secret value is included."
     }
   },
   "historical_active_fields_before_r50": {
@@ -5602,6 +5754,68 @@
         }
       },
       "latest_qualification_run": "runs/20261210T1803Z-r38-split-prefix-7c2e/"
+    },
+    {
+      "observed_utc": "2026-12-11T15:45:06Z",
+      "reason": "Preserve previous current final qualification fields before recording actual Solution recursion-depth failure",
+      "previous_phase": "active_24334_final_qualification_retry_workspace_offline",
+      "previous_current_proof": {
+        "id": "R50",
+        "status": "one_line_normalization_repair_published_corrected_hosted_qualification_pending",
+        "pinned_trusted_core_build": "passed",
+        "component_allowed_axiom_audits": "passed for completed components",
+        "fullSolution": false,
+        "finalAxiomAudit": false,
+        "officialSubmission": false,
+        "officialAcceptance": false,
+        "initial_relation": "Historical ae01 reused982 exact inputs but failed final keygen_ok. Reviewed one-line24334 repair is published; first repaired-source hydration attempt failed before Lean; provenance-aware successor is in progress.",
+        "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e"
+      },
+      "previous_verification": {
+        "scope": "Exact inherited component closures remain checked; repaired final source24334 awaits full hosted qualification.",
+        "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+        "image_sizes": {
+          "keygen": 3346,
+          "sign": 10912,
+          "verify": 5042,
+          "sum_A": 19300
+        },
+        "exact_VM2_boot_runtime_simulation": "passed, genuine component receipts",
+        "original_guest_128_closure": "v4 genuine normal-Lake pass",
+        "early_keygen_diagnostic": "four checked early-namespace components; not interchangeable with final full KeygenTop route",
+        "fresh_kernel_component_replay": "exact VM2 export112.909s/4.600GiB and fresh kernel452.982s/1.803GiB; component only",
+        "source_policy": "Exact ae01 pass is historical; new repaired-source hosted policy/build receipt pending at this observation.",
+        "VfBoot_and_SignBoot": "actual normal-Lake passes, images unchanged",
+        "whole_certificate": false,
+        "five_export_type_and_axiom_audit": false,
+        "new_official_submission": false,
+        "official_acceptance": false,
+        "public_TopP_components": "774/774 strictly validated from successful pinned common workflow; hosted final982-input compatible reuse passed.",
+        "native_components": "107/107 hosted targets and final normal-Lake gate passed; all107 strict return validation passed. Hosted final982-input compatible reuse passed; whole Solution remains pending.",
+        "hosted_final": {
+          "run_id": 48811190033,
+          "attempt": 1,
+          "job_id": 150074687635,
+          "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+          "branch": "ci/yukon-r42-verify-20261210",
+          "request_sha256": "8ba14f04cbd89cebd81e1cbf59477169910446a446d9839436a6300fc197ca11",
+          "status": "in_progress",
+          "conclusion": null,
+          "created_utc": "2026-12-11T15:14:06Z",
+          "started_utc": "2026-12-11T15:14:09Z",
+          "latest_metadata_observation_utc": "2026-12-11T15:16:52Z",
+          "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+          "current_phase": "Corrected provenance-aware hydration and final qualification pending; no new full Solution result yet.",
+          "changed_paths_scope": "Hydration helper plus plan/request only; selected source and images unchanged from the reviewed one-line repair.",
+          "full_Solution_pass": false,
+          "final_five_export_audit_pass": false,
+          "official_submission": false,
+          "proof_only": true,
+          "Yukon_secret_used": false,
+          "root_review_blob": "7d49ce696697cc2496221e3baf8a486cc2a15e3a",
+          "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb"
+        }
+      }
     }
   ],
   "independent_r61": {

@@ -1,0 +1,47 @@
+{
+  "status": "UNLAUNCHABLE_NORMAL_PUBLICATION_DRAFTS_PENDING_ACTUAL_QUALIFICATION",
+  "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+  "proof_input_commit": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+  "qualification_run": 48811190033,
+  "qualification_job": 150074687635,
+  "files": [
+    {
+      "path": "submission-note.md",
+      "blob": "b38b104531751fa23df54517a548b72cb3c817dd",
+      "sha256": "ee5419db8e1cac8491b4ba1b5e4b76f2fc876eea44a47dbb7f955843431255a5"
+    },
+    {
+      "path": "dependencies.json",
+      "blob": "caddbc969307fe9bd5f8b3d15b1a5d9b687f9283",
+      "sha256": "36b9a386e11a9d17ed376e56ee29efe1b67fc093c205739fc08a620b7586aedc"
+    },
+    {
+      "path": "prepare_hosted_candidate.py",
+      "blob": "bb7bd264a48e27e825f4e45ff4ed9f70681a0285",
+      "sha256": "a3eada3297759cd011313ccfe7ee50b5e4c7ad27e7daeb1ce07d94617a69abc3"
+    },
+    {
+      "path": "publish.py",
+      "blob": "718376efea6341c99a78b7539032626ae6fcd7f3",
+      "sha256": "8df05b0999cc4f6f199efb0bf7576d3e511f054c101b18f7a1c85f4602e8d2b9"
+    },
+    {
+      "path": "workflow.yml",
+      "blob": "328bef60ebcb4f03b1341ab0631b460e7e78a5dd",
+      "sha256": "1e9aa0808d1baa3b0a6689056cf6f522518479801e3e4a635a3c72ab3283c565"
+    },
+    {
+      "path": "request.pending.json",
+      "blob": "9b1769db763f18f1b79355490bd5598351cad0ac",
+      "sha256": "d95b7e41ee7dacc88669fa34209bb4c40c157c51d4526f286a121838c5207f77"
+    }
+  ],
+  "next_steps": [
+    "Observe actual full Solution/five-export/final-policy success and terminal authenticated run/job/artifact metadata.",
+    "Freeze real qualification and artifact hashes; update note to actual evidence and current accepting-floor comparison.",
+    "Root review exact concrete publication package, preserving original protected official-CLI-only secret step.",
+    "Use normal Yukon full-track submission only while exact source beats refreshed accepted floor; retain pending wording until official acceptance."
+  ],
+  "credential_values_included": false,
+  "source_gate_bypass": false
+}

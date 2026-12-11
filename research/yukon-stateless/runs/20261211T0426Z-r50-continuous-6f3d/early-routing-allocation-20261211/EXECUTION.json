@@ -1,0 +1,82 @@
+{
+  "kind": "ACTUAL_BOUNDED_CLOUD_V8_STAGES",
+  "prepared_utc": "2026-12-11T15:44:39Z",
+  "local_workspace": "offline; no local or Lean command claimed",
+  "complete_portable_wrapper_executed": false,
+  "portable_wrapper_syntax_checked": true,
+  "stages": [
+    {
+      "stage": "map and four-class quotient validation",
+      "actual_transition_checks": 409600,
+      "first_maps": 35,
+      "second_maps": 15,
+      "quotient_pairs": 24
+    },
+    {
+      "stage": "ten Q20 local laws",
+      "seconds": 7.469
+    },
+    {
+      "stage": "q17 all24 quotient pairs",
+      "seconds": 1.567
+    },
+    {
+      "stage": "q15–20 all24/all3 position classes",
+      "seconds": 4.385
+    },
+    {
+      "stage": "original Q28 laws and means",
+      "seconds": 12.291
+    },
+    {
+      "stage": "first five Q28 early laws",
+      "seconds": 17.625
+    },
+    {
+      "stage": "second five Q28 early laws",
+      "seconds": 16.329
+    },
+    {
+      "stage": "q1–14 all24 pairs",
+      "seconds": 0.994,
+      "rows": 336
+    },
+    {
+      "stage": "q15–28 all24 pairs",
+      "seconds": 31.324,
+      "rows": 336,
+      "exec_cell": "g3:626",
+      "actual_wait_completed": true
+    },
+    {
+      "stage": "861 position allocations and optimistic cost envelope",
+      "seconds": 0.349
+    }
+  ],
+  "checks": {
+    "all_transition_partitions_valid": true,
+    "all_rank_multiplicities_sum255": true,
+    "local_law_rows_nonnegative_and_bounded": true,
+    "q1_closed_forms": [
+      {
+        "U": 8,
+        "exact_numerator": "10304556864052473369412359831063234720482153112",
+        "exact_denominator": "884453898487965700711333251571763996255323050391110156288000000000000000000000000000000",
+        "interval_contains": true
+      },
+      {
+        "U": 16,
+        "exact_numerator": "10304556864052473369412359831063234720482153112",
+        "exact_denominator": "1768907796975931401422666503143527992510646100782220312576000000000000000000000000000000",
+        "interval_contains": true
+      },
+      {
+        "U": 32,
+        "exact_numerator": "10304556864052473369412359831063234720482153112",
+        "exact_denominator": "3537815593951862802845333006287055985021292201564440625152000000000000000000000000000000",
+        "interval_contains": true
+      }
+    ]
+  },
+  "scope": "The calculation ran in bounded V8 stages. Source is a portable Node reproduction wrapper with explicit new output path; the assembled wrapper was syntax checked, not executed under Node. No Lean, actual RV image, whole security certificate or official verification is claimed."
+}
