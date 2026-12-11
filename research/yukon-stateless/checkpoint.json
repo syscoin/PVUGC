@@ -1,17 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:11:22Z",
+  "updated_at": "2026-12-11T16:30:36Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "submitted_820_official_isolated_verification_pending",
+  "phase": "research_batch_checkpointed_official_820_verification_pending",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
-    "status": "active",
-    "heartbeat_utc": "2026-12-11T16:11:22Z"
+    "status": "research_batch_checkpointed_official_verification_pending",
+    "heartbeat_utc": "2026-12-11T16:30:36Z",
+    "active_local_compiler": false,
+    "active_owned_proof_job": false,
+    "next_competition_action": "Follow existingPR820 officialrun48821545734; no duplicate upload."
   },
   "target": {
     "genuinely_stateless": true,
@@ -133,7 +136,7 @@
     },
     "accepted_submission_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
-    "last_live_master_read": "2026-12-11T16:02:34Z",
+    "last_live_master_read": "2026-12-11T16:25:52Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
     "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
     "latest_open_entry_scan": {
@@ -267,6 +270,19 @@
         "observed_at": "2026-12-11T16:11:22Z"
       },
       "observation_note": "Existing lowest verified813 unchanged; PR820 added by actual normal publication and direct PR/comment/run reads. Earlier814–819 entries remain forecasts."
+    },
+    "latest_official820_observation": {
+      "observed_utc": "2026-12-11T16:25:52Z",
+      "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+      "run": 48821545734,
+      "head": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
+      "status": "in_progress",
+      "conclusion": null,
+      "comments": [
+        7626675955
+      ],
+      "official_acceptance": false,
+      "scope": "Fresh master/run820/comment read; earlier other-entry scan retains its original observation timestamp."
     }
   },
   "artifacts": {
@@ -300,7 +316,7 @@
     "new_official_submission": true,
     "official_acceptance": false,
     "public_TopP_components": "774/774 strictly validated from successful pinned common workflow; hosted final982-input compatible reuse passed.",
-    "native_components": "107/107 hosted targets and final normal-Lake gate passed; all107 strict return validation passed. Hosted final982-input compatible reuse passed; whole Solution remains pending.",
+    "native_components": "107/107 hosted targets and final normal-Lake gate passed; all107 strict return validation and exact982-input final reuse passed. Full96fe Solution, five-export audit and source policy subsequently passed.",
     "hosted_final": {
       "run_id": 48818565412,
       "attempt": 1,
@@ -440,7 +456,8 @@
       "recorded_at": "2026-12-11T16:11:22Z",
       "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
       "next_action": "Follow this existing official isolated benchmark and accepting/failing receipt. Keep exact source immutable, repair actual failures only, and do not upload a duplicate."
-    }
+    },
+    "current_phase": "SubmittedPR820 validating under the official isolated checker. No active owned build job; selected96fe remains immutable."
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -462,7 +479,7 @@
   ],
   "next_step": {
     "kind": "official_existing_submission_verification",
-    "action": "Follow this existing official isolated benchmark and accepting/failing receipt. Keep exact source immutable, repair actual failures only, and do not upload a duplicate.",
+    "action": "Follow PR820 officialrun48821545734 and actual accepting/failing receipt; preserve immutable96fe. Repair actual failures only and refresh all live records before any future submission. No duplicate upload or new login.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2384,7 +2401,8 @@
     "no_new_authentication_requested": true,
     "recorded_at": "2026-12-11T16:11:22Z",
     "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
-    "next_action": "Follow this existing official isolated benchmark and accepting/failing receipt. Keep exact source immutable, repair actual failures only, and do not upload a duplicate."
+    "next_action": "Follow this existing official isolated benchmark and accepting/failing receipt. Keep exact source immutable, repair actual failures only, and do not upload a duplicate.",
+    "last_status_check_utc": "2026-12-11T16:25:52Z"
   },
   "r39": {
     "pr": 784,
@@ -2772,7 +2790,7 @@
   },
   "r50": {
     "run": "runs/20261211T0426Z-r50-continuous-6f3d",
-    "status": "submitted_820_official_isolated_verification_pending",
+    "status": "research_batch_checkpointed_official_820_verification_pending",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
       "pr": 813,
@@ -2786,8 +2804,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T16:11:22Z",
-    "progress": "Common774/native107 remain strictly complete. The actual ae01 final theorem failure is preserved; one-line repaired source24334 is published. Its first hydration attempt failed before Lean on extra4 provenance; corrected successor48811190033 is now in progress. Exact new U8 cost tables and364 rational profiles leave a9.8186% mean-floor gap at the attainable acceptance boundary. No full certificate or upstream upload.",
+    "heartbeat_utc": "2026-12-11T16:30:36Z",
+    "progress": "Complete exact qualification and normal PR820 publication are finished. This bounded research batch is checkpointed. Official isolated verification remains in progress; no accepting receipt.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -4444,7 +4462,7 @@
       "extension_script_sha256": "6b4f25d18f3921a77e0bf01ecc68fde056a73a429e679e167ba838194e184b37"
     },
     "latest_component_milestone": {
-      "observed_utc": "2026-12-11T16:11:22Z",
+      "observed_utc": "2026-12-11T16:30:36Z",
       "claim": {
         "S": 2758,
         "A": 19300,
@@ -4528,6 +4546,53 @@
         "full_program_assembled": false,
         "Lean_proof": false,
         "selected_source_changed": false
+      },
+      "research_batch_checkpointed": true,
+      "new_compiler_or_job": false,
+      "official_observation_utc": "2026-12-11T16:25:52Z",
+      "official_verifier_status": "in_progress",
+      "new_structural_screen": {
+        "status": "completed_bounded_research_batch",
+        "observed_utc": "2026-12-11T16:30:36Z",
+        "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211",
+        "source_unchanged": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+        "manifest_sha256": "58075ab4ebd3ef6e120b1a729bbe65e07cbe53fa7f259996287092fba76376ab",
+        "actual_core_seconds": 0.079,
+        "original_moment_reproduced": true,
+        "new_moment_scenarios": 16,
+        "exchangeability_profiles": 387,
+        "exchangeability_enumerated_tuples": 10863,
+        "initial_only_funding": "fails retained witness;118031.1215391 atK3998",
+        "wider_owner_funding": "conditional positive only:256 middle owners,27618.7610206 atK3998; changed search laws unproved",
+        "high_load": "conditional same-route lower bound1-5/(q+1); no total-load substitution or whole-graph bill",
+        "verification": {
+          "target_words": 2209,
+          "private_projection_sum_bound": "(K+1)(K+4)/2",
+          "K_min": 64,
+          "at63": 2144,
+          "at64": 2210,
+          "chain_calls_floor": 128,
+          "old_two_round_all_calls": 68,
+          "optimistic_initial_owner_path_refund": 1,
+          "optimistic_signature_bytes": 2744,
+          "max_verify_calls": 2250,
+          "required_other_call_cuts_at_least": 71,
+          "nominal_both_savings_signature": 2728,
+          "nominal_both_max_verify": 2237,
+          "nominal_both_required_other_cuts": 84
+        },
+        "bit127": {
+          "chain_only_conditional_saved_bytes": 17,
+          "chain_and_node_conditional_saved_bytes": 18,
+          "node_only_saved_bytes": 0,
+          "chain_per_query_inherited_bound_normalized": 2,
+          "current_domain_partition_already_present": true,
+          "scope": "inherited certificate obstruction, not an attack or impossibility"
+        },
+        "next": "Derive exact256-owner joint-block conditional merger/count laws and whole six-load bill, jointly meeting the84-call deficit at nominal2728bytes; separately test same-site input/output overlap in a tiny finite-oracle model before127-bit implementation.",
+        "new_candidate": false,
+        "new_Lean": false,
+        "new_job": false
       }
     },
     "pending816_forecast": {
@@ -4794,275 +4859,74 @@
       "new_upstream_submission": false
     },
     "latest_bounded_research": {
-      "observed_utc": "2026-12-11T14:04:02Z",
-      "kind": "BOUNDED_RESEARCH_SCREENS_NOT_SECURITY_CERTIFICATE",
-      "middle_geometry": {
-        "profiles": 27,
-        "graphs": 81,
-        "seconds": 256.9892569980002,
-        "best": {
-          "caps": [
-            8,
-            7,
-            7
-          ],
-          "E": 9,
-          "word_count": 48,
-          "two_field_position": 11,
-          "middle_build": 667648,
-          "middle_verify": 400,
-          "full_q17": [
-            {
-              "U": 16,
-              "mean": "2.5300697417211165762e-32",
-              "delta_bits": "2.6180481566657710763"
-            },
-            {
-              "U": 32,
-              "mean": "5.353481960254092452e-33",
-              "delta_bits": "2.6183346380404451468"
-            },
-            {
-              "U": 64,
-              "mean": "1.650738655544446707e-33",
-              "delta_bits": "2.6183273957708897031"
-            }
-          ]
+      "owner_funding_and127bit": {
+        "status": "completed_bounded_research_batch",
+        "observed_utc": "2026-12-11T16:30:36Z",
+        "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211",
+        "source_unchanged": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+        "manifest_sha256": "58075ab4ebd3ef6e120b1a729bbe65e07cbe53fa7f259996287092fba76376ab",
+        "actual_core_seconds": 0.079,
+        "original_moment_reproduced": true,
+        "new_moment_scenarios": 16,
+        "exchangeability_profiles": 387,
+        "exchangeability_enumerated_tuples": 10863,
+        "initial_only_funding": "fails retained witness;118031.1215391 atK3998",
+        "wider_owner_funding": "conditional positive only:256 middle owners,27618.7610206 atK3998; changed search laws unproved",
+        "high_load": "conditional same-route lower bound1-5/(q+1); no total-load substitution or whole-graph bill",
+        "verification": {
+          "target_words": 2209,
+          "private_projection_sum_bound": "(K+1)(K+4)/2",
+          "K_min": 64,
+          "at63": 2144,
+          "at64": 2210,
+          "chain_calls_floor": 128,
+          "old_two_round_all_calls": 68,
+          "optimistic_initial_owner_path_refund": 1,
+          "optimistic_signature_bytes": 2744,
+          "max_verify_calls": 2250,
+          "required_other_call_cuts_at_least": 71,
+          "nominal_both_savings_signature": 2728,
+          "nominal_both_max_verify": 2237,
+          "nominal_both_required_other_cuts": 84
         },
-        "original_two_field_U16_q17": "2.5129253929911701214e-32",
-        "best_U16_q17": "2.5300697417211165762e-32",
-        "improved_original_two_field_q17": false,
-        "receipt_sha256": "3f26b838788c7f046e80a0d7d53b909bc7a1a67db08b2f2d1906a8b33027a476"
-      },
-      "early_field": {
-        "exact_count_profiles_examined": 512618,
-        "q17_profiles": 12,
-        "seconds": 21.352208225995128,
-        "best": {
-          "caps": [
-            17,
-            17,
-            14
-          ],
-          "E": 22,
-          "words": 210,
-          "changed_round": 1,
-          "verify": 73,
-          "outer_cuts_needed": 49,
-          "mean": "1.5100046349854746674e-32",
-          "delta_bits": "1.8734239810450957894"
+        "bit127": {
+          "chain_only_conditional_saved_bytes": 17,
+          "chain_and_node_conditional_saved_bytes": 18,
+          "node_only_saved_bytes": 0,
+          "chain_per_query_inherited_bound_normalized": 2,
+          "current_domain_partition_already_present": true,
+          "scope": "inherited certificate obstruction, not an attack or impossibility"
         },
-        "complete_bill_evaluated": false,
-        "receipt_sha256": "5f9754d770bca0b7bc9ef0a333f23fb0d9d929b718b9e9188df3cd3f8fc7098b"
+        "next": "Derive exact256-owner joint-block conditional merger/count laws and whole six-load bill, jointly meeting the84-call deficit at nominal2728bytes; separately test same-site input/output overlap in a tiny finite-oracle model before127-bit implementation.",
+        "new_candidate": false,
+        "new_Lean": false,
+        "new_job": false
       },
-      "leaf_bit_to_rank": {
-        "mapping": {
-          "old_leaf_count": 16,
-          "old_rank_count": 255,
-          "new_leaf_count": 8,
-          "new_rank_count": 510,
-          "pairs_exhaustively_checked": 4080,
-          "formula": "(leaf,rank) -> (leaf >> 1, rank + 255*(leaf & 1))",
-          "inverse": "(newleaf,newrank) -> (2*newleaf + newrank//255, newrank%255)",
-          "new_message_rejection_introduced": false,
-          "complete_digest_implementation_proved": false
-        },
-        "profiles": 4,
-        "seconds": 5.765235410995956,
-        "best": {
-          "caps": [
-            24,
-            24,
-            24
-          ],
-          "E": 36,
-          "words": 469,
-          "rank_count": 510,
-          "verify": 111,
-          "outer_cuts_needed": 87,
-          "mean": "1.4125821840281633922e-32",
-          "delta_bits": "1.7772058090741626652"
-        },
-        "complete_bill_evaluated": false,
-        "receipt_sha256": "abf14bc17fed20b9cb5a6cdb5d7fd148d0751cfc0e32c78cdeabf66d4dc073bb"
-      },
-      "linear_owner_transitions": {
-        "exact_regular_schedules": 97,
-        "q17_four_class_shortlist": 18,
-        "validation_checks": 12,
-        "seconds": 48.69264562999888,
-        "strict_improvements": 0,
-        "best_ties_accepted_shift": true,
-        "untried_higher_class_schedules": 79,
-        "all_adaptive_coverage_charges_proved": false,
-        "receipt_sha256": "1bf807f67de7bd8248f3d6b5996f043272c809fba1c92fa2bc98c63b1c29e0b3"
-      },
-      "sorter_screen": {
-        "decision": "reject before implementation",
-        "replaceable_core_words": 48,
-        "replaceable_core_raw_bytes": 192,
-        "fixed_book_bits": 833,
-        "invalid_whole_routine_empty_deletion_container_saving": 166,
-        "worst_schedule_comparison_envelope": 295089688,
-        "new_assembler_or_Lean_run": false,
-        "report_sha256": "4b49e9f128d2529da7526b09620f1fe61e20872cc6c6a03864ee93e603215a20",
-        "result_sha256": "8619ddff4f2c3cbcbf553009645e2146899526c2dfa408e6314c59a689a9c45b"
-      },
-      "selected_candidate_images_changed": false,
-      "full_security_claim": false,
-      "new_competition_submission": false,
-      "half_top_owner_summary": {
-        "kind": "OFFLINE_RECOVERY_NOTE_ONLY",
-        "observed_utc": "2026-12-11T14:30:40Z",
-        "source_files_retained_locally_but_unreadable_during_offline_state": true,
-        "completed_before_disconnect": {
-          "directory": "security/half-top-owner-20261211T1416Z",
-          "wire_bytes": 2744,
-          "signature_delta_bytes": 14,
-          "raw_bits": 20680,
-          "small_radix_ratio": "4/135",
-          "small_bytes": 159,
-          "matched_tip_old": 3,
-          "matched_tip_new": 2,
-          "book_pairs_checked": 25,
-          "q17_control_mean": "2.0801883959006674645e-32",
-          "q17_control_bits_vs_accepted": "2.3355851975937887643",
-          "q17_best_new_mean": "2.4502377026599241603e-32",
-          "q17_best_new_bits_vs_accepted": "2.5717927179765896117",
-          "best_first_book": {
-            "caps": [
-              6,
-              6,
-              6,
-              5
-            ],
-            "E": 10,
-            "words": 191,
-            "verify": 37,
-            "build": 194
-          },
-          "best_second_book": {
-            "caps": [
-              8,
-              8,
-              6,
-              4
-            ],
-            "E": 12,
-            "words": 240,
-            "verify": 42,
-            "build": 190
-          },
-          "outer_cuts_required": 14,
-          "tip_check": {
-            "arguments": [
-              2,
-              114,
-              1890,
-              291022,
-              3927,
-              191,
-              36
-            ],
-            "python_exact_integer_result": true,
-            "lean_checked": false,
-            "lhs_sha256": "69bd37b98a086cafe52f629187f366b4fe3ec7ac43c88e6df2a3302f9d1781d4",
-            "rhs_sha256": "90ff7d6c728b9d1de36ecf9435c0dac45bf82582753337c177d6c6ec3acb225a",
-            "possible_existing_theorem_consequence": "pT (Fin 4) 114 114 1891 <= 1023 / 2^46, only after genuine Lean checking and composition; not established here"
-          },
-          "no_selected_image_or_source_change": true,
-          "exact_old_tip_witness_reproduced": [
-            3,
-            114,
-            1076,
-            140677,
-            3795,
-            105,
-            36
-          ],
-          "scope": "Conditional encoding and one-load direct-coverage diagnostics only. No complete changed security, correctness, cost, completeness or canonical-encoding certificate.",
-          "baseline_domination_is_admission_gate": false
-        },
-        "pending": {
-          "six_load_inherited_bill_floor": "NOT_EXECUTED",
-          "complete_security_bound": "OPEN",
-          "keygen_signing_moments": "OPEN",
-          "canonical_wire_proof": "OPEN",
-          "full_selected_Solution": "PENDING",
-          "competition_submission": "NOT_STARTED"
-        },
-        "record_scope": "Summary of previously completed local computations retained through conversation recovery; original raw source/result/log files are not re-created in this checkpoint and await workspace reconnection."
-      },
-      "half_top_owner_control_floor": {
-        "status": "exact_unchanged_book_U8_control_floor_exceeds_one_under_inherited_weights",
-        "public_package": "runs/20261211T0426Z-r50-continuous-6f3d/half-top-owner-offline-20261211",
-        "source_script_sha256": "031bcdb33360f3184a81d9943b1628cdc4bc65848cdba3dac1dc0899d50cdc13",
-        "public_inputs_sha256": "92fd04a2c102e6e73412a4ce4c65f3a54a050d3df5cf8afd18b48829544e44bd",
-        "result_sha256": "6474dbe00d57d05d9ac597da1297ea23f5e0792bf9068cfa674bb060c26cbfe8",
-        "lower": "1.269311183693985260356825021974150489679646",
-        "upper": "1.269311183693985260356825021974150489679646",
-        "loads": [
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
+      "lz_semantic_streams": {
+        "status": "completed_empirical_negative",
+        "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/lz-semantic-streams-20261211",
+        "configuredProfiles": 395,
+        "actualParseHuffmanLzRoundtrips": 3645,
+        "maximumEarlierMatchLengths": [
+          7,
+          12,
+          6
         ],
-        "fixed_point_bits": 256,
-        "new_books_ported": false,
-        "complete_changed_bill": false,
-        "Lean_checked": false,
-        "acceptance_sensitivity": {
-          "necessary_ratio_at_most": "0.787828873523174792742210773011501681052735",
-          "existing_fuel_minimum_ratio": "0.674792555263545333035211868913891187061921",
-          "floor_at_existing_fuel_minimum": "0.856521737069459690600472502814867967923038",
-          "fuel_alone_rejects": false,
-          "floor_at_old_fixed_cost_moment_ratio_3976_3998": "1.262326479831737217403385764724667920701919",
-          "changed_topology_cost_envelope_evaluated": false
-        },
-        "scope": "Finite recurrence and inherited coefficient arithmetic only. Excludes the unchanged-books half-owner control under the retained position/load/digest weights from this certificate formula; not an actual adversarial probability lower bound, Lean result, or general impossibility.",
-        "selected_candidate_changed": false
-      },
-      "half_top_owner_changed_cost": {
-        "status": "Exact changed-shape cost and inherited six-load witnesses have no common acceptance ratio for this control",
-        "public_package": "runs/20261211T0426Z-r50-continuous-6f3d/half-top-changed-cost-20261211",
-        "source_script_sha256": "b353bb650546ebde8991dbc589ddadc0c41e9ca59914128770e33146f2f12224",
-        "result_sha256": "bd677560d89dc356db59dbe7f946dadabc3b1000f157fb7e215f376e29ae8aa6",
-        "public_inputs_sha256": "f67fa8402cde108251049c7bd2f8318cfcb42d38deb5e6bb82090deaef08ac49",
-        "actual_runtime": "functions V8 while local workspace offline",
-        "seconds": 9.134,
-        "profile_count": 364,
-        "accepted_cost_tables_crosschecked": 10,
-        "accepted_moment_reproduced": "65364.6086502369870682127799190517050000000000",
-        "conditional_wire_bytes": 2744,
-        "best_V": [
-          441,
-          397,
-          441,
-          397
-        ],
-        "best_X": [
-          33071,
-          35924,
-          30620,
-          12478,
-          7572,
-          13517,
-          15074
-        ],
-        "required_outer_verification_cuts": 11,
-        "cost_feasible_min_K": 3459,
-        "original_K": 3998,
-        "needed_acceptance_ratio": "0.7878288735231747927422107730115016810527",
-        "cost_feasible_acceptance_ratio": "0.8651825912956478239119559779889944972486",
-        "six_load_floor_at_cost_feasible_boundary": "1.0981859390689082079975632193618275497253",
-        "best_moment_at_needed_acceptance": "69550.8272366344704681127628571433624136653435",
-        "keygen_inputs_unchanged": true,
-        "selected_images_changed": false,
-        "Lean_checked": false,
-        "full_security_bound_proved": false,
-        "scope": "Exact integer/rational numerical port. No new Lean table or whole scheme certificate. This excludes the unchanged-books U8 control under these sufficient witnesses; it is not an attack or an impossibility result."
+        "oldDataBytes": 2550,
+        "newCompleteDataBytes": 2486,
+        "grossSavingBytes": 64,
+        "optimisticAdditionalNativeOverheadBytes": 0,
+        "optimisticMaximumNetSavingBytes": 64,
+        "selectedCopies": 224,
+        "copiedBytes": 905,
+        "all914GuestWordsExact": true,
+        "nativeAssembly": false,
+        "leanProof": false,
+        "officialExecution": false,
+        "compilerOrJob": false,
+        "manifest_blob": "1cffbac41697b74de798c50af01615916f934ce4",
+        "all_eight_payloads_independently_readback_verified": true,
+        "selected_source_changed": false
       }
     },
     "concurrent_R61_review": {
@@ -5716,6 +5580,75 @@
       "required_complete_startup_for200_net": 76,
       "full_program_assembled": false,
       "Lean_proof": false,
+      "selected_source_changed": false
+    },
+    "final_research_batch": {
+      "status": "completed_bounded_research_batch",
+      "observed_utc": "2026-12-11T16:30:36Z",
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211",
+      "source_unchanged": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+      "manifest_sha256": "58075ab4ebd3ef6e120b1a729bbe65e07cbe53fa7f259996287092fba76376ab",
+      "actual_core_seconds": 0.079,
+      "original_moment_reproduced": true,
+      "new_moment_scenarios": 16,
+      "exchangeability_profiles": 387,
+      "exchangeability_enumerated_tuples": 10863,
+      "initial_only_funding": "fails retained witness;118031.1215391 atK3998",
+      "wider_owner_funding": "conditional positive only:256 middle owners,27618.7610206 atK3998; changed search laws unproved",
+      "high_load": "conditional same-route lower bound1-5/(q+1); no total-load substitution or whole-graph bill",
+      "verification": {
+        "target_words": 2209,
+        "private_projection_sum_bound": "(K+1)(K+4)/2",
+        "K_min": 64,
+        "at63": 2144,
+        "at64": 2210,
+        "chain_calls_floor": 128,
+        "old_two_round_all_calls": 68,
+        "optimistic_initial_owner_path_refund": 1,
+        "optimistic_signature_bytes": 2744,
+        "max_verify_calls": 2250,
+        "required_other_call_cuts_at_least": 71,
+        "nominal_both_savings_signature": 2728,
+        "nominal_both_max_verify": 2237,
+        "nominal_both_required_other_cuts": 84
+      },
+      "bit127": {
+        "chain_only_conditional_saved_bytes": 17,
+        "chain_and_node_conditional_saved_bytes": 18,
+        "node_only_saved_bytes": 0,
+        "chain_per_query_inherited_bound_normalized": 2,
+        "current_domain_partition_already_present": true,
+        "scope": "inherited certificate obstruction, not an attack or impossibility"
+      },
+      "next": "Derive exact256-owner joint-block conditional merger/count laws and whole six-load bill, jointly meeting the84-call deficit at nominal2728bytes; separately test same-site input/output overlap in a tiny finite-oracle model before127-bit implementation.",
+      "new_candidate": false,
+      "new_Lean": false,
+      "new_job": false
+    },
+    "lz_semantic_streams_screen": {
+      "status": "completed_empirical_negative",
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/lz-semantic-streams-20261211",
+      "configuredProfiles": 395,
+      "actualParseHuffmanLzRoundtrips": 3645,
+      "maximumEarlierMatchLengths": [
+        7,
+        12,
+        6
+      ],
+      "oldDataBytes": 2550,
+      "newCompleteDataBytes": 2486,
+      "grossSavingBytes": 64,
+      "optimisticAdditionalNativeOverheadBytes": 0,
+      "optimisticMaximumNetSavingBytes": 64,
+      "selectedCopies": 224,
+      "copiedBytes": 905,
+      "all914GuestWordsExact": true,
+      "nativeAssembly": false,
+      "leanProof": false,
+      "officialExecution": false,
+      "compilerOrJob": false,
+      "manifest_blob": "1cffbac41697b74de798c50af01615916f934ce4",
+      "all_eight_payloads_independently_readback_verified": true,
       "selected_source_changed": false
     }
   },

@@ -1,0 +1,51 @@
+{
+  "kind": "BOUNDED_RESEARCH_ARTIFACT",
+  "selected_source_unchanged": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "files": [
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/screen.cjs",
+      "bytes": 10456,
+      "sha256": "931241fb4c2dd258aee166c431ff9602da40e5a44a6b3e5f8e47d12515833f74"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/INPUT.json",
+      "bytes": 5144,
+      "sha256": "1416a80bcff992b0f2e019a574072c8fbcea7ba5c77b767b622652de5c7eca54"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/RESULT.json",
+      "bytes": 49568,
+      "sha256": "46aaca5e716ef63f2caeac669d96f96793651ce09a9965afa024d5042dc6baaf"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/SOURCE-PINS.json",
+      "bytes": 3422,
+      "sha256": "d17970cee3a6f5bd75971baf51024b7d80e0af30d29327b42e6d5b6a7cf8a38c"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/REPLAY.json",
+      "bytes": 718,
+      "sha256": "e312f9ef24844596ff08bf90b3291c41ab18f8830f55c595afd7e77718937cf6"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/SOURCE-ATTRIBUTION.md",
+      "bytes": 516,
+      "sha256": "3978b9f8f275c30cd625c333ccb2ec80073ae38b4673b4c1fe22da9f56972fa6"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/LICENSE.upstream",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/THIRD_PARTY_NOTICES.md",
+      "bytes": 895,
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    },
+    {
+      "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/owner-funding-and-127bit-20261211/REPORT.md",
+      "bytes": 10750,
+      "sha256": "560a66c74a37b8f97d7accad375de5de7dc396ca7243846039e61e817359060a"
+    }
+  ]
+}
