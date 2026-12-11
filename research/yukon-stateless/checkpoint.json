@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:01:40Z",
+  "updated_at": "2026-12-11T05:12:06Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T05:01:40Z"
+    "heartbeat_utc": "2026-12-11T05:12:06Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -2369,8 +2369,8 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T05:01:40Z",
-    "progress": "Exact experimental executable has independent full execution passes and initial native block proofs. Three construction components and a bounded query-preserving execution transport have passed pinned Lean with permitted axioms. Full native simulation, memory footprint, whole Solution, final audit and official acceptance remain open. Private source recovery snapshot saved.",
+    "heartbeat_utc": "2026-12-11T05:12:06Z",
+    "progress": "Material candidate proof work remains active. Initial native image/blocks and reusable execution transport passed. A strengthened original stack routine now proves every intermediate access avoids the reserved range under an explicit separation premise. The decoder, expanded native handlers and reusable access-trace recorder are being checked. Full executable composition and certificate are not complete.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone1.zip",
       "sha256": "fa9a0ca0fb924acc61388a87657afdcedeb73394b0919cb7ef8de2d7aabd39a4",

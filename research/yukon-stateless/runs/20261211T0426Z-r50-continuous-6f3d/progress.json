@@ -2,7 +2,7 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T05:01:40Z",
+  "heartbeat_utc": "2026-12-11T05:12:06Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
     "pr": 798,
@@ -34,6 +34,7 @@
     "component_Lean": "passed scoped construction, transport and exact native blocks",
     "whole_candidate": "not qualified",
     "existing_R42": "in progress at last check",
-    "concurrency": "R51 independent native factoring partition preserved"
+    "concurrency": "R51 completed independent negative screens; preserved",
+    "memory_footprint": "first concrete strengthened routine passed; symbolic access-trace recorder in progress"
   }
 }
