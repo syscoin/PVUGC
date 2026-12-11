@@ -1,5 +1,9 @@
 # Current research status
 
+## R45 — official #792 comparator OOM confirmed; #790 verified 2758 frontier
+
+#790 verified S2758/A37944/C551600, score185086284856. #792 officially rejected after 9786 Lean jobs: guest cgroup killed comparator at 25,000,032 KiB anonymous RSS. Independent R38 also comparator OOM. R45 proof-only R44 draft replaces 1424-byte list access with word-indexed access and generic quotient/remainder lemma; all 1424 bytes and 94 tokens checked, Lean/export/policy not checked. R39 active, R42/R43 queued. No new submission. [Report](runs/20261211T0100Z-r45-comparator-oom-3e9b/REPORT.md).
+
 ## R44 — exact conditional #800 composition and completed CI failures
 
 #787 remains verified S2759/A22109. Pending #800 S2758/A25114, R44 draft S2758/A25112, two own program bytes; 94 finite tokens and all 1424 bytes replayed, 13 source overlays, 985 candidate blobs pinned. R38 independent full Solution build succeeded (9786 jobs) but stock verifier rejected; R35 failed KgDec. R39 executing; R42/R43 queued; official #792 executing. No new submission. [Report](runs/20261211T0004Z-r44-composition-3bd1/REPORT.md).
