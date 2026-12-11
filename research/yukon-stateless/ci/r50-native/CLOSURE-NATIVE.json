@@ -7964,8 +7964,8 @@
     "ShrincsGolfCandidate.Match.Machine.VfBoot": {
       "path": "ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
       "bytes": 7540,
-      "sha256": "df917bcd8eaeecbeea953dac57e77216e296fa800d266a1593ba4611ea0e94c5",
-      "git_blob": "abd7ed62b5609388b05ed548678d8a339c18cf69",
+      "sha256": "63b772aa40dd7e70deb4b4512105fbf49e6aee068b00c099adc94aab4aa01b33",
+      "git_blob": "4a2f71a13cc88c02fad4a8352f903038f51924ba",
       "imports": [
         "ShrincsGolfCandidate.Match.Machine.Rodec",
         "ShrincsGolfCandidate.Match.Machine.MtExpand"

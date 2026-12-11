@@ -11,3 +11,9 @@ Inputs reuse the original150-module public seed and authenticated checkpoint01 f
 The trusted contract is4ec66126dec5d108f3a2cd3862802d3bc6b7131d, with all37 trusted source files,15 dependency commits and the exact Lean/Lake4.33.1 binary hashes unchanged. Candidate compilers receive the reviewed small credential-free environment and run one worker with the1536MiB memory and512MiB disk floors. A separate trusted read-only GitHub metadata/download step may use the automatic actions:read token, and exits before compiler evaluation. The token is never written to evidence or passed to a compiler.
 
 Each returned checkpoint carries the exact source/import hashes, original artifacts and sidecars, actual command/exit/resource receipt and log, plus licenses and these notices. Local return validation and normal Lake must recheck those identities before adopting a cache. Nothing in this component prebuild replaces the exact final Solution, allowed-axiom, source-policy and official hosted verification gates.
+
+## VfBoot-only proof correction after actual native checking
+
+Run 48783453452 genuinely built NibbleTail, Rodec and MtExpand, then rejected two stale VfBoot JAL immediate literals. This request changes only those proof literals from 0x1058 to 0x1054, matching unchanged instruction 0x054010ef and target 0x2054. It changes no executable image, construction, native target partition or trusted checker.
+
+The immutable guest97 seed retains its original source-manifest provenance and exact archive/manifest hashes. Its selected source and complete candidate dependency closure are unchanged by the VfBoot correction; every original source/import/artifact/trace check remains required. The updated selected 978-source manifest has a distinct identity. The earlier run, source package and successful three-module result remain preserved under their original identities.

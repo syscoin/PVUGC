@@ -6,6 +6,10 @@ import hashlib, json, os, shutil, tarfile
 import zstandard
 import public_delta_validation as V
 
+# Immutable original seed provenance. Exact seed source/import records are still
+# checked against the selected current closure below; no trace is rewritten.
+SEED_SOURCE_SHA = '1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c'
+
 def read_small(archive, names):
     result={}
     with Path(archive).open('rb') as raw,zstandard.ZstdDecompressor().stream_reader(raw) as z,tarfile.open(fileobj=z,mode='r|') as tar:
@@ -25,7 +29,7 @@ def validate_guest_seed(package, archive=None):
     manifest=V.read_json(P/'NATIVE-SEED-MANIFEST.json')
     closure=V.read_json(P/'CLOSURE-NATIVE.json');M=closure['source_modules']
     V.need(manifest['kind']=='GENUINE_NORMAL_LAKE_GUEST97_NATIVE_CI_SEED_NOT_CERTIFICATE','Wrong seed kind')
-    V.need(manifest['source_manifest_sha256']==V.sha(P/'CLOSURE-NATIVE.json'),'Seed source manifest differs')
+    V.need(manifest['source_manifest_sha256']==SEED_SOURCE_SHA,'Seed source manifest differs')
     V.need(manifest['whole_guest_v4_passed'] is True and manifest['full_Solution_checked'] is False,'Invalid seed qualification')
     V.need(manifest['private_VM2_source_included'] is False and manifest['original_traces_preserved'] is True,'Invalid seed scope')
     V.need(manifest['compiler']=={'lean_sha256':V.LEAN,'lake_sha256':V.LAKE,'commit':V.TOOLCHAIN},'Seed compiler differs')

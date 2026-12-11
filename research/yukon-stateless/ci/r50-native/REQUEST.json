@@ -1,7 +1,8 @@
 {
   "kind": "NATIVE107_PROOF_COMPONENT_CI_REQUEST",
-  "source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c",
+  "source_manifest_sha256": "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32",
   "native_seed_archive_sha256": "6f518fdc2d9446f435c8ed8436ce9712d65d0da574781ed842176485742fae21",
+  "native_seed_source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c",
   "public_seed_archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
   "native_build_targets": [
     "ShrincsGolfCandidate.Match.Machine.NibbleTail",
@@ -135,7 +136,7 @@
   "file_pins": {
     "CLOSURE-NATIVE.json": {
       "bytes": 463574,
-      "sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c"
+      "sha256": "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32"
     },
     "TRUSTED-MANIFEST.json": {
       "bytes": 14352,
@@ -151,7 +152,7 @@
     },
     "SOURCE-OVERLAY.json": {
       "bytes": 19621,
-      "sha256": "f7acfe108e55e0f94545d5bca992ee9d0983706c321d57043ac2ac78b555f8af"
+      "sha256": "736d737f1b7ecfd58289846f325ddf6d5b3ded104838c33710d9c57395eb6a2c"
     },
     "SEED-PREPARATION-RECEIPT.json": {
       "bytes": 739,
@@ -174,8 +175,8 @@
       "sha256": "3f157b48aa9739d45cf9e1689d0326534ec831478dbbdc37063188c70fa7e497"
     },
     "NATIVE-PREBUILD-PLAN.md": {
-      "bytes": 2812,
-      "sha256": "7f201ac8ac811133abd9fed672be8cc50e50b93795700882ce7451857eaae27d"
+      "bytes": 3679,
+      "sha256": "e9ba21728bea747316922c1183edfdb8142eea4c294464b36d0d5a6653eb88d8"
     },
     "PLAN-CLARIFICATION.json": {
       "bytes": 666,
@@ -194,8 +195,8 @@
       "sha256": "65ec9c3cf42e75758515df91b001420352bc9e5534fefb722ccdd54ebfb51d14"
     },
     "native_seed_validation.py": {
-      "bytes": 7221,
-      "sha256": "3cb0e5b2a2c5f69951713677e2ae190e3693a7a4280189f2e526f5f6bb4d22b6"
+      "bytes": 7450,
+      "sha256": "db53a16b607431459e5a81d977eceb91e9c9095a9824e93dfa626a79cb55bb5f"
     },
     "native_runner_functions.py": {
       "bytes": 6549,
@@ -222,8 +223,8 @@
       "sha256": "24e5381af412f239823325a6d95d6d14dcde8952b45346b51cacb8336348a8ce"
     },
     "validate_native_delta.py": {
-      "bytes": 41283,
-      "sha256": "21722bc8bc0607d16d4c7b1dcaa60396a2357b555d004b86d832fc5c49856c51"
+      "bytes": 41550,
+      "sha256": "d71d6d8412c177e9784f1fa9861e0cef3c357b89c69a6ae8d9ea976cb95bb437"
     },
     "test_validate_native_delta.py": {
       "bytes": 6678,
@@ -234,8 +235,8 @@
       "sha256": "0792e7c24c18fe3edb310de688b4cd7045cccf3590ec1832576169210a89d8c9"
     },
     "native-source-overlay.tar.zst": {
-      "bytes": 451327,
-      "sha256": "619852e248e08365f1c3e83c6312bed7431149026b0a6d44e8b1a132c99e1fc4"
+      "bytes": 375611,
+      "sha256": "c9d76fbe59786dd16ad447f3eefa53b00da96f169e2fca68acbabca3bf918b79"
     },
     "SEED-CHUNKS.json": {
       "bytes": 54459,
@@ -250,8 +251,8 @@
       "sha256": "3aca056f143d2f761b06a4e219eedd9c024d1dccab762d911bb092c340b7923d"
     },
     "freeze_native_request.py": {
-      "bytes": 5161,
-      "sha256": "1f20985cf3a749339082a629740ba2a559fe1ea2f20626ad6b1d1b1012e94ac8"
+      "bytes": 5312,
+      "sha256": "98b9e8cb6f7103393119803ef2bdbd39432548567b033acc3e40a1205b08a54e"
     }
   },
   "acceptance_scope": "Genuine component source/artifact receipts only; normal owner adoption and final full certificate remain separate."

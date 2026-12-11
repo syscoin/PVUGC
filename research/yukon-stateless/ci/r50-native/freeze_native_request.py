@@ -35,6 +35,7 @@ def main():
     request=dict(kind='NATIVE107_PROOF_COMPONENT_CI_REQUEST',
       source_manifest_sha256=pins['CLOSURE-NATIVE.json']['sha256'],
       native_seed_archive_sha256=chunks['archive_sha256'],
+      native_seed_source_manifest_sha256=read('NATIVE-SEED-MANIFEST.json')['source_manifest_sha256'],
       public_seed_archive_sha256='2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c',
       native_build_targets=c['phase1']+c['phase2'],public_unlockers=c['public_unlockers'],
       public_unlocker_builds_allowed=False,private_VM2_source_included=False,full_Solution_included=False,
@@ -49,7 +50,7 @@ def main():
     overlay=read('review/OVERLAY-BLOB.json')
     for n in FILES+['REQUEST.json']:
         data=(P/n).read_bytes();record=dict(path=PREFIX+n,local_file=n,bytes=len(data),sha256=hashlib.sha256(data).hexdigest(),git_blob=blob(data),mode='100644',type='blob')
-        record['detached_blob_uploaded']=(n=='native-source-overlay.tar.zst')
+        record['detached_blob_uploaded']=(n=='native-source-overlay.tar.zst' and overlay.get('detached_blob_uploaded', False))
         if n=='native-source-overlay.tar.zst':assert record['git_blob']==overlay['git_blob']
         entries.append(record)
     for row in chunks['chunks']:
@@ -61,7 +62,7 @@ def main():
     assert not any('.private.' in x['path'] or '/review/' in x['path'] or 'VM2' in x['path'] or 'Solution' in x['path'] for x in entries)
     save(P/'review'/'PUBLICATION-PREPARED.json',dict(
       kind='REVIEW_REQUIRED_NATIVE_COMPONENT_PUBLICATION_PLAN',repository='syscoin/PVUGC',
-      target_branch='ci/yukon-r42-verify-20261210',expected_branch_head='ff3563d3fddf2fe77517b14acccb3917fb824921',
+      target_branch='ci/yukon-r42-verify-20261210',expected_branch_head='066a595a9c663b842d69e3012b9c0858b53b4b8e',
       request_sha256=sha(P/'REQUEST.json'),entries=entries,changed_path_count=len(entries),
       publication_byte_total=sum(x['bytes'] for x in entries),old_common_workflow_changed=False,
       old_r25_workflow_changed=False,refs_updated=False,commit_created=False,job_dispatched=False,

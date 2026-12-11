@@ -4,8 +4,8 @@
     {
       "path": "ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
       "bytes": 7540,
-      "sha256": "df917bcd8eaeecbeea953dac57e77216e296fa800d266a1593ba4611ea0e94c5",
-      "git_blob": "abd7ed62b5609388b05ed548678d8a339c18cf69"
+      "sha256": "63b772aa40dd7e70deb4b4512105fbf49e6aee068b00c099adc94aab4aa01b33",
+      "git_blob": "4a2f71a13cc88c02fad4a8352f903038f51924ba"
     },
     {
       "path": "ShrincsGolfCandidate/Match/Machine/TreeFrameSG.lean",
@@ -476,5 +476,5 @@
       "git_blob": "230c1a91008ee263b00478d1a10ea0640685f57f"
     }
   ],
-  "source_manifest_sha256": "1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c"
+  "source_manifest_sha256": "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32"
 }

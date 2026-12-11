@@ -11,7 +11,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 HELPER_SHA = '5d9e8ea97725041bb2faa6a143c83e5723bfba87362d29a23c3f673e3acce249'
-SOURCE_SHA = '1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c'
+SOURCE_SHA = '63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32'
+# Original immutable guest97 seed provenance; its source/import rows are checked
+# against the selected closure separately. VfBoot is outside the guest seed dependency closure.
+SEED_SOURCE_SHA = '1a1f6c5976339d5f7f823118192d94f0bde882a06f06394cde6f882019b3979c'
 NATIVE_SEED = '6f518fdc2d9446f435c8ed8436ce9712d65d0da574781ed842176485742fae21'
 NATIVE_SEED_MANIFEST = 'ab2f2fa958655e2525c3008653abd9817f8f4db1737ad9238e3f85f2f68e9f2c'
 PUBLIC_SEED = '2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c'
@@ -29,7 +32,7 @@ FIXED = {
  'NATIVE-SEED-MANIFEST.json': NATIVE_SEED_MANIFEST,
  'EXTERNAL-IMPORTS-NATIVE.json': '4d9f46d449ee2cd02fa7261e753a54ed11955ec8bb2a9844185ee3fa802ad235',
  'TRUSTED-MANIFEST.json': '056a370e9502c5e8ee29eb6acd2af62c9590b64079b9d6a3fa1996f953d3dc99',
- 'SOURCE-OVERLAY.json': 'f7acfe108e55e0f94545d5bca992ee9d0983706c321d57043ac2ac78b555f8af',
+ 'SOURCE-OVERLAY.json': '736d737f1b7ecfd58289846f325ddf6d5b3ded104838c33710d9c57395eb6a2c',
  'PUBLIC-SEED-MANIFEST.json': PUBLIC_SEED_MANIFEST,
  'PUBLIC-CHECKPOINT01-MANIFEST.json': '01700b2787dd1395c25c15565157597bdf9ba963248cc7908903a45073271520',
  'INITIAL-SEED-MODULES.json': 'd680fd47edd11dad48400dd0c7f2f224dd7b36b2f9aa29205558faf2c9acb9ce',
@@ -82,7 +85,7 @@ def check_package(package):
              'Invalid frozen source identity')
         need(all(d not in source or d in seen for d in r['imports']), 'Not a topological source order: '+n)
         seen.add(n)
-    need(seed['source_manifest_sha256']==SOURCE_SHA and seed['whole_guest_v4_passed'] is True and
+    need(seed['source_manifest_sha256']==SEED_SOURCE_SHA and seed['whole_guest_v4_passed'] is True and
          seed['full_Solution_checked'] is False and seed['private_VM2_source_included'] is False and
          seed['original_traces_preserved'] is True, 'Guest seed scope differs')
     need(seed['compiler']==dict(lean_sha256=LEAN,lake_sha256=LAKE,commit=TOOLCHAIN), 'Guest seed compiler differs')
