@@ -18,7 +18,7 @@ Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 
 
 ## R50 — active exact-program qualification
 
-Qualification remains active on frozen S2758/A19300; no full Solution or official acceptance. The latest durable normal-Lake guest snapshot has97 completed modules, with additional execution lemmas continuing to pass. VM2 batch02 has25 pinned targets, and the disjoint46-target boot continuation is prepared with exact dependencies. Ten VM2 components/116 declaration audits remain the actual completed VM2 evidence. Hosted run48747370547 passed metadata, stock policy and all117 seed chunks, then stopped before seed installation at the strict external-object gate for VCVio.EvalDist.Expectation. Existing genuine local evidence explains the omitted stock-cache prerequisite; the explicit missing-dependency normal-build fix is staged and awaits a genuine no-build trace validation before another hosted attempt. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-0857.md).
+Frozen S2758/A19300 remains under qualification: no full Solution or official acceptance. Hosted run48750398977 has passed retirement metadata, unchanged source policy, missing pinned external-dependency preparation, exact seed hashes and normal-Lake no-build validation. Public common-proof batch01 is now running. The local guest worker continues a long execution lemma with resource heartbeats and no new proof error; its97-module durable snapshot and separate25-target VM2/46-target boot queues are intact. No image rebase was made. [Hosted work](https://github.com/syscoin/PVUGC/actions/runs/48750398977). [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-0908.md).
 
 ## R51 — independent native program fallback (scoped screen complete)
 
