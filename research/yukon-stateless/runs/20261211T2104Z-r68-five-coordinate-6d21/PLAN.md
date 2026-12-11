@@ -1,0 +1,3 @@
+# R68 plan — relaxed five-coordinate capacity and coverage
+
+Live promoted #815 S2758/A19030/C551600; #820 still in official benchmark; #822 lowest pending A18630. R67 found a signing refund but universal two-cover-free block cannot meet verifier cap. Test a weaker antichain block with exactly five coordinates, explicit maximum serial cost 50 chain calls plus five merge calls (old 68); count attainable fixed-sum books and exact same-route q2–q6 coverage by inclusion-exclusion, compare weighted old middle books. Assess missing route entropy, signing and whole-game implications. This is a necessary/local screen, not a security claim. No new expensive proof job or duplicate submission. Preserve existing R67/R50 records.
