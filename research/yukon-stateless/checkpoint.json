@@ -4984,5 +4984,25 @@
         "previous_verified_checkpoint": "8f5d0fa424dae2d9e611329081011df1cf03d48d"
       }
     }
-  ]
+  ],
+  "independent_r61": {
+    "run": "runs/20261211T1403Z-r61-omission-91e4",
+    "status": "completed_scoped_negative",
+    "contract": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "source": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+    "toy_checks": 280,
+    "carry_radix_saving_bits": 0.01582361287569256,
+    "common_ci": {
+      "run": 48750398977,
+      "conclusion": "success",
+      "owner_adoption_verified": false
+    },
+    "native_ci": {
+      "run": 48790572671,
+      "conclusion": "success",
+      "owner_adoption_verified": false
+    },
+    "qualified": false,
+    "next": "joint authenticated matched-sibling search, preserve R50 owner"
+  }
 }
