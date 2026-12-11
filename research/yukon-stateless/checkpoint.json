@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T08:28:00Z",
+  "updated_at": "2026-12-11T08:44:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -107,7 +107,7 @@
   ],
   "next_step": {
     "kind": "material_candidate_qualification",
-    "action": "Finish the exact guest and VM2 proof components, compose the full security certificate, run exact Solution/type/axiom/source-policy gates, then use the authorized normal CLI route for hosted official verification. Prepare a reusable public common-proof job after confirmed retirement of obsolete R43.",
+    "action": "Complete the sole local guest/VM2 proof queue while the disjoint public common-security closure builds in checkpointed CI. Validate genuine compatible component artifacts, compose and build the exact full Solution, check exact export types/allowed axioms/source policy/live score, then use authorized official CLI submission for hosted verification.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -2386,12 +2386,12 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T08:28:00Z",
-    "progress": "The frozen S2758/A19300 candidate still has no complete Solution or official acceptance. The final interface source review found no dropped certificate fields, oracle/input quantifiers, query accounting, or termination obligations; all three independent VM2 image extractions match. Ten VM2 components and116 audited declarations remain genuinely checked. The active original guest job has86 completed modules preserved with real normal-Lake traces; SrLazyPut later completed after727 seconds while the same known source-offset failure awaits coherent repair. No post-repair or VM2 batch02 pass is claimed.",
+    "heartbeat_utc": "2026-12-11T08:44:00Z",
+    "progress": "The frozen S2758/A19300 candidate remains unqualified: no full Solution or official acceptance. Its 516-byte own reduction is unchanged. Ten VM2 modules and116 audited declarations passed; the original guest job continues with91 completed modules durably preserved and further modules genuinely building. Three exact source-only proof relocations and the VM2 memory-frame repair await the sole compiler. The public common-proof CI was dispatched; the first run exposed a quoted dependency-directory mapping error, and the second passed stock source policy before a GitHub metadata rate limit. Both actual failure logs are preserved. A scoped automatic-token metadata step is now published separately from compilation; replacement run48747370547 is in progress. No Yukon credential or private VM2 code enters this public component job.",
     "private_checkpoint": {
-      "filename": "yukon-r50-private-milestone6.zip",
-      "sha256": "60463fdf881a675440f27631032f5009736d6e11f956d6786dfb860b832ab777",
-      "bytes": 59674409,
+      "filename": "yukon-r50-private-milestone7.zip",
+      "bytes": 61376581,
+      "sha256": "5e30d7ec73ea7db49ea962b19b2512f3c38c05d9ce81194f2f261c4813d4482a",
       "saved": true,
       "matching_compiled_components": 135,
       "whole_certificate": false
@@ -2478,7 +2478,7 @@
     },
     "guest_core": {
       "status": "partial_real_passes_then_exact_proof_literal_failure",
-      "completed_new_modules": 86,
+      "completed_new_modules": 91,
       "three_source_only_relocations": [
         {
           "module": "TreeLeafFieldPoly",
@@ -2507,11 +2507,11 @@
       "whole_certificate": false
     },
     "guest_compiled_recovery": {
-      "filename": "peer-partial-normal-cache-20261211T081904Z.tar.zst",
-      "sha256": "0e91e44f83404c0d5e341cb9ce751b58e7e50818ebdfa8287a0f74b4d59d8ddf",
-      "bytes": 52548137,
-      "completed_modules": 86,
-      "members_verified": 695,
+      "filename": "peer-partial-normal-cache-20261211T083310Z.tar.zst",
+      "bytes": 58062149,
+      "sha256": "4bc3d594208f67c3654572cbe862f8361fdd5503dbf45360b06a2248fb45c55c",
+      "completed_modules": 91,
+      "members_verified": 735,
       "genuine_normal_lake_traces": true,
       "source_object_import_stability_checked": true,
       "saved": true,
@@ -2574,7 +2574,7 @@
       ]
     },
     "public_common_prebuild": {
-      "status": "review_complete_plan_published_before_dispatch",
+      "status": "replacement_workflow_in_progress_no_component_result_yet",
       "source": "54398711633e6cc4ed9c821c6c32f5474100f076",
       "target": "ShrincsGolfCandidate.Match.TopP",
       "candidate_closure_modules": 774,
@@ -2596,11 +2596,34 @@
       "seed_archive_sha256": "2f7a89222cbc69f48b4643f39d96adb4f6ed1e583d558cf694f5b48af598f28c",
       "seed_chunks": 117,
       "all_seed_chunks_hash_verified": true,
-      "runner_sha256": "10d5b5f5a4b11d879727b68d3b741c3c60ce31642ef5996bf8ab34f065468442",
-      "workflow_sha256": "d6f13bae7c5d40a26abf63fb0fb2da4dc7ceca937b091b315d4354be4b5f4e8d",
+      "runner_sha256": "d1fde5092720a9ede2b147fe703ce004eb716457a533fc7d50c5bcc0238d0bc7",
+      "workflow_sha256": "3169d0c736aea10eb170f80b65b1c734d54bf0421fbe26749e8c79f312edc3e7",
       "license_notices_preserved": true,
-      "no_job_dispatched": true,
-      "kind": "public_components_only_not_candidate_qualification"
+      "no_job_dispatched": false,
+      "kind": "public_components_only_not_candidate_qualification",
+      "commit": "74e08c7336d87d34c5d81419e57919535758e34a",
+      "run": 48747370547,
+      "url": "https://github.com/syscoin/PVUGC/actions/runs/48747370547",
+      "actual_public_source_policy": {
+        "run": 48746214863,
+        "entries": 998,
+        "source_bytes": 16091523,
+        "passed": true
+      },
+      "preparation_failures": [
+        {
+          "run": 48745526491,
+          "cause": "quoted riscv-zkvm dependency-name path mapping",
+          "candidate_compilation": false
+        },
+        {
+          "run": 48746214863,
+          "cause": "unauthenticated GitHub metadata HTTP403 rate limit",
+          "candidate_compilation": false
+        }
+      ],
+      "automatic_github_token": "separate trusted fixed-URL metadata step only; actions:read; never compiler",
+      "yukon_secret_used": false
     },
     "baseline_keygen_reproduction_804": {
       "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
@@ -2638,7 +2661,15 @@
       "backup_bytes": 8034939,
       "backup_sha256": "f9ec940731bce552910cb598d884f036122f70ab300d1a57ade241f4d7f12b23",
       "durable_backup_verified": true,
-      "all_sources_objects_traces_preserved": true
+      "all_sources_objects_traces_preserved": true,
+      "second_retirement": {
+        "files": 22,
+        "bytes_freed": 152662802,
+        "backup_bytes": 5477581,
+        "backup_sha256": "b6fa9f0bfef2b9f70cf7e5f24f12628391d3937b07e5b04c85bffdd115c99446",
+        "durable_backup_verified": true,
+        "sources_objects_traces_preserved": true
+      }
     }
   },
   "historical_active_fields_before_r50": {

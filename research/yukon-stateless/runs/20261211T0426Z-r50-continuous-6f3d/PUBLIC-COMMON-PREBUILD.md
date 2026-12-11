@@ -52,3 +52,7 @@ Root's final candidate remains a separate coherent source freeze and must still 
 - The complete original public #809 source policy passed.
 - The genuine seed and all archive members passed independent hash checks.
 - No new Lean compiler, GitHub workflow, official upload, or remote ref was started by this preparation.
+
+## Execution observation — 08:44 UTC
+
+The plan above preceded dispatch. Run48745526491 stopped before source-policy evaluation on quoted dependency-name mapping; a narrow fix preserved all source and dependency checks. Run48746214863 then passed stock source policy but hit HTTP403 on the unauthenticated retired-run metadata read before seed validation or compilation. Their genuine logs and artifacts are preserved. A separate trusted metadata-only step now scopes the automatic GitHub token to this fixed status read; it never reaches compilation and does not use the Yukon secret. Replacement commit74e08c7336d87d34c5d81419e57919535758e34a is remote-head verified; run48747370547 is in progress. No completed component or full-certificate result is inferred from job startup.
