@@ -1,0 +1,15 @@
+{
+  "status": "active",
+  "observed_head": "66250ede4e5292958a6f16dd9b2996398b3e8d50",
+  "baseline": {
+    "pr": 813,
+    "S": 2758,
+    "A": 19332,
+    "C": 551600,
+    "score": 185086266244,
+    "contract": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
+  },
+  "partition": "Necessary resource screen for balanced prefix-blind Wagner XOR matching with fixed per-pool caps and intermediate list caps; exact dynamic programming, small cross-check; independent of R50 repair.",
+  "next": "derive recursive first moment bound and execute screen; preserve exact code and results",
+  "qualification": "not a candidate; no duplicate R50 job"
+}
