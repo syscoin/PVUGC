@@ -6181,5 +6181,21 @@
     "full_candidate": false,
     "official_submission": false,
     "active_owner_unchanged": true
+  },
+  "independent_r63": {
+    "run": "runs/20261211T1602Z-r63-wagner-cap-e2c9",
+    "status": "complete_unqualified",
+    "report": "runs/20261211T1602Z-r63-wagner-cap-e2c9/REPORT.md",
+    "profiles": 80,
+    "dp_transitions": 112293210,
+    "brute_checks": 81,
+    "model": "balanced symmetric prefix-blind fixed-cap XOR matching",
+    "explicit16byte_record_exclusions": {
+      "keygen_k_at_most": 64,
+      "sign_k_at_most": 32
+    },
+    "full_candidate": false,
+    "official_submission": false,
+    "active_owner_unchanged": true
   }
 }
