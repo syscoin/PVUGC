@@ -1,7 +1,0 @@
-{
-  "status": "active",
-  "sourceHead": "75cd4b779759989cca541e3af022f4ecafae2c1b",
-  "upstream": "b3956c5fa87ab51439159519848e8a3c5785edff",
-  "phase": "promoted baseline image codec transfer",
-  "plan": "Inspect accepted 25348-byte image and pending 2760 contenders; test lossless codec improvement on latest source; preserve proof gaps and supported checker blockers."
-}

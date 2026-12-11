@@ -1,8 +1,0 @@
-'YukonPreflight.original_minimum_in_this_layout' does not depend on any axioms
-'YukonPreflight.fixed_counter_minimum_if_matching_relaxes_to_8' does not depend on any axioms
-'YukonPreflight.pairCount_balance' depends on axioms: [propext, Quot.sound]
-'YukonPreflight.bundled_2761_wire' does not depend on any axioms
-'YukonPreflight.bundled_budget_model' does not depend on any axioms
-'YukonPreflight.tuned_budget_model' does not depend on any axioms
-'YukonPreflight.refusal_ratio_compare' does not depend on any axioms
-'YukonPreflight.nominal_2761_pair_headroom' does not depend on any axioms

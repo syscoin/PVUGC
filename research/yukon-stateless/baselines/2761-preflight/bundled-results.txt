@@ -1,8 +1,0 @@
-candidate words 3910937940789031133845710224538559 old 3930526883419144316374457391066171 accepted 0.9946085010316182 old_nohit 1.9073297605143295e-06 new_at_old_cap 2.0367197447583303e-06 mean_tries 47582.52918816196 ideal_refusal_tail_cap_21 2.3222023241618674e-48
-no feasible points 64
-passes heuristic (1367264, 128, 15, 12820, 626850, 1.9066447418669025e-06, 5015.63720703125) ordered: residual cycles,K,b,n,C,fail,ideal mean pairs
-passes heuristic (7682144, 256, 16, 12880, 626950, 1.9070040464834934e-06, 2531.34765625) ordered: residual cycles,K,b,n,C,fail,ideal mean pairs
-passes heuristic (8347224, 512, 17, 12960, 627150, 1.9071686664260618e-06, 1281.4453125) ordered: residual cycles,K,b,n,C,fail,ideal mean pairs
-passes heuristic (4933944, 1024, 18, 13100, 627300, 1.9068795210263883e-06, 654.6401977539062) ordered: residual cycles,K,b,n,C,fail,ideal mean pairs
-no feasible points 2048
-passing grid rows 65 target 1.9073486328125e-06

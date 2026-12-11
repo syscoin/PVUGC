@@ -1,8 +1,0 @@
-{
-  "run_id": "research/yukon-stateless/runs/20261211T0557Z-r52-vm-codec-9a2f",
-  "source_head": "88b256ce2cbecdac3e0841a43e9bb54634f14440",
-  "baseline": "official #798 S2758 A25874",
-  "forecast": "#811 VM A19548, #812 A19536 unverified",
-  "phase": "independent VM payload/code-size screen; no duplicate R50 proof build",
-  "plan": "Extract exact #811 bytecode payload, reconstruct its token stream, compare alternate compact bit/byte coding with complete metadata and decoder budget; preserve unchanged keygen guest, all hash calls and exact oracle behavior. No submission absent full certificate. No source disclosure of active R50."
-}

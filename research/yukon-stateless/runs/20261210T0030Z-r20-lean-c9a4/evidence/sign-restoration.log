@@ -1,3 +1,0 @@
-progress: SignTrace.lean, elapsed=20.0s, cpu=8.8s, RSS=2225108KiB
-SignTrace.lean: exit=0, seconds=25.775
-maximum child RSS (KiB): 2638928

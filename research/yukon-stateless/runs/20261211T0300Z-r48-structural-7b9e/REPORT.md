@@ -1,3 +1,0 @@
-# R48 structural research status
-
-Verified record: #790, 2758 signature bytes, 37944 program bytes, 551600 cycles, score 185086284856. Read current RULES.md and scored receipts; #804 and #805 still pending. The 25-map exact transfer screen, 55,575 small capacity checks and mixed-depth/pair screens were executed. No complete feasible design or new official result. Detailed unfinished experiments are held in the conversation recovery archive in light of the competitive-disclosure concern. Its SHA256 is recorded in checkpoint.json; attempted private Library upload was denied. No private storage identifier or unpublished candidate detail is posted here. No Lean build, new heavy job, upstream upload, or checker change. Existing R42 active/R43 queued preserved.

@@ -1,7 +1,0 @@
-{
-  "ok": true,
-  "base_head": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
-  "candidate_source_tree_sha256": "341d3761e1cb521981eefb9d8d8c80e998f5c7f46b171b0075157523a60ad788",
-  "all_reconstructed_files_match_materialized_candidate": true,
-  "unchanged_files": 965
-}

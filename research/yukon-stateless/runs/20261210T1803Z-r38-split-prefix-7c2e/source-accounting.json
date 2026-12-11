@@ -1,8 +1,0 @@
-{
-  "regular_files": 975,
-  "policy_entries": 986,
-  "source_bytes": 15364123,
-  "overlay_files": 14,
-  "all_baseline_mode_regular": true,
-  "status": "API tree metadata and blob pin check only; source-policy script not yet run."
-}

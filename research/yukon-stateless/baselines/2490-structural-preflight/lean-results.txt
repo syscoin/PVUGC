@@ -1,6 +1,0 @@
-'Asym.min_bytes_in_model' does not depend on any axioms
-'Asym.raw_count' does not depend on any axioms
-'Asym.same_sum_same_list' depends on axioms: [propext, Quot.sound]
-'Asym.paired_disclosure_screen_arithmetic' does not depend on any axioms
-'Asym.balanced_guard_band' does not depend on any axioms
-'Asym.independent_label_necessary_model' does not depend on any axioms

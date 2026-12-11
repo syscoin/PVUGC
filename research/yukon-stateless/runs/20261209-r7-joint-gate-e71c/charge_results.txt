@@ -1,9 +1,0 @@
-mass multiplier 1 min suffix at 86 fields 3392
-mass multiplier 2 min suffix at 86 fields 3343
-mass multiplier 4 min suffix at 86 fields 3251
-mass multiplier 16 min suffix at 86 fields 2984
-mass multiplier 256 min suffix at 86 fields 2507
-mass multiplier 4096 min suffix at 86 fields 2102
-mass multiplier 65536 min suffix at 86 fields 1767
-budget 2049 minimum integer multiplier 6200 log2 12.5980525001616 lower test 2050 at threshold 2049
-budget 1686 minimum integer multiplier 133463 log2 17.02608031286598 lower test 1690 at threshold 1686

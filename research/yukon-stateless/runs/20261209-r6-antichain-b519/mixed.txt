@@ -1,8 +1,0 @@
-mixed coefficient crosschecks 1008
-top-save1 trials 114906 relaxed passing min 0 best (17163311979489706964097516015300, 2, 1, 20, 1, 1, 48, 22, 21, 399) log2 upper 103.75909891598536 reference bits 111.35260872374648 minimum bits 105.1634672529219 upper best ref pass False
-top-save2 trials 103986 relaxed passing min 0 best (833252973551822168373622676475, 2, 1, 19, 1, 1, 50, 21, 20, 399) log2 upper 99.39466931248884 reference bits 111.35260872374648 minimum bits 105.1634672529219 upper best ref pass False
-top-save3 trials 93627 relaxed passing min 0 best (44689358100991769412061511952, 2, 1, 18, 1, 1, 53, 20, 19, 399) log2 upper 95.17391797946749 reference bits 111.35260872374648 minimum bits 105.1634672529219 upper best ref pass False
-lower-save1 trials 130056 relaxed passing min 32 best (94838003736117648015179482906200, 2, 1, 19, 1, 1, 444, 21, 20, 444) log2 upper 106.22523623707474 reference bits 111.59894110750129 minimum bits 105.1634672529219 upper best ref pass False
-lower-save2 trials 116387 relaxed passing min 0 best (3711052320108951444072240635460, 2, 1, 18, 1, 1, 444, 20, 19, 444) log2 upper 101.54967118757267 reference bits 111.59894110750129 minimum bits 105.1634672529219 upper best ref pass False
-lower-save3 trials 103382 relaxed passing min 0 best (137446382226257460891564467980, 2, 1, 17, 1, 1, 444, 19, 18, 444) log2 upper 96.7947836854092 reference bits 111.59894110750129 minimum bits 105.1634672529219 upper best ref pass False
-top-no-save trials 126397 relaxed passing min 282 best (324226509273848118157913722842939, 2, 1, 21, 1, 1, 46, 23, 22, 399) log2 upper 107.99870108910916 reference bits 111.35260872374648 minimum bits 105.1634672529219 upper best ref pass False

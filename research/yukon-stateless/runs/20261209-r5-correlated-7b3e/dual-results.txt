@@ -1,8 +1,0 @@
-grid 512 4096 lambda 0..24/8 scale 4294967296 entries 475
-r2 central comparison bound 79.5871735685505 (not same guard alphabet as r2)
-costed max entropy exponent upper 129.9375
-dual max 2 upper exponent 126.25 n 32 v 317 wire 2463 params [(15, 7, 20, 38), (15, 7, 20, 39)] strictly below 127 True
-dual max 3 upper exponent 130.578125 n 34 v 317 wire 2495 params [(7, 6, 20, 18), (9, 7, 20, 24), (15, 7, 20, 34)] strictly below 127 False
-dual max 4 upper exponent 129.09375 n 34 v 317 wire 2495 params [(6, 6, 20, 17), (6, 7, 20, 18), (9, 7, 20, 24), (9, 7, 20, 24)] strictly below 127 False
-dual max 5 upper exponent 127.5625 n 34 v 317 wire 2495 params [(5, 7, 20, 17), (6, 6, 20, 17), (6, 7, 20, 19), (6, 7, 20, 19), (6, 7, 20, 19)] strictly below 127 False
-dual max 6 upper exponent 125.953125 n 34 v 317 wire 2495 params [(4, 6, 20, 14), (4, 7, 20, 15), (5, 7, 20, 17), (5, 7, 20, 17), (5, 7, 20, 17), (5, 7, 20, 17)] strictly below 127 True
