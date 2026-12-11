@@ -2866,5 +2866,28 @@
     "qualification": false,
     "next": "joint width/depth topology and disclosure primitive; use exact q2 transfer as one filter only",
     "report": "runs/20261211T0801Z-r54-owner-transfer-a6f2/REPORT.md"
+  },
+  "independent_r55_width_floor": {
+    "run": "runs/20261211T0858Z-r55-width-screen-8d21/",
+    "status": "completed_scoped_negative",
+    "promoted": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+    "verified": {
+      "pr": 804,
+      "S": 2758,
+      "A": 20140,
+      "C": 551600,
+      "score": 185086267052
+    },
+    "profiles": 42,
+    "exact_reference_comparisons": 6,
+    "nonmerging_round_deletion_ratio": [
+      166.95548359922776,
+      151.70169777016557,
+      119.75817176294396
+    ],
+    "scope": "iid q2 direct coverage for unchanged books/arities; coupling lower bound for deterministic owner graph, not full security proof",
+    "qualification": false,
+    "report": "runs/20261211T0858Z-r55-width-screen-8d21/REPORT.md",
+    "next": "Change local books/depth/position charging, use nonmerging floor first; do not duplicate R50."
   }
 }
