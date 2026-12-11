@@ -1,0 +1,156 @@
+{
+  "kind": "FINAL_SOURCE_PARTITION_NOT_PROOF_RESULT",
+  "total_Lean_modules": 988,
+  "common_modules": 774,
+  "guest_seed_modules": 97,
+  "native_modules": 107,
+  "additional_modules": [
+    {
+      "module": "ShrincsGolfCandidate.Match.SearchP6",
+      "bytes": 4526,
+      "sha256": "8332b61efd8aff7dc0d8a9c8a2b43306cca29617dd0734a1179b6707d9ca17ff",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.SearchP5",
+        "ShrincsGolfCandidate.Match.TopP"
+      ],
+      "already_genuine_guest_v4": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.KgDec",
+      "bytes": 28758,
+      "sha256": "c07074c40968f2b946909f553e278330a1b695596a1835d7f7746c8cf44ec1b4",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.IfaceSign",
+        "ShrincsGolfCandidate.Match.Machine.VmSafe"
+      ],
+      "already_genuine_guest_v4": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.RodInit",
+      "bytes": 4874,
+      "sha256": "af71a7b0768889dfdb6d72307f05b4412cea7c8f8eecf70969875b2948099d38",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.KgDec"
+      ],
+      "already_genuine_guest_v4": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.SrAll",
+      "bytes": 639,
+      "sha256": "66427d7cff8b22578c0c56470a2e099f3f93112ef5df6621c5071515ae890fa4",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.SrTopEnd"
+      ],
+      "already_genuine_guest_v4": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.KeygenTree",
+      "bytes": 114482,
+      "sha256": "e3373c9c553ec4d59ec3997f10a54ae929d8e7111b4cbf99dc894ea157df0e97",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.ImgKeygen",
+        "ShrincsGolfCandidate.Match.Machine.FoldImg",
+        "ShrincsGolfCandidate.Match.Machine.TreeLeafFieldPrf",
+        "ShrincsGolfCandidate.Match.Machine.TreeAllRun",
+        "ShrincsGolfCandidate.Match.Machine.SrAll"
+      ],
+      "already_genuine_guest_v4": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.KeygenTop",
+      "bytes": 10651,
+      "sha256": "fa178cf380b98a6d018981030636402fdd9144580f5ed6917ffb853011ed7756",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.RodInit",
+        "ShrincsGolfCandidate.Match.Machine.KeygenTree",
+        "ShrincsGolfCandidate.Match.Machine.Hash",
+        "ShrincsGolfCandidate.Match.TopP"
+      ],
+      "already_genuine_guest_v4": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.Machine.SignTop",
+      "bytes": 19055,
+      "sha256": "6270401d06516ffa73ebaa03ccee74918e9654d16835c0180351f59afeecaac7",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.Machine.SignBoot",
+        "ShrincsGolfCandidate.Match.Machine.SignTopInit",
+        "ShrincsGolfCandidate.Match.TopP"
+      ],
+      "already_genuine_guest_v4": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.SkelSolution",
+      "bytes": 10745,
+      "sha256": "8645f0eccb09104ed5014b3675f13d6491264b9081544c80ebe73ab2fc052464",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.SearchP6",
+        "ShrincsGolfCandidate.Match.BudCount",
+        "ShrincsGolfCandidate.Match.SkelTop",
+        "ShrincsGolfCandidate.Match.Machine.VerifyTopStart",
+        "ShrincsGolfCandidate.Match.Machine.PathSlots",
+        "ShrincsGolfCandidate.Match.Machine.Unpack",
+        "ShrincsGolfCandidate.Match.Machine.HtVerRun",
+        "ShrincsGolfCandidate.Match.Machine.Iface",
+        "ShrincsGolfCandidate.Match.Machine.KeygenTop",
+        "ShrincsGolfCandidate.Match.Machine.TreeAllAt",
+        "ShrincsGolfCandidate.Match.Machine.TreeAll",
+        "ShrincsGolfCandidate.Match.Machine.HtTreeU",
+        "ShrincsGolfCandidate.Match.Machine.HtSignAgain",
+        "ShrincsGolfCandidate.Match.Machine.SignTop",
+        "ShrincsGolfCandidate.Match.Machine.HtSignRest",
+        "ShrincsGolfCandidate.Match.Machine.HtSignGate",
+        "ShrincsGolfCandidate.Match.Machine.HtSignSib",
+        "ShrincsGolfCandidate.Match.Machine.HtSignCtr",
+        "ShrincsGolfCandidate.Match.Machine.HtSignKeep",
+        "ShrincsGolfCandidate.Match.Machine.HtSignTop3",
+        "ShrincsGolfCandidate.Match.Machine.FtsSign",
+        "ShrincsGolfCandidate.Match.Machine.FtsOwner2",
+        "ShrincsGolfCandidate.Match.Machine.SignPre0",
+        "ShrincsGolfCandidate.Match.Machine.UFts",
+        "ShrincsGolfCandidate.Match.Machine.Pack",
+        "ShrincsGolfCandidate.Match.Machine.SrAll"
+      ],
+      "already_genuine_guest_v4": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.R50Vm",
+      "bytes": 850945,
+      "sha256": "058591afaa77c9b84c99501f1a706bdd59b17eee1c1d80440b5ac0d8389597b3",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.M167_2832.Machine.Rv",
+        "ShrincsGolfCandidate.M167_2832.Machine.RvTactic",
+        "ShrincsGolfCandidate.Match.Machine.ImgSign",
+        "ShrincsGolfCandidate.Match.Machine.KeygenTop",
+        "ShrincsGolfCandidate.Match.Machine.VmSafe",
+        "ShrincsGolfCandidate.S2795.Machine.Base"
+      ],
+      "already_genuine_guest_v4": false
+    },
+    {
+      "module": "Solution",
+      "bytes": 2170,
+      "sha256": "29eae1a7c988e3162a410983fc03af7e4bd88ed9a344ff917f7335824a62ae6e",
+      "candidate_imports": [
+        "ShrincsGolfCandidate.Match.SkelSolution",
+        "ShrincsGolfCandidate.Match.Machine.USearch",
+        "ShrincsGolfCandidate.R50Vm"
+      ],
+      "already_genuine_guest_v4": false
+    }
+  ],
+  "remaining_final_build_targets": [
+    "ShrincsGolfCandidate.Match.SearchP6",
+    "ShrincsGolfCandidate.Match.Machine.KeygenTop",
+    "ShrincsGolfCandidate.Match.Machine.SignTop",
+    "ShrincsGolfCandidate.Match.SkelSolution",
+    "ShrincsGolfCandidate.R50Vm",
+    "Solution"
+  ],
+  "additional_guest_seed_targets": [
+    "ShrincsGolfCandidate.Match.Machine.KgDec",
+    "ShrincsGolfCandidate.Match.Machine.RodInit",
+    "ShrincsGolfCandidate.Match.Machine.SrAll",
+    "ShrincsGolfCandidate.Match.Machine.KeygenTree"
+  ]
+}
