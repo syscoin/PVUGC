@@ -1,0 +1,14 @@
+{
+  "source_head": "18eb66a3a78619a44bdbd2ff50659accd1e5d2a3",
+  "contract": "9b239789fd90ddce6308da8ccabe72149211d764",
+  "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+  "baseline": {
+    "pr": 815,
+    "S": 2758,
+    "A": 19030,
+    "C": 551600,
+    "score": 185086265942
+  },
+  "phase": "active",
+  "plan": "Extend R65 exact direct-coverage transfer to q=3..6 using grouped inclusion-exclusion for both depth4 rounds (largest sibling impossible at q<=6), middle and last; compare q2 against R65, do not claim adaptive security. No new heavy proof jobs. Preserve #820."
+}
