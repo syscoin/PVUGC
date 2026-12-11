@@ -1,5 +1,5 @@
 {
-  "phase": "screen",
+  "phase": "completed_negative_screen",
   "head": "91469142fe276b267188753ae2a0d449b961e58f",
   "baseline": {
     "S": 2758,
@@ -8,5 +8,9 @@
   },
   "activeR50": "preserve; no duplicate build",
   "plan": "Exact two-round correlated rank-block conditional survival kernels; balanced class partitions, permutation and entropy cost; compare independent original and deleted-round nonmerging model. Reject unless meaningful and digest entropy feasible.",
-  "seed": 571109
+  "seed": 571109,
+  "profiles": 2048,
+  "next": "Screen seed-cover disclosure primitive with exact multi-union coverage; keep R50 qualification separate.",
+  "report": "runs/20261211T1058Z-r57-correlated-ranks-b9d2/REPORT.md",
+  "no_qualification": true
 }
