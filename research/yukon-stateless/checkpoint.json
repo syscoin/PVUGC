@@ -2507,5 +2507,24 @@
     "results": "runs/20261211T0459Z-r51-native-factor-4b8e/results.json",
     "report": "runs/20261211T0459Z-r51-native-factor-4b8e/REPORT.md",
     "next": "Do not pursue literal factoring or raw-word LZ for large savings. Prioritize R50's material candidate. If a fallback is needed, assemble a direct semantic engine under complete 701-byte allowance (or improve codec); demand exact differential traces and universal simulation before certification."
+  },
+  "r52_independent_vm_codec": {
+    "run": "runs/20261211T0557Z-r52-vm-codec-9a2f",
+    "status": "completed_scoped_negative_screen",
+    "source": "8cfcc364f88f48cf296e447fc328f3b68f4e3e50",
+    "official_verified": {
+      "S": 2758,
+      "A": 25397,
+      "C": 551600,
+      "score": 185086272309,
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/801#issuecomment-7611627080"
+    },
+    "distance_profiles": 34,
+    "tuple_profiles": 306,
+    "exact_uops": 941,
+    "best_gross_delta": 6,
+    "net_win_established": false,
+    "qualified": false,
+    "next": "cold-function-only sign VM or native specialization, exact per-call worst-case cycle bounds and full bridging costs; leave R50 active"
   }
 }

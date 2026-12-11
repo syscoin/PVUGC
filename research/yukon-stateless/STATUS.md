@@ -1,5 +1,9 @@
 # Current research status
 
+## R52 — exact peer VM codec screen (completed, negative)
+
+Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 still promoted at observation. Pending #811/#812 introduce a peer VM, not our gain. Exact 941-uop baseline decode and 34 distance-code + 306 tuple/delta profiles round-trip. Best distance variant saves only six gross payload bytes, no net engine win; alternate tuple codec loses 424 bytes before decoder. No new qualified result or upload. R50 ownership preserved; R42/R43 still in checker. [Report](runs/20261211T0557Z-r52-vm-codec-9a2f/REPORT.md).
+
 ## R50 — active exact-program qualification
 
 Material qualification remains active. Every native arithmetic, memory and control block, dynamic fetch and writeback frame passed. The complete native Huffman symbol loop and scoped-reader composition passed. The original keygen startup decoder now has an every-access proof, and its repeated-chain counter loop passed. Three bounded Word-model chunks passed; the guarded full-image variant needs a recursion-depth adjustment, with no memory failure. Full native boot, whole keygen access invariant, composed Solution and official verification remain unfinished. The pinned development component replay remains a component resource result, not contest acceptance. #798 remains the verified floor S2758/A25874 at the last live check. No duplicate qualification job or new upload was launched. [Plan](runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md).
