@@ -1,0 +1,12 @@
+{
+  "status": "active",
+  "head": "f655e4b06d961c6bf09167e9d565c7c50382a6b1",
+  "contract": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+  "verified": {
+    "pr": 787,
+    "S": 2759,
+    "A": 22109
+  },
+  "partition": "Independent source composition screen on pending #800, port R42 data/proof delta while preserving #800 relocation and attribution; no new heavy build unless qualified or selected.",
+  "next": "Compare exact changed paths and use three-way nonoverlap merge or explicit conflict report; check current jobs."
+}
