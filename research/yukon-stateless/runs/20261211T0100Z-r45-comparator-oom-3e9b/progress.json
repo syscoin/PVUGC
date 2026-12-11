@@ -1,0 +1,12 @@
+{
+  "status": "active",
+  "source_head": "f030cb527d3109e671b95eec6ad09b54cc3f9b40",
+  "verified": {
+    "pr": 790,
+    "contract": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+    "S": 2758,
+    "A": 37944,
+    "score": 185086284856
+  },
+  "plan": "Diagnose exact #792 rejection from official artifact; inspect accepted proof and R44 dependency difference; devise memory-reduction experiment without checker changes. Preserve active jobs."
+}
