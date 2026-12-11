@@ -8,6 +8,20 @@
     "score": 185086266244
   },
   "candidate": "R50 ae01; active owner retains final normalization repair",
-  "phase": "active",
-  "plan": "Exact independent matched-sibling feasibility: cap-based pair and multiway bounds; all-message failure and Jensen screens; no duplicate compiler or upload. Preserve actual arithmetic and its limitations."
+  "phase": "complete_unqualified",
+  "plan": "Exact independent matched-sibling feasibility: cap-based pair and multiway bounds; all-message failure and Jensen screens; no duplicate compiler or upload. Preserve actual arithmetic and its limitations.",
+  "result": {
+    "top_tree_fixed_caps_max_extra_raw_bits": 14,
+    "initial_transitions": 5204,
+    "occupancy_transitions": 3389,
+    "exact_small_cases": 48,
+    "exhaustive_assignments": 7450,
+    "mixed_length_cases": 300,
+    "tuple_checks": 80,
+    "multiway_keygen_k_le_7_excluded": true,
+    "multiway_sign_k_le_6_excluded": true,
+    "whole_certificate": false,
+    "official_submission": false
+  },
+  "next": "Lower-tree root-judge offered-pair bounds accounting for retries and repeated domains; investigate many-list authenticated matching with acyclic decoding. R50 owner retains final normalization repair."
 }
