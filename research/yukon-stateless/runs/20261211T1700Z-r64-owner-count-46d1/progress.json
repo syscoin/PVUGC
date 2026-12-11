@@ -1,7 +1,32 @@
 {
-  "phase": "active",
+  "phase": "complete",
   "observed_head": "4d12e077e5605cbeef488dd2b5462593316135e0",
   "contract": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
-  "submitted": "PR820, benchmark in progress, no receipt",
-  "plan": "Derive exact steady-middle class transition for width 8 vs 9; evaluate coverage-conditioned joint next-owner distributions using exact weighted 47-word book and q=2..6; distinguish local conditionals from full security. No new qualification or duplicate upload."
+  "verified": {
+    "pr": 813,
+    "S": 2758,
+    "A": 19332,
+    "score": 185086266244
+  },
+  "submitted": {
+    "pr": 820,
+    "S": 2758,
+    "A": 19300,
+    "score": 185086266212,
+    "run": 48821545734,
+    "official_acceptance": false,
+    "benchmark_status": "in_progress"
+  },
+  "research": {
+    "class_checks": 6144,
+    "brute_checks": 68,
+    "computed_profiles": 250,
+    "implicit_zero_profiles": 160,
+    "ratio_q6": 19.475678,
+    "source_blob": "6c759e6bbd6ed030f20eea02338c7cc4dbe548ec",
+    "result_sha256": "2cc8a8656164f80cfeeb481c88a0bc36509adb746416352f481c738650075aa3",
+    "scope": "middle only, iid uniform initial owners, unchanged middle books, no Lean or new qualifying size"
+  },
+  "next": "extend transfer to two early depth4 rounds and terminal guard, then evaluate a genuinely changed joint book and verifier budget; follow official PR820 receipt",
+  "active_job_owned": false
 }
