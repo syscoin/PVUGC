@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T06:41:00Z",
+  "updated_at": "2026-12-11T06:58:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T06:41:00Z"
+    "heartbeat_utc": "2026-12-11T06:58:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -70,7 +70,7 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
       "run": 48715158710,
       "status": "official_benchmark_failed",
-      "reason_inspection": "active"
+      "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     }
   },
   "artifacts": {
@@ -132,11 +132,11 @@
     "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Continue private R50 exact native boot, handler composition and original every-access memory invariant. Reuse completed component checks; profile pinned export/kernel replay memory. R51's completed independent negative screen is preserved."
+    "next_cursor": "Finish frozen VM1 normalizer/boot and generic full-keygen transport; preserve exact proofs. The isolated new VM2 material engine passed actual boot, 12796 instruction cases and one full keygen comparison; qualify it in a separate source identity before any full-candidate build. Original guest safety closure is common to both."
   },
   "current_proof": {
     "id": "R50",
-    "status": "full_instruction_simulation_and_all_book_facts_passed_boot_composition_active",
+    "status": "vm1_native_boot_components_passed_vm2_material_experiment_empirically_passed",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
