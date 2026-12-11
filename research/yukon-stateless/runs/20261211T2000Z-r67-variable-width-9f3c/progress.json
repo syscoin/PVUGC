@@ -1,0 +1,13 @@
+{
+  "status": "active",
+  "baseline": "69d7717e670c7dda688472f9ea8709ff713849e5",
+  "contract": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+  "promoted_claim": {
+    "S": 2758,
+    "A": 19030,
+    "C": 551600
+  },
+  "existing_PR": 820,
+  "plan": "Derive variable-width owner transition using exact 2-adic valuations, verify finite transition law for both widths and radix choices, screen selective width schedules for direct q2 coverage; retain only provisional owner-round refund proxy, no security/cost claim. Check q2 against R65/R66. No new expensive proof or duplicate submission.",
+  "next": "Read actual signing-budget model; execute deterministic exact screen; publish results."
+}
