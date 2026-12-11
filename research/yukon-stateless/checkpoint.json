@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T05:12:06Z",
+  "updated_at": "2026-12-11T05:21:31Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T05:12:06Z"
+    "heartbeat_utc": "2026-12-11T05:21:31Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -27,41 +27,43 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
-    "promoted_source": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+    "contract_commit": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+    "promoted_source": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "verified": {
-      "pr": 795,
+      "pr": 798,
       "S": 2758,
-      "A": 34256,
+      "A": 25874,
       "C": 551600,
-      "score": 185086281168,
-      "contractCommit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
-      "promoted": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299",
-      "verified": true
+      "score": 185086272786,
+      "contract": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+      "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
     },
     "pending": [
       {
-        "pr": 806,
+        "pr": 811,
         "S": 2758,
-        "A": 19972,
+        "A": 19548,
+        "C": 551600,
+        "verified": false
+      },
+      {
+        "pr": 809,
+        "S": 2758,
+        "A": 19816,
+        "C": 551600,
         "verified": false
       },
       {
         "pr": 804,
         "S": 2758,
         "A": 20140,
-        "verified": false
-      },
-      {
-        "pr": 805,
-        "S": 2758,
-        "A": 21245,
+        "C": 551600,
         "verified": false
       }
     ],
-    "verified_source": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
-    "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
+    "verified_source": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d"
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
@@ -94,12 +96,11 @@
     "Constructed non-reconvergent fixed-root forest wire/cost model and exact 192-profile/6384-row conditional coverage screen with 6 exhaustive small cross-checks. Optimistic exponent upper bound 107.375 over scanned family; independent digest-gate repair contradicts completeness in this model."
   ],
   "unresolved": [
-    "Two-disclosure coverage in the 2490 construction; authenticated route diversity and its full accounting",
-    "Actual bounded pair-bundle implementation and universal cycle proof",
-    "Matched-tree pair-availability and completeness proof",
-    "Refusal/selection analysis and signing exponential moment",
-    "Strong unforgeability of joint pair/counter transcript",
-    "A structurally different composition reaching at most 2499 bytes"
+    "Exact native boot and interpreter composition",
+    "Every-access original keygen footprint for every input/oracle",
+    "Whole exact-source Solution and allowed-axiom audit",
+    "Source policy and official isolated verification",
+    "Live verified record comparison immediately before authorized publication"
   ],
   "next_step": {
     "kind": "material_candidate_qualification",
@@ -123,7 +124,7 @@
     "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Continue private R50 exact native executable proof and every-access memory invariant. R51 owns an independent native factoring feasibility partition; preserve its work."
+    "next_cursor": "Continue private R50 exact native boot, handler composition and original every-access memory invariant. Reuse completed component checks; profile pinned export/kernel replay memory. R51's completed independent negative screen is preserved."
   },
   "current_proof": {
     "id": "R50",
@@ -2369,8 +2370,8 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T05:12:06Z",
-    "progress": "Material candidate proof work remains active. Initial native image/blocks and reusable execution transport passed. A strengthened original stack routine now proves every intermediate access avoids the reserved range under an explicit separation premise. The decoder, expanded native handlers and reusable access-trace recorder are being checked. Full executable composition and certificate are not complete.",
+    "heartbeat_utc": "2026-12-11T05:21:31Z",
+    "progress": "Scoped component checks have passed for the expanded exact native blocks, executable query/cost transport, complete intermediate-access recorder and relocation/bridges, and exact decoder/record reconstruction. Full boot execution, all original keygen accesses, full executable composition, complete Solution and official acceptance remain outstanding. Pinned component export/kernel-replay memory diagnostic is being prepared.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone1.zip",
       "sha256": "fa9a0ca0fb924acc61388a87657afdcedeb73394b0919cb7ef8de2d7aabd39a4",
@@ -2407,7 +2408,53 @@
       "cycle_margin": "modeled universal 2^36-cycle limit only; not proved signing compression margin",
       "new_research_scope": "Exact integer coefficient/DP screen, six brute crosschecks, no Lean or cryptographic signer."
     },
-    "latest_qualification_run": "runs/20261210T1803Z-r38-split-prefix-7c2e/"
+    "latest_qualification_run": "runs/20261210T1803Z-r38-split-prefix-7c2e/",
+    "upstream_before_r50": {
+      "repository": "Layr-Labs/shrincs.golf",
+      "contract_commit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
+      "promoted_source": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+      "verified": {
+        "pr": 795,
+        "S": 2758,
+        "A": 34256,
+        "C": 551600,
+        "score": 185086281168,
+        "contractCommit": "24e77b6a8c8e81f315b1183253c5d0d998fe7a51",
+        "promoted": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/795#issuecomment-7608631299",
+        "verified": true
+      },
+      "pending": [
+        {
+          "pr": 806,
+          "S": 2758,
+          "A": 19972,
+          "verified": false
+        },
+        {
+          "pr": 804,
+          "S": 2758,
+          "A": 20140,
+          "verified": false
+        },
+        {
+          "pr": 805,
+          "S": 2758,
+          "A": 21245,
+          "verified": false
+        }
+      ],
+      "verified_source": "6e85429c77fc58b12afc03c12d70e11ebd15906f",
+      "pinned_local_trusted_checkout": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2"
+    },
+    "unresolved_before_r50": [
+      "Two-disclosure coverage in the 2490 construction; authenticated route diversity and its full accounting",
+      "Actual bounded pair-bundle implementation and universal cycle proof",
+      "Matched-tree pair-availability and completeness proof",
+      "Refusal/selection analysis and signing exponential moment",
+      "Strong unforgeability of joint pair/counter transcript",
+      "A structurally different composition reaching at most 2499 bytes"
+    ]
   },
   "r51": {
     "run": "runs/20261211T0459Z-r51-native-factor-4b8e/",
