@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:37:13Z",
+  "updated_at": "2026-12-11T09:47:50Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T09:37:13Z"
+    "heartbeat_utc": "2026-12-11T09:47:50Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -2386,8 +2386,8 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T09:37:13Z",
-    "progress": "The original guest batch finished with 112/128 objects and two expected stale proof-literal failures. Its failed receipt is preserved. The three reviewed proof-only repairs were adopted and the 986-module coherent guest-source audit passed. VM2 batch02 has five new genuine passes, including its cycle-budget inequality and repaired memory normalization. Public CI has 87 validated new modules plus 150 recovered modules ready, zero blocked and 537 remaining. Frozen S2758/A19300 remains unchanged and unqualified.",
+    "heartbeat_utc": "2026-12-11T09:47:50Z",
+    "progress": "The frozen S2758/A19300 candidate remains in exact qualification. VM2 batch02 completed22 of25 requested modules, bringing the genuine VM2 component total to32. Its one failed proof has a prepared API repair; two dependents are held. Three validated hosted deltas contain108 new common modules plus150 seed modules, with516 remaining. No full Solution certificate or official submission is claimed.",
     "private_checkpoint": {
       "filename": "yukon-r50-private-milestone8.zip",
       "bytes": 62599573,
@@ -2765,8 +2765,22 @@
       ],
       "cycle_gate_seconds": 91.886,
       "normalizer_memory_v2_seconds": 11.563,
-      "full_certificate": false
-    }
+      "full_certificate": false,
+      "passed": 22,
+      "requested": 25,
+      "remaining": "repaired VmOperandMerge; held VmOrdinary and VmSimulation"
+    },
+    "vm2_component_passes": 32,
+    "public_common_checkpoint": {
+      "run_id": 48750398977,
+      "workflow_commit": "ff3563d3fddf2fe77517b14acccb3917fb824921",
+      "delta_modules": 108,
+      "seed_modules": 150,
+      "remaining_modules": 516,
+      "latest_validated_artifact": 16507785219,
+      "stage03_sha256": "b6afe95fca92b086dfb48cc6559d9852ee62e4ade0afa37313d0daeea9d89bd9"
+    },
+    "live_frontier_checked_utc": "2026-12-11T09:45:00Z"
   },
   "historical_active_fields_before_r50": {
     "run_id": "runs/20261211T0401Z-r49-joint-screen-f3c2",

@@ -18,7 +18,7 @@ Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 
 
 ## R50 — active exact-program qualification
 
-The original guest batch finished with 112/128 objects and two expected stale proof-literal failures. Its failed receipt is preserved. The three reviewed proof-only repairs were adopted and the 986-module coherent guest-source audit passed. VM2 batch02 has five new genuine passes, including its cycle-budget inequality and repaired memory normalization. Public CI has 87 validated new modules plus 150 recovered modules ready, zero blocked and 537 remaining. Frozen S2758/A19300 remains unchanged and unqualified. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-0937.md).
+The frozen S2758/A19300 candidate remains in exact qualification. VM2 batch02 completed22 of25 requested modules, bringing the genuine VM2 component total to32. Its one failed proof has a prepared API repair; two dependents are held. Three validated hosted deltas contain108 new common modules plus150 seed modules, with516 remaining. No full Solution certificate or official submission is claimed. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-0947.md).
 
 ## R51 — independent native program fallback (scoped screen complete)
 
@@ -318,4 +318,5 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## Independent R24 — keygen stream screen and portability triage
 
 [Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
+
 
