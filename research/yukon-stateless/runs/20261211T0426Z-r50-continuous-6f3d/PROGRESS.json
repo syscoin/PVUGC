@@ -2,17 +2,18 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T06:01:15Z",
+  "heartbeat_utc": "2026-12-11T06:13:22Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
-    "pr": 798,
+    "pr": 801,
     "S": 2758,
-    "A": 25874,
+    "A": 25397,
     "C": 551600,
-    "score": 185086272786,
-    "contract": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
+    "score": 185086272309,
+    "contract": "69e7f41ab6783f8652f5e55beb71a74029c9ccf2",
     "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/798#issuecomment-7609525163"
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/801#issuecomment-7611627080",
+    "promotion_status": "officially_scored_open_not_yet_promoted"
   },
   "private_recovery": {
     "r49_sha256": "21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8",
@@ -31,11 +32,11 @@
   "progress": {
     "trusted_core": "passed",
     "experimental_execution": "passed independent full-program checks; not official verification",
-    "component_Lean": "all native arithmetic/memory/control blocks, fetch/writeback frame, complete native Huffman symbol loop and scoped-reader composition passed",
+    "component_Lean": "all32 ordinary instruction cases and exact HASH handler passed; native header/setup/advance/decoded-byte composition passed",
     "whole_candidate": "not qualified",
-    "existing_R42": "in progress at last check",
-    "concurrency": "R51 negative screens preserved; R52 independent codec plan preserved",
-    "memory_footprint": "original keygen decoder full two-loop footprint and repeated-chain counter loop passed; complete keygen closure remains",
+    "existing_R42": "unchanged isolated verifier in progress at06:05UTC",
+    "concurrency": "R51/R52 independent completed screens preserved; one compiler owner",
+    "memory_footprint": "complete chain routine and five-query PRF loop passed every-access proofs; whole keygen closure remains",
     "comparator": {
       "status": "passed",
       "scope": "development component closure only; not isolated full comparison",
@@ -49,6 +50,6 @@
       "full_solution": false,
       "official_acceptance": false
     },
-    "resource_repair": "bounded Word-model smoke passed; guarded full-image smoke stopped on recursion depth only, bounded retry pending"
+    "resource_repair": "per-book guarded smoke passed7.006s; first58-chunk complete stream passed49.064s/min7935MiB; remaining2 streams checking"
   }
 }
