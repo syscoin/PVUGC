@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "research_batch_checkpointed_official_820_verification_pending_overtaken",
+  "phase": "r66_full_q2_q6_screen_complete_820_pending_overtaken",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -31,30 +31,19 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "promoted_source": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
+    "promoted_source": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
     "verified": {
-      "pr": 814,
+      "pr": 815,
       "S": 2758,
-      "A": 19034,
+      "A": 19030,
       "C": 551600,
-      "score": 185086265946,
-      "source_commit": "0a9864b32493ce82bd78d3eec5886964abd279f7",
-      "promoted": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/814#issuecomment-7628799878",
+      "score": 185086265942,
+      "source_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
+      "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/815#issuecomment-7631236104",
       "promotion_status": "officially_accepted_and_promoted"
     },
     "pending": [
-      {
-        "pr": 815,
-        "S": 2758,
-        "A": 19030,
-        "C": 551600,
-        "source": "9b239789fd90ddce6308da8ccabe72149211d764",
-        "dispatch_comment": 7619592935,
-        "verified": false,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:02:34Z"
-      },
       {
         "pr": 816,
         "S": 2758,
@@ -89,18 +78,6 @@
         "observed_at": "2026-12-11T16:02:34Z"
       },
       {
-        "pr": 819,
-        "S": 2758,
-        "A": 19160,
-        "C": 551600,
-        "source": "a2d38fe9596f25e208c3c20edb2d631927f4fdf6",
-        "dispatch_comment": 7624999321,
-        "run_id": 48811587258,
-        "verified": false,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:02:34Z"
-      },
-      {
         "pr": 820,
         "S": 2758,
         "A": 19300,
@@ -129,9 +106,18 @@
         "source": "fda52899970d3b41cd135207090efda75c9f58fd",
         "run_id": 48840894818,
         "observation": "dispatch_only_no_accepting_receipt"
+      },
+      {
+        "pr": 823,
+        "S": 2758,
+        "A": 18882,
+        "score": 185086265794,
+        "verified": false,
+        "run_id": 48852571491,
+        "observation": "dispatch_only"
       }
     ],
-    "verified_source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+    "verified_source": "9b239789fd90ddce6308da8ccabe72149211d764",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -139,7 +125,7 @@
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     },
-    "accepted_submission_commit": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+    "accepted_submission_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
     "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
     "last_live_master_read": "2026-12-11T16:25:52Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
@@ -277,7 +263,7 @@
       "observation_note": "Existing lowest verified813 unchanged; PR820 added by actual normal publication and direct PR/comment/run reads. Earlier814–819 entries remain forecasts."
     },
     "latest_official820_observation": {
-      "master": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
+      "master": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
       "run": 48821545734,
       "head": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
       "status": "in_progress",
@@ -286,7 +272,7 @@
         7626675955
       ],
       "official_acceptance": false,
-      "scope": "R65 fresh read; #814 verified and promoted, #820 overtaken by 266 bytes."
+      "scope": "R66 fresh read; overtaken by 270 bytes."
     },
     "previous_verified_before_r65": {
       "pr": 813,
@@ -298,6 +284,55 @@
       "promoted": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
       "promotion_status": "officially_accepted_and_promoted"
+    },
+    "previous_verified_before_r66": {
+      "pr": 814,
+      "S": 2758,
+      "A": 19034,
+      "C": 551600,
+      "score": 185086265946,
+      "source_commit": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+      "promoted": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/814#issuecomment-7628799878",
+      "promotion_status": "officially_accepted_and_promoted"
+    },
+    "latest_open_entry_scan_r66": {
+      "date": "2026-12-11",
+      "master": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+      "verified": {
+        "pr": 815,
+        "S": 2758,
+        "A": 19030,
+        "C": 551600,
+        "score": 185086265942,
+        "source_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
+        "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/815#issuecomment-7631236104",
+        "promotion_status": "officially_accepted_and_promoted"
+      },
+      "open_entry_numbers": [
+        823,
+        822,
+        821,
+        820,
+        818,
+        817,
+        816,
+        756,
+        51
+      ],
+      "other_scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "lowest_pending": {
+        "pr": 822,
+        "A": 18630,
+        "S": 2758
+      },
+      "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28"
     }
   },
   "artifacts": {
@@ -493,8 +528,8 @@
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
   "next_step": {
-    "kind": "structural_research_and_existing_submission_receipt",
-    "action": "Preserve immutable #820 and follow receipt. Extend R65 transfer to q3..6, then compare full adaptive proof bill and actual costs; no new marginal qualification.",
+    "kind": "variable_width_structural_screen",
+    "action": "Derive variable-modulus class transition and compare partial width schedules by exact direct q2-q6 penalty per signing work refunded; maintain #820 and inspect official receipt. No new expensive marginal qualification.",
     "restartable": true,
     "requires_live_process": false
   },
@@ -6411,5 +6446,92 @@
     ],
     "next": "q3..6 early/terminal extension; no duplicate expensive qualification",
     "scope": "iid two-disclosure direct coverage; not full-game security or executable improvement"
+  },
+  "r66_full_q2_q6": {
+    "path": "research/yukon-stateless/runs/20261211T1858Z-r66-full-multidisclosure-4e91/",
+    "source_blob": "45b46ce9f27fcc1cedbb6111bfc0c07e88999a3e",
+    "groups": 9400,
+    "ops": 57912474,
+    "brute_checks": 40,
+    "q2_checks": 90,
+    "profiles": 30,
+    "ratios": [
+      {
+        "16": {
+          "bits": 2.5905846058131488,
+          "ratio": 6.023427295568666
+        },
+        "32": {
+          "bits": 2.5679169610021404,
+          "ratio": 5.929526736223117
+        },
+        "64": {
+          "bits": 2.5388959755243263,
+          "ratio": 5.811441153444429
+        },
+        "q": 2
+      },
+      {
+        "16": {
+          "bits": 3.581123753138911,
+          "ratio": 11.968112637270659
+        },
+        "32": {
+          "bits": 3.523580868630745,
+          "ratio": 11.500150756755483
+        },
+        "64": {
+          "bits": 3.4927372080607597,
+          "ratio": 11.256896332867132
+        },
+        "q": 3
+      },
+      {
+        "16": {
+          "bits": 4.348008926460807,
+          "ratio": 20.364844968472017
+        },
+        "32": {
+          "bits": 4.270855905232793,
+          "ratio": 19.304374519903313
+        },
+        "64": {
+          "bits": 4.245440826285744,
+          "ratio": 18.96727904402296
+        },
+        "q": 4
+      },
+      {
+        "16": {
+          "bits": 4.988734797235566,
+          "ratio": 31.751102821316447
+        },
+        "32": {
+          "bits": 4.899878298873091,
+          "ratio": 29.8545371899379
+        },
+        "64": {
+          "bits": 4.881554606403824,
+          "ratio": 29.477752084095634
+        },
+        "q": 5
+      },
+      {
+        "16": {
+          "bits": 5.545069727621694,
+          "ratio": 46.690907602958575
+        },
+        "32": {
+          "bits": 5.449592136754518,
+          "ratio": 43.70093181155277
+        },
+        "64": {
+          "bits": 5.438729140642636,
+          "ratio": 43.3731145903941
+        },
+        "q": 6
+      }
+    ],
+    "qualification": "diagnostic only"
   }
 }

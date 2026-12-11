@@ -1,5 +1,9 @@
 # Current research status
 
+## R66 — full q2–q6 direct coverage (completed, unqualified)
+
+#815 verified/promoted S2758/A19030/C551600, score185086265942. #820 A19300 remains pending, 270 bytes behind; #822 A18630 dispatch-only. 9400 grouped terms, 57912474 coefficient transitions, 40 tiny-book exhaustive checks and 90 exact R65 prefix comparisons. All 30 full profiles complete; q6 half-width penalty 5.439–5.545 bits (range across routes; see report). No smaller candidate, certificate or submission. Next screen partial-width schedules and actual refund. [Report](runs/20261211T1858Z-r66-full-multidisclosure-4e91/REPORT.md).
+
 ## R65 — complete direct q2 transfer for half-width owners (unqualified)
 
 #814 is now verified and promoted S2758/A19034/C551600, score185086265946; #820 is 266 bytes behind, still in official benchmark. #822 claims A18630, dispatch-only. R65 computes both early rounds, 12 middle rounds and terminal guard with exact weighted pairs: 491520 transition checks and two stationary q2 cross-checks against R64. At halved initial U=8/16/32 and W256, direct two-disclosure mean increases 6.0234/5.9295/5.8114 times versus U=16/32/64 and W512. No full security proof or new candidate. Preserve #820 and extend early/terminal transfer to q3..6; no duplicate jobs. [Report](runs/20261211T1806Z-r65-budget-frontier-3f27/REPORT.md).

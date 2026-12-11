@@ -1,14 +1,29 @@
 {
+  "phase": "complete_unqualified",
   "source_head": "18eb66a3a78619a44bdbd2ff50659accd1e5d2a3",
-  "contract": "9b239789fd90ddce6308da8ccabe72149211d764",
-  "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
-  "baseline": {
+  "verified": {
     "pr": 815,
     "S": 2758,
     "A": 19030,
     "C": 551600,
-    "score": 185086265942
+    "score": 185086265942,
+    "source_commit": "9b239789fd90ddce6308da8ccabe72149211d764",
+    "promoted": "d4410b69c1f1482c6cde299a48c1a4e113e2f682",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/815#issuecomment-7631236104",
+    "promotion_status": "officially_accepted_and_promoted"
   },
-  "phase": "active",
-  "plan": "Extend R65 exact direct-coverage transfer to q=3..6 using grouped inclusion-exclusion for both depth4 rounds (largest sibling impossible at q<=6), middle and last; compare q2 against R65, do not claim adaptive security. No new heavy proof jobs. Preserve #820."
+  "source_commit": "899fdfa62b2f9ea16bbdeca4bf79ec018433eeae",
+  "result_commit": "abbaea76c5ba31a3cf2e1c3f1dfc8187ace0249f",
+  "groups": 9400,
+  "ops": 57912474,
+  "brute_checks": 40,
+  "q2_checks": 90,
+  "profiles": 30,
+  "remaining": {
+    "kind": "variable_width_structural_screen",
+    "action": "Derive variable-modulus class transition and compare partial width schedules by exact direct q2-q6 penalty per signing work refunded; maintain #820 and inspect official receipt. No new expensive marginal qualification.",
+    "restartable": true,
+    "requires_live_process": false
+  },
+  "official820": "pending"
 }
