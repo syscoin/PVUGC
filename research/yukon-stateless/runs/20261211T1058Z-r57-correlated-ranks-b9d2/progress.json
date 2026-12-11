@@ -1,0 +1,12 @@
+{
+  "phase": "screen",
+  "head": "91469142fe276b267188753ae2a0d449b961e58f",
+  "baseline": {
+    "S": 2758,
+    "A": 19816,
+    "pr": 809
+  },
+  "activeR50": "preserve; no duplicate build",
+  "plan": "Exact two-round correlated rank-block conditional survival kernels; balanced class partitions, permutation and entropy cost; compare independent original and deleted-round nonmerging model. Reject unless meaningful and digest entropy feasible.",
+  "seed": 571109
+}
