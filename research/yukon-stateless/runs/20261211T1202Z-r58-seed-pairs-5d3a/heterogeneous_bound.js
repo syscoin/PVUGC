@@ -1,0 +1,7 @@
+function run(){
+function conv(a,b){let c=Array(a.length+b.length-1).fill(0n);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)c[i+j]+=a[i]*b[j];return c}
+function balanced(n,b){let c=[1n];for(let i=0;i<n;i++)c=conv(c,Array(1+Math.floor(b/n)+(i<b%n?1:0)).fill(1n));return c}
+let rows=[];for(const [l,L,W,V,skip0] of [[0,21,54,444,"3904133796984096631450854097079323"],[1,22,43,400,"3329878497838854655930207939266466"],[2,21,54,444,"3904133796984096631450854097079323"],[3,22,43,399,"3269656894528854493300944412468903"]]){let skip=BigInt(skip0),B=L*(W-1),c=balanced(L-2,B),bound=0n,at=0;for(let j=0;j<=V;j++)if(c[j]>bound){bound=c[j];at=j}let union=bound*BigInt(Math.floor(L/2));rows.push({l,B,at,bound:bound.toString(),union:union.toString(),skip:skip.toString(),log2BoundVsSkip:Math.log2(Number(bound))-Math.log2(Number(skip)),log2UnionVsSkip:Math.log2(Number(union))-Math.log2(Number(skip)),excludes:union<skip})}
+let checks=0;for(let a=0;a<12;a++)for(let b=a;b<12;b++){let x=conv(Array(a+1).fill(1n),Array(b+1).fill(1n)),y=balanced(2,a+b);if(x.some((z,i)=>z>y[i]))throw Error("balance");checks++}
+return {rows,checks}}
+if(typeof module!=="undefined")module.exports=run;if(typeof require!=="undefined"&&require.main===module)console.log(JSON.stringify(run(),null,2));
