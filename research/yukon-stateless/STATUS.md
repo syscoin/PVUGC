@@ -1,5 +1,9 @@
 # Current research status
 
+## R65 — complete direct q2 transfer for half-width owners (unqualified)
+
+#814 is now verified and promoted S2758/A19034/C551600, score185086265946; #820 is 266 bytes behind, still in official benchmark. #822 claims A18630, dispatch-only. R65 computes both early rounds, 12 middle rounds and terminal guard with exact weighted pairs: 491520 transition checks and two stationary q2 cross-checks against R64. At halved initial U=8/16/32 and W256, direct two-disclosure mean increases 6.0234/5.9295/5.8114 times versus U=16/32/64 and W512. No full security proof or new candidate. Preserve #820 and extend early/terminal transfer to q3..6; no duplicate jobs. [Report](runs/20261211T1806Z-r65-budget-frontier-3f27/REPORT.md).
+
 ## R64 — exact coverage-conditioned middle-owner transfer (completed, unqualified)
 
 #813 remains promoted and verified S2758/A19332, score185086266244. PR820 A19300 remains submitted, benchmark step in progress; #814–#819 dispatch-only at this read. 6144 exact owner/leaf checks, 68 tiny exhaustive cross-checks, 250 weighted-book joint kernels and 160 implicit zero profiles. Stationary 12-middle-round direct coverage for width256 vs512 rises 4.59x at q2 and 19.48x at q6; this is not the full conditioned security bill. No candidate change, Lean run or upload. [Report](runs/20261211T1700Z-r64-owner-count-46d1/REPORT.md).
