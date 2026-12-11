@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:13:00Z",
+  "updated_at": "2026-12-11T07:20:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T07:13:00Z"
+    "heartbeat_utc": "2026-12-11T07:20:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -85,12 +85,13 @@
     "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
-    "scope": "Current R50 experimental source",
+    "scope": "Distinct frozen VM1 proof closure and separate exact VM2 experimental candidate",
     "independent_full_program_differential": "passed on ordinary and degenerate oracle cases",
-    "exact_native_component_Lean": "passed",
-    "generic_simulation_component_Lean": "complete actual-instruction simulation passed, with initial relation and original safe trace premises",
+    "exact_native_component_Lean": "VM1 full native boot/runtime passed; changed VM2 proof port checking",
+    "generic_simulation_component_Lean": "VM1 full native simulation and boot relation passed; original guest safe-trace/full certificate remain separate",
     "whole_certificate": false,
-    "official_acceptance": false
+    "official_acceptance": false,
+    "fresh_kernel_component_replay": "passed for complete VM1 component closure, not full Solution or official isolation"
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -132,17 +133,18 @@
     "partition": "R50 exact material program implementation and universal simulation proof; structural screens retained",
     "active_owner": "/root",
     "status": "active",
-    "next_cursor": "Finish frozen VM1 normalizer/boot and generic full-keygen transport; preserve exact proofs. The isolated new VM2 material engine passed actual boot, 12796 instruction cases and one full keygen comparison; qualify it in a separate source identity before any full-candidate build. Original guest safety closure is common to both."
+    "next_cursor": "Finish isolated VM2 proof port and original guest129-module early safety/trace gate; then compile complete original security/sign/verify closure, final source bundle and Solution. Use the explicitA19300 composition, source-bound audit/policy receipts, live comparison and protected official CLI workflow."
   },
   "current_proof": {
     "id": "R50",
-    "status": "vm1_native_boot_components_passed_vm2_material_experiment_empirically_passed",
+    "status": "vm1_complete_boot_simulation_and_fresh_kernel_replay_passed_vm2_exact_port_checking",
     "pinned_trusted_core_build": "passed",
     "component_allowed_axiom_audits": "passed for completed components",
     "fullSolution": false,
     "finalAxiomAudit": false,
     "officialSubmission": false,
-    "officialAcceptance": false
+    "officialAcceptance": false,
+    "initial_relation": "VM1 complete native boot passed; VM2 bound707246 drafted and checking"
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -2381,26 +2383,28 @@
       "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T07:13:00Z",
-    "progress": "VM1's complete native boot and official initial-state image link passed with only allowed axioms; boot covers every secret key within706237 steps/cycles. Its complete proof closure is now undergoing genuine exporter/fresh-kernel memory profiling. VM2's exact199-word engine saves508 keygen bytes versus pristine#809; boot,12796 instruction cases and a full394241-query keygen comparison passed empirically. Explicit selected composition is VM2keygen3346 + our existing fold8 signer10912 + verifier5042 = A19300 at S2758, own516bytes total (508keygen+8fold). VM2 exact proofs and full S/V/security/Solution closure remain pending; no new upload or accepted result.",
+    "heartbeat_utc": "2026-12-11T07:20:00Z",
+    "progress": "VM1 complete native boot, exact normalization, full instruction simulation, generic transport and official initial-state links passed. Its full95-module component closure also passed the pinned exporter, permitted-axiom walk and fresh-kernel replay (438.440s; replay peak1918400KiB; export peak5031752KiB). VM2's516-byte own reduction composition is explicitly pinned: keygen3346/sign10912/verify5042, S2758/A19300; exact VM2 proofs are now checking in an isolated context. Source-only final integration passed unchanged policy (989regular files,1000entries,17034606bytes); this is not a full Solution result. Full guest safety/sign/verify/security closure, final bundle/Solution and final axiom audit remain pending. No new hosted full-candidate job or upload.",
     "private_checkpoint": {
-      "filename": "yukon-r50-private-milestone4.zip",
-      "sha256": "d147153b3aeb28cbb1f7bd655e528c76484cedee20e611ce4453bff0d10403b4",
-      "bytes": 30895703,
+      "filename": "yukon-r50-private-milestone5.zip",
+      "sha256": "26ac0597569ff7db9c938225294f78d18d6e79b1cd54f86e268712c6ac159f72",
+      "bytes": 42717999,
       "saved": true,
-      "matching_compiled_components": 118,
+      "matching_compiled_components": 125,
       "whole_certificate": false
     },
     "component_memory_diagnostic": {
       "status": "passed",
-      "scope": "development component closure only; not isolated full comparison",
-      "audited_declarations": 108,
-      "components": 13,
-      "export_bytes": 30629152,
-      "export_sha256": "65c8bdb2bf9650651525c15d767b79b91e7cdc66e2779b1cbf5f528aacfa2516",
-      "export_peak_rss_kib": 3347328,
-      "replay_peak_rss_kib": 1984612,
-      "replay_seconds": 20.089,
+      "scope": "development complete VM1 boot/simulation/transport/image-link closure only; not full Solution comparison or official isolation",
+      "research_modules": 95,
+      "pinned_imported_objects": 105,
+      "audited_roots": 9,
+      "export_bytes": 66125823,
+      "export_sha256": "a0851fa79ad48a47aee7c6b9e032931186e42c21437a3d4cb4f774e95ac5ef13",
+      "export_seconds": 112.388,
+      "export_peak_rss_kib": 5031752,
+      "replay_peak_rss_kib": 1918400,
+      "replay_seconds": 438.44,
       "full_solution": false,
       "official_acceptance": false
     },
@@ -2440,6 +2444,25 @@
       "full_solution": false,
       "submitted": false,
       "official_acceptance": false
+    },
+    "trusted_source_refresh": {
+      "all_37_trusted_files_match": true,
+      "all_18_non_submission_root_entries_match": true,
+      "pinned_local": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+      "compared": [
+        "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+        "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+        "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+        "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0"
+      ],
+      "observed_utc": "2026-12-11T07:20:00Z"
+    },
+    "draft_source_policy": {
+      "status": "passed_for_draft_snapshot_only",
+      "regular_files": 989,
+      "entries": 1000,
+      "source_bytes": 17034606,
+      "full_solution": false
     }
   },
   "historical_active_fields_before_r50": {
