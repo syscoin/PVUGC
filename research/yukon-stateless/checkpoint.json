@@ -3131,5 +3131,28 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126"
     },
     "next": "change disclosure primitive; correlated ranks with explicit digest map; retain R50 active qualification"
+  },
+  "independent_r57": {
+    "run": "runs/20261211T1058Z-r57-correlated-ranks-b9d2",
+    "phase": "completed_negative_screen",
+    "profiles": 2048,
+    "seed": 571109,
+    "reference14": -120.51424966726677,
+    "best": -120.51318381576978,
+    "extra_rank_bits": 7.92481250360578,
+    "verified": {
+      "pr": 809,
+      "S": 2758,
+      "A": 19816,
+      "score": 185086266728
+    },
+    "pending814": {
+      "pr": 814,
+      "S": 2758,
+      "A": 19034,
+      "verified": false,
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/814#issuecomment-7617389451"
+    },
+    "next": "Screen seed-cover disclosure primitive with exact multi-union coverage; keep R50 qualification separate."
   }
 }
