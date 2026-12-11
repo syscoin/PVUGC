@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "complete_scoped_negative",
   "observed_head": "ffc927d158b7487662c7ec9edc5f6316fc27e42a",
   "contract": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
   "baseline": {
@@ -9,5 +9,21 @@
     "pr": 813
   },
   "candidate": "R50 unchanged; independent canonical omission screen",
-  "plan": "Derive exact geometric retry and completeness constraints for conditioning on full reconstructed hash-output prefix; compare existing search slack and security-selection charge. No duplicate proof job. Publish bounded arithmetic and next experiment."
+  "plan": "Derive exact geometric retry and completeness constraints for conditioning on full reconstructed hash-output prefix; compare existing search slack and security-selection charge. No duplicate proof job. Publish bounded arithmetic and next experiment.",
+  "report": "REPORT.md",
+  "results": "results.json",
+  "toy_checks": 280,
+  "qualified": false,
+  "new_submission": false,
+  "common_ci": {
+    "run": 48750398977,
+    "status": "success",
+    "adoption_verified": false
+  },
+  "native_ci": {
+    "run": 48790572671,
+    "status": "success",
+    "adoption_verified": false
+  },
+  "next": "Authenticated matched-sibling multiway matching; preserve R50 exact final qualification ownership."
 }
