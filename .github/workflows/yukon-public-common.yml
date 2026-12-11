@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: yukon-public809-common-${{ github.ref }}
@@ -77,6 +78,13 @@ jobs:
           python3 -m py_compile "$PACKAGE/run_public_common.py"
           test "$(git -C "$PROJECT" rev-parse HEAD)" = 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
           git -C "$PROJECT" diff --exit-code HEAD
+      - name: Read retired run status in a trusted metadata-only step
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 "$PACKAGE/read_retired_run.py" --evidence "$EVIDENCE"
       - name: Verify retirement and authentic public source-compatible seeds
         id: prepare
         shell: bash
@@ -1008,6 +1016,7 @@ jobs:
             evidence/seed-normal-lake-validation.json
             evidence/seed-normal-lake-validation.log
             evidence/r43-terminal-observation.json
+            evidence/r43-status-read-receipt.json
             evidence/public-source-policy.json
             evidence/public-source-policy.log
             evidence/seed-chunk-verification.json

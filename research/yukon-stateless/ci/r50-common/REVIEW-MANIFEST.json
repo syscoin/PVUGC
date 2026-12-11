@@ -1,19 +1,19 @@
 {
-  "status": "PATH_REPAIR_REVIEW_READY_NO_RETRY_BY_PREPARER",
+  "status": "METADATA_RATE_LIMIT_FIX_ROOT_REVIEWED_READY_TO_PUBLISH",
   "package_destination": "research/yukon-stateless/ci/r50-common",
   "workflow_destination": ".github/workflows/yukon-public-common.yml",
   "branch": "ci/yukon-r42-verify-20261210",
-  "expected_branch_head": "8ee4aa8c301f68995f35181553389af482ee4f39",
+  "expected_branch_head": "4ee16fd3a0e24c07241d207c72d18645778b1946",
   "files": [
     {
       "path": "run_public_common.py",
-      "bytes": 20312,
-      "sha256": "7dd5d223c545e929081a2a200715173a6be8d8c3a06db8a69a53dfc606098886"
+      "bytes": 20789,
+      "sha256": "d1fde5092720a9ede2b147fe703ce004eb716457a533fc7d50c5bcc0238d0bc7"
     },
     {
       "path": "yukon-public-common.yml",
-      "bytes": 49307,
-      "sha256": "d6f13bae7c5d40a26abf63fb0fb2da4dc7ceca937b091b315d4354be4b5f4e8d"
+      "bytes": 49636,
+      "sha256": "3169d0c736aea10eb170f80b65b1c734d54bf0421fbe26749e8c79f312edc3e7"
     },
     {
       "path": "CLOSURE-809.json",
@@ -42,8 +42,8 @@
     },
     {
       "path": "PREBUILD-PLAN.md",
-      "bytes": 8296,
-      "sha256": "b488e69b3651ee9a0c53bbaa646ca1735c1ddb44d1baf124e51dd333479264e4"
+      "bytes": 8763,
+      "sha256": "00d0bebd269d7bbddcf4a8f9a83134953245eaf8bc1a1f550e2c4a50602e6e3d"
     },
     {
       "path": "SEED-CHUNKS.json",
@@ -59,11 +59,15 @@
       "path": "THIRD_PARTY_NOTICES.md",
       "bytes": 895,
       "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    },
+    {
+      "path": "read_retired_run.py",
+      "bytes": 2221,
+      "sha256": "f14cb0a8775de8565317a97019f6c23c10c91e65ad14dc2bb2aa72904de66313"
     }
   ],
   "chunk_manifest_pending": false,
   "private_engine_included": false,
-  "credential_required": false,
   "dispatched": false,
   "detached_seed_chunks": 117,
   "chunk_content_independently_reverified": true,
@@ -71,5 +75,10 @@
   "source_headers_unchanged": true,
   "seed_archive_unchanged": true,
   "first_workflow_run": 48745526491,
-  "first_workflow_conclusion": "failure_before_candidate_evaluation"
+  "first_workflow_conclusion": "failure_before_candidate_evaluation",
+  "latest_workflow_run": 48746214863,
+  "latest_workflow_conclusion": "failure_on_unauthenticated_status_read_before_candidate_evaluation",
+  "actual_public_source_policy_passed": true,
+  "user_credential_required": false,
+  "automatic_github_token_metadata_only": true
 }

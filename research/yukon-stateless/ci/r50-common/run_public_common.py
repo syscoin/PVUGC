@@ -6,7 +6,7 @@ the exact public809 source, and authentic compatible seed artifacts. Candidate
 compiler processes receive a small explicit environment with no credentials.
 """
 from pathlib import Path,PurePosixPath
-import argparse,fcntl,hashlib,io,json,os,shutil,signal,subprocess,tarfile,time,urllib.request
+import argparse,fcntl,hashlib,io,json,os,shutil,signal,subprocess,tarfile,time
 import zstandard
 
 PUBLIC='54398711633e6cc4ed9c821c6c32f5474100f076'
@@ -165,10 +165,17 @@ if args.operation=='prepare':
         exit_code=policy.returncode,public_source_commit=PUBLIC,
         checker_sha256=sha(Q/'verifier/check_submission.py'),log_sha256=sha(policy_log)),indent=2)+'\n')
     assert policy.returncode==0,'The unchanged source policy rejected public809'
-    # Public normal API read only. Full mode refuses any still-live R43 run.
-    with urllib.request.urlopen(R43,timeout=30) as response:r43=json.load(response)
-    (E/'r43-terminal-observation.json').write_text(json.dumps(r43,indent=2)+'\n')
-    if args.mode=='full624':assert r43.get('status')=='completed','R43 is still live; do not duplicate its proof work'
+    # A prior metadata-only step reads the public API with its automatic
+    # read-only Actions token. This compiler process receives only public JSON.
+    observation=E/'r43-terminal-observation.json'
+    r43=json.loads(observation.read_text())
+    status_receipt=json.loads((E/'r43-status-read-receipt.json').read_text())
+    assert r43['id']==status_receipt['run_id']==48669512933
+    assert r43['head_sha']==status_receipt['head_sha']=='4bc43f08829af82402b110fe9a36d5bb163cc9e2'
+    assert r43['repository']['full_name']=='syscoin/PVUGC'
+    assert status_receipt['observation_sha256']==sha(observation)
+    assert -5 <= time.time()-status_receipt['observed_epoch'] <= 1200,'Stale retirement observation'
+    assert r43.get('status')=='completed','R43 is still live; do not duplicate its proof work'
     reconstruct_seed()
     seed=json.loads((P/'SEED-MANIFEST.json').read_text());members={r['path']:r for r in seed['members']}
     # Only source-exact public closure is installed; no native/VM2 modules.
@@ -296,7 +303,8 @@ else:
       manifest['archive_sha256']=sha(archive);manifest['archive_bytes']=archive.stat().st_size
     (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     for name in ['state.json','seed-normal-lake-validation.json','seed-normal-lake-validation.log',
-                 'r43-terminal-observation.json','public-source-policy.json','public-source-policy.log',
+                 'r43-terminal-observation.json','r43-status-read-receipt.json',
+                 'public-source-policy.json','public-source-policy.log',
                  'seed-chunk-verification.json','final-normal-lake-target.json','final-normal-lake-target.log']:
         if (E/name).is_file():shutil.copy2(E/name,out/name)
     print(json.dumps(dict(checkpoint=args.batch_id,new_modules=len(fresh),total_completed=len(state['completed']),directory=str(out))))
