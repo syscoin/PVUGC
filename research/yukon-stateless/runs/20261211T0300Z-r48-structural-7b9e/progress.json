@@ -1,0 +1,12 @@
+{
+  "phase": "active",
+  "baseline": {
+    "pr": 790,
+    "source": "77365c73668d2ae7288bb1b7112b69157738baad",
+    "S": 2758,
+    "A": 37944
+  },
+  "prior": "3f5b6e4ffea48f4fa4b011dad1ab843435900ffd",
+  "plan": "Structural coverage and resource screening; no stale marginal rebase. Preserve technical intermediate details in nonpublic recovery if available, public qualification only after gates.",
+  "qualified": false
+}
