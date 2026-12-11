@@ -26,7 +26,7 @@ Open #801 now officially verified S2758/A25397/C551600, score185086272309; #798 
 
 ## R50 — active exact-program qualification
 
-The frozen S2758/A19300/C551600 candidate remains516 own program bytes below accepted/promoted#809 (A19816):508 keygen bytes and8 native fold bytes. Native boot, conditional instruction/HASH/HALT simulation and four transport bridges genuinely passed. The noticed guest v3 finished with one real TreeLeafChain cost error; all three earlier JAL repairs, including SrFrameSG, passed. The exact three-file repair restores accepted809 caller accounting without changing any image or global bound; it is source-reviewed and uncompiled. A fresh101-module final bundle passed unchanged source policy at989 files/1000 entries, but predates that repair and has no complete certificate. Six strictly validated public CI deltas provide173 new modules plus150 seeds, with451 remaining; later artifacts are uploaded but unstaged. No upstream submission or official acceptance of this candidate. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1039.md).
+The frozen S2758/A19300/C551600 claim is still516 own program bytes below accepted/promoted#809:508 keygen plus8 fold bytes. The exact17-notice helper composition is adopted and all986 sources match. Normal guest v4 has genuinely passed the prior TreeLeafChain error in124seconds; full guest qualification remains running. VM2 ImageLink passed in97.504seconds. Fresh source60fae2ef passed unchanged policy at989 files/1000 entries, with no executable change. Pending#814 claims A19034,266 bytes below this candidate, but only its dispatch receipt is observed; it is a forecast and no rebase occurred. The complete Solution build, five-export kernel/axiom audit and official verification remain pending. [Checkpoint](runs/20261211T0426Z-r50-continuous-6f3d/MILESTONE-1104.md). The bounded25-variant public-input compression screen found at most91 gross bytes before engine/state/table costs and does not close the266-byte pending claim gap. Public CI now has224 strictly staged new modules plus150 seeds.
 
 ## R51 — independent native program fallback (scoped screen complete)
 
@@ -326,6 +326,7 @@ The first verified preservation commit was `4fa00e8542b9f37649b9db0da3e4171a2f4b
 ## Independent R24 — keygen stream screen and portability triage
 
 [Exact inverse source, executed checks and report](runs/20261210T0355Z-r24-independent-stream-8a32/REPORT.md). Accepted #732 250-byte raw keygen stream is minimal for all 4096 fixed-shift biases and 6552 screened mask/shift profiles (250 bytes minimum); no independent byte win. #745 pending tables identical; #746 pending one-byte-smaller signature changes roWords from word6, requiring re-encoding and new finite proof facts if accepted. The active current-base qualification remains authoritative; no duplicate Lean build or upstream submission.
+
 
 
 
