@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T06:58:00Z",
+  "updated_at": "2026-12-11T07:13:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T06:58:00Z"
+    "heartbeat_utc": "2026-12-11T07:13:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -2370,24 +2370,26 @@
     "status": "active",
     "plan": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/PLAN.md",
     "verified_floor": {
-      "pr": 801,
+      "pr": 800,
       "S": 2758,
-      "A": 25397,
+      "A": 25114,
       "C": 551600,
-      "score": 185086272309,
-      "contract": "69e7f41ab6783f8652f5e55beb71a74029c9ccf2",
-      "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/801#issuecomment-7611627080",
-      "promotion_status": "officially_scored_open_not_yet_promoted"
+      "score": 185086272026,
+      "contract": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+      "promoted": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/800#issuecomment-7612066814",
+      "promotion_status": "officially_accepted_and_promoted"
     },
     "private_archives_recovered": true,
-    "heartbeat_utc": "2026-12-11T06:13:22Z",
-    "progress": "Material qualification continues. All ordinary instruction cases and exact HASH handler passed end-to-end component checking. Native header/setup/reset/advance and complete single-byte decoding passed. The first complete guarded stream (58 bounded chunks) passed in49.064s with stable memory; the remaining streams are checking. The original full chain routine and five-query PRF loop passed every-access proofs. Full boot/normalizer, whole keygen access invariant, complete Solution and official verification remain outstanding. Fresh open-entry receipt confirms #801 S2758/A25397 as verified floor; #798 remains promoted.",
+    "heartbeat_utc": "2026-12-11T07:13:00Z",
+    "progress": "VM1's complete native boot and official initial-state image link passed with only allowed axioms; boot covers every secret key within706237 steps/cycles. Its complete proof closure is now undergoing genuine exporter/fresh-kernel memory profiling. VM2's exact199-word engine saves508 keygen bytes versus pristine#809; boot,12796 instruction cases and a full394241-query keygen comparison passed empirically. Explicit selected composition is VM2keygen3346 + our existing fold8 signer10912 + verifier5042 = A19300 at S2758, own516bytes total (508keygen+8fold). VM2 exact proofs and full S/V/security/Solution closure remain pending; no new upload or accepted result.",
     "private_checkpoint": {
-      "filename": "yukon-r50-private-milestone2.zip",
-      "sha256": "aff9a15a336ddcb438ccf64d70d47e1fbd6e820fb57719e6a4f27c584c82d478",
-      "bytes": 6912184,
-      "saved": true
+      "filename": "yukon-r50-private-milestone4.zip",
+      "sha256": "d147153b3aeb28cbb1f7bd655e528c76484cedee20e611ce4453bff0d10403b4",
+      "bytes": 30895703,
+      "saved": true,
+      "matching_compiled_components": 118,
+      "whole_certificate": false
     },
     "component_memory_diagnostic": {
       "status": "passed",
@@ -2415,12 +2417,29 @@
       "scope": "independent empirical keygen only; not full isolated verification"
     },
     "compiled_recovery": {
-      "filename": "component-cache-20261211T060037Z.tar.zst",
-      "sha256": "3c43a51ca29ff96e0445152715242ee00276131f59824e3e1fe69890cad7a113",
-      "bytes": 9993542,
-      "checked_modules": 35,
+      "filename": "component-cache-20261211T065630Z.tar.zst",
+      "sha256": "d9c2996928b5ec0bb721e0a9cbed4cd7d41d6481468807ee4813d68f2966d1ca",
+      "bytes": 20636995,
+      "checked_modules": 116,
       "saved": true,
       "whole_certificate": false
+    },
+    "selected_material_experiment": {
+      "S": 2758,
+      "A": 19300,
+      "C": 551600,
+      "keygen": 3346,
+      "sign": 10912,
+      "verify": 5042,
+      "score": 185086266212,
+      "own_keygen_saving": 508,
+      "own_fold_saving": 8,
+      "baseline_pr": 809,
+      "baseline_A": 19816,
+      "qualified": false,
+      "full_solution": false,
+      "submitted": false,
+      "official_acceptance": false
     }
   },
   "historical_active_fields_before_r50": {
