@@ -2,7 +2,7 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T04:27:59Z",
+  "heartbeat_utc": "2026-12-11T04:40:04Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
     "pr": 798,
@@ -27,5 +27,11 @@
   ],
   "new_expensive_jobs": [],
   "new_submission": false,
-  "next": "Continue recovered candidate and concrete qualification path; do not repeat completed exploratory ranges."
+  "next": "Continue recovered candidate and concrete qualification path; do not repeat completed exploratory ranges.",
+  "progress": {
+    "trusted_core": "passed genuine pinned Lake build",
+    "candidate_components": "in progress",
+    "construction_research": "in progress with broader coverage checks",
+    "qualification": "no full certificate or new acceptance"
+  }
 }
