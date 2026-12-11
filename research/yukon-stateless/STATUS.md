@@ -1,5 +1,9 @@
 # Current research status
 
+## R61 — canonical salt omission and packing screen (completed, negative)
+
+#813 verified/promoted S2758/A19332/C551600; #814/#815/#816 dispatch-only at read. R50 A19300 remains32 bytes ahead of verified813,516 own bytes vs #809. Common run48750398977 and native run48790572671 both completed successfully with artifacts listed; owner adoption and final exact Solution/audit remain separate. Independent exact salt screen:280 exhaustive ring/cap checks; fixed high prefix fails even single-message completeness, fixed low b>=2 fails simultaneous completeness under unchanged retry window/gate; striding preserves attempts but breaks inherited97-bit early-tail witness. Tightening all five carry remainder ranges yields only0.015824 bits. No new qualifying signature, no duplicate job or upstream upload. [Report](runs/20261211T1403Z-r61-omission-91e4/REPORT.md).
+
 ## Active R50 recovery facts — 2026-12-11 13:47 UTC
 
 Verified/promoted#813 remains S2758/A19332/C551600; pending#814/#815/#816 still have only dispatch comments. Selected sourceae01 retains A19300,32 bytes below the verified result and516 own bytes versus pristine#809. Exact VM2/guest/startup components and source policy have passed; full Solution/final audit/upload remain pending. Common602 modules are genuinely owner-adopted through23. The current native run's last parent-confirmed state is preparation passed and phase1-01 compiling; no additional proof result is inferred.
