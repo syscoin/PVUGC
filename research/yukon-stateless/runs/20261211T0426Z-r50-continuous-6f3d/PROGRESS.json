@@ -2,18 +2,18 @@
   "run_id": "20261211T0426Z-r50-continuous-6f3d",
   "status": "active",
   "owner": "/root",
-  "heartbeat_utc": "2026-12-11T06:29:00Z",
+  "heartbeat_utc": "2026-12-11T06:41:00Z",
   "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
   "verified_floor": {
-    "pr": 801,
+    "pr": 800,
     "S": 2758,
-    "A": 25397,
+    "A": 25114,
     "C": 551600,
-    "score": 185086272309,
-    "contract": "69e7f41ab6783f8652f5e55beb71a74029c9ccf2",
-    "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/801#issuecomment-7611627080",
-    "promotion_status": "officially_scored_open_not_yet_promoted"
+    "score": 185086272026,
+    "contract": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+    "promoted": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/800#issuecomment-7612066814",
+    "promotion_status": "promoted"
   },
   "private_recovery": {
     "r49_sha256": "21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8",
@@ -32,11 +32,11 @@
   "progress": {
     "trusted_core": "passed",
     "experimental_execution": "passed independent full-program checks; not official verification",
-    "component_Lean": "complete instruction simulation including HASH and termination passed; three bounded book facts, generic full-book native execution, actual initial memory, erasure and final entry passed",
+    "component_Lean": "complete instruction simulation and3bounded decoder facts passed; generic header+book+advance passed18.580s; native boot composition and initial memory gates in sequential compiler queue",
     "whole_candidate": "not qualified",
     "existing_R42": "unchanged isolated verifier in progress at06:05UTC",
     "concurrency": "R51/R52 independent completed screens preserved; one compiler owner",
-    "memory_footprint": "peer safety and exact interval/trace bridges passed with explicit public source attribution; compact fold adaptation and complete keygen closure active",
+    "memory_footprint": "compact original52-word fold safety adaptation genuinely passed normal Lake572.457s/min3191MiB, plus7allowed-axiom audits; whole keygen closure pending",
     "comparator": {
       "status": "passed",
       "scope": "development component closure only; not isolated full comparison",
@@ -50,12 +50,14 @@
       "full_solution": false,
       "official_acceptance": false
     },
-    "resource_repair": "all three exact books passed with stable memory; 94 exact-compatible prior modules validated by normal Lake; private recovery checkpoint contains 74 matching compiled component objects",
+    "resource_repair": "80genuinecomponent recovery cache saved/digest verified; exact normalizer first8/final2model probes passed5.038s; reader genericproof passed but6finite length gates hit recursiondepth and are explicitly repaired/unrechecked",
     "private_checkpoint": {
       "sha256": "78e9b6b56d49f4dd53145277731fe2ecb083e26d539ed3ca9d81769c79eac3e9",
       "bytes": 27490349,
       "matching_component_objects": 74,
       "whole_certificate": false
-    }
+    },
+    "live_forecast": "pending813claimsA19332 below current private unqualified candidate; do not treat pending asverified",
+    "cache_reuse": "94exactcompatibleoldmodules verified through normalLake; broader reuse inspection active"
   }
 }

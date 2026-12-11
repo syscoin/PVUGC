@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T06:29:00Z",
+  "updated_at": "2026-12-11T06:41:00Z",
   "run_id": "runs/20261211T0426Z-r50-continuous-6f3d",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
@@ -11,7 +11,7 @@
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
     "status": "active",
-    "heartbeat_utc": "2026-12-11T06:29:00Z"
+    "heartbeat_utc": "2026-12-11T06:41:00Z"
   },
   "target": {
     "genuinely_stateless": true,
@@ -28,30 +28,31 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "689205b4bf30ac5f4ef9f9bb65859d585c896dde",
-    "promoted_source": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "promoted_source": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
     "verified": {
-      "pr": 801,
+      "pr": 800,
       "S": 2758,
-      "A": 25397,
+      "A": 25114,
       "C": 551600,
-      "score": 185086272309,
-      "contract": "69e7f41ab6783f8652f5e55beb71a74029c9ccf2",
-      "promoted": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/801#issuecomment-7611627080",
-      "promotion_status": "officially_scored_open_not_yet_promoted"
+      "score": 185086272026,
+      "contract": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+      "promoted": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/800#issuecomment-7612066814",
+      "promotion_status": "promoted"
     },
     "pending": [
+      {
+        "pr": 813,
+        "S": 2758,
+        "A": 19332,
+        "C": 551600,
+        "verified": false,
+        "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
+      },
       {
         "pr": 812,
         "S": 2758,
         "A": 19536,
-        "C": 551600,
-        "verified": false
-      },
-      {
-        "pr": 811,
-        "S": 2758,
-        "A": 19548,
         "C": 551600,
         "verified": false
       },
@@ -63,8 +64,14 @@
         "verified": false
       }
     ],
-    "verified_source": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d"
+    "verified_source": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+    "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+    "peer811_failure": {
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
+      "run": 48715158710,
+      "status": "official_benchmark_failed",
+      "reason_inspection": "active"
+    }
   },
   "artifacts": {
     "archive": "research/yukon-stateless/baselines/Yukon-2761-preflight.zip",
