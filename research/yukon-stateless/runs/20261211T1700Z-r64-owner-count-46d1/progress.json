@@ -1,0 +1,7 @@
+{
+  "phase": "active",
+  "observed_head": "4d12e077e5605cbeef488dd2b5462593316135e0",
+  "contract": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+  "submitted": "PR820, benchmark in progress, no receipt",
+  "plan": "Derive exact steady-middle class transition for width 8 vs 9; evaluate coverage-conditioned joint next-owner distributions using exact weighted 47-word book and q=2..6; distinguish local conditionals from full security. No new qualification or duplicate upload."
+}
