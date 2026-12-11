@@ -1,0 +1,16 @@
+{
+  "run": "R69",
+  "status": "active",
+  "base": "27facf5770b0967438f4393c9fa26285a851bff3",
+  "contract": "fc39c908af1abcb191b30e38ada3f092def068c9",
+  "verified": {
+    "pr": 818,
+    "S": 2758,
+    "A": 18970,
+    "C": 551600,
+    "score": 185086265882
+  },
+  "candidate": "R68 conditional five-coordinate block",
+  "plan": "Derive exact routed coverage with last-leaf coupling, quantify entropy and support loss, evaluate balanced partition and biased assignments, compare q1..6 and retain only as conditional model. Check #820 without duplicate job.",
+  "next_checkpoint": "after exact coverage screen"
+}
