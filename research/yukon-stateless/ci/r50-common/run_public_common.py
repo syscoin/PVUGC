@@ -38,7 +38,10 @@ def assert_trusted():
     assert json.loads((Q/'lake-manifest.json').read_text())==manifest['dependencies']
     for row in manifest['dependencies']['packages']:
         assert row['type']=='git'
-        package=Q/'.lake/packages'/row['name']
+        # This pinned manifest prints one Lean identifier with quotation marks;
+        # Lake's directory for that package omits the identifier delimiters.
+        directory='riscv-zkvm' if row['name']=='«riscv-zkvm»' else row['name']
+        package=Q/'.lake/packages'/directory
         actual=subprocess.check_output(['git','rev-parse','HEAD'],cwd=package,text=True).strip()
         assert actual==row['rev'],('Dependency commit mismatch',row['name'])
         subprocess.run(['git','diff','--exit-code','HEAD'],cwd=package,check=True,

@@ -1,5 +1,5 @@
 {
-  "status": "REVIEW_READY_COMPLETE_DETACHED_CHUNKS_NO_REF_OR_JOB_CREATED",
+  "status": "PATH_REPAIR_REVIEW_READY_NO_RETRY_BY_PREPARER",
   "package_destination": "research/yukon-stateless/ci/r50-common",
   "workflow_destination": ".github/workflows/yukon-public-common.yml",
   "branch": "ci/yukon-r42-verify-20261210",
@@ -7,8 +7,8 @@
   "files": [
     {
       "path": "run_public_common.py",
-      "bytes": 20076,
-      "sha256": "10d5b5f5a4b11d879727b68d3b741c3c60ce31642ef5996bf8ab34f065468442"
+      "bytes": 20312,
+      "sha256": "7dd5d223c545e929081a2a200715173a6be8d8c3a06db8a69a53dfc606098886"
     },
     {
       "path": "yukon-public-common.yml",
@@ -69,5 +69,7 @@
   "chunk_content_independently_reverified": true,
   "redistribution_notices_pinned": true,
   "source_headers_unchanged": true,
-  "seed_archive_unchanged": true
+  "seed_archive_unchanged": true,
+  "first_workflow_run": 48745526491,
+  "first_workflow_conclusion": "failure_before_candidate_evaluation"
 }
