@@ -1,0 +1,13 @@
+{
+  "observed_head": "74b6f5002078360b763ba1eb1cbbb43af8116098",
+  "baseline": {
+    "pr": 813,
+    "S": 2758,
+    "A": 19332,
+    "C": 551600,
+    "score": 185086266244
+  },
+  "candidate": "R50 ae01; active owner retains final normalization repair",
+  "phase": "active",
+  "plan": "Exact independent matched-sibling feasibility: cap-based pair and multiway bounds; all-message failure and Jensen screens; no duplicate compiler or upload. Preserve actual arithmetic and its limitations."
+}
