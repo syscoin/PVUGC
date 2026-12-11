@@ -1,0 +1,88 @@
+{
+  "kind": "ACTUAL_QUALIFICATION_JOB_LOG_OBSERVATION_NOT_REPLACEMENT_FOR_ORIGINAL_QUALIFICATION_JSON",
+  "run": 48818565412,
+  "head": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+  "job": 150100851839,
+  "attempt": 1,
+  "claim": {
+    "S": 2758,
+    "C": 551600,
+    "A": 19300,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
+  "job_log": {
+    "bytes": 123378,
+    "sha256": "d04f0a686eb3d6d78956f255828a9d8cbbfb3bf73188562e276e1cf3eb37cb3d"
+  },
+  "artifact": {
+    "id": 16542700033,
+    "node_id": "MDg6QXJ0aWZhY3QxNjU0MjcwMDAzMw==",
+    "name": "final-qualification-48818565412-1",
+    "size_in_bytes": 121003409,
+    "url": "https://api.github.com/repos/syscoin/PVUGC/actions/artifacts/16542700033",
+    "archive_download_url": "https://api.github.com/repos/syscoin/PVUGC/actions/artifacts/16542700033/zip",
+    "expired": false,
+    "digest": "sha256:0439c06cda10e90864d73189c2d8d0d61c8c536a5abe88e88d2145947dbd900d",
+    "created_at": "2026-12-11T16:01:08Z",
+    "updated_at": "2026-12-11T16:01:08Z",
+    "expires_at": "2026-12-25T16:01:06Z",
+    "workflow_run": {
+      "id": 48818565412,
+      "repository_id": 1079938350,
+      "head_repository_id": 1079938350,
+      "head_branch": "ci/yukon-r42-verify-20261210",
+      "head_sha": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc"
+    }
+  },
+  "build_log_sha256": "65f4424f3991e43f7432dc64641b11ca547855ce086083bca6c3a14f4d892413",
+  "audit_log_sha256": "9e854e21c75636c20459407d8992f509f9ed1feebf07b1b52db122079dce4c29",
+  "declarations": [
+    {
+      "name": "ShrincsGolf.Challenge.submission",
+      "expected_type": "ShrincsGolf.Submission",
+      "exact_type_checked": true,
+      "axioms_checked": true,
+      "dependencies": []
+    },
+    {
+      "name": "ShrincsGolf.Challenge.signature_bytes",
+      "expected_type": "ShrincsGolf.Challenge.submission.sizes.signature = 2758",
+      "exact_type_checked": true,
+      "axioms_checked": true,
+      "dependencies": []
+    },
+    {
+      "name": "ShrincsGolf.Challenge.layout_offsets",
+      "expected_type": "ShrincsGolf.Challenge.submission.layout = { message := 48, secretKey := 0, publicKey := 32, signature := 80 }",
+      "exact_type_checked": true,
+      "axioms_checked": true,
+      "dependencies": []
+    },
+    {
+      "name": "ShrincsGolf.Challenge.algorithm_bytes",
+      "expected_type": "(ShrincsGolf.Challenge.submission.image .keygen).byteSize + (ShrincsGolf.Challenge.submission.image .sign).byteSize + (ShrincsGolf.Challenge.submission.image .verify).byteSize = 19300",
+      "exact_type_checked": true,
+      "axioms_checked": true,
+      "dependencies": []
+    },
+    {
+      "name": "ShrincsGolf.Challenge.certificate",
+      "expected_type": "ShrincsGolf.Certificate ShrincsGolf.Challenge.submission 551600",
+      "exact_type_checked": true,
+      "axioms_checked": true,
+      "dependencies": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "official_acceptance_observed": false
+}

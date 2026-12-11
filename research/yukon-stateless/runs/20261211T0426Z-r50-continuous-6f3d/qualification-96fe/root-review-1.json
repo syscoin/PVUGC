@@ -1,0 +1,19 @@
+{
+  "kind": "SOURCE_ONLY_PROJECTION_REPAIR_REVIEW_NOT_LEAN_PASS",
+  "oldSolutionSha256": "29eae1a7c988e3162a410983fc03af7e4bd88ed9a344ff917f7335824a62ae6e",
+  "newSolutionSha256": "91400719f9f1d3bb7b35b5c93f10578cd68eeca566916633ae85a704b9e228da",
+  "oldBytes": 2170,
+  "newBytes": 2260,
+  "exactExpectedReplacement": true,
+  "candidateSource": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "imagesChanged": false,
+  "claimChanged": false,
+  "proofObligationsChanged": false,
+  "recursionLimitIncreased": false,
+  "normalFullBuildStillRequired": true,
+  "allowedAxiomAuditStillRequired": true,
+  "actualRecomputedAggregate": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "sourceBytes": 17042364,
+  "regularFiles": 989,
+  "unchangedSourceRows": 988
+}
