@@ -1,0 +1,7 @@
+{
+  "run": "R90",
+  "parent": "6d0c5ba31bbfdf83edc3294832dbfaefbdce41f2",
+  "phase": "active",
+  "baseline": "832 S2757/A17130",
+  "plan": "Read current folded-leaf and carry acceptance definitions, exact budget screen for alternative fold/carry layouts; preserve scoped results, no submission without full proof."
+}
