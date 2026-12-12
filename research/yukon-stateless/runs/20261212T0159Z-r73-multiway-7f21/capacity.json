@@ -1,0 +1,566 @@
+{
+  "scanned": 9595215,
+  "profiles": [
+    {
+      "coords": 4,
+      "arity": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "merges": 4,
+      "routes": 16,
+      "best": {
+        "caps": [
+          8,
+          9,
+          9,
+          9
+        ],
+        "d": 16,
+        "n": 597,
+        "capacity": 9552,
+        "cost": 55
+      },
+      "bestRank": null,
+      "eligible": 0
+    },
+    {
+      "coords": 4,
+      "arity": [
+        2,
+        2,
+        3
+      ],
+      "merges": 3,
+      "routes": 12,
+      "best": {
+        "caps": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "d": 16,
+        "n": 633,
+        "capacity": 7596,
+        "cost": 55
+      },
+      "bestRank": null,
+      "eligible": 0
+    },
+    {
+      "coords": 4,
+      "arity": [
+        2,
+        4
+      ],
+      "merges": 3,
+      "routes": 8,
+      "best": {
+        "caps": [
+          9,
+          9,
+          9,
+          9
+        ],
+        "d": 16,
+        "n": 633,
+        "capacity": 5064,
+        "cost": 55
+      },
+      "bestRank": null,
+      "eligible": 0
+    },
+    {
+      "coords": 4,
+      "arity": [
+        3,
+        3
+      ],
+      "merges": 2,
+      "routes": 9,
+      "best": {
+        "caps": [
+          9,
+          9,
+          9,
+          10
+        ],
+        "d": 16,
+        "n": 661,
+        "capacity": 5949,
+        "cost": 55
+      },
+      "bestRank": null,
+      "eligible": 0
+    },
+    {
+      "coords": 5,
+      "arity": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "merges": 5,
+      "routes": 32,
+      "best": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "d": 15,
+        "n": 2226,
+        "capacity": 71232,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "d": 15,
+        "n": 2226,
+        "capacity": 71232,
+        "cost": 55
+      },
+      "eligible": 1
+    },
+    {
+      "coords": 5,
+      "arity": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "merges": 4,
+      "routes": 24,
+      "best": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "d": 16,
+        "n": 2380,
+        "capacity": 57120,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "d": 16,
+        "n": 2380,
+        "capacity": 57120,
+        "cost": 55
+      },
+      "eligible": 13
+    },
+    {
+      "coords": 5,
+      "arity": [
+        2,
+        2,
+        4
+      ],
+      "merges": 4,
+      "routes": 16,
+      "best": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "d": 16,
+        "n": 2380,
+        "capacity": 38080,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "d": 16,
+        "n": 2380,
+        "capacity": 38080,
+        "cost": 55
+      },
+      "eligible": 13
+    },
+    {
+      "coords": 5,
+      "arity": [
+        2,
+        3,
+        3
+      ],
+      "merges": 3,
+      "routes": 18,
+      "best": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "d": 16,
+        "n": 2541,
+        "capacity": 45738,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "d": 16,
+        "n": 2541,
+        "capacity": 45738,
+        "cost": 55
+      },
+      "eligible": 54
+    },
+    {
+      "coords": 5,
+      "arity": [
+        3,
+        4
+      ],
+      "merges": 3,
+      "routes": 12,
+      "best": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "d": 16,
+        "n": 2541,
+        "capacity": 30492,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          7,
+          7,
+          7,
+          7,
+          8
+        ],
+        "d": 16,
+        "n": 2541,
+        "capacity": 30492,
+        "cost": 55
+      },
+      "eligible": 54
+    },
+    {
+      "coords": 6,
+      "arity": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "merges": 6,
+      "routes": 64,
+      "best": {
+        "caps": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 6612,
+        "capacity": 423168,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          5,
+          5,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 6612,
+        "capacity": 423168,
+        "cost": 55
+      },
+      "eligible": 8860
+    },
+    {
+      "coords": 6,
+      "arity": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "merges": 5,
+      "routes": 48,
+      "best": {
+        "caps": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7232,
+        "capacity": 347136,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7232,
+        "capacity": 347136,
+        "cost": 55
+      },
+      "eligible": 12197
+    },
+    {
+      "coords": 6,
+      "arity": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "merges": 5,
+      "routes": 32,
+      "best": {
+        "caps": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7232,
+        "capacity": 231424,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          5,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7232,
+        "capacity": 231424,
+        "cost": 55
+      },
+      "eligible": 12197
+    },
+    {
+      "coords": 6,
+      "arity": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "merges": 4,
+      "routes": 36,
+      "best": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7872,
+        "capacity": 283392,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7872,
+        "capacity": 283392,
+        "cost": 55
+      },
+      "eligible": 16462
+    },
+    {
+      "coords": 6,
+      "arity": [
+        2,
+        3,
+        4
+      ],
+      "merges": 4,
+      "routes": 24,
+      "best": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7872,
+        "capacity": 188928,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7872,
+        "capacity": 188928,
+        "cost": 55
+      },
+      "eligible": 16462
+    },
+    {
+      "coords": 6,
+      "arity": [
+        3,
+        3,
+        3
+      ],
+      "merges": 3,
+      "routes": 27,
+      "best": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 16,
+        "n": 8652,
+        "capacity": 233604,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 16,
+        "n": 8652,
+        "capacity": 233604,
+        "cost": 55
+      },
+      "eligible": 21837
+    },
+    {
+      "coords": 6,
+      "arity": [
+        4,
+        4
+      ],
+      "merges": 4,
+      "routes": 16,
+      "best": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7872,
+        "capacity": 125952,
+        "cost": 55
+      },
+      "bestRank": {
+        "caps": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "d": 15,
+        "n": 7872,
+        "capacity": 125952,
+        "cost": 55
+      },
+      "eligible": 16462
+    }
+  ]
+}
