@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T17:01:31Z",
-  "run_id": "20261212T1701Z-r89-wire-capacity-4c92",
+  "updated_at": "2026-12-12T18:00:00Z",
+  "run_id": "20261212T1800Z-r90-fold-cost-7a19",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "fb1e3c7e07c76f89dad52a63bf142d8013e1d622",
+  "source_base_commit": "6d0c5ba31bbfdf83edc3294832dbfaefbdce41f2",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -57,15 +57,17 @@
         "verified": false
       },
       {
-        "pr": 847,
-        "S": 2757,
-        "A": 17127,
-        "verified": false
-      },
-      {
         "pr": 842,
         "S": 2757,
         "A": 17366,
+        "verified": false
+      },
+      {
+        "pr": 848,
+        "S": 2756,
+        "A": 23811,
+        "C": 551200,
+        "source": "4e339e75ba7edc98445af5f2e41bb7d2db8a570f",
         "verified": false
       }
     ],
@@ -911,7 +913,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Derive carry/word-hit co-design reducing necessary N_SKIP with exact signing tails, or a genuinely cheaper folded leaf topology refunding weighted leaf work. Stop simple fixed-sum cap/length changes and root residue scaling alone. Refresh #844/#846 acceptance; no unqualified submission.",
+  "next_step": "Position/load and tail co-design, or actual work refund. Re-evaluate adaptive disclosure and all-message completeness.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -7543,5 +7545,26 @@
     "qualification": false,
     "submission": false,
     "report_commit": "895bfb0f083eda153a4a841d6951eaea90a2cd06"
+  },
+  "r90": {
+    "run": "20261212T1800Z-r90-fold-cost-7a19",
+    "report": "research/yukon-stateless/runs/20261212T1800Z-r90-fold-cost-7a19/REPORT.md",
+    "reference": "3caea61cb49ef9a587b37e1b21c86dc338a693c4",
+    "baseline": "832 S2757/A17130 verified",
+    "position_product": 107139301376,
+    "weighted_leaf_work": 2437008,
+    "top_chain_work_cap": 395263,
+    "original_count_lower_W85": 2588947,
+    "full_local_budget_lower_W85": 2570109,
+    "needed_refund": 133101,
+    "max_positions_optimistic": 88647788393,
+    "profiles": [
+      3187,
+      3273
+    ],
+    "tiny_checks_each": 1155,
+    "proof_status": "exact finite model and analytic lower bound only; no candidate certificate",
+    "remote_replay": "identical",
+    "next": "Position/load and tail co-design, or actual work refund. Re-evaluate adaptive disclosure and all-message completeness."
   }
 }

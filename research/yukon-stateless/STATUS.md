@@ -1,5 +1,9 @@
 # Current research status
 
+## R90 — exact joint position/carry relaxation (completed, unqualified)
+
+#832 remains verified/promoted S2757/A17130 score185019155178; new #848 S2756/A23811 pending, #847 cancelled. Exact 3187+3273 profiles, 42079+43302 coefficient calls, 2539240+2678130 pair DP transitions, 1155 tiny checks each. At 85 chains and V<=1663, arbitrary leaf count redistribution retaining position product gives W>=2588947; even granting full 2^-127 local charge and optimistic carry cardinality reduction gives W>=2570109 (+133101 vs base). Relaxed position product must shrink to <=82.74% of old or actual work refund needed; not a security/certificate result. No Lean or upload. [Report](runs/20261212T1800Z-r90-fold-cost-7a19/REPORT.md).
+
 ## R89 — fixed-sum hypertree chain capacity and root envelope (completed, unqualified)
 
 #832 still officially verified/promoted S2757/A17130 score185019155178; #841 failed, #846 memory-proof resubmission and #844 compact S2756 port pending, #845 A17094 pending. Exact original WOTS accepted/full counts reproduced, 41000 tiny coefficient comparisons, 17616 initial + 20253 global exact coefficient profiles. With same per-offer acceptance and weighted leaf-work cap 2437008, arbitrary heterogeneous fixed-sum caps and total 85 chains require sum V>=1841 versus target1663; inverse lower bound W>=2682420 (+245412). 84/83 chains require V>=2043/2241. Exact joint carry packing saves only .0202344 bits; root residue1131 needed for a byte with other fields fixed, >=597 root stages under same additive bill. Scoped resource/codec screens, not full-game proof; no new candidate, Lean or upload. [Report](runs/20261212T1701Z-r89-wire-capacity-4c92/REPORT.md).
