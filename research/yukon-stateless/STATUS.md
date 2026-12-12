@@ -1,5 +1,9 @@
 # Current research status
 
+## R93 — finite-horizon and conditional cost screen (completed, unqualified)
+
+#832 still verified/promoted S2757/A17130 score185019155178; #851 S2756/A21997 dispatch-only, #848 failed. 108 exact tiny checks and 679198 matrix product terms; finite-horizon moment equals inherited sufficient bound to displayed precision. At reduced acceptance 340/2^26, first-branch coefficient refund 38.7354% (165453 equivalent compressions) suffices on fixed witness grid; rare second branch alone insufficient. At tuple profile no-hit conditional factor 2^413.362, would require reach <=2.411e-120; actual reach/freshness not yet proved. No new candidate or upload. [Report](runs/20261212T2057Z-r93-finite-tail-59e2/REPORT.md).
+
 ## R92 — retry and moment feasibility (completed, unqualified)
 
 #832 remains verified/promoted S2757/A17130 score185019155178; new #850 S2756/A40912 dispatch-only. Exact 26 inherited moment inequalities, 10 cap profiles and rational acceptance-grid thresholds. With unchanged hybrid bound and 26 attempts cap75953885 (+13.18%); optimistic tuple needs186913152 even with relaxed fuel. Inherited 483-bit rejection condition needs26 attempts. Fixed-coefficient moment grid threshold a>=9.201994817e-6 vs9.249956111e-6 old; a=340/2^26 gives107029.997 >65536. No new candidate/Lean/upload. Stop fuel-only tuning; conditional first-success/tail proof and structural work refund. [Report](runs/20261212T1957Z-r92-retry-bound-3d9e/REPORT.md).

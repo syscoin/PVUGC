@@ -1,16 +1,7 @@
 {
+  "phase": "complete_unqualified",
   "base": "5cf0a8e58aabe98b04306153e234dfb00198b291",
-  "phase": "active",
-  "plan": "Finite-horizon conditional signing moment; compute tight bounds for no-hit and offer refunds, without changing certificate assumptions.",
-  "live": {
-    "pr": 832,
-    "S": 2757,
-    "A": 17130,
-    "score": 185019155178,
-    "pending851": {
-      "S": 2756,
-      "A": 21997
-    }
-  },
-  "contract": "6eb4255a38bab259047509c28617fb2dd47a4789"
+  "evidence": "8984a635e31f5f868b750f163a1956aa7ccd90c0",
+  "next": "Prove actual digest freshness/reach and investigate large first-branch FS structural refund; no retry-only retuning.",
+  "remoteReplay": true
 }

@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:02:09Z",
-  "run_id": "20261212T1902Z-r91-position-law-e6b4",
+  "updated_at": "2026-12-12T20:57:06Z",
+  "run_id": "20261212T2057Z-r93-finite-tail-59e2",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "04b4e6a09ddf0ec2006dcd8cf0b66e3b33184ab5",
+  "source_base_commit": "5cf0a8e58aabe98b04306153e234dfb00198b291",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -720,6 +720,50 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/841#issuecomment-7655250072",
       "status": "benchmark_failed",
       "reported_cause": "#846 submitter attributes failure to Bind2.verify_extract replay memory; repair not independently verified"
+    },
+    "latest_open_entry_scan_r93": {
+      "verified": {
+        "pr": 832,
+        "S": 2757,
+        "A": 17130,
+        "C": 551400,
+        "score": 185019155178,
+        "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
+        "source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/832#issuecomment-7654252335",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 851,
+          "S": 2756,
+          "A": 21997,
+          "verified": false,
+          "source": "1260dcec8df9cb26fc03c104839a68701524bfb9"
+        },
+        {
+          "pr": 849,
+          "S": 2756,
+          "A": 22006,
+          "verified": false
+        },
+        {
+          "pr": 850,
+          "S": 2756,
+          "A": 40912,
+          "verified": false
+        },
+        {
+          "pr": 845,
+          "S": 2757,
+          "A": 17094,
+          "verified": false
+        }
+      ],
+      "failed": [
+        848
+      ],
+      "scope": "recent 20 PRs, direct receipts for seven known entries"
     }
   },
   "artifacts": {
@@ -7599,5 +7643,13 @@
     "next": "Derive no-hit contribution with exact reach probability and domain separation, or reduce per-accepted-offer cost structurally; no fuel-only tuning.",
     "qualified": false,
     "submitted": false
+  },
+  "r93": {
+    "evidence": "8984a635e31f5f868b750f163a1956aa7ccd90c0",
+    "source": "research/yukon-stateless/runs/20261212T2057Z-r93-finite-tail-59e2/finite.js",
+    "results": "research/yukon-stateless/runs/20261212T2057Z-r93-finite-tail-59e2/finite.json",
+    "report": "research/yukon-stateless/runs/20261212T2057Z-r93-finite-tail-59e2/REPORT.md",
+    "next": "Prove actual digest freshness/reach and investigate large first-branch FS structural refund; no retry-only retuning.",
+    "qualifying": false
   }
 }
