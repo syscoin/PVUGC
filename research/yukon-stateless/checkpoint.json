@@ -6937,5 +6937,33 @@
     "bruteChecks": 40,
     "bookBlob": "44ca1989e91e28af6c85c91d01ac1d0fda311338",
     "next": "Model aliasing of shared child-owner leaf guards and actual construction cost"
+  },
+  "r78_shared_guard": {
+    "status": "complete_unqualified",
+    "run": "runs/20261212T0602Z-r78-shared-guard-4fd1",
+    "verified_baseline": {
+      "pr": 826,
+      "S": 2757,
+      "A": 18802,
+      "C": 551400,
+      "score": 185019156850,
+      "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+      "promoted": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6"
+    },
+    "profiles": 188,
+    "tiny_checks": 330,
+    "selected": {
+      "r": 3,
+      "k": 4,
+      "mask": 120,
+      "numerator": "409580162185220939",
+      "denominator": "9505315112754410143744",
+      "q2_ratio": 2.89108994406698,
+      "guard_only_cost": 131072,
+      "eager_edge_cost": 1039360
+    },
+    "official_submission": false,
+    "qualification": false,
+    "next": "Build relative-owner shift-register DAG q2 direct transfer with eligibility recovery and guard aliasing across roots, plus width-dependent construction accounting."
   }
 }
