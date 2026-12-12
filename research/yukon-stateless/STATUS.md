@@ -1,5 +1,9 @@
 # Current research status
 
+## R81 — exact terminal fusion and multiple-guard full-path screen (completed, unqualified)
+
+#827 verified/promoted S2757/A18714 score185019156762; #832 claimed A17130 dispatch-only. 17 exact profiles, 51 full-path ratios, 4960 tiny exhaustive comparisons, 80096 inherited transition/book checks per composition. R80 S2725 profiles worsen direct q2 by120.37–120.50x and81.23–81.32x; best additional S2725 profile79.79x, extra guards worsen. Best tested S2741 two-guard profile25.919–25.954x (uniform, conditional). No candidate, Lean, official upload. [Report](runs/20261212T0858Z-r81-terminal-q2-1fb7/REPORT.md).
+
 ## R80 — real terminal transfer and terminal-only fusion (completed, unqualified)
 
 #826 still verified/promoted S2757/A18802 score185019156850; #830 new pending A18574. Exact 80098 checks and30 full-path q2 profiles; actual current early/terminal weights and leafSent cap12. Best R79 insertion still 16.3522x old direct q2 after actual terminal (not 1.556x middle-only). New terminal-only fusion capacity226450 profiles, nominal S2725 d9 cost111/N50415760/q1 upper .7392x; cost138/N329460589/q1 .1144x. No q2 or complete certificate for fusion. [Report](runs/20261212T0800Z-r80-terminal-transfer-6e2b/REPORT.md).
