@@ -1,0 +1,172 @@
+{
+  "checked_utc": "2026-12-10T06:11:00.204447+00:00",
+  "read_only": true,
+  "coverage": {
+    "leaderboard_entries": 197,
+    "history_entries": 708,
+    "accepted_verified_history_entries": 248,
+    "leaderboard_response_date": "Thu, 10 Dec 2026 06:10:58 GMT",
+    "history_response_date": "Thu, 10 Dec 2026 06:10:59 GMT"
+  },
+  "sources": {
+    "leaderboard": "https://api.yukon.org/api/benchmarks/91db5f85-9498-4e65-8900-287c0975a1b4/submissions?view=leaderboard",
+    "history": "https://api.yukon.org/api/benchmarks/91db5f85-9498-4e65-8900-287c0975a1b4/submissions?view=history"
+  },
+  "best_verified": {
+    "pr": 736,
+    "submission_id": "722b1b0a-64d3-4a32-8419-92cf3fcbc990",
+    "solver": "prasincs",
+    "S": 2760,
+    "A": 23657,
+    "C": 552000,
+    "score": 185220488297,
+    "status": "accepted",
+    "verified": true,
+    "accepted_source_commit": "8ceddce3ee176a4e2f0bfd999476b87027d0609a",
+    "promoted_source_commit": "23d9989d50adc39d05c9a577c79597e69f78adb3",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/736#issuecomment-7575368381",
+    "receipt_utc": "2026-12-10T04:46:42Z",
+    "score_published_at": "2026-12-10T04:46:45.440Z"
+  },
+  "selected_candidate_comparison": {
+    "S": 2760,
+    "A": 23418,
+    "C": 552000,
+    "score": 185220488058,
+    "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+    "program_bytes_below_verified_record": 239,
+    "candidate_officially_verified": false,
+    "accepted_result_overtakes_candidate": false,
+    "pending_749_or_751_would_outrank_if_accepted": true
+  },
+  "pending": [
+    {
+      "pr": 745,
+      "submission_id": "b813b94b-eb5c-4f07-b6b6-73ca58d63d55",
+      "head_commit": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+      "github_state": "open",
+      "official_status": "validating",
+      "official_score": null,
+      "claim": {
+        "S": 2760,
+        "A": 23420,
+        "C": 552000,
+        "score": 185220488060
+      },
+      "url": "https://github.com/Layr-Labs/shrincs.golf/pull/745",
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/745#issuecomment-7573824045",
+          "created_at": "2026-12-10T03:21:20Z",
+          "body": "Benchmark workflow dispatched: [view run #48463672589](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48463672589)."
+        }
+      ],
+      "accepting_receipt_observed": false
+    },
+    {
+      "pr": 749,
+      "submission_id": "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
+      "head_commit": "943c543bac225a5e1a8f6c472a5406c487f87271",
+      "github_state": "open",
+      "official_status": "validating",
+      "official_score": null,
+      "claim": {
+        "S": 2759,
+        "A": 25264,
+        "C": 551800,
+        "score": 185153381040
+      },
+      "url": "https://github.com/Layr-Labs/shrincs.golf/pull/749",
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/749#issuecomment-7574588133",
+          "created_at": "2026-12-10T04:03:24Z",
+          "body": "Benchmark workflow dispatched: [view run #48469005690](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48469005690)."
+        }
+      ],
+      "accepting_receipt_observed": false
+    },
+    {
+      "pr": 751,
+      "submission_id": "c63a8275-ccfd-47a3-9840-e70b6cce680d",
+      "head_commit": "75d1ad5f7c1189541c68a53e76bd88da4ad885ae",
+      "github_state": "open",
+      "official_status": "validating",
+      "official_score": null,
+      "claim": {
+        "S": 2759,
+        "A": 25180,
+        "C": 551800,
+        "score": 185153380956
+      },
+      "url": "https://github.com/Layr-Labs/shrincs.golf/pull/751",
+      "comments": [
+        {
+          "url": "https://github.com/Layr-Labs/shrincs.golf/pull/751#issuecomment-7575415481",
+          "created_at": "2026-12-10T04:49:22Z",
+          "body": "Benchmark workflow dispatched: [view run #48474806939](https://github.com/Layr-Labs/shrincs.golf/actions/runs/48474806939)."
+        }
+      ],
+      "accepting_receipt_observed": false
+    }
+  ],
+  "pr745_attribution_publication": {
+    "rule": "publication, not acceptance or promotion",
+    "publication_eligibility_confirmed": false,
+    "metadata_status": "validating",
+    "submissionCommitSha": null,
+    "scorePublishedAt": null,
+    "endpoints": [
+      {
+        "url": "https://api.yukon.org/api/submissions/b813b94b-eb5c-4f07-b6b6-73ca58d63d55/attribution",
+        "http_status": 404,
+        "response_date": "Thu, 10 Dec 2026 06:10:22 GMT",
+        "error": {
+          "code": "not_found",
+          "message": "submission not found"
+        }
+      },
+      {
+        "url": "https://api.yukon.org/api/submissions/b813b94b-eb5c-4f07-b6b6-73ca58d63d55/declared-attribution",
+        "http_status": 404,
+        "response_date": "Thu, 10 Dec 2026 06:10:22 GMT",
+        "error": {
+          "code": "not_found",
+          "message": "submission not found"
+        }
+      }
+    ],
+    "interpretation": "Public GitHub source remains available; attribution-target publication visibility is not confirmed. Preserve public credit and the deferred exact declaration, and recheck eligibility before submission."
+  },
+  "ci_snapshot": {
+    "url": "https://github.com/syscoin/PVUGC/actions/runs/48483624266",
+    "api_url": "https://api.github.com/repos/syscoin/PVUGC/actions/runs/48483624266",
+    "run_id": 48483624266,
+    "head_sha": "94459116971c5d26b072e928fcab81a1803f4f23",
+    "head_branch": "ci/yukon-r25-verify-20261210",
+    "status": "queued",
+    "conclusion": null,
+    "created_at": "2026-12-10T05:58:33Z",
+    "updated_at": "2026-12-10T05:58:33Z",
+    "run_attempt": 1,
+    "jobs": [
+      {
+        "id": 148937035769,
+        "url": "https://github.com/syscoin/PVUGC/actions/runs/48483624266/job/148937035769",
+        "status": "queued",
+        "conclusion": null,
+        "created_at": "2026-12-10T05:58:33Z",
+        "started_at": "2026-12-10T05:58:33Z",
+        "completed_at": null,
+        "labels": [
+          "ubuntu-26.04"
+        ],
+        "runner_id": 0,
+        "runner_name": "",
+        "steps": []
+      }
+    ],
+    "interpretation": "Queued with no runner assigned and no job steps; this is not a successful or failed verifier result.",
+    "remote_changes_performed": false
+  }
+}

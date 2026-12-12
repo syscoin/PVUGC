@@ -1,0 +1,15 @@
+{
+  "kind": "ACTUAL_CLOUD_V8_REPLAY",
+  "observed_utc": "2026-12-11T16:29:05Z",
+  "seconds": 0.079,
+  "actual_core": true,
+  "node_wrapper_executed": false,
+  "input_sha256": "1416a80bcff992b0f2e019a574072c8fbcea7ba5c77b767b622652de5c7eca54",
+  "compute_core_sha256": "4cd6b51d8b8a30f12de374c2629a352ffbfe2c86e39e7b4380da256e71b2e986",
+  "standalone_script_sha256": "931241fb4c2dd258aee166c431ff9602da40e5a44a6b3e5f8e47d12515833f74",
+  "result_sha256": "46aaca5e716ef63f2caeac669d96f96793651ce09a9965afa024d5042dc6baaf",
+  "no_lean": true,
+  "no_candidate_change": true,
+  "initial_actual_core_seconds": 0.081,
+  "revision": "Added exact2728-byte combined-target verifier count; reran entire same computation core."
+}

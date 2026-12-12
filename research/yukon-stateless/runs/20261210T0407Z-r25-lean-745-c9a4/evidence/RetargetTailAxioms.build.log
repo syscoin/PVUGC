@@ -1,0 +1,15 @@
+import took 3.99s
+'ShrincsGolfCandidate.S2769.Machine.TailLZ.tokOk_all' depends on axioms: [propext]
+'ShrincsGolfCandidate.S2769.Machine.TailLZ.tokStepsFrom_all' depends on axioms: [propext]
+'ShrincsGolfCandidate.S2769.Machine.TailLZ.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 1.09ms
+	elaboration 0.273ms
+	import 3.99s
+	initialization 30.4ms
+	interpretation 233ms
+	linting 0.323ms
+	module linting 0.00132ms
+	overlappingInstancesLinter 0.176ms
+	parsing 0.131ms
+	tacticAnalysis 0.776ms

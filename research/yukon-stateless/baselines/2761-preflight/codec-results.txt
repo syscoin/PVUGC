@@ -1,0 +1,9 @@
+b=19 ctr=623523 bytes=2762 slack=0.1065 bits valid_cases=1002 reject_cases=2 offered_ideal_7991_13000=['121.796', '322.342'] balanced_list_for_equivalent_nominal_offer_cap=725
+b= 8 ctr=     1 bytes=2761 slack=0.3566 bits valid_cases=1002 reject_cases=2 offered_ideal_7991_13000=['249,437.816', '660,156.250'] balanced_list_for_equivalent_nominal_offer_cap=12635
+b=16 ctr=     1 bytes=2760 slack=0.3566 bits valid_cases=1002 reject_cases=2 offered_ideal_7991_13000=['974.366', '2,578.735'] balanced_list_for_equivalent_nominal_offer_cap=202147
+b=15 ctr=     1 bytes=2761 slack=7.3566 bits valid_cases=1002 reject_cases=2 offered_ideal_7991_13000=['1,948.733', '5,157.471'] balanced_list_for_equivalent_nominal_offer_cap=142940
+b=15 ctr=   128 bytes=2761 slack=0.3566 bits valid_cases=1002 reject_cases=2 offered_ideal_7991_13000=['1,948.733', '5,157.471'] balanced_list_for_equivalent_nominal_offer_cap=12636
+b=17 ctr=   512 bytes=2761 slack=0.3566 bits valid_cases=1002 reject_cases=2 offered_ideal_7991_13000=['487.183', '1,289.368'] balanced_list_for_equivalent_nominal_offer_cap=12636
+nominal availability at n=7991, b=8: P(no hit) ~ 2^-7.60
+nominal availability at n=13000, b=8: P(no hit) ~ 2^-20.12
+nominal availability at n=13000, b=16: P(no hit) ~ 2^-0.08

@@ -1,0 +1,32 @@
+{
+  "phase": "research_complete_unqualified",
+  "base": "f37328ecc6468ce8649ea4f19436c2a377711239",
+  "baseline": {
+    "pr": 827,
+    "S": 2757,
+    "A": 18714,
+    "score": 185019156762,
+    "contract": "0529b4d2af00647a30fdb0b9bfbdbe778e159313"
+  },
+  "plan": "Three independent fixed sums 3+4+4, terminal grouped; exact factored conditional q2; compare capacity and full-path transfer against R82. No submission without qualification.",
+  "pending": [
+    832,
+    834,
+    835
+  ],
+  "qualification": false,
+  "active": false,
+  "result": {
+    "initialProfiles": 177,
+    "capacityChecks": 6762,
+    "mixedProfiles": 18,
+    "tinyChecks": 1008,
+    "compositionChecks": 80096,
+    "maxN": 25243407,
+    "bestRatio": 9.120617893557393,
+    "rankUpper": 9.12074762554613,
+    "verifiedImprovement": false
+  },
+  "next": "Inspect exact pending #832/#837 VM streams; target >200 own program bytes with full decoder overhead.",
+  "report": "e3f79c9ae154efbf4ae8c3b8da3036f723c10085"
+}

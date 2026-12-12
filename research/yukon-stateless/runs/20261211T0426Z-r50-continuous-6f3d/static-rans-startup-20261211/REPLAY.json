@@ -1,0 +1,27 @@
+{
+  "status": "TWO_COMPLETE_BYTE_IDENTICAL_PURE_JS_REPLAYS",
+  "executedIn": "functions.exec cloud JavaScript; local executor offline",
+  "replays": 2,
+  "firstElapsedMs": 4720,
+  "secondElapsedMs": 4937,
+  "resultBytes": 267685,
+  "resultSha256": "50a713a84cc5a6913562d914a4284a04d92fecc520cc12b05f971c0703a5cc40",
+  "coreSha256": "724432a0b9162495a79c5adb2ae1560f4b68b9caa3da54a6ef3b764af16be786",
+  "sourceSha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+  "ordinaryAssemblerUsed": false,
+  "officialVerifierUsed": false,
+  "leanUsed": false,
+  "wrapperCheck": {
+    "status": "ACTUAL_CJS_ENTRYPOINT_WITH_IN_MEMORY_FS_STUB_PASSED",
+    "elapsedMs": 5104,
+    "writtenPaths": [
+      "out/RESULT.json",
+      "out/startup.s",
+      "out/global-container.bin",
+      "out/few-context-container.bin"
+    ],
+    "resultByteIdentical": true,
+    "filesystemTouched": false,
+    "ordinaryNodeProcessLaunched": false
+  }
+}

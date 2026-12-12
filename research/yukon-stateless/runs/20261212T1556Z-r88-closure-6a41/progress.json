@@ -1,0 +1,24 @@
+{
+  "status": "complete_unqualified",
+  "source_base": "8179f9cd2420f72939447be780835fc250ea8777",
+  "official": {
+    "pr": 832,
+    "S": 2757,
+    "A": 17130,
+    "C": 551400,
+    "score": 185019155178,
+    "contract": "6eb4255a38bab259047509c28617fb2dd47a4789",
+    "promoted": "3940bca9b7d318d95ea402e08603fc882b7b75f0"
+  },
+  "plan": "Derive exact adaptive raw/synthetic disclosure closure for four-answer alternative, explore pair-support topology and tradeoff including lower verifier overhead and actual radix restriction. Preserve previous R87 results; no qualification until proof and executable gates pass.",
+  "next": "Stop fixed two-per-four arbitrary mask tuning and four-raw same-bill repairs. Screen other resource-heavy layers or prove a genuinely narrower reachability-aware bill; #832 live baseline; check #841 official result.",
+  "results": {
+    "block_optimum": 5442,
+    "three_blocks": 16326,
+    "profiles": 17,
+    "exhaustive_tiny_cases": 13122,
+    "local_bill_obstruction": true,
+    "report": "REPORT.md"
+  },
+  "official_submission": false
+}

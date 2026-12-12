@@ -1,0 +1,65 @@
+{
+  "status": "prepared_only",
+  "compiler_executed": false,
+  "original_path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget745/submission/ShrincsGolfCandidate/S2795/PairEJ3.lean",
+  "original_sha256": "2c0b563c0b0589e2f852ab7bb2fc881efbc7f284e24b40042c0ad658f28eb837",
+  "selected_candidate_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "base_pr745_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "modules": [
+    "ShrincsGolfCandidate.S2795.PairEJ3Data",
+    "ShrincsGolfCandidate.S2795.PairEJ3Bounds",
+    "ShrincsGolfCandidate.S2795.PairEJ3Mapped",
+    "ShrincsGolfCandidate.S2795.PairEJ3FinalRows",
+    "ShrincsGolfCandidate.S2795.PairEJ3",
+    "Audit"
+  ],
+  "sources": {
+    "Audit.lean": "8f66f8089c305787ea4871a0d3dc461879baa117c6be40bea1a7522f4bb2e373",
+    "ShrincsGolfCandidate/S2795/PairEJ3.lean": "62b8e63599c8cbffe8ca0bc52e7f45ac516bc7844ba1141727f8892d6bfe56e7",
+    "ShrincsGolfCandidate/S2795/PairEJ3Bounds.lean": "a20b2ce1e63490a4d754ee3f59d5ece96e4097d94fe142c581ab240feabdfd0f",
+    "ShrincsGolfCandidate/S2795/PairEJ3Data.lean": "b92b668ac0f4e313a715019556a287781f46a2dd0bf4b7ce7e371777374885fb",
+    "ShrincsGolfCandidate/S2795/PairEJ3FinalRows.lean": "82fceabc041d03eadc2444d423fd9a349666ccac4a864e0eb7ad08b8dc8618c2",
+    "ShrincsGolfCandidate/S2795/PairEJ3Mapped.lean": "91e21ce695817ba798bc47599c8840bec0563823622473b07b8400a5deac130e"
+  },
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "required_audit_declarations": [
+    "P512G.WXa",
+    "P512G.WXa_eq",
+    "P512G.tX15",
+    "P512G.tX15_eq",
+    "P512G.PairEJ3Bounded.owners15_eq",
+    "P512G.PairEJ3Bounded.projected15_eq",
+    "P512G.PairEJ3Bounded.grouped15_eq"
+  ],
+  "stages": {
+    "owner_blocks": {
+      "width": 16,
+      "count": 18
+    },
+    "projection_blocks": {
+      "width": 32,
+      "count": 9
+    },
+    "final_rows": 8
+  },
+  "new_candidate_files": 4,
+  "runtime_image_changes": false,
+  "artifact_overlay": {
+    "root": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts",
+    "common_candidate_artifact_symlinks": 877,
+    "owned_modules_excluded": [
+      "Audit",
+      "ShrincsGolfCandidate.S2795.PairEJ3",
+      "ShrincsGolfCandidate.S2795.PairEJ3Bounds",
+      "ShrincsGolfCandidate.S2795.PairEJ3Data",
+      "ShrincsGolfCandidate.S2795.PairEJ3FinalRows",
+      "ShrincsGolfCandidate.S2795.PairEJ3Mapped"
+    ],
+    "selected_or_shared_files_modified": false
+  },
+  "harness_sha256": "d491c5de35405b08a8ae3790b7ad34439745e1d40067d204ff74d556de482c69"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PUBLIC_ONLY_REPRODUCTION_EXACT_RESULTS_MATCH",
+  "observed_utc": "2026-12-11T11:02:26.410919+00:00",
+  "public_guest_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "guest_words": 914,
+  "guest_matches_original_screen": true,
+  "native_engine_published": false,
+  "script_sha256": "f5f0ae6f4e23b987d3f0eec668384cdfbe1a74c7f3886b3848ee9dac91435aaa",
+  "original_results_sha256": "874edd6e1a7ffc58fb72758af894755e082746980023fb02b46906ad34b337f3",
+  "reproduced_results_sha256": "874edd6e1a7ffc58fb72758af894755e082746980023fb02b46906ad34b337f3",
+  "support_sha256": "d084f4d126554c90400c1856667b7b73d0be8f4612963caab8d9c7ea75cc4dce",
+  "public_input_sha256": "dc5212a1dd665ea91938384a800afec9526efdc3474ce12e3bedaed7dd94a5f9",
+  "exit_code": 0,
+  "log_sha256": "cf9fa6be767959831054fd38153dfcb09907bd3610d5acfa61c1ee92ff5ca687",
+  "trial_count": 25,
+  "new_research_experiment": false,
+  "native_execution_or_Lean": false,
+  "selected_images_changed": false,
+  "execution_layout": "Isolated copy of exactly the published run-directory layout; standard Python only.",
+  "repository_reproduction_command": "python3 research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/followon-screen-20261211T1105Z/register_predictors.py",
+  "local_actual_command_receipt_sha256": "8be32d0079c1ce07f12c4b21151dca2b14f8cc1f26e805cf1af4467e6450f56a"
+}

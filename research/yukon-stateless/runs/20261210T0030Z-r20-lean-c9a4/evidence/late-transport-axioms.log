@@ -1,0 +1,7 @@
+'ShrincsGolfCandidate.R19.FiniteMemory.agreesWith_of_blocks' depends on axioms: [propext, Quot.sound]
+'ShrincsGolfCandidate.R19.ImageDataTransport.execute_of_code_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.R19.ImageDataTransport.simRun_of_code_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

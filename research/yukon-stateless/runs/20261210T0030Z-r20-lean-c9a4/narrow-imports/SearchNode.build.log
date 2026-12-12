@@ -1,0 +1,49 @@
+import took 7.49s
+.olean serialization took 517ms
+/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.lean:18:0: warning: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.wt_eq`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+simp took 282ms
+tactic execution of Mathlib.Tactic.nlinarith took 527ms
+interpretation of Lean.Elab.Tactic._aux_Mathlib_Tactic_Widget_Calc___elabRules_Lean_calcTactic_1._boxed took 118ms
+/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.lean:46:42: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+linting took 241ms
+/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.lean:169:29: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+interpretation of Mathlib.Meta.Positivity.evalNatCast._lam_1._boxed took 128ms
+cumulative profiling times:
+	.olean serialization 517ms
+	attribute application 1.3ms
+	blocked (unaccounted) 3.79s
+	compilation (IR) 2.67ms
+	compilation (LCNF base) 69.2ms
+	compilation (LCNF impure) 9.92ms
+	compilation (LCNF mono) 69.4ms
+	congr simp thm 28.4ms
+	elaboration 179ms
+	fix level params 5.52ms
+	import 7.49s
+	initialization 93.1ms
+	instantiate metavars 8.8ms
+	interpretation 1.54s
+	let-to-have transformation 0.46ms
+	linting 330ms
+	module linting 0.0015ms
+	norm_num 139ms
+	overlappingInstancesLinter 29.3ms
+	parsing 37.8ms
+	process pre-definitions 33.4ms
+	ring 67.2ms
+	share common exprs 32.1ms
+	simp 756ms
+	tactic execution 1.76s
+	tacticAnalysis 96.1ms
+	type checking 426ms
+	typeclass inference 1.74s

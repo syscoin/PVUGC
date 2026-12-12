@@ -1,0 +1,70 @@
+{
+  "kind": "R50_FULL_STARTUP_REPLACEMENT_HANDOFF",
+  "repository": "syscoin/PVUGC",
+  "suggested_relative_directory": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/full-codec-replacement-20261211",
+  "status": "Actual native-component empirical negative screen, selected source unchanged",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "blob_sha": "c9361f8b7a7f621abbeca4bd6e1c1dd1f371658f",
+      "bytes": 6310,
+      "sha256": "32499b13bc3f669654e3231ae8be08615cf49d2515b7a641a365196b942c02df",
+      "readback_exact": true
+    },
+    {
+      "path": "screen.cjs",
+      "blob_sha": "2df192738a53f027f65f406a38c584aadc36e835",
+      "bytes": 24525,
+      "sha256": "0792c609fd7703b8206cfbc75ba01b640d9d9eea251cb2d3f51f340d714ce9ec",
+      "readback_exact": true
+    },
+    {
+      "path": "startup.S",
+      "blob_sha": "180252c27abc31f34f93cff8bc9dd481d975c686",
+      "bytes": 3097,
+      "sha256": "32da3b0dfd02090b34e09b5721eff09375951388d4622ae960a4ac7b77d8f62f",
+      "readback_exact": true
+    },
+    {
+      "path": "RESULT.json",
+      "blob_sha": "42f32e42a4bee090937ebff78fd5456a978ae8bb",
+      "bytes": 146134,
+      "sha256": "022e9b95e9c6b529fb14fbba405f5d73abfe9c6a083392744197ee9d6064268d",
+      "readback_exact": true
+    },
+    {
+      "path": "REPLAY.json",
+      "blob_sha": "c7e2c77f284c12aa79ddbceec6f6a86f4208c110",
+      "bytes": 683,
+      "sha256": "15f7aa3361091695c638e94da7f3cca86fe8e7b47f7fa402f3222386de659466",
+      "readback_exact": true
+    },
+    {
+      "path": "SOURCE-ATTRIBUTION.md",
+      "blob_sha": "441bd4a0aed54c12e117cb8009ed167ea142d08a",
+      "bytes": 952,
+      "sha256": "52e3dc1a32a5c04f7186fa404539a402c78be476487babfe2f36ebed9170e737",
+      "readback_exact": true
+    },
+    {
+      "path": "LICENSE.upstream",
+      "blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "readback_exact": true
+    }
+  ],
+  "source_blob": "48c3a71922c8e8ac805058576ac8b5b5475c73d6",
+  "native_words": 156,
+  "native_bytes": 624,
+  "old_removed_bytes": 180,
+  "new_data_bytes": 2310,
+  "normalizer_address_extra_bytes": 4,
+  "projected_keygen_bytes": 3554,
+  "net_saving_bytes": -208,
+  "actual_instructions": 1071672,
+  "actual_model_cycles": 1334559,
+  "Lean_certificate": false,
+  "official_execution": false,
+  "branch_ref_updated": false
+}

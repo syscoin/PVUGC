@@ -1,0 +1,33 @@
+# R79 — shared-owner DAG, exact boundary transfer and rank capacity (unqualified)
+
+## Official baseline
+Fresh README, RULES and master claim read: rules blob dc14f5afe52ab217bdb7ac55d1cea8505059ea28 unchanged. #826 verified/promoted S2757 A18802 C551400 score185019156850, contract bcb8c15bd9ec14bc41762f7013ea8d8e2080451a, receipt https://github.com/Layr-Labs/shrincs.golf/pull/826#issuecomment-7644595787. Open entry list #829 (new S2757/A18594, claimed score185019156642), #827 (A18714), #756 (S2760/A22982), #51 (official score387620805676). #829/#827 dispatch only; #756 no score, #828 benchmark failed. Our #820 remains verified S2758/A19300 score185086266212, not promoted; gap67109362. No new candidate or upstream upload.
+
+## Exact experiment
+Use the R77/R78 r3 book caps [6,7,7,7,7,7,7,8], sum24, N834031. Seven binary levels use width512 rather than separate eager binary trees; transition ((owner<<1)|bit)&511. Relative XOR owner difference has forget time t=0 for zero, otherwise 9-ctz(diff). At level h, the current owner agrees iff t<=h and all previous route bits agree. For h<7, a prior route mismatch cannot be shifted out. Final guard labels are the last k bits of the final owner, not root-local. Three modes: 0 only direct edge openings; 1 additionally allows a sibling child opened at the next level to supply that sibling; 2 further requires current owner or target child opened at each level, as in old coveredD. Mode2 is a proposed local direct-coverage analogue, not the full security condition. Include overlapping guard sources by inclusion-exclusion; track final owner class by adding cumulative divisibility constraints on the two relative owners. Exact integers, no sampling.
+
+27 screen profiles; 3*3432 brute comparisons, 144 additional exact terminal-class brute comparisons, 36 ordered boundary rows (at least one initial forget time<=1: 36 rows). All row sums and tiny class counts pass. Separate V8 old weighted matrix from live wtM (CodeWBase blob44ca1989e91e28af6c85c91d01ac1d0fda311338) verifies 4096 owner transitions; Python composition checks 100 fine rows against coarse classes and reproduces the old 3-round exact numerator. Final code outputs 36 ordered rows (2*10+8*2=36). No recursive firewall or path/pair/adaptive analysis yet.
+
+### Positive resource result
+Under the same optimistic cap+1 per unique edge accounting as R78, all seven layers cost 56,320 compressions. For k9 (all final owner bits), guard binding plus chains costs 512+8*512=4,608. Total60,928 vs old three blocks168,960: modeled refund108,032 before seed generation and additional implementation overhead. No eager exponential-in-depth trees. Full nine-bit guard preferable: k4 saves only3968 more modeled compressions but mode2 direct mean increases 3.33x vs k9. The S2741 target would require at most2248 verifier compressions; local modeled89 vs102 saves13. No measured RV64IM or actual total budget proof.
+
+Mode2 k4 exact numerator11669762807050400723; k9 numerator3508448825611681491; common denominator2491761324917892092721627136. k9 cross-owner direct mean1.40801961669715e-9. Old three-round iid mean 312265047295274518518266/313286346308927071715328000000000 =9.967400462047411e-10. Local penalty1.413x. Mode0 k9 mean1.30544467453345e-9. Same-initial-root k9 numerator matches R78 313862155047933879; cross-root cannot be ignored.
+
+### Crucial composition result
+Propagate the full coverage-conditioned state through all twelve old middle rounds, replacing one 3-round window with this DAG (mode2 k9). Old weighted iid baseline log2=-102.92974968515361. Ratios for 0 through9 old rounds before replacement:
+41.182444,33.944441,28.966990,25.674258,23.248703,21.177726,19.084689,16.594943,13.275158,1.556474.
+Local mean is misleading: full guard equality at block exit keeps a source aligned with subsequent rounds. Last-window advantage excludes the real terminal guard; do not assume it persists. Need two early rounds and real terminal guard, q3..6, recursive known/firewall and actual budget/security before implementation. A stronger remedy should reduce the number of continuation-eligible sources, not merely optimize the local mean. No secure construction claimed.
+
+Rank-space: preserve old 9 route bits * 255^3 rank slots via 7 route bits * (4*255^3) slots, and map rank j to floor(j*834031/66325500). Each distinct word gets79 or80 slots, maximum mass inflation1.0059853299258958 vs uniform. For iid target plus q sources the uniform-model upper inflation factor is this to power q+1 (q2 1.0180636767201554, q6 1.042657166904254). Arithmetic rank capacity only, not actual parser or canonical signature proof.
+
+## Reproduce and actual receipts
+g++ -O3 -std=c++17 dag-final.cpp -o dag-final
+./dag-final screen0 > screen0.txt
+./dag-final screen1 > screen1.txt
+./dag-final screen2 > screen2.txt
+./dag-final > transfer.txt
+python3 compose.py > composition.json
+
+Each final run exit0. C++ screen0/1/2 elapsed10.92/12.83/13.76s, maxRSS3664/3668/3668KiB. Transfer5.71s/3540KiB, 144 tiny checks. Python composition original run0.99s; final rerun exit0. Initial combined all-modes command timed out; split into independently successful batches. V8 old-direct.cjs evaluated its function directly, not Node CLI. Exact local-source blob hashes dag-final.cpp 43cba50f5c4c83e6e088da208cd91cfb87804a4c, compose.py e59aacef56d999bc9ac5dcafffe49a3c2c24e7dc, remotely verified. SHA256 source 1620530959de158d5a8c1f30aa038240d29db5862ff66c45f5011a85b837bca2 / ceda1ea1add57ee151123608ec61a8781fa13cfc8c9d2cbd0325e1949b95b0b2. SHA256 outputs screen0 0bb89716864f8f9e1c2cc0e88ac717e095e542435f4474ac89a43b37ff6656f1, screen1 118cbb2a660fcf57880e2185a97146949207905d51d1c5aa3146cd113d3788c6, screen2 ee3d4ae44904530a5287560a9bac58348c53d8ae3be7ace6a6968be5a8cf1009, transfer 6aeac1b9be8e9249675f24997bc4bee338eb296c9f624ad67f40df961ceeaf27, composition a68a0183ef335331b861b0b9142873ed2f131d6a6de535c83a68dd4297de3744. All exact full outputs deterministic from preserved source; transfer also published. No Lean executable or historical workspace in local shell. Contents API additive commits and blob-checked summary updates rather than atomic expected-head ref (connector commit metadata lacked base tree). No duplicate expensive jobs; authentication not a blocker.
+
+Next: include real early and terminal weighted books and calculate full q2 with the same boundary transfer; use deterministic cost refund for topology that reduces continuation-eligible coverage rather than adding shared guards. Whole-game security, completeness, exponential-moment and universal cycle/encoding/resource proof all remain outstanding. Reject before expensive builds if no viable full screen.

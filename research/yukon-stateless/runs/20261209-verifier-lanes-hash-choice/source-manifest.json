@@ -1,0 +1,106 @@
+[
+  {
+    "path": "src/span.h",
+    "git_blob_sha1": "81b1d0557aa36229a553f024f713a789b1f5e49a",
+    "bytes": 13908,
+    "sha256": "94fac999499c88a178177c6143557b5a569d83fbb9f25a3c1211e86f4385101f",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/span.h"
+  },
+  {
+    "path": "src/attributes.h",
+    "git_blob_sha1": "aacb2ebc74339b4dd4f49e1157d79415595ca48f",
+    "bytes": 742,
+    "sha256": "12686ec392f2653f633e26ecf0596247bfac646cc56104b238f07aac2408dd40",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/attributes.h"
+  },
+  {
+    "path": "src/compat/endian.h",
+    "git_blob_sha1": "ed9bb4fad5b27bfc7618f09749c0ecd4b48b557d",
+    "bytes": 2985,
+    "sha256": "2fddde4b9b022b10a08da6b9cd05e0a004eafa2d524bb63e998c6ebea175a48b",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/compat/endian.h"
+  },
+  {
+    "path": "src/compat/byteswap.h",
+    "git_blob_sha1": "965119f6ad178fbeb26f74f0c88213f9d4a73602",
+    "bytes": 2301,
+    "sha256": "98867358e83c9ee5841cc5a86f88fdc5614132f4f6342a25a99567d0827d8e1d",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/compat/byteswap.h"
+  },
+  {
+    "path": "src/compat/cpuid.h",
+    "git_blob_sha1": "f43a341e5e52403409667ff42227aabee1a90686",
+    "bytes": 842,
+    "sha256": "d1cef250b76e1198b74fbc7301b496d8d8a5a424b6bd3baf9114ddcceb4b2131",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/compat/cpuid.h"
+  },
+  {
+    "path": "src/crypto/common.h",
+    "git_blob_sha1": "f28e01f998ecdcc634b1add1291577c1b5198748",
+    "bytes": 1811,
+    "sha256": "94efe19fc1c6ec340c61dbcca7cb53e4d5a79fe21c982f2b7df3440bf43742ad",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/common.h"
+  },
+  {
+    "path": "src/crypto/shrincs_dev.cpp",
+    "git_blob_sha1": "5c1c3c4d3f2e8ff3986edb8de10ac014de44c54e",
+    "bytes": 10408,
+    "sha256": "568531a8df43e565dabec173ef84cc9c7ffa7ff1ed871a1fd27a1b2bb2602dc9",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/shrincs_dev.cpp"
+  },
+  {
+    "path": "src/crypto/sha256.cpp",
+    "git_blob_sha1": "fe32dc2f43e3769f226f8f2ffb2708a6d9c409fb",
+    "bytes": 38325,
+    "sha256": "a5d56ae1df203996d2311327d743c13226eff5259fd2a1967070231c9e5d3746",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/sha256.cpp"
+  },
+  {
+    "path": "src/crypto/sha256.h",
+    "git_blob_sha1": "0b58b97d456d26b17e1811aa2aa43fece4ae800b",
+    "bytes": 2043,
+    "sha256": "9157e9a53d75a98908a4d8d42be309e5f82a3575a3c9610305cdb48cedcd61b8",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/sha256.h"
+  },
+  {
+    "path": "src/crypto/sha256_sse4.cpp",
+    "git_blob_sha1": "f4557291cefe53d69c75c73b695a5aa97967291b",
+    "bytes": 42903,
+    "sha256": "2760bfe0bfa48edbaa3570631ce6d59f12084f8b10f8aa1e5d7cc0f077b1cdbf",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/sha256_sse4.cpp"
+  },
+  {
+    "path": "src/crypto/shrincs_dev.h",
+    "git_blob_sha1": "a0ea68bc33c1ed45636a8541f95d135f3df91110",
+    "bytes": 940,
+    "sha256": "9d32592e77d2fa4065f567aac81064e0cf83c20e267909cbc321772f8ab56df7",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/shrincs_dev.h"
+  },
+  {
+    "path": "src/crypto/sha256_x86_shani.cpp",
+    "git_blob_sha1": "a92cf17c910de6c59239c75d6f892e296f24dbaa",
+    "bytes": 17080,
+    "sha256": "a480ff423a31a1af3903b13e9cc7c2e9d7ee647bc79d7897fc7b761166dccdcd",
+    "commit": "c5d311c65c8be21304c98de826121eb80013c746",
+    "repository_path": "src/crypto/sha256_x86_shani.cpp"
+  },
+  {
+    "path": "base_shrincs_dev.cpp",
+    "git_blob_sha1": "ecfcfa351d2bc75a6e48f945468a083df46cdaa0",
+    "bytes": 7971,
+    "sha256": "f75b32a944c541fee908370e4e648c8e596b543537aee77094f9a2cb79834dfc",
+    "commit": "dabb0c633c55a022d466755592f9ea58c1d15cb6",
+    "repository_path": "src/crypto/shrincs_dev.cpp"
+  }
+]

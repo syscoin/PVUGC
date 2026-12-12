@@ -1,0 +1,1415 @@
+{
+  "source": "promoted #813, 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84, SkelParams, SkelCodec, CodeWDig, S2795/Params, Cost, Pos",
+  "digest": {
+    "Q1": "12896",
+    "Q2": "16773",
+    "Q3": "33546",
+    "K": "3998",
+    "pNumerator": "1070001206971417600867730160108523488768355186870415523840000000000000000",
+    "pDenominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+    "p": 0.000009240710777559659
+  },
+  "packing": {
+    "oldBits": 22063.8846659507,
+    "exactTightenedBits": 22063.868842337826,
+    "savingBits": 0.01582361287569256,
+    "exactTopRadix": "3163268595763603866951107814",
+    "exactCarryRadices": [
+      "3932196328058806680004688356258279",
+      "3375642495738513569518123989124072",
+      "3932196328058806680004688356258279",
+      "3314966737437442600347556955919725"
+    ],
+    "oldVerifyLimit": 2262
+  },
+  "toyChecks": 280,
+  "high": [
+    {
+      "b": 1,
+      "startHitUpperNumerator": "79228162514264337593611059199",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.5
+    },
+    {
+      "b": 2,
+      "startHitUpperNumerator": "39614081257132168796839084031",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.25
+    },
+    {
+      "b": 3,
+      "startHitUpperNumerator": "19807040628566084398453096447",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.125
+    },
+    {
+      "b": 4,
+      "startHitUpperNumerator": "9903520314283042199260102655",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.0625
+    },
+    {
+      "b": 5,
+      "startHitUpperNumerator": "4951760157141521099663605759",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.03125
+    },
+    {
+      "b": 6,
+      "startHitUpperNumerator": "2475880078570760549865357311",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.015625
+    },
+    {
+      "b": 7,
+      "startHitUpperNumerator": "1237940039285380274966233087",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.0078125
+    },
+    {
+      "b": 8,
+      "startHitUpperNumerator": "618970019642690137516670975",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.00390625
+    },
+    {
+      "b": 9,
+      "startHitUpperNumerator": "309485009821345068791889919",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.001953125
+    },
+    {
+      "b": 10,
+      "startHitUpperNumerator": "154742504910672534429499391",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.0009765625
+    },
+    {
+      "b": 11,
+      "startHitUpperNumerator": "77371252455336267248304127",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.00048828125
+    },
+    {
+      "b": 12,
+      "startHitUpperNumerator": "38685626227668133657706495",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.000244140625
+    },
+    {
+      "b": 13,
+      "startHitUpperNumerator": "19342813113834066862407679",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.0001220703125
+    },
+    {
+      "b": 14,
+      "startHitUpperNumerator": "9671406556917033464758271",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.00006103515625
+    },
+    {
+      "b": 15,
+      "startHitUpperNumerator": "4835703278458516765933567",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.000030517578125
+    },
+    {
+      "b": 16,
+      "startHitUpperNumerator": "2417851639229258416521215",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.0000152587890625
+    },
+    {
+      "b": 17,
+      "startHitUpperNumerator": "1208925819614629241815039",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.00000762939453125
+    },
+    {
+      "b": 18,
+      "startHitUpperNumerator": "604462909807314654461951",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.000003814697265625
+    },
+    {
+      "b": 19,
+      "startHitUpperNumerator": "302231454903657360785407",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 0.0000019073486328125004
+    },
+    {
+      "b": 20,
+      "startHitUpperNumerator": "151115727451828713947135",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 9.536743164062504e-7
+    },
+    {
+      "b": 21,
+      "startHitUpperNumerator": "75557863725914390527999",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 4.768371582031254e-7
+    },
+    {
+      "b": 22,
+      "startHitUpperNumerator": "37778931862957228818431",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 2.384185791015629e-7
+    },
+    {
+      "b": 23,
+      "startHitUpperNumerator": "18889465931478647963647",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 1.1920928955078167e-7
+    },
+    {
+      "b": 24,
+      "startHitUpperNumerator": "9444732965739357536255",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 5.960464477539105e-8
+    },
+    {
+      "b": 25,
+      "startHitUpperNumerator": "4722366482869712322559",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 2.9802322387695736e-8
+    },
+    {
+      "b": 26,
+      "startHitUpperNumerator": "2361183241434889715711",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 1.490116119384808e-8
+    },
+    {
+      "b": 27,
+      "startHitUpperNumerator": "1180591620717478412287",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 7.450580596924252e-9
+    },
+    {
+      "b": 28,
+      "startHitUpperNumerator": "590295810358772760575",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 3.7252902984623376e-9
+    },
+    {
+      "b": 29,
+      "startHitUpperNumerator": "295147905179419934719",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 1.8626451492313805e-9
+    },
+    {
+      "b": 30,
+      "startHitUpperNumerator": "147573952589743521791",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 9.31322574615902e-10
+    },
+    {
+      "b": 31,
+      "startHitUpperNumerator": "73786976294905315327",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 4.656612873081628e-10
+    },
+    {
+      "b": 32,
+      "startHitUpperNumerator": "36893488147486212095",
+      "denominator": "158456325028528675187087900672",
+      "hitProbabilityUpper": 2.3283064365429315e-10
+    }
+  ],
+  "low": [
+    {
+      "b": 1,
+      "offeredTrialsUpper": "33554432",
+      "failureLowerExponent": 621,
+      "simultaneousFailureViolates": false,
+      "optimisticFailureLog2": -447.33390359382645
+    },
+    {
+      "b": 2,
+      "offeredTrialsUpper": "16777216",
+      "failureLowerExponent": 311,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -223.66695179691322
+    },
+    {
+      "b": 3,
+      "offeredTrialsUpper": "8388608",
+      "failureLowerExponent": 156,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -111.83347589845661
+    },
+    {
+      "b": 4,
+      "offeredTrialsUpper": "4194304",
+      "failureLowerExponent": 78,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -55.916737949228306
+    },
+    {
+      "b": 5,
+      "offeredTrialsUpper": "2097152",
+      "failureLowerExponent": 39,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -27.958368974614153
+    },
+    {
+      "b": 6,
+      "offeredTrialsUpper": "1048576",
+      "failureLowerExponent": 20,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -13.979184487307077
+    },
+    {
+      "b": 7,
+      "offeredTrialsUpper": "524288",
+      "failureLowerExponent": 10,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -6.989592243653538
+    },
+    {
+      "b": 8,
+      "offeredTrialsUpper": "262144",
+      "failureLowerExponent": 5,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -3.494796121826769
+    },
+    {
+      "b": 9,
+      "offeredTrialsUpper": "131072",
+      "failureLowerExponent": 3,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -1.7473980609133846
+    },
+    {
+      "b": 10,
+      "offeredTrialsUpper": "65536",
+      "failureLowerExponent": 2,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.8736990304566923
+    },
+    {
+      "b": 11,
+      "offeredTrialsUpper": "32768",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.43684951522834614
+    },
+    {
+      "b": 12,
+      "offeredTrialsUpper": "16384",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.21842475761417307
+    },
+    {
+      "b": 13,
+      "offeredTrialsUpper": "8192",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.10921237880708654
+    },
+    {
+      "b": 14,
+      "offeredTrialsUpper": "4096",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.05460618940354327
+    },
+    {
+      "b": 15,
+      "offeredTrialsUpper": "2048",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.027303094701771634
+    },
+    {
+      "b": 16,
+      "offeredTrialsUpper": "1024",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.013651547350885817
+    },
+    {
+      "b": 17,
+      "offeredTrialsUpper": "512",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.0068257736754429085
+    },
+    {
+      "b": 18,
+      "offeredTrialsUpper": "256",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.0034128868377214542
+    },
+    {
+      "b": 19,
+      "offeredTrialsUpper": "128",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.0017064434188607271
+    },
+    {
+      "b": 20,
+      "offeredTrialsUpper": "64",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.0008532217094303636
+    },
+    {
+      "b": 21,
+      "offeredTrialsUpper": "32",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.0004266108547151818
+    },
+    {
+      "b": 22,
+      "offeredTrialsUpper": "16",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.0002133054273575909
+    },
+    {
+      "b": 23,
+      "offeredTrialsUpper": "8",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00010665271367879544
+    },
+    {
+      "b": 24,
+      "offeredTrialsUpper": "4",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00005332635683939772
+    },
+    {
+      "b": 25,
+      "offeredTrialsUpper": "2",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00002666317841969886
+    },
+    {
+      "b": 26,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    },
+    {
+      "b": 27,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    },
+    {
+      "b": 28,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    },
+    {
+      "b": 29,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    },
+    {
+      "b": 30,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    },
+    {
+      "b": 31,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    },
+    {
+      "b": 32,
+      "offeredTrialsUpper": "1",
+      "failureLowerExponent": 1,
+      "simultaneousFailureViolates": true,
+      "optimisticFailureLog2": -0.00001333158920984943
+    }
+  ],
+  "stride": [
+    {
+      "b": 1,
+      "effectiveSaltBits": 96,
+      "inheritedWorstCaseEarlyMeanUpper": "4294967296",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "85070591730234615865843651857942052864",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 2,
+      "effectiveSaltBits": 95,
+      "inheritedWorstCaseEarlyMeanUpper": "8589934592",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "42535295865117307932921825928971026432",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 3,
+      "effectiveSaltBits": 94,
+      "inheritedWorstCaseEarlyMeanUpper": "17179869184",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "21267647932558653966460912964485513216",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 4,
+      "effectiveSaltBits": 93,
+      "inheritedWorstCaseEarlyMeanUpper": "34359738368",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "10633823966279326983230456482242756608",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 5,
+      "effectiveSaltBits": 92,
+      "inheritedWorstCaseEarlyMeanUpper": "68719476736",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "5316911983139663491615228241121378304",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 6,
+      "effectiveSaltBits": 91,
+      "inheritedWorstCaseEarlyMeanUpper": "137438953472",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "2658455991569831745807614120560689152",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 7,
+      "effectiveSaltBits": 90,
+      "inheritedWorstCaseEarlyMeanUpper": "274877906944",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "1329227995784915872903807060280344576",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2758,
+      "verifyCompsMustRemove": 0
+    },
+    {
+      "b": 8,
+      "effectiveSaltBits": 89,
+      "inheritedWorstCaseEarlyMeanUpper": "549755813888",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "664613997892457936451903530140172288",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 9,
+      "effectiveSaltBits": 88,
+      "inheritedWorstCaseEarlyMeanUpper": "1099511627776",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "332306998946228968225951765070086144",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 10,
+      "effectiveSaltBits": 87,
+      "inheritedWorstCaseEarlyMeanUpper": "2199023255552",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "166153499473114484112975882535043072",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 11,
+      "effectiveSaltBits": 86,
+      "inheritedWorstCaseEarlyMeanUpper": "4398046511104",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "83076749736557242056487941267521536",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 12,
+      "effectiveSaltBits": 85,
+      "inheritedWorstCaseEarlyMeanUpper": "8796093022208",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "41538374868278621028243970633760768",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 13,
+      "effectiveSaltBits": 84,
+      "inheritedWorstCaseEarlyMeanUpper": "17592186044416",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "20769187434139310514121985316880384",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 14,
+      "effectiveSaltBits": 83,
+      "inheritedWorstCaseEarlyMeanUpper": "35184372088832",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "10384593717069655257060992658440192",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 15,
+      "effectiveSaltBits": 82,
+      "inheritedWorstCaseEarlyMeanUpper": "70368744177664",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "5192296858534827628530496329220096",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2757,
+      "verifyCompsMustRemove": 1
+    },
+    {
+      "b": 16,
+      "effectiveSaltBits": 81,
+      "inheritedWorstCaseEarlyMeanUpper": "140737488355328",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "2596148429267413814265248164610048",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 17,
+      "effectiveSaltBits": 80,
+      "inheritedWorstCaseEarlyMeanUpper": "281474976710656",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "1298074214633706907132624082305024",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 18,
+      "effectiveSaltBits": 79,
+      "inheritedWorstCaseEarlyMeanUpper": "562949953421312",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "649037107316853453566312041152512",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 19,
+      "effectiveSaltBits": 78,
+      "inheritedWorstCaseEarlyMeanUpper": "1125899906842624",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "324518553658426726783156020576256",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 20,
+      "effectiveSaltBits": 77,
+      "inheritedWorstCaseEarlyMeanUpper": "2251799813685248",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "162259276829213363391578010288128",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 21,
+      "effectiveSaltBits": 76,
+      "inheritedWorstCaseEarlyMeanUpper": "4503599627370496",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "81129638414606681695789005144064",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 22,
+      "effectiveSaltBits": 75,
+      "inheritedWorstCaseEarlyMeanUpper": "9007199254740992",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "40564819207303340847894502572032",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 23,
+      "effectiveSaltBits": 74,
+      "inheritedWorstCaseEarlyMeanUpper": "18014398509481984",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "20282409603651670423947251286016",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2756,
+      "verifyCompsMustRemove": 2
+    },
+    {
+      "b": 24,
+      "effectiveSaltBits": 73,
+      "inheritedWorstCaseEarlyMeanUpper": "36028797018963968",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "10141204801825835211973625643008",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 25,
+      "effectiveSaltBits": 72,
+      "inheritedWorstCaseEarlyMeanUpper": "72057594037927936",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "5070602400912917605986812821504",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 26,
+      "effectiveSaltBits": 71,
+      "inheritedWorstCaseEarlyMeanUpper": "144115188075855872",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "2535301200456458802993406410752",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 27,
+      "effectiveSaltBits": 70,
+      "inheritedWorstCaseEarlyMeanUpper": "288230376151711744",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "1267650600228229401496703205376",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 28,
+      "effectiveSaltBits": 69,
+      "inheritedWorstCaseEarlyMeanUpper": "576460752303423488",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "633825300114114700748351602688",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 29,
+      "effectiveSaltBits": 68,
+      "inheritedWorstCaseEarlyMeanUpper": "1152921504606846976",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "316912650057057350374175801344",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 30,
+      "effectiveSaltBits": 67,
+      "inheritedWorstCaseEarlyMeanUpper": "2305843009213693952",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "158456325028528675187087900672",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 31,
+      "effectiveSaltBits": 66,
+      "inheritedWorstCaseEarlyMeanUpper": "4611686018427387904",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "79228162514264337593543950336",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2755,
+      "verifyCompsMustRemove": 3
+    },
+    {
+      "b": 32,
+      "effectiveSaltBits": 65,
+      "inheritedWorstCaseEarlyMeanUpper": "9223372036854775808",
+      "oldEarlyCap": "2148532224",
+      "maxQForOldMean": "39614081257132168796771975168",
+      "tailExponentBound": 0,
+      "signatureBytesIfOnlySaltOmitted": 2754,
+      "verifyCompsMustRemove": 3
+    }
+  ],
+  "fresh": [
+    {
+      "b": 0,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 1,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 2,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 3,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 4,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 5,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 6,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 7,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 8,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 9,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 10,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 11,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 12,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 13,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 14,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 15,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 16,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 17,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 18,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 19,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 20,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 21,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 22,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 23,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 24,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 25,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 26,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 27,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 28,
+      "capCalls": "528611359",
+      "successUpperLog2": 0
+    },
+    {
+      "b": 29,
+      "capCalls": "528611359",
+      "successUpperLog2": -0.022367814414057108
+    },
+    {
+      "b": 30,
+      "capCalls": "528611359",
+      "successUpperLog2": -1.022367814414057
+    },
+    {
+      "b": 31,
+      "capCalls": "528611359",
+      "successUpperLog2": -2.022367814414057
+    },
+    {
+      "b": 32,
+      "capCalls": "528611359",
+      "successUpperLog2": -3.022367814414057
+    },
+    {
+      "b": 33,
+      "capCalls": "528611359",
+      "successUpperLog2": -4.022367814414057
+    },
+    {
+      "b": 34,
+      "capCalls": "528611359",
+      "successUpperLog2": -5.022367814414057
+    },
+    {
+      "b": 35,
+      "capCalls": "528611359",
+      "successUpperLog2": -6.022367814414057
+    },
+    {
+      "b": 36,
+      "capCalls": "528611359",
+      "successUpperLog2": -7.022367814414057
+    },
+    {
+      "b": 37,
+      "capCalls": "528611359",
+      "successUpperLog2": -8.022367814414057
+    },
+    {
+      "b": 38,
+      "capCalls": "528611359",
+      "successUpperLog2": -9.022367814414057
+    },
+    {
+      "b": 39,
+      "capCalls": "528611359",
+      "successUpperLog2": -10.022367814414057
+    },
+    {
+      "b": 40,
+      "capCalls": "528611359",
+      "successUpperLog2": -11.022367814414057
+    },
+    {
+      "b": 41,
+      "capCalls": "528611359",
+      "successUpperLog2": -12.022367814414057
+    },
+    {
+      "b": 42,
+      "capCalls": "528611359",
+      "successUpperLog2": -13.022367814414057
+    },
+    {
+      "b": 43,
+      "capCalls": "528611359",
+      "successUpperLog2": -14.022367814414057
+    },
+    {
+      "b": 44,
+      "capCalls": "528611359",
+      "successUpperLog2": -15.022367814414057
+    },
+    {
+      "b": 45,
+      "capCalls": "528611359",
+      "successUpperLog2": -16.022367814414057
+    },
+    {
+      "b": 46,
+      "capCalls": "528611359",
+      "successUpperLog2": -17.022367814414057
+    },
+    {
+      "b": 47,
+      "capCalls": "528611359",
+      "successUpperLog2": -18.022367814414057
+    },
+    {
+      "b": 48,
+      "capCalls": "528611359",
+      "successUpperLog2": -19.022367814414057
+    },
+    {
+      "b": 49,
+      "capCalls": "528611359",
+      "successUpperLog2": -20.022367814414057
+    },
+    {
+      "b": 50,
+      "capCalls": "528611359",
+      "successUpperLog2": -21.022367814414057
+    },
+    {
+      "b": 51,
+      "capCalls": "528611359",
+      "successUpperLog2": -22.022367814414057
+    },
+    {
+      "b": 52,
+      "capCalls": "528611359",
+      "successUpperLog2": -23.022367814414057
+    },
+    {
+      "b": 53,
+      "capCalls": "528611359",
+      "successUpperLog2": -24.022367814414057
+    },
+    {
+      "b": 54,
+      "capCalls": "528611359",
+      "successUpperLog2": -25.022367814414057
+    },
+    {
+      "b": 55,
+      "capCalls": "528611359",
+      "successUpperLog2": -26.022367814414057
+    },
+    {
+      "b": 56,
+      "capCalls": "528611359",
+      "successUpperLog2": -27.022367814414057
+    },
+    {
+      "b": 57,
+      "capCalls": "528611359",
+      "successUpperLog2": -28.022367814414057
+    },
+    {
+      "b": 58,
+      "capCalls": "528611359",
+      "successUpperLog2": -29.022367814414057
+    },
+    {
+      "b": 59,
+      "capCalls": "528611359",
+      "successUpperLog2": -30.022367814414057
+    },
+    {
+      "b": 60,
+      "capCalls": "528611359",
+      "successUpperLog2": -31.022367814414057
+    },
+    {
+      "b": 61,
+      "capCalls": "528611359",
+      "successUpperLog2": -32.022367814414054
+    },
+    {
+      "b": 62,
+      "capCalls": "528611359",
+      "successUpperLog2": -33.022367814414054
+    },
+    {
+      "b": 63,
+      "capCalls": "528611359",
+      "successUpperLog2": -34.022367814414054
+    },
+    {
+      "b": 64,
+      "capCalls": "528611359",
+      "successUpperLog2": -35.022367814414054
+    },
+    {
+      "b": 65,
+      "capCalls": "528611359",
+      "successUpperLog2": -36.022367814414054
+    },
+    {
+      "b": 66,
+      "capCalls": "528611359",
+      "successUpperLog2": -37.022367814414054
+    },
+    {
+      "b": 67,
+      "capCalls": "528611359",
+      "successUpperLog2": -38.022367814414054
+    },
+    {
+      "b": 68,
+      "capCalls": "528611359",
+      "successUpperLog2": -39.022367814414054
+    },
+    {
+      "b": 69,
+      "capCalls": "528611359",
+      "successUpperLog2": -40.022367814414054
+    },
+    {
+      "b": 70,
+      "capCalls": "528611359",
+      "successUpperLog2": -41.022367814414054
+    },
+    {
+      "b": 71,
+      "capCalls": "528611359",
+      "successUpperLog2": -42.022367814414054
+    },
+    {
+      "b": 72,
+      "capCalls": "528611359",
+      "successUpperLog2": -43.022367814414054
+    },
+    {
+      "b": 73,
+      "capCalls": "528611359",
+      "successUpperLog2": -44.022367814414054
+    },
+    {
+      "b": 74,
+      "capCalls": "528611359",
+      "successUpperLog2": -45.022367814414054
+    },
+    {
+      "b": 75,
+      "capCalls": "528611359",
+      "successUpperLog2": -46.022367814414054
+    },
+    {
+      "b": 76,
+      "capCalls": "528611359",
+      "successUpperLog2": -47.022367814414054
+    },
+    {
+      "b": 77,
+      "capCalls": "528611359",
+      "successUpperLog2": -48.022367814414054
+    },
+    {
+      "b": 78,
+      "capCalls": "528611359",
+      "successUpperLog2": -49.022367814414054
+    },
+    {
+      "b": 79,
+      "capCalls": "528611359",
+      "successUpperLog2": -50.022367814414054
+    },
+    {
+      "b": 80,
+      "capCalls": "528611359",
+      "successUpperLog2": -51.022367814414054
+    },
+    {
+      "b": 81,
+      "capCalls": "528611359",
+      "successUpperLog2": -52.022367814414054
+    },
+    {
+      "b": 82,
+      "capCalls": "528611359",
+      "successUpperLog2": -53.022367814414054
+    },
+    {
+      "b": 83,
+      "capCalls": "528611359",
+      "successUpperLog2": -54.022367814414054
+    },
+    {
+      "b": 84,
+      "capCalls": "528611359",
+      "successUpperLog2": -55.022367814414054
+    },
+    {
+      "b": 85,
+      "capCalls": "528611359",
+      "successUpperLog2": -56.022367814414054
+    },
+    {
+      "b": 86,
+      "capCalls": "528611359",
+      "successUpperLog2": -57.022367814414054
+    },
+    {
+      "b": 87,
+      "capCalls": "528611359",
+      "successUpperLog2": -58.022367814414054
+    },
+    {
+      "b": 88,
+      "capCalls": "528611359",
+      "successUpperLog2": -59.022367814414054
+    },
+    {
+      "b": 89,
+      "capCalls": "528611359",
+      "successUpperLog2": -60.022367814414054
+    },
+    {
+      "b": 90,
+      "capCalls": "528611359",
+      "successUpperLog2": -61.022367814414054
+    },
+    {
+      "b": 91,
+      "capCalls": "528611359",
+      "successUpperLog2": -62.022367814414054
+    },
+    {
+      "b": 92,
+      "capCalls": "528611359",
+      "successUpperLog2": -63.022367814414054
+    },
+    {
+      "b": 93,
+      "capCalls": "528611359",
+      "successUpperLog2": -64.02236781441405
+    },
+    {
+      "b": 94,
+      "capCalls": "528611359",
+      "successUpperLog2": -65.02236781441405
+    },
+    {
+      "b": 95,
+      "capCalls": "528611359",
+      "successUpperLog2": -66.02236781441405
+    },
+    {
+      "b": 96,
+      "capCalls": "528611359",
+      "successUpperLog2": -67.02236781441405
+    },
+    {
+      "b": 97,
+      "capCalls": "528611359",
+      "successUpperLog2": -68.02236781441405
+    },
+    {
+      "b": 98,
+      "capCalls": "528611359",
+      "successUpperLog2": -69.02236781441405
+    },
+    {
+      "b": 99,
+      "capCalls": "528611359",
+      "successUpperLog2": -70.02236781441405
+    },
+    {
+      "b": 100,
+      "capCalls": "528611359",
+      "successUpperLog2": -71.02236781441405
+    },
+    {
+      "b": 101,
+      "capCalls": "528611359",
+      "successUpperLog2": -72.02236781441405
+    },
+    {
+      "b": 102,
+      "capCalls": "528611359",
+      "successUpperLog2": -73.02236781441405
+    },
+    {
+      "b": 103,
+      "capCalls": "528611359",
+      "successUpperLog2": -74.02236781441405
+    },
+    {
+      "b": 104,
+      "capCalls": "528611359",
+      "successUpperLog2": -75.02236781441405
+    },
+    {
+      "b": 105,
+      "capCalls": "528611359",
+      "successUpperLog2": -76.02236781441405
+    },
+    {
+      "b": 106,
+      "capCalls": "528611359",
+      "successUpperLog2": -77.02236781441405
+    },
+    {
+      "b": 107,
+      "capCalls": "528611359",
+      "successUpperLog2": -78.02236781441405
+    },
+    {
+      "b": 108,
+      "capCalls": "528611359",
+      "successUpperLog2": -79.02236781441405
+    },
+    {
+      "b": 109,
+      "capCalls": "528611359",
+      "successUpperLog2": -80.02236781441405
+    },
+    {
+      "b": 110,
+      "capCalls": "528611359",
+      "successUpperLog2": -81.02236781441405
+    },
+    {
+      "b": 111,
+      "capCalls": "528611359",
+      "successUpperLog2": -82.02236781441405
+    },
+    {
+      "b": 112,
+      "capCalls": "528611359",
+      "successUpperLog2": -83.02236781441405
+    },
+    {
+      "b": 113,
+      "capCalls": "528611359",
+      "successUpperLog2": -84.02236781441405
+    },
+    {
+      "b": 114,
+      "capCalls": "528611359",
+      "successUpperLog2": -85.02236781441405
+    },
+    {
+      "b": 115,
+      "capCalls": "528611359",
+      "successUpperLog2": -86.02236781441405
+    },
+    {
+      "b": 116,
+      "capCalls": "528611359",
+      "successUpperLog2": -87.02236781441405
+    },
+    {
+      "b": 117,
+      "capCalls": "528611359",
+      "successUpperLog2": -88.02236781441405
+    },
+    {
+      "b": 118,
+      "capCalls": "528611359",
+      "successUpperLog2": -89.02236781441405
+    },
+    {
+      "b": 119,
+      "capCalls": "528611359",
+      "successUpperLog2": -90.02236781441405
+    },
+    {
+      "b": 120,
+      "capCalls": "528611359",
+      "successUpperLog2": -91.02236781441405
+    },
+    {
+      "b": 121,
+      "capCalls": "528611359",
+      "successUpperLog2": -92.02236781441405
+    },
+    {
+      "b": 122,
+      "capCalls": "528611359",
+      "successUpperLog2": -93.02236781441405
+    },
+    {
+      "b": 123,
+      "capCalls": "528611359",
+      "successUpperLog2": -94.02236781441405
+    },
+    {
+      "b": 124,
+      "capCalls": "528611359",
+      "successUpperLog2": -95.02236781441405
+    },
+    {
+      "b": 125,
+      "capCalls": "528611359",
+      "successUpperLog2": -96.02236781441405
+    },
+    {
+      "b": 126,
+      "capCalls": "528611359",
+      "successUpperLog2": -97.02236781441405
+    },
+    {
+      "b": 127,
+      "capCalls": "528611359",
+      "successUpperLog2": -98.02236781441405
+    },
+    {
+      "b": 128,
+      "capCalls": "528611359",
+      "successUpperLog2": -99.02236781441405
+    }
+  ]
+}

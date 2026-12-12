@@ -1,0 +1,22 @@
+{
+  "kind": "PREPARATION_CORRECTIONS_NOT_PROOF_FAILURES",
+  "hex_table_parser": {
+    "first_lengths": {
+      "2": 1713,
+      "3": 2442,
+      "4": 3464
+    },
+    "required_lengths": {
+      "2": 41,
+      "3": 61,
+      "4": 91
+    },
+    "action": "Rejected decimal-only token splitting; replaced with complete literal parsing and explicit dimensions. Earlier outputs excluded."
+  },
+  "sparse_last_cell": {
+    "issue": "The first generation stopped before an overshooting last cell covered the requested index.",
+    "action": "Generate through the first cell at or beyond the maximum required index, and assert full-array coverage."
+  },
+  "node_cli_executed": false,
+  "selected_images_changed": false
+}

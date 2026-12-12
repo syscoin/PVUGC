@@ -1,0 +1,26 @@
+{
+  "phase": "research_complete_unqualified",
+  "source_base": "5dd2c7dbb11ad3f3443736b4497f2eae544e8034",
+  "verified": {
+    "pr": 827,
+    "S": 2757,
+    "A": 18714,
+    "score": 185019156762
+  },
+  "forecast": {
+    "pr": 837,
+    "head": "550533d92a5ade9097938f12045099f048695501",
+    "A": 17114
+  },
+  "plan": "Extract exact keygen/sign micro-op streams. Test independently compressed operand planes and template dictionary, including decoder cost and alignment. No submission without complete certificate.",
+  "results": {
+    "roundtrips": 128,
+    "originalReplaySlots": 3509,
+    "keygenBest": 2215,
+    "signBest": 3881,
+    "nativeOutlinePotentialBytes": 8,
+    "verifiedImprovement": false
+  },
+  "next": "Shared-context backoff or parameterized biased-LZ grammar, then assembled native overhead screen",
+  "report": "REPORT.md"
+}

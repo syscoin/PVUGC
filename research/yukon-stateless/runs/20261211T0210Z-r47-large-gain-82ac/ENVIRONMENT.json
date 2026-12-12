@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "zlib_runtime": "1.3.2",
+  "zlib_compiled": "1.3.2",
+  "notes": "Structural exact screens and frontier_budget.py use only Python standard library. free_weights.py is a nonconvex numerical diagnostic requiring numpy/scipy. Program compression sizes depend on recorded zlib. No Lean or official checker was run in R47."
+}

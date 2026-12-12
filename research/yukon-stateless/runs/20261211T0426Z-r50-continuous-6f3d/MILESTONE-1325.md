@@ -1,0 +1,17 @@
+# R50 checkpoint — 2026-12-11 13:22 UTC
+
+The active recovery facts are now current at the top level, not only in nested milestone records. Accepted/promoted#813 remains S2758/A19332/C551600; the pinned checker remains4ec66126dec5d108f3a2cd3862802d3bc6b7131d with37 trusted files checked identical. Accepted source693bd8fcec97539f2fa7c46b76c32d0545cff41e and promoted41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84 are recorded separately. Old top-level baseline/proof facts are preserved in active_state_history; all concurrent research records and historical STATUS sections remain intact.
+
+Selected sourceae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926 retains3346/10912/5042 executable bytes and claimS2758/A19300/C551600. This is32 bytes below the live verified result and516 own program bytes versus pristine#809. Complete exact-source Solution, final export/type/axiom checks and upstream submission remain pending. The source-policy and actual component passes are described separately in COMPONENT-MILESTONE-1325.json.
+
+The corrected native lane [48790572671](https://github.com/syscoin/PVUGC/actions/runs/48790572671), head005388644864ab88209b16a8dfc1368992314c88, has passed its metadata/source/312-seed preparation and is actually compiling phase1-01. Prior failed attempts, including the third precompiler source-pin rejection, remain historical evidence; no successful proof is attributed to them. Common through23 is strictly staged at452 new+150 seeds=602 ready,172 missing. Owner adoption of that latest stage is pending at this observation; the last recorded genuine adoption is through21 at575 ready. No duplicate proof job was launched by this checkpoint.
+
+## Whole-security bill changes the research decision
+
+The published accepted NumSec arithmetic has been reproduced using exact fractions and original rounding. BillA is0.99998498378711089110046876901389298 and billB is0.99982223801463821224989285115844946, with all original arithmetic firewall/cross/second-moment/shift/final inequalities checked. The parent independently replayed the script and matched every value. The complete numerical decomposition and exact per-load fractions are attached.
+
+The earlier structural screens established failure to dominate particular baseline terms. Such domination is not an admission gate. Replacing only the already-computed new q1–q4 means, holding all other terms at their old values solely as sensitivity analysis, gives0.99998663974961833039. This is still below1, but is neither a candidate upper nor lower bound: all higher loads and path/pair/firewall/second-moment changes remain open. The earlier known-but-unopened witness invalidates an inherited shortcut, not by itself the complete security game. This clarification supersedes the overstrong stopping rationale in MILESTONE-1310, while preserving the exact experiments and their scoped conclusions.
+
+The new priority is the actual dominant loads15–20, then all mean/tail/path/pair/firewall obligations for the two-field topology. Its signature objective is2742 bytes, not a qualified claim. Digest mapping, all-message completeness, adaptive stateless reuse, canonical SUF and universal executable/resource tails remain open. No selected program image has changed.
+
+This checkpoint uses a fresh expected-head, force=false update and independent remote readback. It includes only explicit public research/evidence paths. No credential, private recovery identifier, private VM implementation, full-certificate claim or competition upload is included.

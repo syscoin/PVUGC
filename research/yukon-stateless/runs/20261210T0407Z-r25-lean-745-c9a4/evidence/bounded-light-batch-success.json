@@ -1,0 +1,43 @@
+{
+  "recorded_utc": "2026-12-10T05:47:39.134058+00:00",
+  "status": "passed",
+  "build_status": {
+    "started_utc": "2026-12-10T05:46:16.990414+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.Match.CodeWPair0",
+      "+ShrincsGolfCandidate.S2795.PairKSGen",
+      "+ShrincsGolfCandidate.S2795.PairTSGen",
+      "+ShrincsGolfCandidate.S2795.PairKSProg",
+      "+ShrincsGolfCandidate.S2795.PairTSProg",
+      "+ShrincsGolfCandidate.Match.PairEval",
+      "+ShrincsGolfCandidate.Match.PairStop"
+    ],
+    "lean_num_threads": 2,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": true,
+    "memory_floor_mib": 1536,
+    "log_offset_bytes": 391601,
+    "inherited_build_lock": {
+      "descriptor": 3,
+      "verified_in_lake_child": true
+    },
+    "minimum_available_memory_mib": 8562,
+    "finished_utc": "2026-12-10T05:46:23.998863+00:00",
+    "exit_code": 0,
+    "elapsed_seconds": 7.008152603000781,
+    "child_peak_rss_kib": 2095116
+  },
+  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "source_identity_pending_metadata_freeze": true,
+  "changed_paths_sha256": {
+    "ShrincsGolfCandidate/Match/PairEval.lean": "b74ffe501e01a198e77b11ad51e347dcfb245374e7ac757f88368cbf2f5973fe",
+    "ShrincsGolfCandidate/Match/PairLaw.lean": "bfe315e05b63f95be3d30e67a23a1456fc0072541745b3f66d46e89fde6f6f62"
+  },
+  "all_other_source_bytes_match_previous_manifest": true,
+  "full_certificate_checked": false,
+  "log": "toolchain/bounded-light-batch-success.log",
+  "log_sha256": "ac25888a85d7d750f62f797fdf56a49b2b375fa15d395c32c9bfe24aa9b42ace"
+}

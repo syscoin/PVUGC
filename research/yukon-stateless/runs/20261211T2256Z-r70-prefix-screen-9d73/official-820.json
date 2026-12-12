@@ -1,0 +1,150 @@
+{
+  "receipt": {
+    "url": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
+    "body": "Scored **185086266212** — does not improve the current best **185086265946**; not promoted.\n\n| metric | value |\n| --- | --- |\n| score | 185086266212 |\n| current best at dispatch | 185086265946 |\n| signatureBytes | 2758 |\n| algorithmBytes | 19300 |\n| verificationCycles | 551600 |\n| contractCommit | 9e280997fbb3579d6747499e013dc9c7e9b230e7 |\n| verified | true |",
+    "created_at": "2026-12-11T23:00:40Z",
+    "updated_at": "2026-12-11T23:00:40Z"
+  },
+  "job": [
+    {
+      "id": 150111459585,
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Set up runner",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Start verifier VM",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Setup",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Export trusted cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7
+        },
+        {
+          "name": "Run actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8
+        },
+        {
+          "name": "Benchmark",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Collect results",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Upload verifier logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Stop verifier VM",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25
+        },
+        {
+          "name": "Complete runner",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16579890255,
+      "name": "benchmark-score",
+      "size_in_bytes": 284,
+      "expired": false,
+      "archive_download_url": "https://api.github.com/repos/Layr-Labs/shrincs.golf/actions/artifacts/16579890255/zip"
+    },
+    {
+      "id": 16579547903,
+      "name": "verifier-logs",
+      "size_in_bytes": 62780,
+      "expired": false,
+      "archive_download_url": "https://api.github.com/repos/Layr-Labs/shrincs.golf/actions/artifacts/16579547903/zip"
+    }
+  ],
+  "raw_score_log_line": "2026-12-11T23:00:21.2819938Z {\"algorithm_bytes\": 19300, \"claim\": {\"A\": 19300, \"C\": 551600, \"S\": 2758, \"layout\": {\"message\": 48, \"public_key\": 32, \"secret_key\": 0, \"signature\": 80}}, \"commit\": null, \"contract_commit\": \"9e280997fbb3579d6747499e013dc9c7e9b230e7\", \"log\": \"/srv/sig-benchmark/.work/6dc9028c807c46dc916cf3d80c1f869c/verify.log\", \"score\": 185086266212, \"status\": \"verified\"}",
+  "score_record": {
+    "algorithm_bytes": 19300,
+    "claim": {
+      "A": 19300,
+      "C": 551600,
+      "S": 2758,
+      "layout": {
+        "message": 48,
+        "public_key": 32,
+        "secret_key": 0,
+        "signature": 80
+      }
+    },
+    "commit": null,
+    "contract_commit": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
+    "log": "/srv/sig-benchmark/.work/6dc9028c807c46dc916cf3d80c1f869c/verify.log",
+    "score": 185086266212,
+    "status": "verified"
+  },
+  "notes": "Exact score JSON parsed from official job log; archived ZIPs listed but not downloaded or inspected."
+}

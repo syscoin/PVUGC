@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "started_utc": "2026-12-10T07:01:53.588562+00:00",
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/BudCode.lean",
+  "source_sha256": "73c81418b5a9053de03697e1eb0ad8817b7164563c79f1cb28693137b0bd857c",
+  "original_source_sha256": "bf46d2b180831c678e416a31e2488d3d03185b2519dfa83ac27704b92e801a43",
+  "direct_imports": {
+    "Mathlib.Data.List.GetD": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/GetD.olean",
+      "sha256": "9bc639f3f3558eda1f8d79e2fc81142140dd331e9939e5065b867d85ee62bb79"
+    },
+    "ShrincsGolfCandidate.Match.BudCount": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/.lake/build/lib/lean/ShrincsGolfCandidate/Match/BudCount.olean",
+      "sha256": "6bced096142ba3a6fb250479360784fe77818d6779970853dbb728b587490f97"
+    },
+    "ShrincsGolfCandidate.S2795.BudVSkip": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/.lake/build/lib/lean/ShrincsGolfCandidate/S2795/BudVSkip.olean",
+      "sha256": "16df371812f5a76710f6d7709fe493c8504420045ee24cc037deea500f42b165"
+    }
+  },
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DautoImplicit=false",
+    "--profile",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/artifacts/ShrincsGolfCandidate/Match/BudCode.olean",
+    "-i",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/artifacts/ShrincsGolfCandidate/Match/BudCode.ilean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/BudCode.lean"
+  ],
+  "cwd": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout",
+  "output": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/artifacts/ShrincsGolfCandidate/Match/BudCode.olean",
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/BudCode.check.log",
+  "memory_floor_mib": 1536,
+  "disk_floor_mib": 512,
+  "selected_sources_modified": false,
+  "inherited_build_lock": {
+    "descriptor": 3,
+    "verified_in_lean_child": true
+  },
+  "exit_code": 0,
+  "stop_reason": null,
+  "finished_utc": "2026-12-10T07:02:08.631992+00:00",
+  "elapsed_seconds": 15.043,
+  "source_and_original_unchanged": true,
+  "direct_imports_unchanged": true,
+  "minimum_available_memory_mib": 6173,
+  "minimum_disk_available_mib": 1418,
+  "peak_rss_kib": 5250004,
+  "log_sha256": "e0198369bba93760050e4529db82e6f5a93b59f23e7ab1803a446ef008d2607c",
+  "output_sha256": "317bca59795e19c4e870d386b93d357e4080ca0b9db2979e5cbfeff947d64061"
+}

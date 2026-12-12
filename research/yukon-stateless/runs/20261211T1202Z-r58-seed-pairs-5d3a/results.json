@@ -1,0 +1,870 @@
+{
+  "profiles": 35422,
+  "tiny": 54,
+  "result": [
+    {
+      "l": 0,
+      "L": 21,
+      "W": 54,
+      "V": 444,
+      "N": "3932138059078085353945536883126920",
+      "skip": "3904133796984096631450854097079323",
+      "ends": [
+        {
+          "extreme": 0,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "3302538665097230306136368295540",
+              "log2Fraction": -10.217522808683867,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3302538665097230306136368295540",
+              "bestV": 444,
+              "log2BestVsSkip": -10.207211328229505
+            },
+            {
+              "k": 2,
+              "atV": "6603348953801765942374708289415",
+              "log2Fraction": -9.217900373733812,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "6603348953801765942374708289415",
+              "bestV": 444,
+              "log2BestVsSkip": -9.20758889327945
+            },
+            {
+              "k": 3,
+              "atV": "9902431341909818793327270039900",
+              "log2Fraction": -8.633315467581085,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "9902431341909818793327270039900",
+              "bestV": 444,
+              "log2BestVsSkip": -8.623003987126722
+            },
+            {
+              "k": 4,
+              "atV": "13199786305167253772690386558392",
+              "log2Fraction": -8.218655592391983,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "13199786305167253772690386558392",
+              "bestV": 444,
+              "log2BestVsSkip": -8.20834411193762
+            },
+            {
+              "k": 5,
+              "atV": "16495414319269589803735870659375",
+              "log2Fraction": -7.897105151118481,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "16495414319269589803735870659375",
+              "bestV": 444,
+              "log2BestVsSkip": -7.886793670664119
+            },
+            {
+              "k": 6,
+              "atV": "19789315859862000799802316262140",
+              "log2Fraction": -7.634448428425472,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "19789315859862000799802316262140",
+              "bestV": 444,
+              "log2BestVsSkip": -7.62413694797111
+            },
+            {
+              "k": 7,
+              "atV": "23081491402539316644786304144260",
+              "log2Fraction": -7.412433719759562,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "23081491402539316644786304144260",
+              "bestV": 444,
+              "log2BestVsSkip": -7.4021222393052
+            },
+            {
+              "k": 8,
+              "atV": "26371941422846024173633512146820",
+              "log2Fraction": -7.22016638402026,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "26371941422846024173633512146820",
+              "bestV": 444,
+              "log2BestVsSkip": -7.209854903565898
+            },
+            {
+              "k": 9,
+              "atV": "29660666396276268152829729831402",
+              "log2Fraction": -7.050619154316394,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "29660666396276268152829729831402",
+              "bestV": 444,
+              "log2BestVsSkip": -7.040307673862031
+            },
+            {
+              "k": 10,
+              "atV": "32947666798273852260891777588825",
+              "log2Fraction": -6.898993862147975,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "32947666798273852260891777588825",
+              "bestV": 444,
+              "log2BestVsSkip": -6.888682381693613
+            }
+          ],
+          "arbitraryAtV": "507095625978269541947269947381705",
+          "arbitraryLog2Fraction": -2.954984240808173,
+          "arbitraryFirstVReachingSkip": -1
+        },
+        {
+          "extreme": 53,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "246860886187646969265372236478",
+              "log2Fraction": -13.959328088640419,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "246860886187646969265372236478",
+              "bestV": 444,
+              "log2BestVsSkip": -13.949016608186056
+            },
+            {
+              "k": 2,
+              "atV": "493717476824103824292552119067",
+              "log2Fraction": -12.959340640643816,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "493717476824103824292552119067",
+              "bestV": 444,
+              "log2BestVsSkip": -12.949029160189454
+            },
+            {
+              "k": 3,
+              "atV": "740569771915812103967591739657",
+              "log2Fraction": -12.3743906920227,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "740569771915812103967591739657",
+              "bestV": 444,
+              "log2BestVsSkip": -12.364079211568338
+            },
+            {
+              "k": 4,
+              "atV": "987417771469213347176317397298",
+              "log2Fraction": -11.95936574494057,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "987417771469213347176317397298",
+              "bestV": 444,
+              "log2BestVsSkip": -11.949054264486207
+            },
+            {
+              "k": 5,
+              "atV": "1234261475490749092804329598200",
+              "log2Fraction": -11.637450202346571,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1234261475490749092804329598200",
+              "bestV": 444,
+              "log2BestVsSkip": -11.627138721892209
+            },
+            {
+              "k": 6,
+              "atV": "1481100883986860879737003055733",
+              "log2Fraction": -11.37442834890281,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1481100883986860879737003055733",
+              "bestV": 444,
+              "log2BestVsSkip": -11.364116868448448
+            },
+            {
+              "k": 7,
+              "atV": "1727935996963990246859486690427",
+              "log2Fraction": -11.152048480053068,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1727935996963990246859486690427",
+              "bestV": 444,
+              "log2BestVsSkip": -11.141736999598706
+            },
+            {
+              "k": 8,
+              "atV": "1974766814428578733056703629972",
+              "log2Fraction": -10.959415954694038,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1974766814428578733056703629972",
+              "bestV": 444,
+              "log2BestVsSkip": -10.949104474239675
+            },
+            {
+              "k": 9,
+              "atV": "2221593336387067877213351209218",
+              "log2Fraction": -10.789503505931762,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2221593336387067877213351209218",
+              "bestV": 444,
+              "log2BestVsSkip": -10.7791920254774
+            },
+            {
+              "k": 10,
+              "atV": "2468415562845899218213900970175",
+              "log2Fraction": -10.637512965263412,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2468415562845899218213900970175",
+              "bestV": 444,
+              "log2BestVsSkip": -10.62720148480905
+            }
+          ],
+          "arbitraryAtV": "48556215848447681805901085070735",
+          "arbitraryLog2Fraction": -6.339514174164847,
+          "arbitraryFirstVReachingSkip": -1
+        }
+      ]
+    },
+    {
+      "l": 1,
+      "L": 22,
+      "W": 43,
+      "V": 400,
+      "N": "3375594372784055822939621682083396",
+      "skip": "3329878497838854655930207939266466",
+      "ends": [
+        {
+          "extreme": 0,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "3128526410691054386947056965911",
+              "log2Fraction": -10.075442554966543,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3128526410691054386947056965911",
+              "bestV": 400,
+              "log2BestVsSkip": -10.055770538020326
+            },
+            {
+              "k": 2,
+              "atV": "6255308622139347863172900875672",
+              "log2Fraction": -9.075844772825349,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "6255308622139347863172900875672",
+              "bestV": 400,
+              "log2BestVsSkip": -9.056172755879132
+            },
+            {
+              "k": 3,
+              "atV": "9380347118940511690200324343510",
+              "log2Fraction": -8.49128452760037,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "9380347118940511690200324343510",
+              "bestV": 400,
+              "log2BestVsSkip": -8.471612510654154
+            },
+            {
+              "k": 4,
+              "atV": "12503642385643095481410303873697",
+              "log2Fraction": -8.076649321460735,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "12503642385643095481410303873697",
+              "bestV": 400,
+              "log2BestVsSkip": -8.056977304514518
+            },
+            {
+              "k": 5,
+              "atV": "15625194906748567877298802909756",
+              "log2Fraction": -7.7551235573612445,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "15625194906748567877298802909756",
+              "bestV": 400,
+              "log2BestVsSkip": -7.735451540415028
+            },
+            {
+              "k": 6,
+              "atV": "18745005166711317220733564868662",
+              "log2Fraction": -7.492491519969647,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "18745005166711317220733564868662",
+              "bestV": 400,
+              "log2BestVsSkip": -7.47281950302343
+            },
+            {
+              "k": 7,
+              "atV": "21863073649938652232210896160038",
+              "log2Fraction": -7.27050150473535,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "21863073649938652232210896160038",
+              "bestV": 400,
+              "log2BestVsSkip": -7.250829487789133
+            },
+            {
+              "k": 8,
+              "atV": "24979400840790802685112439190346",
+              "log2Fraction": -7.078258870560703,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "24979400840790802685112439190346",
+              "bestV": 400,
+              "log2BestVsSkip": -7.058586853614486
+            },
+            {
+              "k": 9,
+              "atV": "28093987223580920080961935352073",
+              "log2Fraction": -6.90873635055739,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "28093987223580920080961935352073",
+              "bestV": 400,
+              "log2BestVsSkip": -6.889064333611174
+            },
+            {
+              "k": 10,
+              "atV": "31206833282575078324681977997912",
+              "log2Fraction": -6.757135776228239,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "31206833282575078324681977997912",
+              "bestV": 400,
+              "log2BestVsSkip": -6.737463759282022
+            },
+            {
+              "k": 11,
+              "atV": "34317939501992274399850755399938",
+              "log2Fraction": -6.620034809276717,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "34317939501992274399850755399938",
+              "bestV": 400,
+              "log2BestVsSkip": -6.6003627923305
+            }
+          ],
+          "arbitraryAtV": "513011672993459362513538254122066",
+          "arbitraryLog2Fraction": -2.7180779952800975,
+          "arbitraryFirstVReachingSkip": -1
+        },
+        {
+          "extreme": 42,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "588683491554983730029029447930",
+              "log2Fraction": -12.485361762286502,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "588683491554983730029029447930",
+              "bestV": 400,
+              "log2BestVsSkip": -12.465689745340285
+            },
+            {
+              "k": 2,
+              "atV": "1177327985624399802159571848221",
+              "log2Fraction": -11.485409548925347,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1177327985624399802159571848221",
+              "bestV": 400,
+              "log2BestVsSkip": -11.46573753197913
+            },
+            {
+              "k": 3,
+              "atV": "1765933482732593712758723565249",
+              "log2Fraction": -10.900494835997577,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1765933482732593712758723565249",
+              "bestV": 400,
+              "log2BestVsSkip": -10.88082281905136
+            },
+            {
+              "k": 4,
+              "atV": "2354499983403910774460177494005",
+              "log2Fraction": -10.485505125666705,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2354499983403910774460177494005",
+              "bestV": 400,
+              "log2BestVsSkip": -10.465833108720489
+            },
+            {
+              "k": 5,
+              "atV": "2943027488162696116164223060095",
+              "log2Fraction": -10.163624820881978,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2943027488162696116164223060095",
+              "bestV": 400,
+              "log2BestVsSkip": -10.143952803935761
+            },
+            {
+              "k": 6,
+              "atV": "3531515997533294683037746219740",
+              "log2Fraction": -9.900638206305516,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3531515997533294683037746219740",
+              "bestV": 400,
+              "log2BestVsSkip": -9.880966189359299
+            },
+            {
+              "k": 7,
+              "atV": "4119965512040051236514229459776",
+              "log2Fraction": -9.678293577381197,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "4119965512040051236514229459776",
+              "bestV": 400,
+              "log2BestVsSkip": -9.65862156043498
+            },
+            {
+              "k": 8,
+              "atV": "4708376032207310354293751797654",
+              "log2Fraction": -9.48569629300576,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "4708376032207310354293751797654",
+              "bestV": 400,
+              "log2BestVsSkip": -9.466024276059542
+            },
+            {
+              "k": 9,
+              "atV": "5296747558559416430342988781440",
+              "log2Fraction": -9.315819086285316,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "5296747558559416430342988781440",
+              "bestV": 400,
+              "log2BestVsSkip": -9.2961470693391
+            },
+            {
+              "k": 10,
+              "atV": "5885080091620713674895212489815",
+              "log2Fraction": -9.163863788717094,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "5885080091620713674895212489815",
+              "bestV": 400,
+              "log2BestVsSkip": -9.144191771770878
+            },
+            {
+              "k": 11,
+              "atV": "6473373631915546114450291532075",
+              "log2Fraction": -9.026408061999021,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "6473373631915546114450291532075",
+              "bestV": 400,
+              "log2BestVsSkip": -9.006736045052804
+            }
+          ],
+          "arbitraryAtV": "119710858204277924106163458974035",
+          "arbitraryLog2Fraction": -4.817515632528355,
+          "arbitraryFirstVReachingSkip": -1
+        }
+      ]
+    },
+    {
+      "l": 2,
+      "L": 21,
+      "W": 54,
+      "V": 444,
+      "N": "3932138059078085353945536883126920",
+      "skip": "3904133796984096631450854097079323",
+      "ends": [
+        {
+          "extreme": 0,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "3302538665097230306136368295540",
+              "log2Fraction": -10.217522808683867,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3302538665097230306136368295540",
+              "bestV": 444,
+              "log2BestVsSkip": -10.207211328229505
+            },
+            {
+              "k": 2,
+              "atV": "6603348953801765942374708289415",
+              "log2Fraction": -9.217900373733812,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "6603348953801765942374708289415",
+              "bestV": 444,
+              "log2BestVsSkip": -9.20758889327945
+            },
+            {
+              "k": 3,
+              "atV": "9902431341909818793327270039900",
+              "log2Fraction": -8.633315467581085,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "9902431341909818793327270039900",
+              "bestV": 444,
+              "log2BestVsSkip": -8.623003987126722
+            },
+            {
+              "k": 4,
+              "atV": "13199786305167253772690386558392",
+              "log2Fraction": -8.218655592391983,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "13199786305167253772690386558392",
+              "bestV": 444,
+              "log2BestVsSkip": -8.20834411193762
+            },
+            {
+              "k": 5,
+              "atV": "16495414319269589803735870659375",
+              "log2Fraction": -7.897105151118481,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "16495414319269589803735870659375",
+              "bestV": 444,
+              "log2BestVsSkip": -7.886793670664119
+            },
+            {
+              "k": 6,
+              "atV": "19789315859862000799802316262140",
+              "log2Fraction": -7.634448428425472,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "19789315859862000799802316262140",
+              "bestV": 444,
+              "log2BestVsSkip": -7.62413694797111
+            },
+            {
+              "k": 7,
+              "atV": "23081491402539316644786304144260",
+              "log2Fraction": -7.412433719759562,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "23081491402539316644786304144260",
+              "bestV": 444,
+              "log2BestVsSkip": -7.4021222393052
+            },
+            {
+              "k": 8,
+              "atV": "26371941422846024173633512146820",
+              "log2Fraction": -7.22016638402026,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "26371941422846024173633512146820",
+              "bestV": 444,
+              "log2BestVsSkip": -7.209854903565898
+            },
+            {
+              "k": 9,
+              "atV": "29660666396276268152829729831402",
+              "log2Fraction": -7.050619154316394,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "29660666396276268152829729831402",
+              "bestV": 444,
+              "log2BestVsSkip": -7.040307673862031
+            },
+            {
+              "k": 10,
+              "atV": "32947666798273852260891777588825",
+              "log2Fraction": -6.898993862147975,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "32947666798273852260891777588825",
+              "bestV": 444,
+              "log2BestVsSkip": -6.888682381693613
+            }
+          ],
+          "arbitraryAtV": "507095625978269541947269947381705",
+          "arbitraryLog2Fraction": -2.954984240808173,
+          "arbitraryFirstVReachingSkip": -1
+        },
+        {
+          "extreme": 53,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "246860886187646969265372236478",
+              "log2Fraction": -13.959328088640419,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "246860886187646969265372236478",
+              "bestV": 444,
+              "log2BestVsSkip": -13.949016608186056
+            },
+            {
+              "k": 2,
+              "atV": "493717476824103824292552119067",
+              "log2Fraction": -12.959340640643816,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "493717476824103824292552119067",
+              "bestV": 444,
+              "log2BestVsSkip": -12.949029160189454
+            },
+            {
+              "k": 3,
+              "atV": "740569771915812103967591739657",
+              "log2Fraction": -12.3743906920227,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "740569771915812103967591739657",
+              "bestV": 444,
+              "log2BestVsSkip": -12.364079211568338
+            },
+            {
+              "k": 4,
+              "atV": "987417771469213347176317397298",
+              "log2Fraction": -11.95936574494057,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "987417771469213347176317397298",
+              "bestV": 444,
+              "log2BestVsSkip": -11.949054264486207
+            },
+            {
+              "k": 5,
+              "atV": "1234261475490749092804329598200",
+              "log2Fraction": -11.637450202346571,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1234261475490749092804329598200",
+              "bestV": 444,
+              "log2BestVsSkip": -11.627138721892209
+            },
+            {
+              "k": 6,
+              "atV": "1481100883986860879737003055733",
+              "log2Fraction": -11.37442834890281,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1481100883986860879737003055733",
+              "bestV": 444,
+              "log2BestVsSkip": -11.364116868448448
+            },
+            {
+              "k": 7,
+              "atV": "1727935996963990246859486690427",
+              "log2Fraction": -11.152048480053068,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1727935996963990246859486690427",
+              "bestV": 444,
+              "log2BestVsSkip": -11.141736999598706
+            },
+            {
+              "k": 8,
+              "atV": "1974766814428578733056703629972",
+              "log2Fraction": -10.959415954694038,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1974766814428578733056703629972",
+              "bestV": 444,
+              "log2BestVsSkip": -10.949104474239675
+            },
+            {
+              "k": 9,
+              "atV": "2221593336387067877213351209218",
+              "log2Fraction": -10.789503505931762,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2221593336387067877213351209218",
+              "bestV": 444,
+              "log2BestVsSkip": -10.7791920254774
+            },
+            {
+              "k": 10,
+              "atV": "2468415562845899218213900970175",
+              "log2Fraction": -10.637512965263412,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2468415562845899218213900970175",
+              "bestV": 444,
+              "log2BestVsSkip": -10.62720148480905
+            }
+          ],
+          "arbitraryAtV": "48556215848447681805901085070735",
+          "arbitraryLog2Fraction": -6.339514174164847,
+          "arbitraryFirstVReachingSkip": -1
+        }
+      ]
+    },
+    {
+      "l": 3,
+      "L": 22,
+      "W": 43,
+      "V": 399,
+      "N": "3314937321959258818499682779276580",
+      "skip": "3269656894528854493300944412468903",
+      "ends": [
+        {
+          "extreme": 0,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "3108361769678510971891312075680",
+              "log2Fraction": -10.05861145415615,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3108361769678510971891312075680",
+              "bestV": 399,
+              "log2BestVsSkip": -10.038769114378567
+            },
+            {
+              "k": 2,
+              "atV": "6214966186063829025314982002394",
+              "log2Fraction": -9.059019335136796,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "6214966186063829025314982002394",
+              "bestV": 399,
+              "log2BestVsSkip": -9.039176995359213
+            },
+            {
+              "k": 3,
+              "atV": "9319813746175225209130960562366",
+              "log2Fraction": -8.47446475380768,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "9319813746175225209130960562366",
+              "bestV": 399,
+              "log2BestVsSkip": -8.454622414030098
+            },
+            {
+              "k": 4,
+              "atV": "12422904946982447798675682121564",
+              "log2Fraction": -8.05983521233803,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "12422904946982447798675682121564",
+              "bestV": 399,
+              "log2BestVsSkip": -8.039992872560447
+            },
+            {
+              "k": 5,
+              "atV": "15524240285405723039126040696372",
+              "log2Fraction": -7.738315113682717,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "15524240285405723039126040696372",
+              "bestV": 399,
+              "log2BestVsSkip": -7.718472773905134
+            },
+            {
+              "k": 6,
+              "atV": "18623820258315755888863351713112",
+              "log2Fraction": -7.475688742509561,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "18623820258315755888863351713112",
+              "bestV": 399,
+              "log2BestVsSkip": -7.455846402731979
+            },
+            {
+              "k": 7,
+              "atV": "21721645362533730762837299460416",
+              "log2Fraction": -7.2537043942680555,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "21721645362533730762837299460416",
+              "bestV": 399,
+              "log2BestVsSkip": -7.233862054490473
+            },
+            {
+              "k": 8,
+              "atV": "24817716094831312275929870234448",
+              "log2Fraction": -7.061467427860634,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "24817716094831312275929870234448",
+              "bestV": 399,
+              "log2BestVsSkip": -7.041625088083052
+            },
+            {
+              "k": 9,
+              "atV": "27912032951930645986319271176976",
+              "log2Fraction": -6.89195057639904,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "27912032951930645986319271176976",
+              "bestV": 399,
+              "log2BestVsSkip": -6.872108236621457
+            },
+            {
+              "k": 10,
+              "atV": "31004596430504359138843834806294",
+              "log2Fraction": -6.740355671386197,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "31004596430504359138843834806294",
+              "bestV": 399,
+              "log2BestVsSkip": -6.720513331608615
+            },
+            {
+              "k": 11,
+              "atV": "34095407027175561408365909240994",
+              "log2Fraction": -6.603260374525647,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "34095407027175561408365909240994",
+              "bestV": 399,
+              "log2BestVsSkip": -6.583418034748064
+            }
+          ],
+          "arbitraryAtV": "508552166809531068791987416310314",
+          "arbitraryLog2Fraction": -2.7045139153582056,
+          "arbitraryFirstVReachingSkip": -1
+        },
+        {
+          "extreme": 42,
+          "entries": [
+            {
+              "k": 1,
+              "atV": "568943409312349161083363072376",
+              "log2Fraction": -12.508408811861912,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "568943409312349161083363072376",
+              "bestV": 399,
+              "log2BestVsSkip": -12.48856647208433
+            },
+            {
+              "k": 2,
+              "atV": "1137849943900414600475928923076",
+              "log2Fraction": -11.508455565056508,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1137849943900414600475928923076",
+              "bestV": 399,
+              "log2BestVsSkip": -11.488613225278925
+            },
+            {
+              "k": 3,
+              "atV": "1706719604242741508346702290724",
+              "log2Fraction": -10.92353981864062,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "1706719604242741508346702290724",
+              "bestV": 399,
+              "log2BestVsSkip": -10.903697478863037
+            },
+            {
+              "k": 4,
+              "atV": "2275552390817874922148435679304",
+              "log2Fraction": -10.508549074777747,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2275552390817874922148435679304",
+              "bestV": 399,
+              "log2BestVsSkip": -10.488706735000164
+            },
+            {
+              "k": 5,
+              "atV": "2844348304104359726617629358160",
+              "log2Fraction": -10.186667736417135,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "2844348304104359726617629358160",
+              "bestV": 399,
+              "log2BestVsSkip": -10.166825396639553
+            },
+            {
+              "k": 6,
+              "atV": "3413107344580740653774531361996",
+              "log2Fraction": -9.923680088220934,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3413107344580740653774531361996",
+              "bestV": 399,
+              "log2BestVsSkip": -9.903837748443351
+            },
+            {
+              "k": 7,
+              "atV": "3981829512725562282923137490876",
+              "log2Fraction": -9.701334425632965,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "3981829512725562282923137490876",
+              "bestV": 399,
+              "log2BestVsSkip": -9.681492085855382
+            },
+            {
+              "k": 8,
+              "atV": "4550514809017369040651191310224",
+              "log2Fraction": -9.508736107549993,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "4550514809017369040651191310224",
+              "bestV": 399,
+              "log2BestVsSkip": -9.48889376777241
+            },
+            {
+              "k": 9,
+              "atV": "5119163233934705200830184150824",
+              "log2Fraction": -9.338857867078119,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "5119163233934705200830184150824",
+              "bestV": 399,
+              "log2BestVsSkip": -9.319015527300536
+            },
+            {
+              "k": 10,
+              "atV": "5687774787956114884615355108820",
+              "log2Fraction": -9.186901535714583,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "5687774787956114884615355108820",
+              "bestV": 399,
+              "log2BestVsSkip": -9.167059195937
+            },
+            {
+              "k": 11,
+              "atV": "6256349471560142060445691045716",
+              "log2Fraction": -9.049444775157298,
+              "firstVReachingSkip": -1,
+              "bestAtOrBelowV": "6256349471560142060445691045716",
+              "bestV": 399,
+              "log2BestVsSkip": -9.029602435379715
+            }
+          ],
+          "arbitraryAtV": "115842681731066616684007725769540",
+          "arbitraryLog2Fraction": -4.838742781376794,
+          "arbitraryFirstVReachingSkip": -1
+        }
+      ]
+    }
+  ],
+  "verify": {
+    "baseline": 2262,
+    "target2742": 2249
+  }
+}

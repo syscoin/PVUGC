@@ -1,0 +1,47 @@
+{
+  "adopted_utc": "2026-12-10T03:18:00.820472+00:00",
+  "kind": "candidate import headers only; original proof bodies preserved",
+  "overrides": {
+    "ShrincsGolfCandidate.Match.SearchChernoff": {
+      "source": "toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchChernoff.lean",
+      "source_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "original_source_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
+      "body_sha256": "ec434c84817b11de15178fb195e4a6ac362959e08e8c19f36b39f533e348174a",
+      "validation_receipt": "transport/narrow/SearchChernoff.build.json",
+      "validation_source_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "validation_exit_code": 0,
+      "validation_import_paths_rebased": false
+    },
+    "ShrincsGolfCandidate.Match.SearchProb": {
+      "source": "toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchProb.lean",
+      "source_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "original_source_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
+      "body_sha256": "bc164069ac9b456f68b1303d36754766738bdc93dae809ab77b8d6791f016a2c",
+      "validation_receipt": "transport/narrow/SearchProb.build.json",
+      "validation_source_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "validation_exit_code": 0,
+      "validation_import_paths_rebased": false
+    },
+    "ShrincsGolfCandidate.Match.SearchNode": {
+      "source": "toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchNode.lean",
+      "source_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "original_source_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+      "body_sha256": "e487495e4508255930c30c779729664e85bc25b6430d8461e2deb946641da8e7",
+      "validation_receipt": "transport/narrow/SearchNode.build.json",
+      "validation_source_sha256": "9757ee90848e945070cad9670e51b832c62497bad078921f0ff1a3a2eba38e02",
+      "validation_exit_code": 0,
+      "validation_import_paths_rebased": true
+    },
+    "ShrincsGolfCandidate.Match.SearchAll": {
+      "source": "toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchAll.lean",
+      "source_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "original_source_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+      "body_sha256": "e6aeccb02311490ce2036b16761fb8a66b2c2a84feead9ee6b442d7497c1dbf7",
+      "validation_receipt": "toolchain/narrow/SearchAll.build.json",
+      "validation_source_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "validation_exit_code": 0,
+      "validation_import_paths_rebased": false
+    }
+  },
+  "updated_utc": "2026-12-10T03:28:22.931465+00:00"
+}

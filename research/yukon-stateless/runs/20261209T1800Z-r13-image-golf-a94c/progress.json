@@ -1,0 +1,26 @@
+{
+  "run": "20261209T1800Z-r13-image-golf-a94c",
+  "phase": "complete_partial_unverified",
+  "source": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+  "head": "a55921945cc065f76502ce090c8b66f5e5a19a3e",
+  "results": {
+    "S": 2761,
+    "A": 26382,
+    "score": 185287599886,
+    "byteSavings": 128,
+    "B": 33,
+    "stream": 1581,
+    "padded": 1584,
+    "data": 1728,
+    "base": "0xfff940",
+    "inplaceMargin": 4,
+    "decoder": {
+      "steps": 12853,
+      "loads": 1703,
+      "stores": 720,
+      "tableWords": 738,
+      "finalSP": "0xffe8f0"
+    }
+  },
+  "next": "Check pending verified leaderboard, port to current leader if needed, compile official verifier on supported host; no submission."
+}

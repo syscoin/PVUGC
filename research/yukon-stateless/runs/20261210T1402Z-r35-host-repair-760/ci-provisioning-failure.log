@@ -1,0 +1,30 @@
+2026-12-10T13:27:33.8594322Z   path: .cache/trusted.tar.zst
+2026-12-10T13:27:33.8594605Z   key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+2026-12-10T13:27:33.8594959Z   enableCrossOsArchive: false
+2026-12-10T13:27:33.8595218Z   fail-on-cache-miss: false
+2026-12-10T13:27:33.8595464Z   lookup-only: false
+2026-12-10T13:27:33.8595680Z ##[endgroup]
+2026-12-10T13:27:33.9412098Z (node:2709) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-10T13:27:33.9412791Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-10T13:27:34.2937659Z Cache not found for input keys: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+2026-12-10T13:27:34.3015344Z ##[group]Run set -euo pipefail
+2026-12-10T13:27:34.3015687Z set -euo pipefail
+2026-12-10T13:27:34.3015960Z sudo apt-get update -qq
+2026-12-10T13:27:34.3016478Z sudo apt-get install -y --no-install-recommends dbus-user-session apparmor zstd golang-go
+2026-12-10T13:27:34.3016924Z sudo cp -a contract /srv/sig-benchmark
+2026-12-10T13:27:34.3017246Z sudo bash /srv/sig-benchmark/scripts/vm-setup.sh
+2026-12-10T13:27:34.3017568Z if [[ -f .cache/trusted.tar.zst ]]; then
+2026-12-10T13:27:34.3017907Z   sudo tar --zstd -xf .cache/trusted.tar.zst -C /srv
+2026-12-10T13:27:34.3018259Z   sudo chown -R sig:sig /srv/sig /srv/sig-benchmark
+2026-12-10T13:27:34.3018541Z fi
+2026-12-10T13:27:34.3018754Z yukon_judge_uid="$(id -u sig)"
+2026-12-10T13:27:34.3019138Z sudo -u sig -H env LEAN_NUM_THREADS=1 XDG_RUNTIME_DIR="/run/user/${yukon_judge_uid}" \
+2026-12-10T13:27:34.3019688Z   bash -c 'cd /srv/sig-benchmark && bash scripts/setup.sh' 2>&1 | tee evidence/setup.log
+2026-12-10T13:27:34.3035803Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-10T13:27:34.3036232Z ##[endgroup]
+2026-12-10T13:27:35.6986359Z Reading package lists...
+2026-12-10T13:27:35.7068881Z Building dependency tree...
+2026-12-10T13:27:35.7072967Z Reading state information...
+2026-12-10T13:27:35.7090201Z E: Unable to locate package golang-go
+2026-12-10T13:27:35.7110552Z ##[error]Process completed with exit code 100.
+2026-12-10T13:27:35.7174384Z ##[group]Run mkdir -p evidence

@@ -1,0 +1,19 @@
+{
+  "head": "774b720ef2497ce80944866cb7696db7b82a2ce8",
+  "run_id": 48522448053,
+  "url": "https://github.com/syscoin/PVUGC/actions/runs/48522448053",
+  "status": "queued",
+  "jobs": [
+    {
+      "id": 149068423633,
+      "status": "queued",
+      "runner": null,
+      "steps": 0
+    }
+  ],
+  "workflow_blob_unchanged": "770d391959bcdcc70d93eb882797a1575c4be055",
+  "previous_run": 48510799333,
+  "previous_status": "cancelled",
+  "source_preparation": "exact base Git tree plus per-file Git blob IDs (967 files, six changed); source SHA256 to be recorded on CI; new preparation script not executed in this environment",
+  "officially_verified": false
+}

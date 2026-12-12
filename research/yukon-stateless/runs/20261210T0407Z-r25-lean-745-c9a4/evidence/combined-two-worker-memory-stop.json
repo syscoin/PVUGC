@@ -1,0 +1,54 @@
+{
+  "started_utc": "2026-12-10T04:04:30.109751+00:00",
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+    "build",
+    "+ShrincsGolfCandidate.Match.Machine.VfBoot",
+    "+ShrincsGolfCandidate.Match.Machine.SignBoot",
+    "+ShrincsGolfCandidate.Match.TopP",
+    "+ShrincsGolfCandidate.Match.SearchP6",
+    "+ShrincsGolfCandidate.Match.SkelSolution",
+    "+ShrincsGolfCandidate.Match.Machine.USearch"
+  ],
+  "lean_num_threads": 2,
+  "visible_cpu_count": 9,
+  "affinity_cpu_count": 9,
+  "completed": true,
+  "memory_floor_mib": 1536,
+  "log_offset_bytes": 240406,
+  "minimum_available_memory_mib": 1525,
+  "stop_reason": "available_memory_below_floor",
+  "stopped_available_memory_mib": 1525,
+  "finished_utc": "2026-12-10T04:19:24.262595+00:00",
+  "exit_code": 130,
+  "elapsed_seconds": 894.1516705409995,
+  "child_peak_rss_kib": 6144576,
+  "last_process_snapshot": {
+    "updated_utc": "2026-12-10T04:19:23.740564+00:00",
+    "build_pid": 5,
+    "lean_num_threads": 2,
+    "processes": [
+      {
+        "pid": 5,
+        "program": "lake",
+        "module": null,
+        "cpu_seconds": 15.24,
+        "rss_bytes": 198090752
+      },
+      {
+        "pid": 1330,
+        "program": "lean",
+        "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP27bk.lean",
+        "cpu_seconds": 20.31,
+        "rss_bytes": 3132227584
+      },
+      {
+        "pid": 1332,
+        "program": "lean",
+        "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/Match/CodeWP27b0.lean",
+        "cpu_seconds": 20.36,
+        "rss_bytes": 4632252416
+      }
+    ]
+  }
+}

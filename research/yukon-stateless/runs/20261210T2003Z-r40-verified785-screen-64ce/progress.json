@@ -1,0 +1,25 @@
+{
+  "status": "complete_draft_qualification_queued",
+  "source": "9015038bc6f1fe57e904687aabcaa091c79c6138",
+  "claim": {
+    "S": 2759,
+    "C": 551800,
+    "A": 22532,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "verification": {
+    "run": 48636222721,
+    "job": 149473188755,
+    "head": "6fc5478c8910d63eb666feeca2afe4c88354eabf",
+    "status": "queued; no executed steps",
+    "fullSolution": "pending",
+    "finalAxiomAudit": "pending",
+    "sourcePolicy": "pending"
+  },
+  "next": "Observe exact R40 verifier, R39 verifier and official #792; repair genuine diagnostics and compare live verified record before any new upstream upload."
+}

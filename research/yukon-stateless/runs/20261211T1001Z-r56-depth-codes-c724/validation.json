@@ -1,0 +1,32 @@
+[
+  {
+    "U": 16,
+    "rounds": 14,
+    "pass": true
+  },
+  {
+    "U": 16,
+    "rounds": 15,
+    "pass": true
+  },
+  {
+    "U": 32,
+    "rounds": 14,
+    "pass": true
+  },
+  {
+    "U": 32,
+    "rounds": 15,
+    "pass": true
+  },
+  {
+    "U": 64,
+    "rounds": 14,
+    "pass": true
+  },
+  {
+    "U": 64,
+    "rounds": 15,
+    "pass": true
+  }
+]

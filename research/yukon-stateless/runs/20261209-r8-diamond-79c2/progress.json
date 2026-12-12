@@ -1,0 +1,30 @@
+{
+  "run": "runs/20261209-r8-diamond-79c2",
+  "contract": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "status": "completed_scoped_fixed_rank_obstruction",
+  "source_output_commit": "6133c52a5271aba5f5170a209fd64e97fd7e948f",
+  "uniform_profiles": 12384,
+  "focused_profiles": 10868,
+  "dp_checks": 252,
+  "nested_local_checks": 81,
+  "nested_forest_checks": 6561,
+  "lower_W20_V444_upper_bits": 110.94697033383166,
+  "lower_min_rank": 455,
+  "top_W20_V399_upper_bits": 108.08526945599617,
+  "top_min_rank": 451,
+  "qualified": false,
+  "next": "Check actual joint-gate progress; explore non-series-parallel overlapping cut dependency with closure or changed carry charging. No free partial opening.",
+  "initial_plan_commit": "95f7521b8b53356dab8f31cc530a9bf03584ff0c",
+  "source_head": "a141fda828f087b713ff975b255605847dddf711",
+  "restartable": true,
+  "commands": [
+    "g++ -O3 -std=c++17 diamond.cpp -o diamond && ./diamond",
+    "g++ -O3 -std=c++17 focus.cpp -o focus && ./focus",
+    "python nested.py"
+  ],
+  "seed": null,
+  "remaining_goals": [
+    "Actual new authentication primitive and full wire/cost accounting",
+    "Full SUF, completeness, exponential moments, RV64IM termination and cycle proof"
+  ]
+}

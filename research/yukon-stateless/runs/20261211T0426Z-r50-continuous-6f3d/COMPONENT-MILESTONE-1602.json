@@ -1,0 +1,91 @@
+{
+  "observed_utc": "2026-12-11T16:02:34Z",
+  "claim": {
+    "S": 2758,
+    "A": 19300,
+    "C": 551600,
+    "score": 185086266212
+  },
+  "program_bytes_below_verified": 32,
+  "own_program_saving_vs809": 516,
+  "common_ready": 774,
+  "native_ready": 107,
+  "hosted_final": {
+    "run_id": 48818565412,
+    "attempt": 1,
+    "job_id": 150100851839,
+    "head": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+    "branch": "ci/yukon-r42-verify-20261210",
+    "request_sha256": "18666b51f06dfc41a1984d5be407e2ed30250c53cb6b75309879decce133f96f",
+    "status": "completed",
+    "conclusion": "success",
+    "updated_utc": "2026-12-11T16:01:13Z",
+    "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+    "current_phase": "Exact full Solution, five-export type/allowed-axiom audit and source-policy gates passed; normal publication being prepared.",
+    "full_Solution_pass": true,
+    "final_five_export_audit_pass": true,
+    "source_policy_pass": true,
+    "official_submission": false,
+    "official_acceptance": false,
+    "proof_only": true,
+    "Yukon_secret_used": false,
+    "qualification": {
+      "run_id": 48818565412,
+      "head": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+      "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+      "full_build": {
+        "exit_code": 0,
+        "seconds": 54.565,
+        "minimum_available_memory_mib": 13626
+      },
+      "five_export_type_and_axiom_audit": {
+        "exit_code": 0,
+        "seconds": 7.015,
+        "minimum_available_memory_mib": 14078,
+        "certificate_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "source_policy": {
+        "exit_code": 0,
+        "seconds": 2.512
+      },
+      "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
+      "artifact_id": 16542700033,
+      "artifact_bytes": 121003409,
+      "artifact_sha256": "0439c06cda10e90864d73189c2d8d0d61c8c536a5abe88e88d2145947dbd900d",
+      "receipt_validated_by": [
+        "sole artifact owner live_frontier",
+        "root independently"
+      ],
+      "official_submission": false,
+      "official_acceptance": false
+    }
+  },
+  "research": {
+    "path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/joint-book-admission-20261211",
+    "status": "completed_scoped_negative_admission",
+    "joint_words": 3156,
+    "joint_q2_ratio_vs_old_fixed_route": 1.5301937782667143,
+    "equal_route_q2_ratio_with_lost_leaf_bit": 6.120775113066857,
+    "actual_graph_pair_covered": true,
+    "single_disclosures_covered": false,
+    "old2490_regression_tiny_cases": 6,
+    "universal_property": "No target is coordinatewise covered by at most2 other distinct codewords, including repeated disclosure.",
+    "cap_profiles": 23426,
+    "tiny_families": 69888,
+    "unchanged_per_owner_build": 220,
+    "universal_word_upper_bound": 239,
+    "old_distinct_word_pairs": 2209,
+    "necessary_per_owner_build_for2209": 658,
+    "necessary_extra_calls512": 224256,
+    "full_game_impossibility": false,
+    "whole_budget_owner_funding_question_open": true,
+    "complete_compute_core_actual_seconds": 8.074,
+    "manifest_sha256": "6ec2c496ce21ea1f3b7ef495706eea49003379ad3ff2e8bdefb7815881d2eceb"
+  },
+  "official_submission": false,
+  "official_acceptance": false
+}

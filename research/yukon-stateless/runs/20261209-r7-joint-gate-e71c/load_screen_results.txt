@@ -1,0 +1,9 @@
+d 1 qhalf 1268 fields 60 build cap units 15666 opts 91 optimistic exponent upper 75.8125 below 127 True scope free build
+d 2 qhalf 634 fields 59 build cap units 7833 opts 91 optimistic exponent upper 80.78125 below 127 True scope free build
+d 3 qhalf 317 fields 58 build cap units 3916 opts 91 optimistic exponent upper 87.71875 below 127 True scope free build
+d 4 qhalf 158 fields 57 build cap units 1958 opts 91 optimistic exponent upper 96.9375 below 127 True scope free build
+d 5 qhalf 79 fields 56 build cap units 979 opts 87 optimistic exponent upper 86.59375 below 127 True scope rounded build; no verifier cost
+d 6 qhalf 39 fields 55 build cap units 489 opts 75 optimistic exponent upper 87.59375 below 127 True scope rounded build; no verifier cost
+d 7 qhalf 19 fields 54 build cap units 244 opts 62 optimistic exponent upper 88.5625 below 127 True scope rounded build; no verifier cost
+d 8 qhalf 9 fields 53 build cap units 122 opts 49 optimistic exponent upper 92.0 below 127 True scope rounded build; no verifier cost
+d 9 qhalf 4 fields 52 build cap units 61 opts 36 optimistic exponent upper 88.875 below 127 True scope rounded build; no verifier cost

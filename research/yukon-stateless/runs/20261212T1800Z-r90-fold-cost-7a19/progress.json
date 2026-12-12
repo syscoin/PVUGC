@@ -1,0 +1,12 @@
+{
+  "run": "20261212T1800Z-r90-fold-cost-7a19",
+  "phase": "complete_unqualified",
+  "parent": "6d0c5ba31bbfdf83edc3294832dbfaefbdce41f2",
+  "report": "REPORT.md",
+  "results": [
+    "position.json",
+    "carry_relaxed.json"
+  ],
+  "official_submission": false,
+  "next": "Position/load and tail co-design, or actual work refund. Re-evaluate adaptive disclosure and all-message completeness."
+}

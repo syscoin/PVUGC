@@ -1,0 +1,24 @@
+{
+  "phase": "research_complete_unqualified",
+  "base": "200b2d8cf1c4bae4de78e3abc133e38ec71ea02f",
+  "promoted": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
+  "verified": {
+    "pr": 829,
+    "S": 2757,
+    "A": 18594,
+    "C": 551400,
+    "score": 185019156642,
+    "contract": "1c0dca9fc3f23993e46a850adc1e4a1517f8438a"
+  },
+  "deltaProfiles": 1728,
+  "roundtrips": 3,
+  "maskProfiles": 1592,
+  "pending841": {
+    "S": 2756,
+    "A": 40912,
+    "verified": false
+  },
+  "next": "arbitrary shared-lane masks with max-plus path bound and exact graph/fiber security analysis",
+  "qualification": false,
+  "submitted": false
+}

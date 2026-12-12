@@ -1,0 +1,75 @@
+import took 12.5s
+.olean serialization took 507ms
+[Elab.command] ✅️ set_option Elab.async false
+[Elab.command] ✅️ /-!# Two owners, round 0 (`PairEJ3.lean`) -/
+    
+[Elab.command] ✅️ /-!Two owners of one group, round 0 -/
+    
+[Elab.command] ✅️ namespace P512G
+[Elab.command] ✅️ set_option maxRecDepth 1000000
+[Elab.command] ✅️ set_option exponentiation.threshold 1000000
+[Elab.command] ✅️ set_option maxHeartbeats 4000000
+[Elab.command] ✅️ run_cmd
+      addLit✝ `WXa (wL 0 1024 1434 1024)
+[Elab.command] ✅️ clit WXa := wL 0 1024 1434 1024
+[Elab.command] ✅️ theorem WXa_eq : WXa = wL 0 1024 1434 1024 := by decide +kernel
+compilation (LCNF base) took 179ms
+compilation (LCNF mono) took 259ms
+compilation (LCNF impure) took 224ms
+compilation (IR) took 201ms
+interpretation of _private.ShrincsGolfCandidate.S2795.PairEJ3Data.0._eval._boxed took 7.61s
+[Elab.command] ✅️ run_cmd
+      addLit✝ `tX15 (exJ 8 B560 PI R01 WXa 15)
+[Elab.command] ✅️ clit tX15 := exJ 8 B560 PI R01 WXa 15
+[Elab.command] ✅️ end P512G
+[Elab.command] ✅️ 
+cumulative profiling times:
+	.olean serialization 507ms
+	attribute application 0.0495ms
+	compilation (IR) 202ms
+	compilation (LCNF base) 210ms
+	compilation (LCNF impure) 230ms
+	compilation (LCNF mono) 330ms
+	do element elaborator 3.27ms
+	elaboration 18.4ms
+	fix level params 0.113ms
+	import 12.5s
+	initialization 139ms
+	instantiate metavars 0.0185ms
+	interpretation 7.84s
+	let-to-have transformation 0.0593ms
+	linting 6.41ms
+	module linting 0.00947ms
+	overlappingInstancesLinter 2.14ms
+	parsing 2.29ms
+	process pre-definitions 9.84ms
+	share common exprs 0.3ms
+	tactic execution 1.47ms
+	tacticAnalysis 10.8ms
+	type checking 12.2ms
+	typeclass inference 8.69ms
+heap stats:     peak       total     current       block      total#   
+  reserved:     1.0 GiB     1.0 GiB     1.0 GiB                          
+ committed:     1.0 GiB     1.0 GiB   -12.6 GiB                          
+     reset:     0      
+    purged:    13.6 GiB
+   touched:   574.3 KiB   835.2 KiB  -459.4 MiB                          
+  segments:    13          13          12                                not all freed
+-abandoned:     0           0           0                                ok
+   -cached:     0           0           0                                ok
+     pages:     0           0         -13.7 Ki                           not all freed
+-abandoned:     0           0           0                                ok
+ -extended:     0      
+   -retire:     0      
+    arenas:     1      
+ -rollback:     0      
+     mmaps:     3      
+   commits:     0      
+    resets:     0      
+    purges:    13.7 Ki 
+   guarded:     0      
+   threads:     2           2           2                                not all freed
+  searches:     0.0 avg
+numa nodes:     1
+   elapsed:    22.060 s
+   process: user: 11.503 s, system: 3.515 s, faults: 13672, rss: 4.5 GiB, commit: 1.0 GiB

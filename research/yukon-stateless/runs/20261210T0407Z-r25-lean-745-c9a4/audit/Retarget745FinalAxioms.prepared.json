@@ -1,0 +1,68 @@
+{
+  "prepared_utc": "2026-12-10T05:09:35.588151+00:00",
+  "status": "prepared_only",
+  "audit_executed": false,
+  "audit_passed": false,
+  "candidate_base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "candidate_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "solution_source_sha256": "7c6fd75ea6b6abfc9097f063c3d12d654583674618d85e2578952eb706739e1c",
+  "prepared_files_sha256": {
+    "decoder/Retarget745FinalAxioms.lean": "38c55946b42fc4d49dede1f2444055684920afc4a6282c3895012d9cdbceff02",
+    "decoder/run_final_axiom_audit.py": "e1c89ec609c62dd580be4027daa47c2d8f7a7c8e175227c6c5b4cda933741fa3",
+    "decoder/FINAL_CERTIFICATE_AUDIT.md": "75c4aafba9e4cad084ea579f7de4edc82ab6d4969e27507ccd0f8c2ce4617a6e"
+  },
+  "trusted_files_sha256": {
+    "verifier/comparator.json": "7730dff5cda8ac04e438ac0f258bca5a08c83e261079798030966bab308ac53a",
+    "verifier/Challenge.lean.in": "76c768cac538eb80119a2051acf68dbbc0ca3224eb329bdf9dfcbd040b92d199",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+    "lakefile.lean": "577d22515c002ad3f1d72a5a0050e9f3d43fe342ab5d7af375bf1d03e897e7ea"
+  },
+  "required_exports": [
+    "ShrincsGolf.Challenge.submission",
+    "ShrincsGolf.Challenge.signature_bytes",
+    "ShrincsGolf.Challenge.layout_offsets",
+    "ShrincsGolf.Challenge.algorithm_bytes",
+    "ShrincsGolf.Challenge.certificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "required_fresh_build": "Successful direct pinned-Lean compilation of checkout/Solution.lean to checkout/.lake/build/lib/lean/Solution.olean after exact dependency endpoints, with genuine recorded source/tree/output/log evidence",
+  "official_acceptance": false,
+  "refresh_rule": "Regenerate the prepared hashes and source-specific type assertions after any selected source or claim change; rerun the audit only after the complete new Solution builds.",
+  "preparation_revision": "direct_compile_receipt_v3_inherited_build_guard",
+  "solution_build_receipt": "toolchain/final-solution-build.json",
+  "solution_build_receipt_required_fields": [
+    "status",
+    "exit_code",
+    "source",
+    "source_sha256",
+    "source_unchanged",
+    "candidate_source_tree_sha256",
+    "candidate_tree_unchanged",
+    "command",
+    "cwd",
+    "output",
+    "output_sha256",
+    "log",
+    "trusted_files_unchanged",
+    "dependency_build_receipt_sha256"
+  ],
+  "lake_solution_target_required": false,
+  "lake_solution_trace_required": false,
+  "execution_guards": {
+    "shared_lock": "toolchain/shared-build.lock",
+    "nonblocking_exclusive_flock": true,
+    "descriptor_inherited_by_lean_child": true,
+    "memory_floor_mib": 1536,
+    "memory_poll_seconds": 0.5,
+    "guard_execution_status": "prepared_only_not_exercised_by_audit"
+  },
+  "previous_prepared_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "metadata_refreshed_utc": "2026-12-10T06:06:14.985584+00:00",
+  "metadata_refresh_reason": "Bounded PairEJ3 component source adoption; Solution and final audit Lean source unchanged; actual final audit not run",
+  "runtime_source_continuity": "retarget745/runtime-source-continuity.json"
+}

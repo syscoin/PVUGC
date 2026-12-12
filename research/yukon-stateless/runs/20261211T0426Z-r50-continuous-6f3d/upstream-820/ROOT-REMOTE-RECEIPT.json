@@ -1,0 +1,56 @@
+{
+  "kind": "ACTUAL_NORMAL_YUKON_SUBMISSION_VERIFICATION_PENDING",
+  "pr": "https://github.com/Layr-Labs/shrincs.golf/pull/820",
+  "submission_id": "9e6c4c40-109c-4cea-8120-a924b271f8e0",
+  "publication": {
+    "commit": "4f0c5cb5eb25cf521cb3d472d3c7398c7d49958f",
+    "run_id": 48821117974,
+    "job_id": 150109894999,
+    "conclusion": "success"
+  },
+  "qualification": {
+    "kind": "ROOT_OBSERVED_COMPLETE_SOURCE_QUALIFICATION_NOT_OFFICIAL_ACCEPTANCE",
+    "source_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+    "source_commit": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+    "run_id": 48818565412,
+    "job_id": 150100851839,
+    "all_steps_success": true,
+    "full_build_seconds": 54.565,
+    "full_build_min_memavailable_mib": 13626,
+    "audit_seconds": 7.015,
+    "audit_min_memavailable_mib": 14078,
+    "policy_seconds": 2.512,
+    "all_five_exact_types_checked": true,
+    "first_four_axiom_dependencies": [],
+    "certificate_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
+    "artifact": {
+      "id": 16542700033,
+      "bytes": 121003409,
+      "sha256": "0439c06cda10e90864d73189c2d8d0d61c8c536a5abe88e88d2145947dbd900d"
+    },
+    "official_acceptance": false,
+    "normal_uploader_still_validates_original_artifact": true
+  },
+  "remote": {
+    "head": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
+    "sourceSha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+    "files": 989,
+    "bytes": 17042364,
+    "allGitBlobsMatch": true,
+    "nonSubmissionRootEntriesMatch": 18,
+    "officialAcceptance": false
+  },
+  "official_dispatch": {
+    "run_id": 48821545734,
+    "comment_id": 7626675955
+  },
+  "source_only_changed": true,
+  "no_new_authentication_requested": true,
+  "no_duplicate_submission": true,
+  "official_acceptance": false
+}

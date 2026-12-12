@@ -1,0 +1,23 @@
+tree coefficient crosschecks 591 fixed-rank capacity comparisons 44973
+W,V 21 399 plain log2 112.47414779480816 nested envelope log2 113.12271156878674 gain 0.6485637739785801
+W,V 20 444 plain log2 110.94697033383166 nested envelope log2 111.18754556249169 gain 0.24057522866003467
+W,V 22 399 plain log2 116.79607588969553 nested envelope log2 117.64647895096485 gain 0.8504030612693185
+W,V 21 444 plain log2 115.48302323407187 nested envelope log2 115.9231395144957 gain 0.44011628042383677
+W,V 17 410 plain log2 95.09380004187508 nested envelope log2 95.09380004187508 gain 0.0
+W,V 18 410 plain log2 99.74442946024523 nested envelope log2 99.74442946024523 gain 0.0
+W,V 19 410 plain log2 104.31597144520407 nested envelope log2 104.49933202477533 gain 0.18336057957125718
+relaxed alphabet 45431606191426968608694723229580 105.1634672529219
+layers 3 suffix lower at 86 fields (365, (28, 29, 29)) min fields at 2049 51 at 1686 53
+layers 4 suffix lower at 86 fields (1092, (21, 21, 22, 22)) min fields at 2049 73 at 1686 77
+layers 5 suffix lower at 86 fields (3070, (17, 17, 17, 17, 18)) min fields at 2049 96 at 1686 102
+reference min alphabet 3307506442500997944281898101581310 111.34937109793209
+layers 3 suffix lower at 86 fields (440, (28, 29, 29)) min fields at 2049 54 at 1686 57
+layers 4 suffix lower at 86 fields (1380, (21, 21, 22, 22)) min fields at 2049 78 at 1686 82
+layers 5 suffix lower at 86 fields (4016, (17, 17, 17, 17, 18)) min fields at 2049 103 at 1686 109
+top capped W 19 plain 99.44772905695349 nested 100.11614032231492 max 100.11614032231492 meets ref False meets relaxed False
+top capped W 20 plain 103.65299899002075 nested 104.553147505129 max 104.553147505129 meets ref False meets relaxed False
+top capped W 21 plain 107.7891444396077 nested 108.9159081811509 max 108.9159081811509 meets ref False meets relaxed True
+top capped W 22 plain 111.85785192952659 nested 113.2100351079603 max 113.2100351079603 meets ref True meets relaxed True
+mask-polynomial exact checks 180
+actual uniform-cap forest screen W,V,T,Lmax,cmax 21 399 950 34 64 profiles 3536 rank evaluations 1414400 best (6923108176440768374257014423780, 22, 2, False, 43, 399) bits 102.44926273766086
+actual uniform-cap forest screen W,V,T,Lmax,cmax 20 444 1000000000 34 64 profiles 7168 rank evaluations 3189760 best (2513037601181955439405234981850, 21, 2, False, 55, 444) bits 100.9872751042433

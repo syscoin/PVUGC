@@ -1,0 +1,7 @@
+exhaustive abstract codebooks (2, 2, 2) 256
+exhaustive abstract codebooks (3, 2, 2) 4096
+fixed-route exact two-cover-free code cap 18990246039772
+bits in cap 44.11032383086406
+bits in unrestricted balanced code 80.83285894424534
+optimistic per-candidate repeat denominator bits 100.94685657794216
+original-filter budget: needed conditional two-disclosure weight <= 2^-39.91943226808806

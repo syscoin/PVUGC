@@ -1,0 +1,27 @@
+{
+  "phase": "complete_unqualified",
+  "observed_head": "554a01c4366641fd5f052b9b6a9c97328079f974",
+  "baseline": {
+    "pr": 826,
+    "S": 2757,
+    "A": 18802,
+    "C": 551400,
+    "score": 185019156850,
+    "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a"
+  },
+  "partition": "Independent of R76 guard-position and q1..6 transfers: assess security charge tradeoff using actual accepted proof and conservative weighted q1/q2 thresholds, or independent resource/capacity calculation.",
+  "no_submission": true,
+  "result": "REPORT.md",
+  "tests": {
+    "capacityProfiles": 42258,
+    "feasibleCostClasses": 333,
+    "selectedProfiles": 33,
+    "bruteChecks": 40,
+    "exit": 0
+  },
+  "sourceBlobs": {
+    "leaf": "83e2c7dcf437ee09112e6059ed8575ab295df4a7",
+    "screen": "0e3796fe5f61808525b7666cf335f54f62275b28"
+  },
+  "next": "Recompute coverage and cost with child-owner guard aliasing, use current codebook; no qualification"
+}

@@ -1,0 +1,3 @@
+# R58 — exact seed-pair eligibility screen
+
+Base research head 35721d1e017a7f98974c35036d9dd65bd420f4d9. Live #813 promoted S2758/A19332/C551600, contract 693bd8fcec97539f2fa7c46b76c32d0545cff41e, receipt https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679. #814/#815 dispatch only. R50 active and not duplicated. Investigate replacing two independent WOTS chain starts with one seed, revealed only when both starts are actually required; use exact combinatorial counting of eligible words, cost and worst-case eligibility, reject simple sibling subtree seeds if they reveal additional usable edge states. No new certificate or submission unless all gates pass. Preserve unchanged contract and active R50.

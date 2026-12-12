@@ -1,0 +1,16 @@
+{
+  "status": "ACTUAL_CONSOLIDATED_REPRODUCTION_MATCHED_EXISTING_RESULTS",
+  "elapsedMs": 42103,
+  "coreSha256": "3b84d149d807e194f3a6d390514d146403444e00ee85806c901f26cc76dae616",
+  "resultSha256": "8a44d21aaeae642576cbc3fc63c56207534ce3ccc804c4043fc14f7e4905c323",
+  "resultBytes": 717484,
+  "sourceSha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+  "fullContainerByteIdentical": true,
+  "all914GuestWordsExact": true,
+  "ordinaryCompiler": false,
+  "lean": false,
+  "filesystemTouched": false,
+  "newVariants": false,
+  "wrapperSyntaxAndExportCheck": true,
+  "localExecutorStatus": "offline"
+}

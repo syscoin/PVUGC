@@ -1,0 +1,237 @@
+{
+  "small": {
+    "kind": "OFFLINE_BIGINT_SMALL_RECURRENCE_CHECK",
+    "seconds": 0.054,
+    "rows": [
+      {
+        "q": 1,
+        "U": 8,
+        "lower": "1349065417647201635982001426093444250",
+        "error_units": "30",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 1.1650756338650116e-41
+      },
+      {
+        "q": 2,
+        "U": 8,
+        "lower": "1381403762050617511758066529718748172660",
+        "error_units": "44",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 1.1930035731710712e-38
+      },
+      {
+        "q": 3,
+        "U": 8,
+        "lower": "12257583649297791051355202524064644504428",
+        "error_units": "58",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 1.058585584735054e-37
+      },
+      {
+        "q": 4,
+        "U": 8,
+        "lower": "62111343966243106881135356978877472011180",
+        "error_units": "72",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 5.364040356759238e-37
+      },
+      {
+        "q": 1,
+        "U": 16,
+        "lower": "674532708823600817991000713046722125",
+        "error_units": "30",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 5.825378169325058e-42
+      },
+      {
+        "q": 2,
+        "U": 16,
+        "lower": "365320587422527588256543280153752041660",
+        "error_units": "44",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 3.1549701696270636e-39
+      },
+      {
+        "q": 3,
+        "U": 16,
+        "lower": "3023762831056125346350147970141084136332",
+        "error_units": "58",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 2.6113725479630266e-38
+      },
+      {
+        "q": 4,
+        "U": 16,
+        "lower": "14587642187123572467411537293071855761309",
+        "error_units": "72",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 1.2598133674940576e-37
+      }
+    ],
+    "local_laws": [
+      {
+        "L": 4,
+        "mr": 4,
+        "Q": 4,
+        "word_count": 173,
+        "rows": 15,
+        "all_coefficients_nonnegative": true,
+        "all_row_sums_le_denominator": true
+      },
+      {
+        "L": 4,
+        "mr": 8,
+        "Q": 4,
+        "word_count": 167,
+        "rows": 15,
+        "all_coefficients_nonnegative": true,
+        "all_row_sums_le_denominator": true
+      },
+      {
+        "L": 3,
+        "mr": 8,
+        "Q": 4,
+        "word_count": 47,
+        "rows": 15,
+        "all_coefficients_nonnegative": true,
+        "all_row_sums_le_denominator": true
+      }
+    ],
+    "independent_q1_checks": 2
+  },
+  "known_q17": {
+    "kind": "KNOWN_Q17_NUMERICAL_REFERENCE_CROSSCHECK",
+    "seconds_total": 1.884,
+    "rows": [
+      {
+        "q": 17,
+        "U": 16,
+        "lower": "477199914799281976210305079296329173825255533",
+        "error_units": "254",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 4.1211788986833074e-33
+      },
+      {
+        "q": 17,
+        "U": 8,
+        "lower": "2408693603685597180976736917282935828896021014",
+        "error_units": "254",
+        "denominator": "115792089237316195423570985008687907853269984665640564039457584007913129639936",
+        "approx": 2.0801883959006675e-32
+      }
+    ],
+    "relative_differences": {
+      "U16": 0,
+      "U8": 0
+    },
+    "scope": "Numerical reference agreement plus exact downward-rounding fractions; not a Lean certificate"
+  },
+  "exact_load_weights": {
+    "kind": "EXACT_INHERITED_LOAD_WEIGHT_CROSSCHECK",
+    "public_reference_commit": "7b27b5e53024580a11dc92f0eb46dbcb768742ab",
+    "public_reference_path": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/NECESSARY-BILL-FLOOR.json",
+    "checks": [
+      {
+        "q": 15,
+        "exact_quantization_charge_gap_equal": true
+      },
+      {
+        "q": 16,
+        "exact_quantization_charge_gap_equal": true
+      },
+      {
+        "q": 17,
+        "exact_quantization_charge_gap_equal": true
+      },
+      {
+        "q": 18,
+        "exact_quantization_charge_gap_equal": true
+      }
+    ]
+  },
+  "initial_owner_transitions": {
+    "kind": "FINITE_U8_FIRST_OWNER_TRANSITION_CHECK_NOT_LEAN",
+    "observed_utc": "2026-12-11 14:35:24 UTC",
+    "seconds": 4.512,
+    "pinned_source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+    "pinned_files": [
+      "submission/ShrincsGolfCandidate/Match/CodeWBase.lean",
+      "submission/ShrincsGolfCandidate/Match/CodeWMeanThy.lean"
+    ],
+    "scope": "Exact integer enumeration of current clsN/nt formulas extended to U8 ranges. It does not prove actual coverage, digest uniformity, resource or full security bounds.",
+    "initial": [
+      {
+        "U": 8,
+        "counts_over_64": [
+          8,
+          0,
+          24,
+          32
+        ],
+        "target_residues": 64,
+        "enumerated_pairs": 4096
+      },
+      {
+        "U": 16,
+        "counts_over_64": [
+          4,
+          0,
+          28,
+          32
+        ],
+        "target_residues": 64,
+        "enumerated_pairs": 4096
+      },
+      {
+        "U": 32,
+        "counts_over_64": [
+          2,
+          0,
+          30,
+          32
+        ],
+        "target_residues": 64,
+        "enumerated_pairs": 4096
+      },
+      {
+        "U": 64,
+        "counts_over_64": [
+          1,
+          1,
+          30,
+          32
+        ],
+        "target_residues": 64,
+        "enumerated_pairs": 4096
+      }
+    ],
+    "transitions": [
+      {
+        "round_form": 0,
+        "owner_width": 8,
+        "leaf_count": 16,
+        "checked_cases": 16384,
+        "passed": true
+      },
+      {
+        "round_form": 1,
+        "owner_width": 128,
+        "leaf_count": 16,
+        "checked_cases": 4194304,
+        "passed": true
+      },
+      {
+        "round_form": 2,
+        "owner_width": 512,
+        "leaf_count": 8,
+        "checked_cases": 16777216,
+        "passed": true
+      }
+    ]
+  },
+  "fresh_complete_function_replay": {
+    "seconds": 1.66,
+    "exact_fixed_point_rows_match_first_run": true,
+    "Node_IO_wrapper_executed": false
+  }
+}

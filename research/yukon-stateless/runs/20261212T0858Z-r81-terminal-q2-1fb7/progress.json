@@ -1,0 +1,30 @@
+{
+  "phase": "complete_unqualified",
+  "parent": "bd38b76b7c8de546cb5d1d55dc767c9e4283382f",
+  "baseline": {
+    "pr": 827,
+    "S": 2757,
+    "A": 18714,
+    "C": 551400,
+    "score": 185019156762,
+    "contract": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+    "promoted": "f2efcb15b91ae2b4736c111da8c1611b8cfec6ca"
+  },
+  "plan": "Exact R80 terminal DAG two-disclosure rows, using rectangular prefix-sum coefficient DP, cross-check against direct enumeration then compose early and nine middle rounds. Verify model inputs against promoted source. No upload unless fully qualified.",
+  "candidate": "S2725 research model; caps all7 sum31 and [8,9x9] sum39",
+  "next": "Independent route-segment constrained antichain terminal book with two simultaneous sum constraints; screen capacity and full-path q2 before q3..6 or Lean; or substantial semantic program compression on freshly verified baseline.",
+  "official_submission": false,
+  "result": {
+    "report": "research/yukon-stateless/runs/20261212T0858Z-r81-terminal-q2-1fb7/REPORT.md",
+    "phase": "research_complete_unqualified",
+    "exact_profiles": 17,
+    "full_path_ratios": 51,
+    "local_brute_checks": 4960,
+    "old_kernel_checks_per_composition": 80096,
+    "best_S2725_uniform_ratio": 79.78987748032897,
+    "best_S2741_uniform_ratio": 25.919083576308886,
+    "whole_certificate": false,
+    "new_official_submission": false,
+    "publication_method": "initial expected-head ref; subsequent additive and blob-checked contents API after 422 tree timeout"
+  }
+}

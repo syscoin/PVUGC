@@ -1,0 +1,456 @@
+{
+  "status": "PYTHON_EXACT_STREAM_ROUNDTRIPS_ONLY_NOT_NATIVE_OR_LEAN_QUALIFIED",
+  "frozen_guest_words": 914,
+  "frozen_stream_bytes": [
+    914,
+    1861,
+    881
+  ],
+  "frozen_huffman_container_bytes": [
+    487,
+    1080,
+    719
+  ],
+  "trials": [
+    {
+      "family": "register_predictor",
+      "mode": "global",
+      "encoding": "xor",
+      "packed_bytes": 1131,
+      "gross_saving": -51,
+      "round_trip": true,
+      "stream_sha256": "d1b9e5cbfceab23ec7a551ad31a6083a200128394c652e0416f8e05b27d9cd1a",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1088,
+        "total_bytes": 1131
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "global",
+      "encoding": "signed_mod32",
+      "packed_bytes": 1141,
+      "gross_saving": -61,
+      "round_trip": true,
+      "stream_sha256": "ce20c3dd53fb2f69e47bc52af63bd4bba6a12d33b831f8516d1450e37eacc818",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 6,
+        "symbols": 32,
+        "header_and_book_bytes": 42,
+        "bitstream_bytes": 1099,
+        "total_bytes": 1141
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "role",
+      "encoding": "xor",
+      "packed_bytes": 1082,
+      "gross_saving": -2,
+      "round_trip": true,
+      "stream_sha256": "580f0fb62e9d559810c342a8d4452a56de95e6e4d04aba82b9162a35a07a4737",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1039,
+        "total_bytes": 1082
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "role",
+      "encoding": "signed_mod32",
+      "packed_bytes": 1080,
+      "gross_saving": 0,
+      "round_trip": true,
+      "stream_sha256": "3a9be5b44c7bd461da12509602e033483c52368ea75a22b7aeba82d1823bc25a",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1037,
+        "total_bytes": 1080
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "opcode_role",
+      "encoding": "xor",
+      "packed_bytes": 1064,
+      "gross_saving": 16,
+      "round_trip": true,
+      "stream_sha256": "3b8169a4a53ed7fae9a45d5e5e7b305007ec0fbfe27266753a9577ea9010c63c",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 6,
+        "symbols": 32,
+        "header_and_book_bytes": 42,
+        "bitstream_bytes": 1022,
+        "total_bytes": 1064
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "opcode_role",
+      "encoding": "signed_mod32",
+      "packed_bytes": 1063,
+      "gross_saving": 17,
+      "round_trip": true,
+      "stream_sha256": "fd8da8dd9c8daa9eb0cbf48d1b55c82d6a59528b9b365ce727a8ac9506b16a7f",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1020,
+        "total_bytes": 1063
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "within_instruction",
+      "encoding": "xor",
+      "packed_bytes": 1093,
+      "gross_saving": -13,
+      "round_trip": true,
+      "stream_sha256": "009a61c3aa10abb476318d41b8eae6b9f21651475affa6613d2bd2f32ad3d623",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1050,
+        "total_bytes": 1093
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "within_instruction",
+      "encoding": "signed_mod32",
+      "packed_bytes": 1097,
+      "gross_saving": -17,
+      "round_trip": true,
+      "stream_sha256": "fcf42ed58f2786886c8f8bfbcb5efd24118f1ea286fb21681187e2a7424c6ba0",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1054,
+        "total_bytes": 1097
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "last_destination",
+      "encoding": "xor",
+      "packed_bytes": 1054,
+      "gross_saving": 26,
+      "round_trip": true,
+      "stream_sha256": "b23d9cd437be3367c7aa719d04b25cae14b66b3ad4894bcf027fa44066ae0e93",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1011,
+        "total_bytes": 1054
+      }
+    },
+    {
+      "family": "register_predictor",
+      "mode": "last_destination",
+      "encoding": "signed_mod32",
+      "packed_bytes": 1054,
+      "gross_saving": 26,
+      "round_trip": true,
+      "stream_sha256": "3f1857d87659a3dcec8f0637b6861de1e7d55a5bae9703e9aa8fda8577f52834",
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 32,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1011,
+        "total_bytes": 1054
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 0,
+      "initial": "numeric",
+      "policy": "mtf",
+      "packed_bytes": 513,
+      "gross_saving": -26,
+      "initial_table_bytes_if_stored": 0,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 914,
+        "max_code_bits": 8,
+        "symbols": 32,
+        "header_and_book_bytes": 44,
+        "bitstream_bytes": 469,
+        "total_bytes": 513
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 0,
+      "initial": "numeric",
+      "policy": "transpose",
+      "packed_bytes": 503,
+      "gross_saving": -16,
+      "initial_table_bytes_if_stored": 0,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 914,
+        "max_code_bits": 9,
+        "symbols": 33,
+        "header_and_book_bytes": 46,
+        "bitstream_bytes": 457,
+        "total_bytes": 503
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 0,
+      "initial": "numeric",
+      "policy": "swap_front",
+      "packed_bytes": 561,
+      "gross_saving": -74,
+      "initial_table_bytes_if_stored": 0,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 914,
+        "max_code_bits": 9,
+        "symbols": 33,
+        "header_and_book_bytes": 46,
+        "bitstream_bytes": 515,
+        "total_bytes": 561
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 0,
+      "initial": "frequency",
+      "policy": "mtf",
+      "packed_bytes": 513,
+      "gross_saving": -26,
+      "initial_table_bytes_if_stored": 33,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 914,
+        "max_code_bits": 9,
+        "symbols": 32,
+        "header_and_book_bytes": 45,
+        "bitstream_bytes": 468,
+        "total_bytes": 513
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 0,
+      "initial": "frequency",
+      "policy": "transpose",
+      "packed_bytes": 483,
+      "gross_saving": 4,
+      "initial_table_bytes_if_stored": 33,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 914,
+        "max_code_bits": 10,
+        "symbols": 32,
+        "header_and_book_bytes": 46,
+        "bitstream_bytes": 437,
+        "total_bytes": 483
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 0,
+      "initial": "frequency",
+      "policy": "swap_front",
+      "packed_bytes": 561,
+      "gross_saving": -74,
+      "initial_table_bytes_if_stored": 33,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 914,
+        "max_code_bits": 9,
+        "symbols": 33,
+        "header_and_book_bytes": 46,
+        "bitstream_bytes": 515,
+        "total_bytes": 561
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 1,
+      "initial": "numeric",
+      "policy": "mtf",
+      "packed_bytes": 995,
+      "gross_saving": 85,
+      "initial_table_bytes_if_stored": 0,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 9,
+        "symbols": 32,
+        "header_and_book_bytes": 45,
+        "bitstream_bytes": 950,
+        "total_bytes": 995
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 1,
+      "initial": "numeric",
+      "policy": "transpose",
+      "packed_bytes": 1080,
+      "gross_saving": 0,
+      "initial_table_bytes_if_stored": 0,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 8,
+        "symbols": 32,
+        "header_and_book_bytes": 44,
+        "bitstream_bytes": 1036,
+        "total_bytes": 1080
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 1,
+      "initial": "numeric",
+      "policy": "swap_front",
+      "packed_bytes": 1132,
+      "gross_saving": -52,
+      "initial_table_bytes_if_stored": 0,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 31,
+        "header_and_book_bytes": 42,
+        "bitstream_bytes": 1090,
+        "total_bytes": 1132
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 1,
+      "initial": "frequency",
+      "policy": "mtf",
+      "packed_bytes": 993,
+      "gross_saving": 87,
+      "initial_table_bytes_if_stored": 32,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 8,
+        "symbols": 31,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 950,
+        "total_bytes": 993
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 1,
+      "initial": "frequency",
+      "policy": "transpose",
+      "packed_bytes": 1065,
+      "gross_saving": 15,
+      "initial_table_bytes_if_stored": 32,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 8,
+        "symbols": 31,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1022,
+        "total_bytes": 1065
+      }
+    },
+    {
+      "family": "adaptive_rank",
+      "stream": 1,
+      "initial": "frequency",
+      "policy": "swap_front",
+      "packed_bytes": 1132,
+      "gross_saving": -52,
+      "initial_table_bytes_if_stored": 32,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 1861,
+        "max_code_bits": 7,
+        "symbols": 31,
+        "header_and_book_bytes": 42,
+        "bitstream_bytes": 1090,
+        "total_bytes": 1132
+      }
+    },
+    {
+      "family": "immediate_delta",
+      "mode": "global",
+      "packed_bytes": 935,
+      "gross_saving": -216,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 958,
+        "max_code_bits": 10,
+        "symbols": 186,
+        "header_and_book_bytes": 200,
+        "bitstream_bytes": 735,
+        "total_bytes": 935
+      }
+    },
+    {
+      "family": "immediate_delta",
+      "mode": "opcode",
+      "packed_bytes": 799,
+      "gross_saving": -80,
+      "round_trip": true,
+      "huffman": {
+        "decoded_bytes": 888,
+        "max_code_bits": 10,
+        "symbols": 161,
+        "header_and_book_bytes": 175,
+        "bitstream_bytes": 624,
+        "total_bytes": 799
+      }
+    },
+    {
+      "family": "full_register_columns",
+      "rows": 914,
+      "packed_bytes": 1322,
+      "column_packed_bytes": [
+        495,
+        528,
+        299
+      ],
+      "gross_saving": -242,
+      "round_trip": true,
+      "caveat": "Includes absent zero fields; needs a different native normalization path."
+    }
+  ],
+  "trial_count": 25,
+  "best_gross_saving_by_stream": {
+    "0": 4,
+    "1": 87,
+    "2": 0
+  },
+  "optimistic_independent_gross_total": 91,
+  "native_decoder_cost_included": false,
+  "frozen_images_changed": false,
+  "sources_changed": false,
+  "official_submission": false
+}

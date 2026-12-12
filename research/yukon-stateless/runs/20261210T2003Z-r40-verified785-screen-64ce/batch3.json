@@ -1,0 +1,30 @@
+[
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+    "base": "3b53dbb4b02508855df994d42aaa7f842141663b",
+    "old": "3b53dbb4b02508855df994d42aaa7f842141663b",
+    "prior": "96e3d26f00f5d4f8176399d12dd33ce4fcaa3005",
+    "bytes": 17704
+  },
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+    "base": "9a3e921f4267778818c3a6adc638568cd9b16584",
+    "old": "a0a532e6b387b63ec828e8d356a26be6afc16f30",
+    "prior": "6bda8da34d34e648f4a92cc81f47a58a2bc94141",
+    "bytes": 6450
+  },
+  {
+    "path": "submission/Solution.lean",
+    "base": "0539e144749c54c6df5610721cecaecd4d876726",
+    "old": "50a0d54d345884909f4c2ebda9f66a0c3630888c",
+    "prior": "48d950c3ccf56c68078fa693d071e83b94430a6b",
+    "bytes": 803
+  },
+  {
+    "path": "submission/claim.json",
+    "base": "cf0f1020edaabb13768c06d8bfae9bcc779159d1",
+    "old": "ab82bdcdfca4cb44e53774757b358ca35e5b92d8",
+    "prior": "d98c51fc8a203bf39ec58d5bcbb9d9fca699e657",
+    "bytes": 146
+  }
+]

@@ -1,0 +1,259 @@
+{
+  "base_head": "7fc93e1a61bb11674d343c3af63389b54a3a3fa7",
+  "base_submission_git_tree": "c5f7606a93a78d0478ddcc615fbf552ea7e9869d",
+  "base_source_tree_sha256": "3c3e116b6c95cea3ff1706ad40897e515f3b1f7493fc4120aa49fa17a0ac6e2d",
+  "candidate_source_tree_sha256": "341d3761e1cb521981eefb9d8d8c80e998f5c7f46b171b0075157523a60ad788",
+  "tree_hash_encoding": "SHA256 of sorted relative_path + NUL + source_SHA256 + newline",
+  "base_files": 976,
+  "candidate_files": 979,
+  "candidate_entries_including_directories": 990,
+  "unchanged_files": 965,
+  "deleted_files": [],
+  "changes": [
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "action": "modified",
+      "base_sha256": "4edd43f90182382f3fb060b4b819b84673242f2fa7808cb326d57370a4be6ad3",
+      "candidate_sha256": "d40405deadde487b81313c8c41f793859002abe920443a5e8e593c97b74b268d",
+      "candidate_bytes": 51176,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/Img.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/Img.lean",
+        "snapshot_sha256": "d40405deadde487b81313c8c41f793859002abe920443a5e8e593c97b74b268d",
+        "base_sha256": "4edd43f90182382f3fb060b4b819b84673242f2fa7808cb326d57370a4be6ad3",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+        "source_sha256": "d40405deadde487b81313c8c41f793859002abe920443a5e8e593c97b74b268d",
+        "transform": "Preserve #732 verifier core; replace startup/data with checked Q/TailLZ variant; relocate exit JAL.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+      "action": "added",
+      "base_sha256": null,
+      "candidate_sha256": "3f41ffc7abdf55a47b1306de583686680c7492e0c5c02f682eed8dba113f134c",
+      "candidate_bytes": 20553,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+        "snapshot_sha256": "3f41ffc7abdf55a47b1306de583686680c7492e0c5c02f682eed8dba113f134c",
+        "base_sha256": null,
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+        "source_sha256": "3f41ffc7abdf55a47b1306de583686680c7492e0c5c02f682eed8dba113f134c",
+        "transform": "Copy verifier-only module from prior checked component package; raw tables and code block unchanged.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "action": "modified",
+      "base_sha256": "a595e99fd83f9369c3193c0dd8a5cbdc6245efafc7d8636487501636f823c946",
+      "candidate_sha256": "3ea6e15da24f2ad1eebe6fcbd3f312a3be3ead0d316c52608514edf2b8d53e45",
+      "candidate_bytes": 8486,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/Rod.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+        "snapshot_sha256": "3ea6e15da24f2ad1eebe6fcbd3f312a3be3ead0d316c52608514edf2b8d53e45",
+        "base_sha256": "a595e99fd83f9369c3193c0dd8a5cbdc6245efafc7d8636487501636f823c946",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+        "source_sha256": "3ea6e15da24f2ad1eebe6fcbd3f312a3be3ead0d316c52608514edf2b8d53e45",
+        "transform": "Copy verifier-only module from prior checked component package; raw tables and code block unchanged.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/RodecQ.lean",
+      "action": "added",
+      "base_sha256": null,
+      "candidate_sha256": "436c8fabcde028b570421bc053e05e517e04bf1be7d2f030b888e67d496b9822",
+      "candidate_bytes": 34456,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/RodecQ.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/RodecQ.lean",
+        "snapshot_sha256": "436c8fabcde028b570421bc053e05e517e04bf1be7d2f030b888e67d496b9822",
+        "base_sha256": null,
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/RodecQ.lean",
+        "source_sha256": "436c8fabcde028b570421bc053e05e517e04bf1be7d2f030b888e67d496b9822",
+        "transform": "Copy verifier-only module from prior checked component package; raw tables and code block unchanged.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "action": "added",
+      "base_sha256": null,
+      "candidate_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+      "candidate_bytes": 50633,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "snapshot_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+        "base_sha256": null,
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "source_sha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+        "transform": "Copy verifier-only module from prior checked component package; raw tables and code block unchanged.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+      "action": "modified",
+      "base_sha256": "8af4f7756c4fd2a879c01426c5975d796ad0be206346708a86a79f5414da351e",
+      "candidate_sha256": "3500c6c6ecf45da141a63aa0a616195d65932803811ab418b290d3d696354cdb",
+      "candidate_bytes": 1698,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+        "snapshot_sha256": "3500c6c6ecf45da141a63aa0a616195d65932803811ab418b290d3d696354cdb",
+        "base_sha256": "8af4f7756c4fd2a879c01426c5975d796ad0be206346708a86a79f5414da351e",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+        "source_sha256": "3500c6c6ecf45da141a63aa0a616195d65932803811ab418b290d3d696354cdb",
+        "transform": "Increase only startup ordinary-cycle allowance by2213.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+      "action": "modified",
+      "base_sha256": "4d80ade99ebfc6ec919646aa81c437a3198a7107cf8860ef5d3f351921d15ba6",
+      "candidate_sha256": "10e70c724d312b2b5537f09cc1d56174ed23eba1ec686187f7097717157de1ed",
+      "candidate_bytes": 17734,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+        "snapshot_sha256": "10e70c724d312b2b5537f09cc1d56174ed23eba1ec686187f7097717157de1ed",
+        "base_sha256": "4d80ade99ebfc6ec919646aa81c437a3198a7107cf8860ef5d3f351921d15ba6",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+        "source_sha256": "10e70c724d312b2b5537f09cc1d56174ed23eba1ec686187f7097717157de1ed",
+        "transform": "Increase only total startup-related bounds by2213.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+      "action": "modified",
+      "base_sha256": "f403e6e1ea19c250a39c609e54340da289c2400273560fbf2d60df6853d4ce28",
+      "candidate_sha256": "a4af2fac1e08c6ca30b9a4c2e18d279cd67db3bc09c96a29858ccc51b6b72135",
+      "candidate_bytes": 6203,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+        "snapshot_sha256": "a4af2fac1e08c6ca30b9a4c2e18d279cd67db3bc09c96a29858ccc51b6b72135",
+        "base_sha256": "f403e6e1ea19c250a39c609e54340da289c2400273560fbf2d60df6853d4ce28",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget732/submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+        "source_sha256": "a4af2fac1e08c6ca30b9a4c2e18d279cd67db3bc09c96a29858ccc51b6b72135",
+        "transform": "Relocate checked Q/TailLZ composition to #732 code addresses; source script decoder/retarget732_vf_boot.py.",
+        "status": "pending verification against exact #732 combined source"
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/SearchAll.lean",
+      "action": "modified",
+      "base_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+      "candidate_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+      "candidate_bytes": 29200,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/SearchAll.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchAll.lean",
+        "snapshot_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+        "base_sha256": "4d1eb26a9d762d3a0287d4f326abaac22bdcfbdca7b985d40c2db08eaf180268",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchAll.lean",
+        "source_sha256": "ecdb78945e70055431476cbcd14c9b157ce36bec1fdbcdfc45b7f20c84a0f281",
+        "transform": "Import header only; exact #732 original proof body preserved.",
+        "body_sha256": "e6aeccb02311490ce2036b16761fb8a66b2c2a84feead9ee6b442d7497c1dbf7",
+        "validation_receipt": "toolchain/narrow/SearchAll.build.json",
+        "local_validation_exit_code": 0
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/SearchChernoff.lean",
+      "action": "modified",
+      "base_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
+      "candidate_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+      "candidate_bytes": 9467,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/SearchChernoff.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchChernoff.lean",
+        "snapshot_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+        "base_sha256": "76742ecc8d1b24cb284bb3f1a186a323ead304520edefcc47cf13e7ed691c2fd",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchChernoff.lean",
+        "source_sha256": "2ea7d2a5a1810db11b0d73853de7fd0d632092a4bf799594adc5f2c23d7ff751",
+        "transform": "Import header only; exact #732 original proof body preserved.",
+        "body_sha256": "ec434c84817b11de15178fb195e4a6ac362959e08e8c19f36b39f533e348174a",
+        "validation_receipt": "transport/narrow/SearchChernoff.build.json",
+        "local_validation_exit_code": 0
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/SearchNode.lean",
+      "action": "modified",
+      "base_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+      "candidate_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+      "candidate_bytes": 17623,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/SearchNode.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchNode.lean",
+        "snapshot_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+        "base_sha256": "0b14b68ad6f6b77633cf5428aa16674a4fc7017bb3c8bcdd007d4b0bab47607e",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchNode.lean",
+        "source_sha256": "803b93104cda9117596e84683e59d0e462d997c2c7036846c4a0745c9fd9ab02",
+        "transform": "Import header only; exact #732 original proof body preserved.",
+        "body_sha256": "e487495e4508255930c30c779729664e85bc25b6430d8461e2deb946641da8e7",
+        "validation_receipt": "transport/narrow/SearchNode.build.json",
+        "local_validation_exit_code": 0
+      }
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/SearchProb.lean",
+      "action": "modified",
+      "base_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
+      "candidate_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+      "candidate_bytes": 9336,
+      "provenance": {
+        "target": "ShrincsGolfCandidate/Match/SearchProb.lean",
+        "snapshot": "inputs/ShrincsGolfCandidate/Match/SearchProb.lean",
+        "snapshot_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+        "base_sha256": "2ef97d5cd5db07df45ec0c2f1244d397536ab3ad08a9aa07d820396cecb8da0c",
+        "source": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/candidate-overrides/ShrincsGolfCandidate/Match/SearchProb.lean",
+        "source_sha256": "8381d721875e116ca03c74cb1f57351543153de983c4a620f4324a3aadf5d6fd",
+        "transform": "Import header only; exact #732 original proof body preserved.",
+        "body_sha256": "bc164069ac9b456f68b1303d36754766738bdc93dae809ab77b8d6791f016a2c",
+        "validation_receipt": "transport/narrow/SearchProb.build.json",
+        "local_validation_exit_code": 0
+      }
+    },
+    {
+      "path": "Solution.lean",
+      "action": "modified",
+      "base_sha256": "8888465fe42d07536429d10beb1a356034fe08df708a77855d698e325ff1cf20",
+      "candidate_sha256": "1e8783e3020bed920bf0db0b701eff1e4a5b8f94dd56f01b42a77a516e67ea0c",
+      "candidate_bytes": 803,
+      "provenance": {
+        "operation": "algorithm byte claim 23741 to 23676"
+      }
+    },
+    {
+      "path": "claim.json",
+      "action": "modified",
+      "base_sha256": "72033c9c9a8f36d58dbcf67e33934fac97e4e6f665420334be6b2ebc2881bd30",
+      "candidate_sha256": "e64eefeabb1619bf9e68f04780fd1d66fa5a1ddde266c75b6dcc4bbec8fb4da0",
+      "candidate_bytes": 102,
+      "provenance": {
+        "operation": "algorithm byte claim 23741 to 23676"
+      }
+    }
+  ],
+  "claim": {
+    "S": 2760,
+    "C": 552000,
+    "A": 23676,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "validation_status": "pending full verification",
+  "officially_verified": false
+}
