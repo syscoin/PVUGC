@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:55:38Z",
-  "run_id": "20261212T1155Z-r84-vm-stream-7d31",
+  "updated_at": "2026-12-12T12:56:15Z",
+  "run_id": "20261212T1256Z-r85-context-1e72",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "5dd2c7dbb11ad3f3443736b4497f2eae544e8034",
+  "source_base_commit": "544655c2b337fa91d3fbd0d9d06adf05aedfb48d",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -36,14 +36,6 @@
     },
     "pending": [
       {
-        "pr": 837,
-        "S": 2757,
-        "A": 17114,
-        "score": 185019155162,
-        "verified": false,
-        "head": "550533d92a5ade9097938f12045099f048695501"
-      },
-      {
         "pr": 832,
         "S": 2757,
         "A": 17130,
@@ -62,6 +54,13 @@
         "S": 2757,
         "A": 18666,
         "score": 185019156714,
+        "verified": false
+      },
+      {
+        "pr": 840,
+        "S": 2757,
+        "A": 18598,
+        "score": 185019156646,
         "verified": false
       }
     ],
@@ -584,6 +583,62 @@
         }
       ],
       "scan_scope": "Known open comments; broad search incomplete; #836 cancelled, #838 not found."
+    },
+    "latest_open_entry_scan_r85": {
+      "date": "2026-12-12",
+      "verified": {
+        "pr": 827,
+        "S": 2757,
+        "A": 18714,
+        "C": 551400,
+        "score": 185019156762,
+        "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/827#issuecomment-7648044144",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "failed": [
+        {
+          "pr": 837,
+          "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/837#issuecomment-7651528159"
+        }
+      ],
+      "pending": [
+        {
+          "pr": 832,
+          "S": 2757,
+          "A": 17130,
+          "score": 185019155178,
+          "verified": false
+        },
+        {
+          "pr": 834,
+          "S": 2757,
+          "A": 18534,
+          "score": 185019156582,
+          "verified": false
+        },
+        {
+          "pr": 835,
+          "S": 2757,
+          "A": 18666,
+          "score": 185019156714,
+          "verified": false
+        },
+        {
+          "pr": 840,
+          "S": 2757,
+          "A": 18598,
+          "score": 185019156646,
+          "verified": false
+        }
+      ],
+      "scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "scope": "Fresh master claim, rules, open PR search and direct discussion reads"
     }
   },
   "artifacts": {
@@ -7328,5 +7383,17 @@
     "nativeOutlinePotentialBytes": 8,
     "verifiedImprovement": false,
     "next": "Original biased-LZ parse with compact shared-context prediction/backoff or parameterized operand-transform grammar; screen exact stream equality and assembled engine overhead before selection, do not rebase minor Huffman tuning."
+  },
+  "r85": {
+    "report": "runs/20261212T1256Z-r85-context-1e72/REPORT.md",
+    "results": {
+      "roundtrips": 392,
+      "originalSlots": 3509,
+      "adaptiveGrossPaddedSavings": 200,
+      "hashedGrossPaddedSavings": 184,
+      "bitDecoderObjectBytes": 196,
+      "verifiedImprovement": false
+    },
+    "next": "Parameterized LZ field-delta tokens; measure complete native decoder replacement"
   }
 }
