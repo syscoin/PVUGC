@@ -1,5 +1,9 @@
 # Current research status
 
+## R75 — exact zero-terminal two-disclosure screen (unqualified)
+
+#821 remains verified S2757/A38388 score185019176436; #826/827/828 dispatch-only. Exact 23 profiles and15 tiny brute crosschecks: R74 three/four-round q2 conditional ratios6.40/6.21/6.21/9.87x old; two zero guards worsen to19.37–19.77x. No qualifying candidate or upload. [Report](runs/20261212T0356Z-r75-terminal-q2-8ac1/REPORT.md).
+
 ## R74 — zero-terminal fusion (completed, unqualified)
 
 #821 remains verified/promoted S2757/A38388/C551400 score185019176436; #826/827 dispatch-only. #820 verified S2758/A19300 is67089776 score points behind. 11911 group-weight trials, five exact q1..6 integer rank profiles, 29181 three-round capacity profiles, 31489 plain-terminal profiles and 56 checks (including27 tiny coverage,24 pair-count and5 coefficient checks). New cap-zero terminal three-round joint block has nominal S2741 target, 250026 words,89 modeled calls vs102 and q1=.147372x old. Four-round low-cost variant N9847042,93 vs136 calls and q1=.168620x; conditional spare30 calls after13-call wire reduction. Both q1 only: actual rank mapping, owner transitions, adaptive q2+, full security/resources and exact executable proof missing. No submission. [Report](runs/20261212T0259Z-r74-refund-51b7/REPORT.md).
