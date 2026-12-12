@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "complete",
   "source_head": "4c1703d122459ca238595bd60a744ea7f43492f7",
   "promoted": "792ecb602c327332a6419f59829eaacd19b794f4",
   "verified": {
@@ -10,5 +10,7 @@
     "score": 185019176436,
     "contract": "acc5ad25b1c2f51f6658cbff664661f726305ffe"
   },
-  "plan": "Screen mixed-arity path topology (ternary/quaternary merges) with five disclosed coordinates; enumerate exact capacity versus 55-call allowance, then exact local coverage on surviving profiles. Compare old binary topology; account for domain tag, path bits and all unproved obligations. No duplicate upload."
+  "plan": "Screen mixed-arity path topology (ternary/quaternary merges) with five disclosed coordinates; enumerate exact capacity versus 55-call allowance, then exact local coverage on surviving profiles. Compare old binary topology; account for domain tag, path bits and all unproved obligations. No duplicate upload.",
+  "result": "capacity + mixed-arity + six-coordinate experiments completed; unqualified",
+  "next": "Screen six-coordinate fixed-sum binary refund with whole graph security, actual digest weights and #821 resource accounting; use proven slack for independent wire reduction. No candidate or upload."
 }
