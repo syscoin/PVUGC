@@ -1,5 +1,9 @@
 # Current research status
 
+## R73 — mixed-arity and six-coordinate refund screens (completed, unqualified)
+
+#821 promoted S2757/A38388/C551400 score185019176436, #826–827 dispatch-only S2757/A18802/18714. #820 verified S2758/A19300 is67089776 score points behind. 9,595,215 exact capacity profiles; 36 tiny crosschecks and 1,357,851,691 ordered word-pair/route-case combinations across both coverage experiments. Uniform mixed arity loses capacity and worsens q1–6. Six-coordinate binary cap5 sum15 uses51 modeled calls vs68 and incurs q1/q2/q6 ratios2.18281/1.29473/1.23674, no direct wire saving. No new qualified candidate or submission. [Report](runs/20261212T0159Z-r73-multiway-7f21/REPORT.md).
+
 ## R72 — global nonuniform route obstruction (completed, unqualified)
 
 #822 now officially verified S2758/A18630/C547200, score185086265542, not yet promoted; #818 remains master. Our #820 verified A19300 is670 bytes behind. 110 explicit prefix/rank profiles,360 exact tiny comparisons; none matches old coverage. New global combined-degree and edge-dual lower bound for arbitrary nonuniform route mass: cap54 q1 >=411420364/4329728640000 =1.243174x old; hence cap>=55 necessary even without uniform routing. 18094 tiny checks and explicit128931-edge dual independently replayed from remote with BigInt. Conditional model only; no new candidate or submission. [Report](runs/20261212T0057Z-r72-first-prefix-3a91/REPORT.md).
