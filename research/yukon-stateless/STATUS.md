@@ -1,5 +1,9 @@
 # Current research status
 
+## R82 — two independent route-position sums (completed, unqualified)
+
+#827 still verified/promoted S2757/A18714 score185019156762; #832 pending A17130, #834 new A18534, #830 failed. 498 profiles (6+462+30), each of three experiments 1084 tiny checks and each composition 80096 inherited checks. Best S2741 terminal two-guard partition mask1984 sum21/17 N126794250 modeled148 calls, full q2 7.8468–7.8489x old; sum21/20 N206371125 modeled151 calls, inflated upper7.937434x, same-owner q1 upper.180398x. Better than R81, still no whole-game bound, exact images or Lean. No submission. [Report](runs/20261212T1001Z-r82-route-checksum-6c1e/REPORT.md).
+
 ## R81 — exact terminal fusion and multiple-guard full-path screen (completed, unqualified)
 
 #827 verified/promoted S2757/A18714 score185019156762; #832 claimed A17130 dispatch-only. 17 exact profiles, 51 full-path ratios, 4960 tiny exhaustive comparisons, 80096 inherited transition/book checks per composition. R80 S2725 profiles worsen direct q2 by120.37–120.50x and81.23–81.32x; best additional S2725 profile79.79x, extra guards worsen. Best tested S2741 two-guard profile25.919–25.954x (uniform, conditional). No candidate, Lean, official upload. [Report](runs/20261212T0858Z-r81-terminal-q2-1fb7/REPORT.md).
