@@ -1,5 +1,9 @@
 # Current research status
 
+## R88 — arbitrary lane block optimum and four-raw local survival obstruction (completed, unqualified)
+
+#832 officially verified/promoted S2757/A17130 score185019155178, 1464 inherited program bytes below #829; #841 S2756 still pending. Exact arbitrary-lane block optimizer proves 5442 maximum saved compressions per four-round block at B2, no improvement even with arbitrary state-dependent lane labels/partial groups within those blocks. 17 profiles and 13122 exhaustive tiny cases; two native heuristic runs (29.2M attempted proposals) confirm no gain. Four-raw same additive guess/all-hit survival bill has a positive lower-bound gap even for a perfect bijective 128-bit law; original radix needs pairwise point-mass inflation >=2^122.439 to evade this obstruction. Not a whole-game impossibility. No new qualifying images, Lean or upload. [Report](runs/20261212T1556Z-r88-closure-6a41/REPORT.md).
+
 ## R87 — exact fixed-role mask optimum and four-raw screen (completed, unqualified)
 
 #829 S2757/A18594 score185019156642 still verified, #841 S2756 dispatch-only. Exact 93456 DP transitions, 4096 tiny exhaustive masks and 14 full-width graph checks; random digit-representative lifting proves 16326 optimum at B6 even arbitrary state-dependent groups/subsets with fixed lane roles. Arbitrary lane one-edge extension: zero feasible among5616. Four raw/four synth at B6 gives19968 modeled savings but changes radix to2^128; 512 exact raw+node disclosure rank cases,104 inferred without both raw endpoints. No qualification or upload. Stop fixed-role mask tuning; closure-aware graph/radix bound or different resource-heavy layer. [Report](runs/20261212T1502Z-r87-mask-dp-b4e1/REPORT.md).
