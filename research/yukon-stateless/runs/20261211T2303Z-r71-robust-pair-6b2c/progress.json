@@ -1,0 +1,27 @@
+{
+  "status": "active",
+  "parent": "56df0e8d6665fbaab2593492c664e925771df3f7",
+  "baseline": {
+    "pr": 818,
+    "S": 2758,
+    "A": 18970,
+    "C": 551600,
+    "score": 185086265882,
+    "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+    "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0"
+  },
+  "own": {
+    "pr": 820,
+    "verified": true,
+    "promoted": false
+  },
+  "pending": [
+    821,
+    822,
+    823,
+    825,
+    826
+  ],
+  "task": "Exact cap-robust two-disclosure lower bound across all route divergence pairs for R68 five-coordinate book. Derive per-target mask histograms, greedy deficit bound and independent relaxation; test tiny exhaustive cases; compare to R70 old q2. Independent second lane: audit pending #821 double-leaf generalization for resource/wire tradeoff; no new proof job or unqualified submission.",
+  "next": "Implement exact bounds in V8, preserve source and results."
+}
