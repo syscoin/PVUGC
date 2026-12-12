@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T18:00:00Z",
-  "run_id": "20261212T1800Z-r90-fold-cost-7a19",
+  "updated_at": "2026-12-12T19:02:09Z",
+  "run_id": "20261212T1902Z-r91-position-law-e6b4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "6d0c5ba31bbfdf83edc3294832dbfaefbdce41f2",
+  "source_base_commit": "04b4e6a09ddf0ec2006dcd8cf0b66e3b33184ab5",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -37,13 +37,6 @@
     },
     "pending": [
       {
-        "pr": 844,
-        "S": 2756,
-        "A": 23814,
-        "verified": false,
-        "source": "f421fa0cd21245bda7edcaf5b8bb01a0718ce3ba"
-      },
-      {
         "pr": 846,
         "S": 2756,
         "A": 40912,
@@ -68,6 +61,14 @@
         "A": 23811,
         "C": 551200,
         "source": "4e339e75ba7edc98445af5f2e41bb7d2db8a570f",
+        "verified": false
+      },
+      {
+        "pr": 849,
+        "S": 2756,
+        "A": 22006,
+        "C": 551200,
+        "source": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
         "verified": false
       }
     ],
@@ -7566,5 +7567,19 @@
     "proof_status": "exact finite model and analytic lower bound only; no candidate certificate",
     "remote_replay": "identical",
     "next": "Position/load and tail co-design, or actual work refund. Re-evaluate adaptive disclosure and all-message completeness."
+  },
+  "r91": {
+    "path": "research/yukon-stateless/runs/20261212T1902Z-r91-position-law-e6b4/",
+    "phase": "completed_unqualified",
+    "superseded": "position_screen.js/json (wrong normalization)",
+    "profiles": 42120,
+    "eligible": 29715,
+    "tinyChecks": 1287,
+    "freeProfiles": 4245,
+    "bestFree": 1.4966718334051103,
+    "bestTupleFree": 3.5578055112686156,
+    "next": "Check retry-cap increase against strict universal cycles and signing moment; otherwise structural refund or coverage reduction.",
+    "proof": "none",
+    "officialSubmission": "none"
   }
 }

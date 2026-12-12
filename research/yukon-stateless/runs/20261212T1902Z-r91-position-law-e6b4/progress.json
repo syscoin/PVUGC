@@ -1,7 +1,8 @@
 {
-  "phase": "active",
-  "base": "04b4e6a09ddf0ec2006dcd8cf0b66e3b33184ab5",
-  "contract": "6eb4255a38bab259047509c28617fb2dd47a4789",
-  "plan": "Read pinned pending #849 position/coverage laws; quantify exact digest position multiplicity, collision/load amplification and signing tail implications; test resource relaxation versus R90; no submission without full proof.",
-  "qualification": false
+  "run": "20261212T1902Z-r91-position-law-e6b4",
+  "phase": "complete",
+  "qualification": false,
+  "source": "04b4e6a09ddf0ec2006dcd8cf0b66e3b33184ab5",
+  "proof": "none",
+  "next": "Check retry-cap increase against strict universal cycles and signing moment; otherwise structural refund or coverage reduction."
 }
