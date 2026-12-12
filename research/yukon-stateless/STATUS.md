@@ -1,5 +1,9 @@
 # Current research status
 
+## R89 — fixed-sum hypertree chain capacity and root envelope (completed, unqualified)
+
+#832 still officially verified/promoted S2757/A17130 score185019155178; #841 failed, #846 memory-proof resubmission and #844 compact S2756 port pending, #845 A17094 pending. Exact original WOTS accepted/full counts reproduced, 41000 tiny coefficient comparisons, 17616 initial + 20253 global exact coefficient profiles. With same per-offer acceptance and weighted leaf-work cap 2437008, arbitrary heterogeneous fixed-sum caps and total 85 chains require sum V>=1841 versus target1663; inverse lower bound W>=2682420 (+245412). 84/83 chains require V>=2043/2241. Exact joint carry packing saves only .0202344 bits; root residue1131 needed for a byte with other fields fixed, >=597 root stages under same additive bill. Scoped resource/codec screens, not full-game proof; no new candidate, Lean or upload. [Report](runs/20261212T1701Z-r89-wire-capacity-4c92/REPORT.md).
+
 ## R88 — arbitrary lane block optimum and four-raw local survival obstruction (completed, unqualified)
 
 #832 officially verified/promoted S2757/A17130 score185019155178, 1464 inherited program bytes below #829; #841 S2756 still pending. Exact arbitrary-lane block optimizer proves 5442 maximum saved compressions per four-round block at B2, no improvement even with arbitrary state-dependent lane labels/partial groups within those blocks. 17 profiles and 13122 exhaustive tiny cases; two native heuristic runs (29.2M attempted proposals) confirm no gain. Four-raw same additive guess/all-hit survival bill has a positive lower-bound gap even for a perfect bijective 128-bit law; original radix needs pairwise point-mass inflation >=2^122.439 to evade this obstruction. Not a whole-game impossibility. No new qualifying images, Lean or upload. [Report](runs/20261212T1556Z-r88-closure-6a41/REPORT.md).
