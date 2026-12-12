@@ -1,0 +1,16 @@
+{
+  "phase": "active",
+  "source_base": "5dd2c7dbb11ad3f3443736b4497f2eae544e8034",
+  "verified": {
+    "pr": 827,
+    "S": 2757,
+    "A": 18714,
+    "score": 185019156762
+  },
+  "forecast": {
+    "pr": 837,
+    "head": "550533d92a5ade9097938f12045099f048695501",
+    "A": 17114
+  },
+  "plan": "Extract exact keygen/sign micro-op streams. Test independently compressed operand planes and template dictionary, including decoder cost and alignment. No submission without complete certificate."
+}
