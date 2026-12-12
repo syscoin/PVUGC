@@ -1,0 +1,11 @@
+{
+  "status": "active",
+  "parent": "e523f1f05f2e832d08a620b8a8fcca774a615e89",
+  "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+  "baseline": {
+    "S": 2757,
+    "A": 18802,
+    "score": 185019156850
+  },
+  "plan": "Derive exact q2 shared-guard direct coverage under suffix owner aliasing; compare construction cost and independent guard case; no submission without full proof."
+}
