@@ -1,0 +1,1539 @@
+{
+  "reference": "550533d92a5ade9097938f12045099f048695501",
+  "sourceBlobs": [
+    "5da4ed42ed394746c50619284101119143b2c95c",
+    "48c77f5d44d5eb42a44817c875991cda86e25419"
+  ],
+  "results": [
+    {
+      "kind": "keygen",
+      "slots": 942,
+      "original": 1979,
+      "originalPadded": 1984,
+      "header": 195,
+      "rows": [
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1912,
+          "padded": 1912,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 1913,
+          "padded": 1920,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1916,
+          "padded": 1920,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1917,
+          "padded": 1920,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 1919,
+          "padded": 1920,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 1921,
+          "padded": 1928,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 1921,
+          "padded": 1928,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 1925,
+          "padded": 1928,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1927,
+          "padded": 1928,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 1927,
+          "padded": 1928,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 1928,
+          "padded": 1928,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 1930,
+          "padded": 1936,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1930,
+          "padded": 1936,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1931,
+          "padded": 1936,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1931,
+          "padded": 1936,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 1931,
+          "padded": 1936,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1932,
+          "padded": 1936,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 1933,
+          "padded": 1936,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 1933,
+          "padded": 1936,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1934,
+          "padded": 1936,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 1934,
+          "padded": 1936,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 1935,
+          "padded": 1936,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 1935,
+          "padded": 1936,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 1936,
+          "padded": 1936,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1937,
+          "padded": 1944,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 1937,
+          "padded": 1944,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1938,
+          "padded": 1944,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 1938,
+          "padded": 1944,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 1938,
+          "padded": 1944,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 1939,
+          "padded": 1944,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1940,
+          "padded": 1944,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1941,
+          "padded": 1944,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 1941,
+          "padded": 1944,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1942,
+          "padded": 1944,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 1942,
+          "padded": 1944,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1943,
+          "padded": 1944,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1945,
+          "padded": 1952,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 1945,
+          "padded": 1952,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 1946,
+          "padded": 1952,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1947,
+          "padded": 1952,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 1949,
+          "padded": 1952,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 1949,
+          "padded": 1952,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1950,
+          "padded": 1952,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 1950,
+          "padded": 1952,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1951,
+          "padded": 1952,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1951,
+          "padded": 1952,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 1951,
+          "padded": 1952,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1952,
+          "padded": 1952,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 1952,
+          "padded": 1952,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1952,
+          "padded": 1952,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 1952,
+          "padded": 1952,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 1955,
+          "padded": 1960,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 1955,
+          "padded": 1960,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1956,
+          "padded": 1960,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1956,
+          "padded": 1960,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1956,
+          "padded": 1960,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 1957,
+          "padded": 1960,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 1958,
+          "padded": 1960,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1958,
+          "padded": 1960,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 1958,
+          "padded": 1960,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 1958,
+          "padded": 1960,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 1959,
+          "padded": 1960,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 1959,
+          "padded": 1960,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1960,
+          "padded": 1960,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1960,
+          "padded": 1960,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 1960,
+          "padded": 1960,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1961,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1961,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1962,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1963,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 1964,
+          "padded": 1968,
+          "contexts": 2462,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1965,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1966,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1966,
+          "padded": 1968,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1969,
+          "padded": 1976,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 1971,
+          "padded": 1976,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 1981,
+          "padded": 1984,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 1982,
+          "padded": 1984,
+          "contexts": 1669,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 2001,
+          "padded": 2008,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 2004,
+          "padded": 2008,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 2005,
+          "padded": 2008,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 2005,
+          "padded": 2008,
+          "contexts": 3674,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 2010,
+          "padded": 2016,
+          "contexts": 4467,
+          "ops": 11430
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 2011,
+          "padded": 2016,
+          "contexts": 4467,
+          "ops": 11430
+        }
+      ]
+    },
+    {
+      "kind": "sign",
+      "slots": 2567,
+      "original": 3552,
+      "originalPadded": 3552,
+      "header": 287,
+      "rows": [
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3417,
+          "padded": 3424,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3425,
+          "padded": 3432,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3427,
+          "padded": 3432,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3428,
+          "padded": 3432,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3428,
+          "padded": 3432,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3435,
+          "padded": 3440,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3437,
+          "padded": 3440,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3439,
+          "padded": 3440,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3441,
+          "padded": 3448,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3441,
+          "padded": 3448,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3442,
+          "padded": 3448,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3443,
+          "padded": 3448,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3445,
+          "padded": 3448,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3446,
+          "padded": 3448,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3447,
+          "padded": 3448,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3449,
+          "padded": 3456,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3450,
+          "padded": 3456,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3450,
+          "padded": 3456,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3452,
+          "padded": 3456,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3452,
+          "padded": 3456,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3454,
+          "padded": 3456,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3455,
+          "padded": 3456,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3457,
+          "padded": 3464,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3457,
+          "padded": 3464,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3460,
+          "padded": 3464,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3460,
+          "padded": 3464,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3460,
+          "padded": 3464,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3460,
+          "padded": 3464,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3460,
+          "padded": 3464,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3461,
+          "padded": 3464,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3462,
+          "padded": 3464,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3462,
+          "padded": 3464,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3463,
+          "padded": 3464,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3463,
+          "padded": 3464,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3464,
+          "padded": 3464,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3464,
+          "padded": 3464,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3468,
+          "padded": 3472,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 8,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3468,
+          "padded": 3472,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3468,
+          "padded": 3472,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3471,
+          "padded": 3472,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3471,
+          "padded": 3472,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3472,
+          "padded": 3472,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3473,
+          "padded": 3480,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3475,
+          "padded": 3480,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3476,
+          "padded": 3480,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 16,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3476,
+          "padded": 3480,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3476,
+          "padded": 3480,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3477,
+          "padded": 3480,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3479,
+          "padded": 3480,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3480,
+          "padded": 3480,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3481,
+          "padded": 3488,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3483,
+          "padded": 3488,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3483,
+          "padded": 3488,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3485,
+          "padded": 3488,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3488,
+          "padded": 3488,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3488,
+          "padded": 3488,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 32,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3489,
+          "padded": 3496,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3489,
+          "padded": 3496,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3490,
+          "padded": 3496,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3491,
+          "padded": 3496,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3492,
+          "padded": 3496,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3493,
+          "padded": 3496,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3494,
+          "padded": 3496,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3496,
+          "padded": 3496,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3496,
+          "padded": 3496,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3497,
+          "padded": 3504,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3497,
+          "padded": 3504,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3498,
+          "padded": 3504,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3498,
+          "padded": 3504,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3500,
+          "padded": 3504,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 4,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3502,
+          "padded": 3504,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 64,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3503,
+          "padded": 3504,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 0,
+          "bytes": 3507,
+          "padded": 3512,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 0,
+          "bytes": 3507,
+          "padded": 3512,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 32,
+          "mode": 1,
+          "bytes": 3508,
+          "padded": 3512,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 128,
+          "mode": 1,
+          "bytes": 3512,
+          "padded": 3512,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 0,
+          "bytes": 3514,
+          "padded": 3520,
+          "contexts": 3959,
+          "ops": 22155
+        },
+        {
+          "prior": 128,
+          "cap": 512,
+          "mode": 1,
+          "bytes": 3517,
+          "padded": 3520,
+          "contexts": 2927,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 3,
+          "bytes": 3566,
+          "padded": 3568,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 3,
+          "bytes": 3573,
+          "padded": 3576,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 3,
+          "bytes": 3574,
+          "padded": 3576,
+          "contexts": 6243,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 32,
+          "mode": 2,
+          "bytes": 3579,
+          "padded": 3584,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 128,
+          "mode": 2,
+          "bytes": 3585,
+          "padded": 3592,
+          "contexts": 7275,
+          "ops": 22155
+        },
+        {
+          "prior": 2,
+          "cap": 512,
+          "mode": 2,
+          "bytes": 3586,
+          "padded": 3592,
+          "contexts": 7275,
+          "ops": 22155
+        }
+      ]
+    }
+  ]
+}
