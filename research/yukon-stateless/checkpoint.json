@@ -7581,5 +7581,23 @@
     "next": "Check retry-cap increase against strict universal cycles and signing moment; otherwise structural refund or coverage reduction.",
     "proof": "none",
     "officialSubmission": "none"
+  },
+  "r92": {
+    "phase": "completed_unqualified",
+    "report": "runs/20261212T1957Z-r92-retry-bound-3d9e/REPORT.md",
+    "evidence": "0afc617198e37cb986eeb388a8d5a46f26e77665",
+    "reference": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
+    "cap26": 75953885,
+    "momentThreshold": {
+      "lower": "9201994816",
+      "upper": "9201994817",
+      "scale": "1000000000000000",
+      "value": 0.000009201994817
+    },
+    "sourceChecks": 26,
+    "remoteReplay": true,
+    "next": "Derive no-hit contribution with exact reach probability and domain separation, or reduce per-accepted-offer cost structurally; no fuel-only tuning.",
+    "qualified": false,
+    "submitted": false
   }
 }

@@ -1,7 +1,18 @@
 {
-  "phase": "active",
-  "source": "3fc2bbf0f06a9a3f2b353f5db8eaf7c12f248f50",
+  "phase": "completed_unqualified",
+  "report": "runs/20261212T1957Z-r92-retry-bound-3d9e/REPORT.md",
+  "evidence": "0afc617198e37cb986eeb388a8d5a46f26e77665",
   "reference": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
-  "contract": "6eb4255a38bab259047509c28617fb2dd47a4789",
-  "plan": "Read exact retry loop and cycle bounds; quantify necessary cap for R91 coverage; compute moment and universal termination screens. No upload without certificate."
+  "cap26": 75953885,
+  "momentThreshold": {
+    "lower": "9201994816",
+    "upper": "9201994817",
+    "scale": "1000000000000000",
+    "value": 0.000009201994817
+  },
+  "sourceChecks": 26,
+  "remoteReplay": true,
+  "next": "Derive no-hit contribution with exact reach probability and domain separation, or reduce per-accepted-offer cost structurally; no fuel-only tuning.",
+  "qualified": false,
+  "submitted": false
 }

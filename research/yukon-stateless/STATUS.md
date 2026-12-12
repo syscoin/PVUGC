@@ -1,5 +1,9 @@
 # Current research status
 
+## R92 — retry and moment feasibility (completed, unqualified)
+
+#832 remains verified/promoted S2757/A17130 score185019155178; new #850 S2756/A40912 dispatch-only. Exact 26 inherited moment inequalities, 10 cap profiles and rational acceptance-grid thresholds. With unchanged hybrid bound and 26 attempts cap75953885 (+13.18%); optimistic tuple needs186913152 even with relaxed fuel. Inherited 483-bit rejection condition needs26 attempts. Fixed-coefficient moment grid threshold a>=9.201994817e-6 vs9.249956111e-6 old; a=340/2^26 gives107029.997 >65536. No new candidate/Lean/upload. Stop fuel-only tuning; conditional first-success/tail proof and structural work refund. [Report](runs/20261212T1957Z-r92-retry-bound-3d9e/REPORT.md).
+
 ## R91 — position occupancy and signing fuel (completed, unqualified)
 
 #832 verified/promoted S2757/A17130 score185019155178; #849 new S2756/A22006 pending. Corrected 42,120 geometry/weight profiles, 29,715 optimistic mass/position screen with monotone weights, 1,287 tiny checks. Best mean+fire diagnostic1.58995 (old 5/6 best3.66419); R90 tuple work/top cap best5.45835. Arbitrary continuous class-load grid diagnostic (4245 geometries, 2208 tuple work/top cap) best1.49667, tuple3.55781; even scaling fuel340→384 ln2 yields >1. No exact machine or certificate. Stop simple position shrink, check actual retry capacity or new structural refund. [Report](runs/20261212T1902Z-r91-position-law-e6b4/REPORT.md).
