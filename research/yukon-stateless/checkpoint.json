@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:55:30Z",
-  "run_id": "20261212T1055Z-r83-three-sums-31cf",
+  "updated_at": "2026-12-12T11:55:38Z",
+  "run_id": "20261212T1155Z-r84-vm-stream-7d31",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "f37328ecc6468ce8649ea4f19436c2a377711239",
+  "source_base_commit": "5dd2c7dbb11ad3f3443736b4497f2eae544e8034",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -778,7 +778,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Independent route-segment constrained antichain terminal book with two simultaneous sum constraints; screen capacity and full-path q2 before q3..6 or Lean; or substantial semantic program compression on freshly verified baseline.",
+  "next_step": "Original biased-LZ parse with compact shared-context prediction/backoff or parameterized operand-transform grammar; screen exact stream equality and assembled engine overhead before selection, do not rebase minor Huffman tuning.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -792,13 +792,13 @@
     ]
   },
   "current_search": {
-    "scope": "R81 exact terminal-only and multiple-guard screens complete",
+    "scope": "R84 VM stream and native outlining screens",
     "status": "unqualified",
-    "next": "Independent route-segment constrained antichain terminal book with two simultaneous sum constraints; screen capacity and full-path q2 before q3..6 or Lean; or substantial semantic program compression on freshly verified baseline."
+    "next": "Original biased-LZ parse with compact shared-context prediction/backoff or parameterized operand-transform grammar; screen exact stream equality and assembled engine overhead before selection, do not rebase minor Huffman tuning."
   },
   "current_proof": {
-    "scope": "R81 local direct model only",
-    "status": "no new Lean certificate; historical #820 remains officially verified"
+    "scope": "R84 no new proof or executable; historical #820 remains officially verified",
+    "status": "unqualified"
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -7310,5 +7310,23 @@
     "rankUpper": 9.12074762554613,
     "verifiedImprovement": false,
     "next": "Read exact #832/#837 guest micro-op streams and test joint semantic dictionary or grammar with total native decoder overhead, seek >200 own bytes."
+  },
+  "r84": {
+    "phase": "research_complete_unqualified",
+    "report": "runs/20261212T1155Z-r84-vm-stream-7d31/REPORT.md",
+    "source": "550533d92a5ade9097938f12045099f048695501",
+    "roundtrips": 128,
+    "originalSlots": 3509,
+    "bestArithmeticBytes": [
+      2215,
+      3881
+    ],
+    "originalEncodedBytes": [
+      1979,
+      3552
+    ],
+    "nativeOutlinePotentialBytes": 8,
+    "verifiedImprovement": false,
+    "next": "Original biased-LZ parse with compact shared-context prediction/backoff or parameterized operand-transform grammar; screen exact stream equality and assembled engine overhead before selection, do not rebase minor Huffman tuning."
   }
 }
