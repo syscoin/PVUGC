@@ -1,0 +1,13 @@
+{
+  "phase": "active",
+  "base": "200b2d8cf1c4bae4de78e3abc133e38ec71ea02f",
+  "promoted": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
+  "verified": {
+    "pr": 829,
+    "S": 2757,
+    "A": 18594,
+    "C": 551400,
+    "score": 185019156642
+  },
+  "plan": "Exact guest instruction delta-LZ screen, charge tag/parameter costs; compare verified and failed research references; no submission absent full proofs."
+}
