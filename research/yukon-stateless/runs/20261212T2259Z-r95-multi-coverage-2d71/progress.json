@@ -1,13 +1,119 @@
 {
-  "phase": "active",
-  "parent": "a8cb2bf4a789f17a1b67313e78c8e8e2693743ed",
-  "contract": "75c8af8a08f87afa855426d84787887c2bb36e20",
-  "baseline": {
-    "pr": 845,
-    "S": 2757,
-    "A": 17094,
-    "C": 551400,
-    "score": 185019155142
+  "run_id": "20261212T2259Z-r95-multi-coverage-2d71",
+  "phase": "complete",
+  "source_base_commit": "a8cb2bf4a789f17a1b67313e78c8e8e2693743ed",
+  "evidence_commit": "7bd0b5e9a3e2581ecc1755d3e6c4d6fa0d1e7d7f",
+  "report": "runs/20261212T2259Z-r95-multi-coverage-2d71/REPORT.md",
+  "live": {
+    "verified": {
+      "pr": 845,
+      "S": 2757,
+      "A": 17094,
+      "C": 551400,
+      "score": 185019155142,
+      "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
+      "promotion_status": "officially_verified_and_promoted"
+    },
+    "pending": [
+      {
+        "pr": 851,
+        "S": 2756,
+        "A": 21997,
+        "C": 551200,
+        "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
+        "verified": false
+      },
+      {
+        "pr": 849,
+        "S": 2756,
+        "A": 22006,
+        "C": 551200,
+        "source": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
+        "verified": false
+      },
+      {
+        "pr": 850,
+        "S": 2756,
+        "A": 40912,
+        "C": 551200,
+        "source": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+        "verified": false
+      },
+      {
+        "pr": 852,
+        "S": 2757,
+        "A": 17082,
+        "C": 551400,
+        "source": "d7a885694aedd508aded7872a252a825b18e17f0",
+        "verified": false
+      }
+    ],
+    "open": [
+      852,
+      851,
+      850,
+      849,
+      756,
+      51,
+      26,
+      25
+    ],
+    "otherScored": [
+      {
+        "pr": 51,
+        "score": 387620805676
+      }
+    ],
+    "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28"
   },
-  "plan": "Exact multi-disclosure coverage DP for R94 widths using trailing-zero equivalence, cross-check q2 and literal tiny cases; quantify firewall limitation and compare q3/q4 if tractable. No upload unless qualified."
+  "model": {
+    "signature_savings": 0,
+    "nominal_target": 2741,
+    "seven256": {
+      "refund": 180794,
+      "q2": 1.341011915642,
+      "q3": 1.854447656487,
+      "q4": 2.399260892006,
+      "q5": 2.983550906593,
+      "q8_firstClosureUnion": 75.083333333333,
+      "conditionalMoment": 62663.45852102121
+    },
+    "nine328": {
+      "refund": 165834,
+      "q2": 1.2830590676,
+      "q3": 1.634445734971,
+      "q8_firstClosureUnion": 17.285744557303,
+      "conditionalMoment": 65484.47849456366
+    },
+    "twelve368": {
+      "refund": 173754,
+      "q2": 1.325807480212,
+      "q3": 1.654558108184,
+      "q8_firstClosureUnion": 9.345324452546,
+      "conditionalMoment": 63950.074782198375
+    },
+    "sixMoreVerifierCalls": true
+  },
+  "experiments": {
+    "exactNumeratorComparisons": 36,
+    "orbitQ5Tuples": 26767919,
+    "partialQ2Terms": 63994368,
+    "partialQ3Terms": 280806448,
+    "occupancyBruteChecks": 21,
+    "remoteReplay": [
+      "direct-orbits q2-q4 exact numerators",
+      "direct-orbits q5 published source",
+      "partial-q3 published source",
+      "partial-width full JSON",
+      "firewall-screen full JSON",
+      "partial-moment full JSON"
+    ]
+  },
+  "next": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification.",
+  "qualified": false,
+  "submitted": false,
+  "qualification": "unqualified",
+  "next_checkpoint": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification."
 }

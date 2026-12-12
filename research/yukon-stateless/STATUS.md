@@ -1,5 +1,9 @@
 # Current research status
 
+## R95 — partial owner folding and multi-disclosure coverage (completed, unqualified)
+
+#845 now verified/promoted S2757/A17094 score185019155142, 36 upstream program bytes better than #832; #851 S2756/A21997 remains pending. Exact q2–5 for 7×256 shows max ratios1.341/1.854/2.399/2.984; old Mt cells nearly tight. Deterministic q<8 true=direct lemma, 21 exact occupancy brute checks. New nonpower-width geometry exact q2 and q3: 12×368 refund173754, q2 max1.325807, q3 max1.654558, first-closure q8 union bound9.3453x old vs75.0833x for7×256, conditional moment63950.07<65536. 9×328 q2/q3 better but moment65484.48 near limit. Exact 36 numerator comparisons, 26.77M q5 orbits, 63.99M partial q2 terms, 280.81M partial q3 terms. No signature savings by geometry alone, no new images or Lean, full-game/path/pair/firewall and 85-chain WOTS/carry unresolved. Prioritize 12×368, no submission until qualified. [Report](runs/20261212T2259Z-r95-multi-coverage-2d71/REPORT.md).
+
 ## R94 — structural owner-width refund (completed, unqualified)
 
 #832 still verified/promoted S2757/A17130 score185019155178; #846 failed, #851/#849 dispatch-only. 208 initial width profiles, all 4096 masks in exact XOR DP, 2010 alternate bit projections; remote exact replays. Seven late middle rounds at width256 give 180794 modeled unshared compression refund after sacrificing inherited shared merges, conditional reduced-acceptance moment62663.46<65536, q2 direct-coverage max ratio1.34101. Nine rounds gives237114 refund, conditional more-fuel moment65085.40, q2 ratio1.49525. No signature byte saved by geometry alone; nominal2741 allowance still needs6 calls saved after unsharing. Full q>=3, true closure, path/pair/firewall, completeness and executable proof unresolved. [Report](runs/20261212T2202Z-r94-fold-tree-7e91/REPORT.md).

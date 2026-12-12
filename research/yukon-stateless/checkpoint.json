@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T22:02:01Z",
-  "run_id": "20261212T2202Z-r94-fold-tree-7e91",
+  "updated_at": "2026-12-12T22:59:09Z",
+  "run_id": "20261212T2259Z-r95-multi-coverage-2d71",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "fab2876f7cbfae9ebd54088d04541b28488097b9",
+  "source_base_commit": "a8cb2bf4a789f17a1b67313e78c8e8e2693743ed",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -22,45 +22,26 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
-    "promoted_source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+    "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+    "promoted_source": "75c8af8a08f87afa855426d84787887c2bb36e20",
     "verified": {
-      "pr": 832,
+      "pr": 845,
       "S": 2757,
-      "A": 17130,
+      "A": 17094,
       "C": 551400,
-      "score": 185019155178,
-      "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
-      "source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/832#issuecomment-7654252335",
+      "score": 185019155142,
+      "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
       {
-        "pr": 846,
+        "pr": 851,
         "S": 2756,
-        "A": 40912,
-        "verified": false,
-        "source": "3caea61cb49ef9a587b37e1b21c86dc338a693c4"
-      },
-      {
-        "pr": 845,
-        "S": 2757,
-        "A": 17094,
-        "verified": false
-      },
-      {
-        "pr": 842,
-        "S": 2757,
-        "A": 17366,
-        "verified": false
-      },
-      {
-        "pr": 848,
-        "S": 2756,
-        "A": 23811,
+        "A": 21997,
         "C": 551200,
-        "source": "4e339e75ba7edc98445af5f2e41bb7d2db8a570f",
+        "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
         "verified": false
       },
       {
@@ -70,9 +51,25 @@
         "C": 551200,
         "source": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
         "verified": false
+      },
+      {
+        "pr": 850,
+        "S": 2756,
+        "A": 40912,
+        "C": 551200,
+        "source": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+        "verified": false
+      },
+      {
+        "pr": 852,
+        "S": 2757,
+        "A": 17082,
+        "C": 551400,
+        "source": "d7a885694aedd508aded7872a252a825b18e17f0",
+        "verified": false
       }
     ],
-    "verified_source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+    "verified_source": "75c8af8a08f87afa855426d84787887c2bb36e20",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -82,7 +79,7 @@
     },
     "accepted_submission_commit": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
     "contract_commit_scope": "R86 official #829 receipt contract; local pinned checker remains historical; not a fresh local reproduction",
-    "last_live_master_read": "2026-12-11T16:25:52Z",
+    "last_live_master_read": "2026-12-12",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
     "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
     "latest_open_entry_scan": {
@@ -349,11 +346,11 @@
       "verified": true,
       "promoted": false,
       "closed": true,
-      "delta_to_live": 2170,
+      "delta_to_live": 2206,
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
       "run_id": 48821545734,
       "job_id": 150111459585,
-      "delta_to_live_score": 67111034,
+      "delta_to_live_score": 67111070,
       "delta_to_live_signature": 1
     },
     "verified_before_r72": {
@@ -764,6 +761,81 @@
         848
       ],
       "scope": "recent 20 PRs, direct receipts for seven known entries"
+    },
+    "previous_verified_before_r95": {
+      "pr": 832,
+      "S": 2757,
+      "A": 17130,
+      "C": 551400,
+      "score": 185019155178,
+      "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
+      "source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/832#issuecomment-7654252335",
+      "promotion_status": "officially_verified_and_promoted"
+    },
+    "latest_open_entry_scan_r95": {
+      "verified": {
+        "pr": 845,
+        "S": 2757,
+        "A": 17094,
+        "C": 551400,
+        "score": 185019155142,
+        "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+        "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 851,
+          "S": 2756,
+          "A": 21997,
+          "C": 551200,
+          "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
+          "verified": false
+        },
+        {
+          "pr": 849,
+          "S": 2756,
+          "A": 22006,
+          "C": 551200,
+          "source": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
+          "verified": false
+        },
+        {
+          "pr": 850,
+          "S": 2756,
+          "A": 40912,
+          "C": 551200,
+          "source": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+          "verified": false
+        },
+        {
+          "pr": 852,
+          "S": 2757,
+          "A": 17082,
+          "C": 551400,
+          "source": "d7a885694aedd508aded7872a252a825b18e17f0",
+          "verified": false
+        }
+      ],
+      "open": [
+        852,
+        851,
+        850,
+        849,
+        756,
+        51,
+        26,
+        25
+      ],
+      "otherScored": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28"
     }
   },
   "artifacts": {
@@ -938,7 +1010,7 @@
       "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
       "next_action": "Follow this existing official isolated benchmark and accepting/failing receipt. Keep exact source immutable, repair actual failures only, and do not upload a duplicate."
     },
-    "current_phase": "SubmittedPR820 validating under the official isolated checker. No active owned build job; selected96fe remains immutable."
+    "current_phase": "Historical #820 officially verified and closed, not promoted; R95 unqualified; no owned build or new submission."
   },
   "completed": [
     "Recovered the original preflight archive",
@@ -958,7 +1030,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Position/load and tail co-design, or actual work refund. Re-evaluate adaptive disclosure and all-message completeness.",
+  "next_step": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -972,12 +1044,12 @@
     ]
   },
   "current_search": {
-    "scope": "R89 fixed-sum heterogeneous cap and root envelope",
+    "scope": "R95 multi-disclosure and partial-width geometry",
     "status": "complete_unqualified",
-    "next": "Derive carry/word-hit co-design reducing necessary N_SKIP with exact signing tails, or a genuinely cheaper folded leaf topology refunding weighted leaf work. Stop simple fixed-sum cap/length changes and root residue scaling alone. Refresh #844/#846 acceptance; no unqualified submission."
+    "next": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification."
   },
   "current_proof": {
-    "scope": "Exact Python combinatorics and analytic relaxation; no Lean or images",
+    "scope": "Exact uniform digest-choice combinatorics; ordinary deterministic q<8 closure lemma; no Lean or executable images",
     "status": "unqualified"
   },
   "checkpoint_policy": {
@@ -7720,5 +7792,122 @@
       ],
       "scan": "bounded, open PR search empty, direct comments checked"
     }
+  },
+  "latest_r95": {
+    "run_id": "20261212T2259Z-r95-multi-coverage-2d71",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "a8cb2bf4a789f17a1b67313e78c8e8e2693743ed",
+    "evidence_commit": "7bd0b5e9a3e2581ecc1755d3e6c4d6fa0d1e7d7f",
+    "report": "runs/20261212T2259Z-r95-multi-coverage-2d71/REPORT.md",
+    "live": {
+      "verified": {
+        "pr": 845,
+        "S": 2757,
+        "A": 17094,
+        "C": 551400,
+        "score": 185019155142,
+        "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+        "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 851,
+          "S": 2756,
+          "A": 21997,
+          "C": 551200,
+          "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
+          "verified": false
+        },
+        {
+          "pr": 849,
+          "S": 2756,
+          "A": 22006,
+          "C": 551200,
+          "source": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
+          "verified": false
+        },
+        {
+          "pr": 850,
+          "S": 2756,
+          "A": 40912,
+          "C": 551200,
+          "source": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+          "verified": false
+        },
+        {
+          "pr": 852,
+          "S": 2757,
+          "A": 17082,
+          "C": 551400,
+          "source": "d7a885694aedd508aded7872a252a825b18e17f0",
+          "verified": false
+        }
+      ],
+      "open": [
+        852,
+        851,
+        850,
+        849,
+        756,
+        51,
+        26,
+        25
+      ],
+      "otherScored": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28"
+    },
+    "model": {
+      "signature_savings": 0,
+      "nominal_target": 2741,
+      "seven256": {
+        "refund": 180794,
+        "q2": 1.341011915642,
+        "q3": 1.854447656487,
+        "q4": 2.399260892006,
+        "q5": 2.983550906593,
+        "q8_firstClosureUnion": 75.083333333333,
+        "conditionalMoment": 62663.45852102121
+      },
+      "nine328": {
+        "refund": 165834,
+        "q2": 1.2830590676,
+        "q3": 1.634445734971,
+        "q8_firstClosureUnion": 17.285744557303,
+        "conditionalMoment": 65484.47849456366
+      },
+      "twelve368": {
+        "refund": 173754,
+        "q2": 1.325807480212,
+        "q3": 1.654558108184,
+        "q8_firstClosureUnion": 9.345324452546,
+        "conditionalMoment": 63950.074782198375
+      },
+      "sixMoreVerifierCalls": true
+    },
+    "experiments": {
+      "exactNumeratorComparisons": 36,
+      "orbitQ5Tuples": 26767919,
+      "partialQ2Terms": 63994368,
+      "partialQ3Terms": 280806448,
+      "occupancyBruteChecks": 21,
+      "remoteReplay": [
+        "direct-orbits q2-q4 exact numerators",
+        "direct-orbits q5 published source",
+        "partial-q3 published source",
+        "partial-width full JSON",
+        "firewall-screen full JSON",
+        "partial-moment full JSON"
+      ]
+    },
+    "next": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification.",
+    "qualified": false,
+    "submitted": false
   }
 }
