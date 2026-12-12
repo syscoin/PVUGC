@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T03:06:25Z",
-  "run_id": "20261212T0259Z-r74-refund-51b7",
+  "updated_at": "2026-12-12T03:59:00Z",
+  "run_id": "20261212T0356Z-r75-terminal-q2-8ac1",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
@@ -6909,5 +6909,18 @@
     },
     "next": "Compute exact q2 coverage for zero-terminal three/four-round fusion by multivariate coefficient DP (target and two source digit sums, first-divergence categories, weight by route multiplicities), then q3..6, nonuniform integer rank mapping and whole-graph owner transitions/path/pair/firewall; re-account exact #821 digest and verification budget, signing moment and simultaneous completeness. Do not submit until exact executable proof and policy gates pass.",
     "submitted": false
+  },
+  "r75": {
+    "report": "research/yukon-stateless/runs/20261212T0356Z-r75-terminal-q2-8ac1/REPORT.md",
+    "q2_ratios": [
+      6.4016834,
+      6.2103554,
+      6.2139532,
+      9.8710952
+    ],
+    "checks": 15,
+    "profiles": 23,
+    "qualified": false,
+    "next": "Whole-graph weighted q1/q2 path charge; alternatively owner transition reset with explicit guard field/capacity accounting."
   }
 }
