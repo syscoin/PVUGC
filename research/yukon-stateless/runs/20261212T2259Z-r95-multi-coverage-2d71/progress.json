@@ -1,0 +1,13 @@
+{
+  "phase": "active",
+  "parent": "a8cb2bf4a789f17a1b67313e78c8e8e2693743ed",
+  "contract": "75c8af8a08f87afa855426d84787887c2bb36e20",
+  "baseline": {
+    "pr": 845,
+    "S": 2757,
+    "A": 17094,
+    "C": 551400,
+    "score": 185019155142
+  },
+  "plan": "Exact multi-disclosure coverage DP for R94 widths using trailing-zero equivalence, cross-check q2 and literal tiny cases; quantify firewall limitation and compare q3/q4 if tractable. No upload unless qualified."
+}
