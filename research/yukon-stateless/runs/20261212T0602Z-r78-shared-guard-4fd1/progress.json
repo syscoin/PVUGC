@@ -1,5 +1,5 @@
 {
-  "status": "active",
+  "status": "complete",
   "parent": "e523f1f05f2e832d08a620b8a8fcca774a615e89",
   "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
   "baseline": {
@@ -7,5 +7,11 @@
     "A": 18802,
     "score": 185019156850
   },
-  "plan": "Derive exact q2 shared-guard direct coverage under suffix owner aliasing; compare construction cost and independent guard case; no submission without full proof."
+  "plan": "Derive exact q2 shared-guard direct coverage under suffix owner aliasing; compare construction cost and independent guard case; no submission without full proof.",
+  "qualified": false,
+  "report_commit": "4c989e51ccfd5d7b5d81e05f81f52b75a3ddeca3",
+  "checks": 330,
+  "profiles": 188,
+  "official_submission": false,
+  "next": "Width-9 shift-register owner DAG direct coverage accounting, including eligibility recovery and cross-root guard aliasing."
 }
