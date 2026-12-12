@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:00:00Z",
-  "run_id": "20261212T0858Z-r81-terminal-q2-1fb7",
+  "updated_at": "2026-12-12T10:01:24Z",
+  "run_id": "20261212T1001Z-r82-route-checksum-6c1e",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "bd38b76b7c8de546cb5d1d55dc767c9e4283382f",
+  "source_base_commit": "d7e32a0f10f022b1e57633ade227dd6d3587db15",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -36,31 +36,39 @@
     },
     "pending": [
       {
-        "pr": 824,
-        "S": 2758,
-        "A": 18898,
-        "verified": false,
-        "run_id": 48865023461,
-        "observation": "dispatch_only"
-      },
-      {
-        "pr": 825,
-        "S": 2758,
-        "A": 18598,
-        "score": 185086265510,
-        "verified": false,
-        "run_id": 48878839119,
-        "observation": "dispatch_only"
-      },
-      {
-        "pr": 827,
+        "pr": 832,
         "S": 2757,
-        "A": 18714,
-        "score": 185019156762,
-        "verified": false,
-        "run_id": 48915554753,
-        "observation": "dispatch_only",
-        "source": "0529b4d2af00647a30fdb0b9bfbdbe778e159313"
+        "A": 17130,
+        "score": 185019155178,
+        "verified": false
+      },
+      {
+        "pr": 834,
+        "S": 2757,
+        "A": 18534,
+        "score": 185019156582,
+        "verified": false
+      },
+      {
+        "pr": 829,
+        "S": 2757,
+        "A": 18594,
+        "score": 185019156642,
+        "verified": false
+      },
+      {
+        "pr": 833,
+        "S": 2757,
+        "A": 18594,
+        "score": 185019156642,
+        "verified": false
+      },
+      {
+        "pr": 831,
+        "S": 2757,
+        "A": 18634,
+        "score": 185019156682,
+        "verified": false
       }
     ],
     "verified_source": "fc39c908af1abcb191b30e38ada3f092def068c9",
@@ -477,6 +485,66 @@
           "score": 387620805676
         }
       ]
+    },
+    "latest_open_entry_scan_r82": {
+      "date": "2026-12-12 UTC",
+      "verified": {
+        "pr": 827,
+        "S": 2757,
+        "A": 18714,
+        "C": 551400,
+        "score": 185019156762,
+        "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/827#issuecomment-7648044144",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 832,
+          "S": 2757,
+          "A": 17130,
+          "score": 185019155178,
+          "verified": false
+        },
+        {
+          "pr": 834,
+          "S": 2757,
+          "A": 18534,
+          "score": 185019156582,
+          "verified": false
+        },
+        {
+          "pr": 829,
+          "S": 2757,
+          "A": 18594,
+          "score": 185019156642,
+          "verified": false
+        },
+        {
+          "pr": 833,
+          "S": 2757,
+          "A": 18594,
+          "score": 185019156642,
+          "verified": false
+        },
+        {
+          "pr": 831,
+          "S": 2757,
+          "A": 18634,
+          "score": 185019156682,
+          "verified": false
+        }
+      ],
+      "failed": [
+        830
+      ],
+      "scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "scope": "Fresh master/README/RULES and open PR listing, discussions checked."
     }
   },
   "artifacts": {
@@ -7167,5 +7235,27 @@
     "whole_certificate": false,
     "new_official_submission": false,
     "publication_method": "initial expected-head ref; subsequent additive and blob-checked contents API after 422 tree timeout"
+  },
+  "latest_r82": {
+    "report": "runs/20261212T1001Z-r82-route-checksum-6c1e/REPORT.md",
+    "profiles": 498,
+    "partitionMasks": 462,
+    "bestUniformQ2": {
+      "mask": 1984,
+      "sA": 21,
+      "sB": 17,
+      "N": 126794250,
+      "cost": 148,
+      "worstRatio": 7.848905045844724
+    },
+    "bestRankUpper": {
+      "mask": 1984,
+      "sA": 21,
+      "sB": 20,
+      "N": 206371125,
+      "cost": 151,
+      "worstRatio": 7.937433357818109
+    },
+    "next": "Three independent sums, 3+4+4 route-conditioned partitions; capacity and q1/q2 screen. No new qualified candidate or submission."
   }
 }
