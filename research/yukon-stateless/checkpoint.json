@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T15:56:09Z",
-  "run_id": "20261212T1556Z-r88-closure-6a41",
+  "updated_at": "2026-12-12T17:01:31Z",
+  "run_id": "20261212T1701Z-r89-wire-capacity-4c92",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "8179f9cd2420f72939447be780835fc250ea8777",
+  "source_base_commit": "fb1e3c7e07c76f89dad52a63bf142d8013e1d622",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -37,32 +37,36 @@
     },
     "pending": [
       {
-        "pr": 841,
+        "pr": 844,
+        "S": 2756,
+        "A": 23814,
+        "verified": false,
+        "source": "f421fa0cd21245bda7edcaf5b8bb01a0718ce3ba"
+      },
+      {
+        "pr": 846,
         "S": 2756,
         "A": 40912,
         "verified": false,
-        "score": 184952070096
+        "source": "3caea61cb49ef9a587b37e1b21c86dc338a693c4"
+      },
+      {
+        "pr": 845,
+        "S": 2757,
+        "A": 17094,
+        "verified": false
+      },
+      {
+        "pr": 847,
+        "S": 2757,
+        "A": 17127,
+        "verified": false
       },
       {
         "pr": 842,
         "S": 2757,
         "A": 17366,
-        "verified": false,
-        "score": 185019155414
-      },
-      {
-        "pr": 843,
-        "S": 2757,
-        "A": 18546,
-        "verified": false,
-        "score": 185019156594
-      },
-      {
-        "pr": 834,
-        "S": 2757,
-        "A": 18534,
-        "verified": false,
-        "score": 185019156582
+        "verified": false
       }
     ],
     "verified_source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
@@ -708,6 +712,11 @@
         25
       ],
       "rules_read": true
+    },
+    "failed_841": {
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/841#issuecomment-7655250072",
+      "status": "benchmark_failed",
+      "reported_cause": "#846 submitter attributes failure to Bind2.verify_extract replay memory; repair not independently verified"
     }
   },
   "artifacts": {
@@ -902,7 +911,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Stop fixed two-per-four arbitrary mask tuning and four-raw same-bill repairs. Screen other resource-heavy layers or prove a genuinely narrower reachability-aware bill; #832 live baseline; check #841 official result.",
+  "next_step": "Derive carry/word-hit co-design reducing necessary N_SKIP with exact signing tails, or a genuinely cheaper folded leaf topology refunding weighted leaf work. Stop simple fixed-sum cap/length changes and root residue scaling alone. Refresh #844/#846 acceptance; no unqualified submission.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -916,12 +925,12 @@
     ]
   },
   "current_search": {
-    "scope": "R87 exact fixed-role optimum and four-raw rank screen",
+    "scope": "R89 fixed-sum heterogeneous cap and root envelope",
     "status": "complete_unqualified",
-    "next": "Stop fixed-role masks; derive closure-aware survival bill for four-raw 2^128 graph including raw disclosures and radix change, or switch to different resource-heavy layer. Check #841 official acceptance. No unqualified submit."
+    "next": "Derive carry/word-hit co-design reducing necessary N_SKIP with exact signing tails, or a genuinely cheaper folded leaf topology refunding weighted leaf work. Stop simple fixed-sum cap/length changes and root residue scaling alone. Refresh #844/#846 acceptance; no unqualified submission."
   },
   "current_proof": {
-    "scope": "R87 mathematical lifting and exact DP only; no Lean or images",
+    "scope": "Exact Python combinatorics and analytic relaxation; no Lean or images",
     "status": "unqualified"
   },
   "checkpoint_policy": {
@@ -7512,5 +7521,27 @@
     "tiny_cases": 13122,
     "local_survival_obstruction": "all-output-hit additive guess bill, not full-game impossibility",
     "qualification": false
+  },
+  "r89": {
+    "report": "runs/20261212T1701Z-r89-wire-capacity-4c92/REPORT.md",
+    "phase": "research_complete_unqualified",
+    "reference": "3caea61cb49ef9a587b37e1b21c86dc338a693c4",
+    "reference_status": "pending",
+    "archive_sha256": "55a5337b7c4331e6ef4dc80e3f18fd0d25d2c943f5854af0cd2def343a8b4597",
+    "initial_profiles": 17616,
+    "global_profiles": 20253,
+    "tiny_checks": 41000,
+    "chain85_V_lower": 1841,
+    "chain85_V_target": 1663,
+    "chain85_weighted_work_lower": 2682420,
+    "base_weighted_work": 2437008,
+    "chain84_V_lower": 2043,
+    "chain83_V_lower": 2241,
+    "exact_carry_bits_saved": 0.02023443065250474,
+    "root_residue_one_byte": 1131,
+    "min_root_stages_same_bill": 597,
+    "qualification": false,
+    "submission": false,
+    "report_commit": "895bfb0f083eda153a4a841d6951eaea90a2cd06"
   }
 }
