@@ -1,0 +1,9 @@
+{
+  "run_id": "20261212T2356Z-r96-fold-security-6ac1",
+  "source_base_commit": "8b2e2356036dc03b8feba6518d182942e398be61",
+  "contract": "75c8af8a08f87afa855426d84787887c2bb36e20",
+  "phase": "active",
+  "plan": "Inspect actual KeyW security bills; compute exact nonuniform owner occupancy and high-q closure bounds for 12x368, compare reference and evaluate if tightened union bounds can fund changed coverage; no candidate upload without full proof.",
+  "prior": "R95",
+  "scope": "mathematical/diagnostic only"
+}
