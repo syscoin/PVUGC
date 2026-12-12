@@ -1,5 +1,9 @@
 # Current research status
 
+## R72 — global nonuniform route obstruction (completed, unqualified)
+
+#822 now officially verified S2758/A18630/C547200, score185086265542, not yet promoted; #818 remains master. Our #820 verified A19300 is670 bytes behind. 110 explicit prefix/rank profiles,360 exact tiny comparisons; none matches old coverage. New global combined-degree and edge-dual lower bound for arbitrary nonuniform route mass: cap54 q1 >=411420364/4329728640000 =1.243174x old; hence cap>=55 necessary even without uniform routing. 18094 tiny checks and explicit128931-edge dual independently replayed from remote with BigInt. Conditional model only; no new candidate or submission. [Report](runs/20261212T0057Z-r72-first-prefix-3a91/REPORT.md).
+
 ## R71 — cap-robust multi-disclosure bounds and leaf-stretch screen
 
 #818 still verified/promoted S2758/A18970, our #820 verified A19300 not promoted; #821–826 dispatch-only. For fixed five-coordinate book with uniform routes, a greedy Bellman relaxation bounds every route-specific capped weight distribution: cap40 still q6 >=1.88394x old, hence cap>=41 necessary to match old q1–6. Allowing nonuniform routes makes the relaxation inconclusive (cap30 q6 floor0.98538x; cap33 zero). 8655 tiny exhaustive comparisons across both DP screens. Independent pending #821 leaf-stretch reproduction: existing slack cannot save another byte; even optimistic spending all named budgets on serial leaf stretching gives <40 ideal bits, not128. No new candidate, proof, or submission. [Report](runs/20261211T2303Z-r71-robust-pair-6b2c/REPORT.md).
