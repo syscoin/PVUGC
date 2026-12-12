@@ -1,7 +1,7 @@
 {
   "run": "20261212T0456Z-r76-guard-position-c71a",
   "base": "6cb2149a75bf185274260a045a568fc029c3231e",
-  "phase": "active",
+  "phase": "complete_unqualified",
   "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
   "promoted": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6",
   "leader": {
@@ -11,5 +11,12 @@
     "score": 185019156850,
     "pr": 826
   },
-  "plan": "Evaluate exact q1/q2 frontier by moving zero guard and redistributing caps, and separate transition-reset costs. Reproduce R75 anchors, use exact integer transfer DP and brute checks. No upload without full proof."
+  "result": "REPORT.md",
+  "capacityProfiles": 74,
+  "capacityPairs": 328253,
+  "transferProfiles": 43,
+  "refinedProfiles": 199,
+  "checksPerExecution": 45,
+  "localExit": 0,
+  "qualification": false
 }
