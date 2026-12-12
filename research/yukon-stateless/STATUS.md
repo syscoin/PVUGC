@@ -1,5 +1,9 @@
 # Current research status
 
+## R78 — root-local shared guard projection (completed, unqualified)
+
+#826 remains verified/promoted S2757/A18802 score185019156850; #827 dispatch-only A18714. Exact 60 prefix/suffix profiles +128 seven-bit projection evaluations, 330 exhaustive tiny checks. Last k bits minimize direct q2 for every k in selected r3 uniform book among all masks. k4 suffix ratio2.89109x current old book vs13.47402x prefix and2.21545x independent guard; guard-only deterministic cost131072 vs589824. Full eager r3 tree edge cost1039360 before guards; both r4 eager trees exceed entire sign budget. Fixed-width shared DAG and cross-root/remerger analysis needed. No exact candidate, Lean or upload. [Report](runs/20261212T0602Z-r78-shared-guard-4fd1/REPORT.md).
+
 ## R77 — leaf guard and current codebook (completed, unqualified)
 
 #826 verified/promoted S2757/A18802 score185019156850; #827 dispatch-only, #828 failed. Recomputed #821/#826 changed middle weights (blob44ca1989e91e28af6c85c91d01ac1d0fda311338), historical R75 baseline matches #818 only. Independent leaf-guard screen:42258 capacity profiles,33 exact q2 profiles,40 brute checks. Best tested r3 q1 .04409x/q2 2.21545x current book,89 modeled calls; r4 q1 .00447x/q2 2.38853x,123 modeled calls. Eager independent guard construction for r4 cap8 exceeds full sign budget; sharing requires fresh aliasing analysis. No actual candidate or upload. [Report](runs/20261212T0524Z-r77-budget-weight-b0c4/REPORT.md).
