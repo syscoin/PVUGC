@@ -1,5 +1,5 @@
 {
-  "phase": "active",
+  "phase": "research_complete_unqualified",
   "source_base": "913b94aec8170ae417bcfeaa11b17c27ebbd6d5c",
   "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
   "plan": "Exact conditional direct q2 for shift-register owner DAG; exploit first-edge requirement, group initial differences by forget time, compare suffix guard projections and eager unique-edge construction. Exhaustive tiny checks; no whole-game claims. No expensive Lean work.",
@@ -9,5 +9,31 @@
     "C": 551400,
     "score": 185019156850
   },
-  "next": "Implement coefficient DP with relative owner forget times and direct coverage; check brute force."
+  "next": "Compose actual early and terminal books, then design topology reducing continuation-eligible disclosures. No actual qualifying candidate.",
+  "screen_profiles": 27,
+  "tiny_checks": 10440,
+  "transfer_rows": 36,
+  "old_iid_3": "312265047295274518518266/313286346308927071715328000000000",
+  "new_iid_3": "3508448825611681491/2491761324917892092721627136",
+  "model_cost": 60928,
+  "model_refund": 108032,
+  "composition_ratios": [
+    41.18244404404501,
+    33.944441437608894,
+    28.966990441398764,
+    25.67425778926593,
+    23.24870278113372,
+    21.177726098228923,
+    19.084688511064726,
+    16.594943370460992,
+    13.275158329794486,
+    1.5564738876077464
+  ],
+  "source_blobs": {
+    "dag": "43cba50f5c4c83e6e088da208cd91cfb87804a4c",
+    "compose": "e59aacef56d999bc9ac5dcafffe49a3c2c24e7dc"
+  },
+  "report": "research/yukon-stateless/runs/20261212T0700Z-r79-dag-direct-7a13/REPORT.md",
+  "upstream_submission": false,
+  "full_lean": false
 }
