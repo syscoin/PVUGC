@@ -1,0 +1,20 @@
+{
+  "phase": "active",
+  "parent": "9a9ac55e47d09306890d9ef93ae60deca1049911",
+  "live_master": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6",
+  "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+  "candidate": "R79 S2741 model only",
+  "plan": "Compose exact weighted early and terminal direct q2 kernels with R79 boundary transfer, compare placement and continuation eligibility; calculate budget/encoding gates. No expensive proof or upload unless qualified.",
+  "live_verified": {
+    "pr": 826,
+    "S": 2757,
+    "A": 18802,
+    "C": 551400,
+    "score": 185019156850
+  },
+  "pending": [
+    827,
+    829,
+    830
+  ]
+}
