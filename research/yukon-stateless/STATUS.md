@@ -1,5 +1,9 @@
 # Current research status
 
+## R84 — VM compression and native outlining (completed, unqualified)
+
+#827 remains verified/promoted S2757/A18714 score185019156762; #837 A17114 and #832 A17130 dispatch-only. Pinned #837 exact 3509 slots replayed; 128 adaptive arithmetic roundtrips, best2215/3881 vs existing1979/3552 bytes. Marginal entropy saves only ~8/15 payload bytes at fixed parse; rich contexts have ideal gains but naive tables overwhelm them. Native outlining conservative screen finds only8 gross net bytes before relocation/proof. No candidate, Lean or submission. Next compact context backoff or parameterized biased-LZ grammar, then assembled overhead. [Report](runs/20261212T1155Z-r84-vm-stream-7d31/REPORT.md).
+
 ## R83 — three independent route sums (completed, unqualified)
 
 #827 still verified/promoted S2757/A18714 score185019156762; #837 pending S2757/A17114 now best observed pending, #832 A17130 remains pending. 177 initial uniform-cap profiles none reached capacity; exact balanced-cap DP over 10 group partitions and 2 cap limits, 6762 pair coefficient checks. Arbitrary caps 3+4+4 max N25243407 at cost151 (4.80% above floor). 18 mixed-cap/order evaluations and1008 tiny checks; best 4+3+4 full direct q2 9.117–9.121x old (rank upper9.120748x), worse than R82 7.849x; 80096 inherited composition checks. No candidate, Lean or upload. Next switch to substantial VM program compression with exact native overhead, #832/#837 forecast. [Report](runs/20261212T1055Z-r83-three-sums-31cf/REPORT.md).
