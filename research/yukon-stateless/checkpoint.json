@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T10:01:24Z",
-  "run_id": "20261212T1001Z-r82-route-checksum-6c1e",
+  "updated_at": "2026-12-12T10:55:30Z",
+  "run_id": "20261212T1055Z-r83-three-sums-31cf",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "d7e32a0f10f022b1e57633ade227dd6d3587db15",
+  "source_base_commit": "f37328ecc6468ce8649ea4f19436c2a377711239",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -36,6 +36,14 @@
     },
     "pending": [
       {
+        "pr": 837,
+        "S": 2757,
+        "A": 17114,
+        "score": 185019155162,
+        "verified": false,
+        "head": "550533d92a5ade9097938f12045099f048695501"
+      },
+      {
         "pr": 832,
         "S": 2757,
         "A": 17130,
@@ -50,24 +58,10 @@
         "verified": false
       },
       {
-        "pr": 829,
+        "pr": 835,
         "S": 2757,
-        "A": 18594,
-        "score": 185019156642,
-        "verified": false
-      },
-      {
-        "pr": 833,
-        "S": 2757,
-        "A": 18594,
-        "score": 185019156642,
-        "verified": false
-      },
-      {
-        "pr": 831,
-        "S": 2757,
-        "A": 18634,
-        "score": 185019156682,
+        "A": 18666,
+        "score": 185019156714,
         "verified": false
       }
     ],
@@ -545,6 +539,51 @@
         }
       ],
       "scope": "Fresh master/README/RULES and open PR listing, discussions checked."
+    },
+    "latest_open_entry_scan_r83": {
+      "date": "2026-12-12 UTC",
+      "verified": {
+        "pr": 827,
+        "S": 2757,
+        "A": 18714,
+        "C": 551400,
+        "score": 185019156762,
+        "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/827#issuecomment-7648044144",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 837,
+          "S": 2757,
+          "A": 17114,
+          "score": 185019155162,
+          "verified": false,
+          "head": "550533d92a5ade9097938f12045099f048695501"
+        },
+        {
+          "pr": 832,
+          "S": 2757,
+          "A": 17130,
+          "score": 185019155178,
+          "verified": false
+        },
+        {
+          "pr": 834,
+          "S": 2757,
+          "A": 18534,
+          "score": 185019156582,
+          "verified": false
+        },
+        {
+          "pr": 835,
+          "S": 2757,
+          "A": 18666,
+          "score": 185019156714,
+          "verified": false
+        }
+      ],
+      "scan_scope": "Known open comments; broad search incomplete; #836 cancelled, #838 not found."
     }
   },
   "artifacts": {
@@ -7257,5 +7296,19 @@
       "worstRatio": 7.937433357818109
     },
     "next": "Three independent sums, 3+4+4 route-conditioned partitions; capacity and q1/q2 screen. No new qualified candidate or submission."
+  },
+  "r83": {
+    "phase": "research_complete_unqualified",
+    "report": "runs/20261212T1055Z-r83-three-sums-31cf/REPORT.md",
+    "initialProfiles": 177,
+    "pairCoefficientChecks": 6762,
+    "mixedProfiles": 18,
+    "tinyChecks": 1008,
+    "compositionChecks": 80096,
+    "maxBalanced344Capacity": 25243407,
+    "bestQ2Ratio": 9.120617893557393,
+    "rankUpper": 9.12074762554613,
+    "verifiedImprovement": false,
+    "next": "Read exact #832/#837 guest micro-op streams and test joint semantic dictionary or grammar with total native decoder overhead, seek >200 own bytes."
   }
 }
