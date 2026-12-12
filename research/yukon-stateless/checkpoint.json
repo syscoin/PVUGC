@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T05:24:05Z",
-  "run_id": "20261212T0524Z-r77-budget-weight-b0c4",
+  "updated_at": "2026-12-12T06:02:43Z",
+  "run_id": "20261212T0602Z-r78-shared-guard-4fd1",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "554a01c4366641fd5f052b9b6a9c97328079f974",
+  "source_base_commit": "e523f1f05f2e832d08a620b8a8fcca774a615e89",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -576,7 +576,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Model aliasing of shared child-owner leaf guards and actual construction cost",
+  "next_step": "Build relative-owner shift-register DAG q2 direct transfer with eligibility recovery and guard aliasing across roots, plus width-dependent construction accounting.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
