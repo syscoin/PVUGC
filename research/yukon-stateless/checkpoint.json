@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T12:56:15Z",
-  "run_id": "20261212T1256Z-r85-context-1e72",
+  "updated_at": "2026-12-12T13:56:37Z",
+  "run_id": "20261212T1356Z-r86-delta-lz-a4c9",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "544655c2b337fa91d3fbd0d9d06adf05aedfb48d",
+  "source_base_commit": "200b2d8cf1c4bae4de78e3abc133e38ec71ea02f",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -22,49 +22,58 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
-    "promoted_source": "f2efcb15b91ae2b4736c111da8c1611b8cfec6ca",
+    "contract_commit": "1c0dca9fc3f23993e46a850adc1e4a1517f8438a",
+    "promoted_source": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
     "verified": {
-      "pr": 827,
+      "pr": 829,
       "S": 2757,
-      "A": 18714,
+      "A": 18594,
       "C": 551400,
-      "score": 185019156762,
-      "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/827#issuecomment-7648044144",
+      "score": 185019156642,
+      "contract_commit": "1c0dca9fc3f23993e46a850adc1e4a1517f8438a",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/829#issuecomment-7652002604",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
       {
+        "pr": 841,
+        "S": 2756,
+        "A": 40912,
+        "score": 184952070096,
+        "verified": false
+      },
+      {
         "pr": 832,
         "S": 2757,
         "A": 17130,
-        "score": 185019155178,
+        "verified": false
+      },
+      {
+        "pr": 842,
+        "S": 2757,
+        "A": 17366,
         "verified": false
       },
       {
         "pr": 834,
         "S": 2757,
         "A": 18534,
-        "score": 185019156582,
         "verified": false
       },
       {
         "pr": 835,
         "S": 2757,
         "A": 18666,
-        "score": 185019156714,
         "verified": false
       },
       {
-        "pr": 840,
+        "pr": 833,
         "S": 2757,
-        "A": 18598,
-        "score": 185019156646,
+        "A": 18594,
         "verified": false
       }
     ],
-    "verified_source": "fc39c908af1abcb191b30e38ada3f092def068c9",
+    "verified_source": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -72,8 +81,8 @@
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     },
-    "accepted_submission_commit": "fc39c908af1abcb191b30e38ada3f092def068c9",
-    "contract_commit_scope": "Pinned local trusted checker;37 trusted files byte-identical to accepted813 comparison. This is distinct from the promoted and accepted submission commits.",
+    "accepted_submission_commit": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
+    "contract_commit_scope": "R86 official #829 receipt contract; local pinned checker remains historical; not a fresh local reproduction",
     "last_live_master_read": "2026-12-11T16:25:52Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
     "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
@@ -833,7 +842,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Original biased-LZ parse with compact shared-context prediction/backoff or parameterized operand-transform grammar; screen exact stream equality and assembled engine overhead before selection, do not rebase minor Huffman tuning.",
+  "next_step": "Arbitrary state-dependent masks with max-plus path check; graph/fiber security proof; check #841 official outcome.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -7395,5 +7404,28 @@
       "verifiedImprovement": false
     },
     "next": "Parameterized LZ field-delta tokens; measure complete native decoder replacement"
+  },
+  "r86": {
+    "report": "runs/20261212T1356Z-r86-delta-lz-a4c9/REPORT.md",
+    "phase": "research_complete_unqualified",
+    "deltaProfiles": 1728,
+    "roundtrips": 3,
+    "slots": 4496,
+    "encodedOld": [
+      2041,
+      1979,
+      3552
+    ],
+    "encodedNew": [
+      2053,
+      1992,
+      3540
+    ],
+    "maskProfiles": 1592,
+    "maskAt6": 16326,
+    "fourRawPointMassRatio": 1.5310535851338711,
+    "verifiedImprovement": false,
+    "upstreamSubmission": false,
+    "next": "Arbitrary state-dependent masks with max-plus path check; graph/fiber security proof; check #841 official outcome."
   }
 }
