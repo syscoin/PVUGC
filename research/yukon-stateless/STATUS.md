@@ -1,5 +1,13 @@
 # Current research status
 
+## R77 — leaf guard and current codebook (completed, unqualified)
+
+#826 verified/promoted S2757/A18802 score185019156850; #827 dispatch-only, #828 failed. Recomputed #821/#826 changed middle weights (blob44ca1989e91e28af6c85c91d01ac1d0fda311338), historical R75 baseline matches #818 only. Independent leaf-guard screen:42258 capacity profiles,33 exact q2 profiles,40 brute checks. Best tested r3 q1 .04409x/q2 2.21545x current book,89 modeled calls; r4 q1 .00447x/q2 2.38853x,123 modeled calls. Eager independent guard construction for r4 cap8 exceeds full sign budget; sharing requires fresh aliasing analysis. No actual candidate or upload. [Report](runs/20261212T0524Z-r77-budget-weight-b0c4/REPORT.md).
+
+## R76 — partitioned fixed sums (completed, unqualified)
+
+#826 verified/promoted. Best tested 4-round split q1 .16803x/q2 3.13617x historical #818 book; 123 modeled calls. 199 refined profiles,45 tiny checks per execution. [Report](runs/20261212T0456Z-r76-guard-position-c71a/REPORT.md). See R77 for changed active book.
+
 ## R75 — exact zero-terminal two-disclosure screen (unqualified)
 
 #821 remains verified S2757/A38388 score185019176436; #826/827/828 dispatch-only. Exact 23 profiles and15 tiny brute crosschecks: R74 three/four-round q2 conditional ratios6.40/6.21/6.21/9.87x old; two zero guards worsen to19.37–19.77x. No qualifying candidate or upload. [Report](runs/20261212T0356Z-r75-terminal-q2-8ac1/REPORT.md).
