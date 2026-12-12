@@ -1,0 +1,15 @@
+{
+  "run": "20261212T1001Z-r82-route-checksum-6c1e",
+  "phase": "active",
+  "base": "d7e32a0f10f022b1e57633ade227dd6d3587db15",
+  "contract": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+  "promoted": "f2efcb15b91ae2b4736c111da8c1611b8cfec6ca",
+  "verified": {
+    "pr": 827,
+    "S": 2757,
+    "A": 18714,
+    "C": 551400,
+    "score": 185019156762
+  },
+  "plan": "Screen joint two-constraint route/rank antichains; quantify capacity and direct coverage under explicit owner routing before any qualification. Compare with R81. No stale proof builds or upstream submission without qualification."
+}
