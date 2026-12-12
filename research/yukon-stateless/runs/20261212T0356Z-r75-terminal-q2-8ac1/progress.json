@@ -1,7 +1,7 @@
 {
   "run": "20261212T0356Z-r75-terminal-q2-8ac1",
   "base": "0c58aaf04519bbc9c9b1138420e23bfa5c7f1f33",
-  "phase": "active",
+  "phase": "complete_unqualified",
   "contract": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
   "leader": {
     "S": 2757,
@@ -14,5 +14,8 @@
     827,
     828
   ],
-  "plan": "Exact coefficient DP for same-owner two-disclosure zero-terminal fusion, crosscheck small cases and original weighted blocks. Screen target 2741, no submission without complete proof."
+  "plan": "Exact coefficient DP for same-owner two-disclosure zero-terminal fusion, crosscheck small cases and original weighted blocks. Screen target 2741, no submission without complete proof.",
+  "results": "REPORT.md",
+  "local_exit": 0,
+  "seconds": 4.58
 }
