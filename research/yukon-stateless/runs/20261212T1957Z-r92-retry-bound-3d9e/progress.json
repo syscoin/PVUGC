@@ -1,0 +1,7 @@
+{
+  "phase": "active",
+  "source": "3fc2bbf0f06a9a3f2b353f5db8eaf7c12f248f50",
+  "reference": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
+  "contract": "6eb4255a38bab259047509c28617fb2dd47a4789",
+  "plan": "Read exact retry loop and cycle bounds; quantify necessary cap for R91 coverage; compute moment and universal termination screens. No upload without certificate."
+}
