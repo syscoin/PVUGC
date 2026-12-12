@@ -1,5 +1,9 @@
 # Current research status
 
+## R86 — additive-delta LZ and shared-merge mask frontier (completed, unqualified)
+
+#829 now officially verified/promoted S2757/A18594 score185019156642; new #841 claims S2756/A40912 dispatch-only, #832 A17130 and #842 A17366 dispatch-only. 1728 exact token-boundary additive-delta LZ cost profiles over4496 slots, three winning mixed-stream roundtrips. Current keygen grows12 unpadded bytes, failed reference signer saves12 gross unpadded but zero at16-byte alignment before decoder. Reject for material gain. 1592 shared-merge mask profiles, exact block partition DP and exhaustive selected-block path checks: existing #841 saves16326 merges at max6 extra calls, optimal in restricted later-digit threshold family. Four raw 256-bit answers imply joint-law point-mass ratio>=1.53105 for eight nodes of radix135*2^121; no whole-game impossibility. No new qualifying images, Lean or submission. Next arbitrary state-dependent masks and graph/fiber proof. [Report](runs/20261212T1356Z-r86-delta-lz-a4c9/REPORT.md).
+
 ## R85 — adaptive original-parse context screen (completed, unqualified)
 
 #827 verified/promoted S2757/A18714 score185019156762; #837 benchmark failed, #832 A17130 and new #840 A18598 dispatch-only. 392 exact roundtrips on pinned #837 failed-reference guest streams; best hierarchical arithmetic saves200 gross padded data bytes, hashed version184 (152 with1024 buckets/level). Standalone RV64IM arithmetic bit routine compiles to196 bytes excluding context update/setup/integration. No net image result or Lean. Next parameterized LZ field deltas, not another arithmetic tune. [Report](runs/20261212T1256Z-r85-context-1e72/REPORT.md).
