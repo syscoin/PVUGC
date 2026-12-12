@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T13:56:37Z",
-  "run_id": "20261212T1356Z-r86-delta-lz-a4c9",
+  "updated_at": "2026-12-12T15:02:30Z",
+  "run_id": "20261212T1502Z-r87-mask-dp-b4e1",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "200b2d8cf1c4bae4de78e3abc133e38ec71ea02f",
+  "source_base_commit": "2bdd4da863f917a0f2966234ad361dcacb2b743e",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -842,7 +842,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Arbitrary state-dependent masks with max-plus path check; graph/fiber security proof; check #841 official outcome.",
+  "next_step": "Stop fixed-role masks; derive closure-aware survival bill for four-raw 2^128 graph including raw disclosures and radix change, or switch to different resource-heavy layer. Check #841 official acceptance. No unqualified submit.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -856,12 +856,12 @@
     ]
   },
   "current_search": {
-    "scope": "R84 VM stream and native outlining screens",
-    "status": "unqualified",
-    "next": "Original biased-LZ parse with compact shared-context prediction/backoff or parameterized operand-transform grammar; screen exact stream equality and assembled engine overhead before selection, do not rebase minor Huffman tuning."
+    "scope": "R87 exact fixed-role optimum and four-raw rank screen",
+    "status": "complete_unqualified",
+    "next": "Stop fixed-role masks; derive closure-aware survival bill for four-raw 2^128 graph including raw disclosures and radix change, or switch to different resource-heavy layer. Check #841 official acceptance. No unqualified submit."
   },
   "current_proof": {
-    "scope": "R84 no new proof or executable; historical #820 remains officially verified",
+    "scope": "R87 mathematical lifting and exact DP only; no Lean or images",
     "status": "unqualified"
   },
   "checkpoint_policy": {
@@ -7427,5 +7427,21 @@
     "verifiedImprovement": false,
     "upstreamSubmission": false,
     "next": "Arbitrary state-dependent masks with max-plus path check; graph/fiber security proof; check #841 official outcome."
+  },
+  "r87": {
+    "report": "runs/20261212T1502Z-r87-mask-dp-b4e1/REPORT.md",
+    "phase": "research_complete_unqualified",
+    "verifiedImprovement": false,
+    "upstreamSubmission": false,
+    "dpTransitions": 93456,
+    "tinyChecks": 4096,
+    "fixedLaneOptimum6": 16326,
+    "fullGraphEdgesPerCheck": 49152,
+    "arbitraryLaneSingleEdgeOptions": 0,
+    "fourLaneOptimum6": 19968,
+    "rawCases": 512,
+    "determinedWithoutBothEndpoints": 104,
+    "remoteReplayCommit": "27fdacc292dfed07a6642702c16928a8866fd7ef",
+    "next": "Stop fixed-role masks; derive closure-aware survival bill for four-raw 2^128 graph including raw disclosures and radix change, or switch to different resource-heavy layer. Check #841 official acceptance. No unqualified submit."
   }
 }
