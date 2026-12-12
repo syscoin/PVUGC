@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T07:10:00Z",
-  "run_id": "20261212T0700Z-r79-dag-direct-7a13",
+  "updated_at": "2026-12-12T09:00:00Z",
+  "run_id": "20261212T0858Z-r81-terminal-q2-1fb7",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "913b94aec8170ae417bcfeaa11b17c27ebbd6d5c",
+  "source_base_commit": "bd38b76b7c8de546cb5d1d55dc767c9e4283382f",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -22,17 +22,16 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "promoted_source": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6",
+    "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+    "promoted_source": "f2efcb15b91ae2b4736c111da8c1611b8cfec6ca",
     "verified": {
-      "pr": 826,
+      "pr": 827,
       "S": 2757,
-      "A": 18802,
+      "A": 18714,
       "C": 551400,
-      "score": 185019156850,
-      "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
-      "contract_commit": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/826#issuecomment-7644595787",
+      "score": 185019156762,
+      "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/827#issuecomment-7648044144",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
@@ -421,6 +420,63 @@
         }
       ],
       "scan_scope": "Open PR list and discussion read, 756 no score; #826 official verified, master claim matches"
+    },
+    "verified_before_r81": {
+      "pr": 826,
+      "S": 2757,
+      "A": 18802,
+      "C": 551400,
+      "score": 185019156850,
+      "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+      "contract_commit": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/826#issuecomment-7644595787",
+      "promotion_status": "officially_verified_and_promoted"
+    },
+    "latest_open_entry_scan_r81": {
+      "date": "2026-12-12 UTC",
+      "verified": {
+        "pr": 827,
+        "S": 2757,
+        "A": 18714,
+        "C": 551400,
+        "score": 185019156762,
+        "contract_commit": "0529b4d2af00647a30fdb0b9bfbdbe778e159313",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/827#issuecomment-7648044144",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 832,
+          "S": 2757,
+          "A": 17130,
+          "score": 185019155178,
+          "verified": false
+        },
+        {
+          "pr": 830,
+          "S": 2757,
+          "A": 18574,
+          "verified": false
+        },
+        {
+          "pr": 829,
+          "S": 2757,
+          "A": 18594,
+          "verified": false
+        },
+        {
+          "pr": 831,
+          "S": 2757,
+          "A": 18634,
+          "verified": false
+        }
+      ],
+      "scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ]
     }
   },
   "artifacts": {
@@ -615,7 +671,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Compose actual early and terminal books, then design topology reducing continuation-eligible disclosures. No actual qualifying candidate.",
+  "next_step": "Independent route-segment constrained antichain terminal book with two simultaneous sum constraints; screen capacity and full-path q2 before q3..6 or Lean; or substantial semantic program compression on freshly verified baseline.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -629,57 +685,13 @@
     ]
   },
   "current_search": {
-    "partition": "Frozen516-byte own VM2 improvement qualification plus changed owner/position topology research",
-    "active_owner": "/root",
-    "status": "active",
-    "next_cursor": "Observe official existing PR820/run48821545734; no duplicate upload. Continue bounded owner-funding/high-load research without modifying the exact submitted source."
+    "scope": "R81 exact terminal-only and multiple-guard screens complete",
+    "status": "unqualified",
+    "next": "Independent route-segment constrained antichain terminal book with two simultaneous sum constraints; screen capacity and full-path q2 before q3..6 or Lean; or substantial semantic program compression on freshly verified baseline."
   },
   "current_proof": {
-    "id": "R50",
-    "status": "full_qualification_passed_normal_submission820_official_verification_pending",
-    "pinned_trusted_core_build": "passed",
-    "component_allowed_axiom_audits": "passed for completed components",
-    "fullSolution": true,
-    "finalAxiomAudit": true,
-    "officialSubmission": true,
-    "officialAcceptance": false,
-    "initial_relation": "96fe changes only the Solution projection from24334. Exact compatible982 inputs and validated five-module prefix reuse preserve genuine artifacts; full final target and audit then genuinely passed.",
-    "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
-    "sourcePolicy": true,
-    "qualification_receipt": {
-      "run_id": 48818565412,
-      "head": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
-      "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
-      "full_build": {
-        "exit_code": 0,
-        "seconds": 54.565,
-        "minimum_available_memory_mib": 13626
-      },
-      "five_export_type_and_axiom_audit": {
-        "exit_code": 0,
-        "seconds": 7.015,
-        "minimum_available_memory_mib": 14078,
-        "certificate_axioms": [
-          "propext",
-          "Classical.choice",
-          "Quot.sound"
-        ]
-      },
-      "source_policy": {
-        "exit_code": 0,
-        "seconds": 2.512
-      },
-      "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
-      "artifact_id": 16542700033,
-      "artifact_bytes": 121003409,
-      "artifact_sha256": "0439c06cda10e90864d73189c2d8d0d61c8c536a5abe88e88d2145947dbd900d",
-      "receipt_validated_by": [
-        "sole artifact owner live_frontier",
-        "root independently"
-      ],
-      "official_submission": false,
-      "official_acceptance": false
-    }
+    "scope": "R81 local direct model only",
+    "status": "no new Lean certificate; historical #820 remains officially verified"
   },
   "checkpoint_policy": {
     "active_minutes_between_publications": 10,
@@ -6397,6 +6409,65 @@
           "final_audit_pass": false
         }
       }
+    },
+    {
+      "run_id": "20261212T0700Z-r79-dag-direct-7a13",
+      "phase": "research_complete_unqualified",
+      "active_research_run": null,
+      "next_step": "Compose actual early and terminal books, then design topology reducing continuation-eligible disclosures. No actual qualifying candidate.",
+      "current_search": {
+        "partition": "Frozen516-byte own VM2 improvement qualification plus changed owner/position topology research",
+        "active_owner": "/root",
+        "status": "active",
+        "next_cursor": "Observe official existing PR820/run48821545734; no duplicate upload. Continue bounded owner-funding/high-load research without modifying the exact submitted source."
+      },
+      "current_proof": {
+        "id": "R50",
+        "status": "full_qualification_passed_normal_submission820_official_verification_pending",
+        "pinned_trusted_core_build": "passed",
+        "component_allowed_axiom_audits": "passed for completed components",
+        "fullSolution": true,
+        "finalAxiomAudit": true,
+        "officialSubmission": true,
+        "officialAcceptance": false,
+        "initial_relation": "96fe changes only the Solution projection from24334. Exact compatible982 inputs and validated five-module prefix reuse preserve genuine artifacts; full final target and audit then genuinely passed.",
+        "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+        "sourcePolicy": true,
+        "qualification_receipt": {
+          "run_id": 48818565412,
+          "head": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+          "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+          "full_build": {
+            "exit_code": 0,
+            "seconds": 54.565,
+            "minimum_available_memory_mib": 13626
+          },
+          "five_export_type_and_axiom_audit": {
+            "exit_code": 0,
+            "seconds": 7.015,
+            "minimum_available_memory_mib": 14078,
+            "certificate_axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          "source_policy": {
+            "exit_code": 0,
+            "seconds": 2.512
+          },
+          "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
+          "artifact_id": 16542700033,
+          "artifact_bytes": 121003409,
+          "artifact_sha256": "0439c06cda10e90864d73189c2d8d0d61c8c536a5abe88e88d2145947dbd900d",
+          "receipt_validated_by": [
+            "sole artifact owner live_frontier",
+            "root independently"
+          ],
+          "official_submission": false,
+          "official_acceptance": false
+        }
+      }
     }
   ],
   "independent_r61": {
@@ -7083,5 +7154,18 @@
     "next": "terminal-only d9 exact q2 coefficient DP at modeled costs111 and138, actual early+9 middle composition; then full screen if promising",
     "proof": "not built",
     "upload": false
+  },
+  "latest_r81": {
+    "report": "research/yukon-stateless/runs/20261212T0858Z-r81-terminal-q2-1fb7/REPORT.md",
+    "phase": "research_complete_unqualified",
+    "exact_profiles": 17,
+    "full_path_ratios": 51,
+    "local_brute_checks": 4960,
+    "old_kernel_checks_per_composition": 80096,
+    "best_S2725_uniform_ratio": 79.78987748032897,
+    "best_S2741_uniform_ratio": 25.919083576308886,
+    "whole_certificate": false,
+    "new_official_submission": false,
+    "publication_method": "initial expected-head ref; subsequent additive and blob-checked contents API after 422 tree timeout"
   }
 }
