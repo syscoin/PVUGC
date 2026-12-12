@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T15:02:30Z",
-  "run_id": "20261212T1502Z-r87-mask-dp-b4e1",
+  "updated_at": "2026-12-12T15:56:09Z",
+  "run_id": "20261212T1556Z-r88-closure-6a41",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "2bdd4da863f917a0f2966234ad361dcacb2b743e",
+  "source_base_commit": "8179f9cd2420f72939447be780835fc250ea8777",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -22,16 +22,17 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "1c0dca9fc3f23993e46a850adc1e4a1517f8438a",
-    "promoted_source": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
+    "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
+    "promoted_source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
     "verified": {
-      "pr": 829,
+      "pr": 832,
       "S": 2757,
-      "A": 18594,
+      "A": 17130,
       "C": 551400,
-      "score": 185019156642,
-      "contract_commit": "1c0dca9fc3f23993e46a850adc1e4a1517f8438a",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/829#issuecomment-7652002604",
+      "score": 185019155178,
+      "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
+      "source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/832#issuecomment-7654252335",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
@@ -39,41 +40,32 @@
         "pr": 841,
         "S": 2756,
         "A": 40912,
-        "score": 184952070096,
-        "verified": false
-      },
-      {
-        "pr": 832,
-        "S": 2757,
-        "A": 17130,
-        "verified": false
+        "verified": false,
+        "score": 184952070096
       },
       {
         "pr": 842,
         "S": 2757,
         "A": 17366,
-        "verified": false
+        "verified": false,
+        "score": 185019155414
+      },
+      {
+        "pr": 843,
+        "S": 2757,
+        "A": 18546,
+        "verified": false,
+        "score": 185019156594
       },
       {
         "pr": 834,
         "S": 2757,
         "A": 18534,
-        "verified": false
-      },
-      {
-        "pr": 835,
-        "S": 2757,
-        "A": 18666,
-        "verified": false
-      },
-      {
-        "pr": 833,
-        "S": 2757,
-        "A": 18594,
-        "verified": false
+        "verified": false,
+        "score": 185019156582
       }
     ],
-    "verified_source": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
+    "verified_source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -81,7 +73,7 @@
       "status": "official_benchmark_failed",
       "reason_inspection": "Actual log: 20 Lean process launch failures, exit255, before Solution/comparator; no theorem failure or explicit OOM receipt. Cause not established."
     },
-    "accepted_submission_commit": "94c0468ac01708f5e077bb5f8eec25783fd8b097",
+    "accepted_submission_commit": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
     "contract_commit_scope": "R86 official #829 receipt contract; local pinned checker remains historical; not a fresh local reproduction",
     "last_live_master_read": "2026-12-11T16:25:52Z",
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
@@ -350,11 +342,11 @@
       "verified": true,
       "promoted": false,
       "closed": true,
-      "delta_to_live": 330,
+      "delta_to_live": 2170,
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
       "run_id": 48821545734,
       "job_id": 150111459585,
-      "delta_to_live_score": 67109362,
+      "delta_to_live_score": 67111034,
       "delta_to_live_signature": 1
     },
     "verified_before_r72": {
@@ -648,6 +640,74 @@
         }
       ],
       "scope": "Fresh master claim, rules, open PR search and direct discussion reads"
+    },
+    "verified_before_r88": {
+      "pr": 829,
+      "S": 2757,
+      "A": 18594,
+      "C": 551400,
+      "score": 185019156642,
+      "contract_commit": "1c0dca9fc3f23993e46a850adc1e4a1517f8438a",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/829#issuecomment-7652002604",
+      "promotion_status": "officially_verified_and_promoted"
+    },
+    "latest_open_entry_scan_r88": {
+      "date": "2026-12-12 UTC",
+      "verified": {
+        "pr": 832,
+        "S": 2757,
+        "A": 17130,
+        "C": 551400,
+        "score": 185019155178,
+        "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
+        "source": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/832#issuecomment-7654252335",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 841,
+          "S": 2756,
+          "A": 40912,
+          "verified": false,
+          "score": 184952070096
+        },
+        {
+          "pr": 842,
+          "S": 2757,
+          "A": 17366,
+          "verified": false,
+          "score": 185019155414
+        },
+        {
+          "pr": 843,
+          "S": 2757,
+          "A": 18546,
+          "verified": false,
+          "score": 185019156594
+        },
+        {
+          "pr": 834,
+          "S": 2757,
+          "A": 18534,
+          "verified": false,
+          "score": 185019156582
+        }
+      ],
+      "other_scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "no_receipt": [
+        756
+      ],
+      "non_entry": [
+        26,
+        25
+      ],
+      "rules_read": true
     }
   },
   "artifacts": {
@@ -842,7 +902,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Stop fixed-role masks; derive closure-aware survival bill for four-raw 2^128 graph including raw disclosures and radix change, or switch to different resource-heavy layer. Check #841 official acceptance. No unqualified submit.",
+  "next_step": "Stop fixed two-per-four arbitrary mask tuning and four-raw same-bill repairs. Screen other resource-heavy layers or prove a genuinely narrower reachability-aware bill; #832 live baseline; check #841 official result.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -7443,5 +7503,14 @@
     "determinedWithoutBothEndpoints": 104,
     "remoteReplayCommit": "27fdacc292dfed07a6642702c16928a8866fd7ef",
     "next": "Stop fixed-role masks; derive closure-aware survival bill for four-raw 2^128 graph including raw disclosures and radix change, or switch to different resource-heavy layer. Check #841 official acceptance. No unqualified submit."
+  },
+  "r88": {
+    "report": "research/yukon-stateless/runs/20261212T1556Z-r88-closure-6a41/REPORT.md",
+    "exact_block_savings": 5442,
+    "three_block_savings": 16326,
+    "profiles": 17,
+    "tiny_cases": 13122,
+    "local_survival_obstruction": "all-output-hit additive guess bill, not full-game impossibility",
+    "qualification": false
   }
 }
