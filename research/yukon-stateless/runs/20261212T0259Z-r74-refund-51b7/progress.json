@@ -1,9 +1,21 @@
 {
-  "phase": "active",
+  "phase": "complete_unqualified",
   "parent": "03850b6eda9df120b1dbfb00fd1c20000900200f",
-  "baseline": "792ecb602c327332a6419f59829eaacd19b794f4",
-  "contract": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
-  "plan": "Reproduce exact R73 six-coordinate coverage using saved model; test nonuniform fixed-sum rank distributions with digest capacity constraint. Independently examine 821/827 program images for major semantic size savings; do not submit unless exact certificate passes.",
-  "qualification": "research only",
-  "next": "read six.py and coverage.py; exact screening"
+  "baseline": {
+    "pr": 821,
+    "S": 2757,
+    "A": 38388,
+    "C": 551400,
+    "score": 185019176436,
+    "contract": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+    "promoted": "792ecb602c327332a6419f59829eaacd19b794f4",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/821#issuecomment-7641136531"
+  },
+  "source_commits": [
+    "d751657e585f718f3e99d6a7188d9c214b20bdbd",
+    "348531e6582ca4b13477e01c3f5b546ff3aa1c16",
+    "fee7ab896947e643555f0f9259f084c9b52c4776"
+  ],
+  "next": "Compute exact q2 coverage for zero-terminal three/four-round fusion by multivariate coefficient DP (target and two source digit sums, first-divergence categories, weight by route multiplicities), then q3..6, nonuniform integer rank mapping and whole-graph owner transitions/path/pair/firewall; re-account exact #821 digest and verification budget, signing moment and simultaneous completeness. Do not submit until exact executable proof and policy gates pass.",
+  "qualification": "not ready; no upload"
 }

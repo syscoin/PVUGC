@@ -1,5 +1,9 @@
 # Current research status
 
+## R74 — zero-terminal fusion (completed, unqualified)
+
+#821 remains verified/promoted S2757/A38388/C551400 score185019176436; #826/827 dispatch-only. #820 verified S2758/A19300 is67089776 score points behind. 11911 group-weight trials, five exact q1..6 integer rank profiles, 29181 three-round capacity profiles, 31489 plain-terminal profiles and 56 checks (including27 tiny coverage,24 pair-count and5 coefficient checks). New cap-zero terminal three-round joint block has nominal S2741 target, 250026 words,89 modeled calls vs102 and q1=.147372x old. Four-round low-cost variant N9847042,93 vs136 calls and q1=.168620x; conditional spare30 calls after13-call wire reduction. Both q1 only: actual rank mapping, owner transitions, adaptive q2+, full security/resources and exact executable proof missing. No submission. [Report](runs/20261212T0259Z-r74-refund-51b7/REPORT.md).
+
 ## R73 — mixed-arity and six-coordinate refund screens (completed, unqualified)
 
 #821 promoted S2757/A38388/C551400 score185019176436, #826–827 dispatch-only S2757/A18802/18714. #820 verified S2758/A19300 is67089776 score points behind. 9,595,215 exact capacity profiles; 36 tiny crosschecks and 1,357,851,691 ordered word-pair/route-case combinations across both coverage experiments. Uniform mixed arity loses capacity and worsens q1–6. Six-coordinate binary cap5 sum15 uses51 modeled calls vs68 and incurs q1/q2/q6 ratios2.18281/1.29473/1.23674, no direct wire saving. No new qualified candidate or submission. [Report](runs/20261212T0159Z-r73-multiway-7f21/REPORT.md).
