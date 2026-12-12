@@ -1,0 +1,20 @@
+{
+  "phase": "active",
+  "source_base": "544655c2b337fa91d3fbd0d9d06adf05aedfb48d",
+  "verified": {
+    "pr": 827,
+    "S": 2757,
+    "A": 18714,
+    "score": 185019156762
+  },
+  "forecast": {
+    "pr": 832,
+    "A": 17130
+  },
+  "reference": {
+    "pr": 837,
+    "head": "550533d92a5ade9097938f12045099f048695501",
+    "status": "benchmark failed"
+  },
+  "plan": "Exact original token replay; evaluate adaptive hierarchical contexts with actual arithmetic roundtrip and compare complete container bytes; no qualification unless native overhead and proof are viable."
+}
