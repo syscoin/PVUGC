@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "r72_nonuniform_route_edge_dual_screen_complete",
+  "phase": "r73_mixed_arity_and_six_coordinate_screen_complete",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -31,39 +31,19 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "promoted_source": "fc39c908af1abcb191b30e38ada3f092def068c9",
+    "promoted_source": "792ecb602c327332a6419f59829eaacd19b794f4",
     "verified": {
-      "pr": 822,
-      "S": 2758,
-      "A": 18630,
-      "C": 547200,
-      "score": 185086265542,
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/822#issuecomment-7639685942",
-      "source": "fda52899970d3b41cd135207090efda75c9f58fd",
-      "promotion": "not yet observed",
-      "contract_commit": "fda52899970d3b41cd135207090efda75c9f58fd",
-      "promotion_status": "officially_verified_open_not_promoted"
+      "pr": 821,
+      "S": 2757,
+      "A": 38388,
+      "C": 551400,
+      "score": 185019176436,
+      "source": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+      "contract_commit": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/821#issuecomment-7641136531",
+      "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
-      {
-        "pr": 821,
-        "verified": false,
-        "run_id": 48838978750,
-        "observation": "dispatch_only_no_accepting_receipt",
-        "S": 2757,
-        "A": 38388,
-        "C": 551400,
-        "source": "acc5ad25b1c2f51f6658cbff664661f726305ffe"
-      },
-      {
-        "pr": 823,
-        "S": 2758,
-        "A": 18882,
-        "score": 185086265794,
-        "verified": false,
-        "run_id": 48852571491,
-        "observation": "dispatch_only"
-      },
       {
         "pr": 824,
         "S": 2758,
@@ -89,6 +69,16 @@
         "score": 185019156850,
         "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
         "verified": false
+      },
+      {
+        "pr": 827,
+        "S": 2757,
+        "A": 18714,
+        "score": 185019156762,
+        "verified": false,
+        "run_id": 48915554753,
+        "observation": "dispatch_only",
+        "source": "0529b4d2af00647a30fdb0b9bfbdbe778e159313"
       }
     ],
     "verified_source": "fc39c908af1abcb191b30e38ada3f092def068c9",
@@ -371,7 +361,9 @@
       "delta_to_live": 330,
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
       "run_id": 48821545734,
-      "job_id": 150111459585
+      "job_id": 150111459585,
+      "delta_to_live_score": 67089776,
+      "delta_to_live_signature": 1
     },
     "verified_before_r72": {
       "pr": 818,
@@ -384,6 +376,18 @@
       "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/818#issuecomment-7636291540",
       "promotion_status": "officially_accepted_and_promoted"
+    },
+    "verified_before_r73": {
+      "pr": 822,
+      "S": 2758,
+      "A": 18630,
+      "C": 547200,
+      "score": 185086265542,
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/822#issuecomment-7639685942",
+      "source": "fda52899970d3b41cd135207090efda75c9f58fd",
+      "promotion": "not yet observed",
+      "contract_commit": "fda52899970d3b41cd135207090efda75c9f58fd",
+      "promotion_status": "officially_verified_open_not_promoted"
     }
   },
   "artifacts": {
@@ -398,7 +402,7 @@
     "repair_plan": "research/yukon-stateless/candidates/2490-repair/PLAN.md"
   },
   "verification": {
-    "scope": "Exact96fe full formal/type/axiom/source-policy qualification passed and the normal Yukon CLI submitted PR820. Official isolated verification is in progress; no official acceptance observed.",
+    "scope": "Historical exact96fe #820 official verified, not promoted; no newer candidate qualified.",
     "source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
     "image_sizes": {
       "keygen": 3346,
@@ -415,7 +419,7 @@
     "whole_certificate": true,
     "five_export_type_and_axiom_audit": true,
     "new_official_submission": true,
-    "official_acceptance": false,
+    "official_acceptance": true,
     "public_TopP_components": "774/774 strictly validated from successful pinned common workflow; hosted final982-input compatible reuse passed.",
     "native_components": "107/107 hosted targets and final normal-Lake gate passed; all107 strict return validation and exact982-input final reuse passed. Full96fe Solution, five-export audit and source policy subsequently passed.",
     "hosted_final": {
@@ -6815,5 +6819,13 @@
       "cert_remote_readback": true
     },
     "next": "Different routing topology or primitive; retain exact dual bound as screening constraint; no duplicate submission"
+  },
+  "latest_r73": {
+    "run": "runs/20261212T0159Z-r73-multiway-7f21/",
+    "completed": true,
+    "capacity_profiles": 9595215,
+    "tiny_crosschecks": 36,
+    "coverage_combinations": 1357851691,
+    "next": "Screen six-coordinate fixed-sum binary refund with whole graph security, actual digest weights and #821 resource accounting; use proven slack for independent wire reduction. No candidate or upload."
   }
 }
