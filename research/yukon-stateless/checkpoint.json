@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T06:02:43Z",
-  "run_id": "20261212T0602Z-r78-shared-guard-4fd1",
+  "updated_at": "2026-12-12T07:10:00Z",
+  "run_id": "20261212T0700Z-r79-dag-direct-7a13",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "e523f1f05f2e832d08a620b8a8fcca774a615e89",
+  "source_base_commit": "913b94aec8170ae417bcfeaa11b17c27ebbd6d5c",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -382,6 +382,45 @@
       "contract_commit": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/821#issuecomment-7641136531",
       "promotion_status": "officially_verified_and_promoted"
+    },
+    "latest_open_entry_scan_r79": {
+      "date": "2026-12-12 UTC",
+      "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28",
+      "verified": {
+        "pr": 826,
+        "S": 2757,
+        "A": 18802,
+        "C": 551400,
+        "score": 185019156850,
+        "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+        "contract_commit": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/826#issuecomment-7644595787",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 829,
+          "S": 2757,
+          "A": 18594,
+          "score": 185019156642,
+          "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/829#issuecomment-7646349412",
+          "verified": false
+        },
+        {
+          "pr": 827,
+          "S": 2757,
+          "A": 18714,
+          "score": 185019156762,
+          "verified": false
+        }
+      ],
+      "scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "scan_scope": "Open PR list and discussion read, 756 no score; #826 official verified, master claim matches"
     }
   },
   "artifacts": {
@@ -576,7 +615,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Build relative-owner shift-register DAG q2 direct transfer with eligibility recovery and guard aliasing across roots, plus width-dependent construction accounting.",
+  "next_step": "Compose actual early and terminal books, then design topology reducing continuation-eligible disclosures. No actual qualifying candidate.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -6965,5 +7004,44 @@
     "official_submission": false,
     "qualification": false,
     "next": "Build relative-owner shift-register DAG q2 direct transfer with eligibility recovery and guard aliasing across roots, plus width-dependent construction accounting."
+  },
+  "r79_dag_transfer": {
+    "phase": "research_complete_unqualified",
+    "source_base": "913b94aec8170ae417bcfeaa11b17c27ebbd6d5c",
+    "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+    "plan": "Exact conditional direct q2 for shift-register owner DAG; exploit first-edge requirement, group initial differences by forget time, compare suffix guard projections and eager unique-edge construction. Exhaustive tiny checks; no whole-game claims. No expensive Lean work.",
+    "baseline": {
+      "S": 2757,
+      "A": 18802,
+      "C": 551400,
+      "score": 185019156850
+    },
+    "next": "Compose actual early and terminal books, then design topology reducing continuation-eligible disclosures. No actual qualifying candidate.",
+    "screen_profiles": 27,
+    "tiny_checks": 10440,
+    "transfer_rows": 36,
+    "old_iid_3": "312265047295274518518266/313286346308927071715328000000000",
+    "new_iid_3": "3508448825611681491/2491761324917892092721627136",
+    "model_cost": 60928,
+    "model_refund": 108032,
+    "composition_ratios": [
+      41.18244404404501,
+      33.944441437608894,
+      28.966990441398764,
+      25.67425778926593,
+      23.24870278113372,
+      21.177726098228923,
+      19.084688511064726,
+      16.594943370460992,
+      13.275158329794486,
+      1.5564738876077464
+    ],
+    "source_blobs": {
+      "dag": "43cba50f5c4c83e6e088da208cd91cfb87804a4c",
+      "compose": "e59aacef56d999bc9ac5dcafffe49a3c2c24e7dc"
+    },
+    "report": "research/yukon-stateless/runs/20261212T0700Z-r79-dag-direct-7a13/REPORT.md",
+    "upstream_submission": false,
+    "full_lean": false
   }
 }
