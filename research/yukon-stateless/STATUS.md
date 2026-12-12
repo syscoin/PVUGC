@@ -1,5 +1,9 @@
 # Current research status
 
+## R83 — three independent route sums (completed, unqualified)
+
+#827 still verified/promoted S2757/A18714 score185019156762; #837 pending S2757/A17114 now best observed pending, #832 A17130 remains pending. 177 initial uniform-cap profiles none reached capacity; exact balanced-cap DP over 10 group partitions and 2 cap limits, 6762 pair coefficient checks. Arbitrary caps 3+4+4 max N25243407 at cost151 (4.80% above floor). 18 mixed-cap/order evaluations and1008 tiny checks; best 4+3+4 full direct q2 9.117–9.121x old (rank upper9.120748x), worse than R82 7.849x; 80096 inherited composition checks. No candidate, Lean or upload. Next switch to substantial VM program compression with exact native overhead, #832/#837 forecast. [Report](runs/20261212T1055Z-r83-three-sums-31cf/REPORT.md).
+
 ## R82 — two independent route-position sums (completed, unqualified)
 
 #827 still verified/promoted S2757/A18714 score185019156762; #832 pending A17130, #834 new A18534, #830 failed. 498 profiles (6+462+30), each of three experiments 1084 tiny checks and each composition 80096 inherited checks. Best S2741 terminal two-guard partition mask1984 sum21/17 N126794250 modeled148 calls, full q2 7.8468–7.8489x old; sum21/20 N206371125 modeled151 calls, inflated upper7.937434x, same-owner q1 upper.180398x. Better than R81, still no whole-game bound, exact images or Lean. No submission. [Report](runs/20261212T1001Z-r82-route-checksum-6c1e/REPORT.md).
