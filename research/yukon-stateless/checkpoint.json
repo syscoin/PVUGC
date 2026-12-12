@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T03:59:00Z",
-  "run_id": "20261212T0356Z-r75-terminal-q2-8ac1",
+  "updated_at": "2026-12-12T05:24:05Z",
+  "run_id": "20261212T0524Z-r77-budget-weight-b0c4",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
+  "source_base_commit": "554a01c4366641fd5f052b9b6a9c97328079f974",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -23,16 +23,16 @@
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
     "contract_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
-    "promoted_source": "792ecb602c327332a6419f59829eaacd19b794f4",
+    "promoted_source": "5d0bb8489c862bb8818c3db515ddc6af2685cbe6",
     "verified": {
-      "pr": 821,
+      "pr": 826,
       "S": 2757,
-      "A": 38388,
+      "A": 18802,
       "C": 551400,
-      "score": 185019176436,
-      "source": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
-      "contract_commit": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/821#issuecomment-7641136531",
+      "score": 185019156850,
+      "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+      "contract_commit": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/826#issuecomment-7644595787",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
@@ -52,15 +52,6 @@
         "verified": false,
         "run_id": 48878839119,
         "observation": "dispatch_only"
-      },
-      {
-        "pr": 826,
-        "S": 2757,
-        "A": 18802,
-        "C": 551400,
-        "score": 185019156850,
-        "source": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
-        "verified": false
       },
       {
         "pr": 827,
@@ -354,7 +345,7 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
       "run_id": 48821545734,
       "job_id": 150111459585,
-      "delta_to_live_score": 67089776,
+      "delta_to_live_score": 67109362,
       "delta_to_live_signature": 1
     },
     "verified_before_r72": {
@@ -380,6 +371,17 @@
       "promotion": "not yet observed",
       "contract_commit": "fda52899970d3b41cd135207090efda75c9f58fd",
       "promotion_status": "officially_verified_open_not_promoted"
+    },
+    "verified_before_r77": {
+      "pr": 821,
+      "S": 2757,
+      "A": 38388,
+      "C": 551400,
+      "score": 185019176436,
+      "source": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+      "contract_commit": "acc5ad25b1c2f51f6658cbff664661f726305ffe",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/821#issuecomment-7641136531",
+      "promotion_status": "officially_verified_and_promoted"
     }
   },
   "artifacts": {
@@ -574,7 +576,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Compute exact q2 coverage for zero-terminal three/four-round fusion by multivariate coefficient DP (target and two source digit sums, first-divergence categories, weight by route multiplicities), then q3..6, nonuniform integer rank mapping and whole-graph owner transitions/path/pair/firewall; re-account exact #821 digest and verification budget, signing moment and simultaneous completeness. Do not submit until exact executable proof and policy gates pass.",
+  "next_step": "Model aliasing of shared child-owner leaf guards and actual construction cost",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -6922,5 +6924,18 @@
     "profiles": 23,
     "qualified": false,
     "next": "Whole-graph weighted q1/q2 path charge; alternatively owner transition reset with explicit guard field/capacity accounting."
+  },
+  "r76": {
+    "report": "runs/20261212T0456Z-r76-guard-position-c71a/REPORT.md",
+    "qualification": false
+  },
+  "r77": {
+    "report": "runs/20261212T0524Z-r77-budget-weight-b0c4/REPORT.md",
+    "qualification": false,
+    "capacityProfiles": 42258,
+    "selectedProfiles": 33,
+    "bruteChecks": 40,
+    "bookBlob": "44ca1989e91e28af6c85c91d01ac1d0fda311338",
+    "next": "Model aliasing of shared child-owner leaf guards and actual construction cost"
   }
 }
