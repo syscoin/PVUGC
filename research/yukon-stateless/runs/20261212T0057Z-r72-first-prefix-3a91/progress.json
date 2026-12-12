@@ -11,6 +11,17 @@
     "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/822#issuecomment-7639685942",
     "promotion": "not established"
   },
-  "status": "active",
-  "plan": "Explicit nonuniform first-prefix mass and correlated rank distribution for the R68 five-coordinate joint block. Exact mask histograms and iid coverage q1..6; compare old direct coverage, rank caps, digest capacity. Exact integer confirmation of selected profiles and tiny brute force checks. No new submission unless all qualification gates pass."
+  "status": "complete_unqualified",
+  "plan": "Explicit nonuniform first-prefix mass and correlated rank distribution for the R68 five-coordinate joint block. Exact mask histograms and iid coverage q1..6; compare old direct coverage, rank caps, digest capacity. Exact integer confirmation of selected profiles and tiny brute force checks. No new submission unless all qualification gates pass.",
+  "next": "Different routing topology or primitive; retain exact dual bound as screening constraint; no duplicate submission",
+  "completed": {
+    "profiles": 110,
+    "tiny_prefix_checks": 360,
+    "tiny_global_checks": 18094,
+    "dual_cap_profiles": 23,
+    "cert_m": 54,
+    "cert_numerator": "411420364",
+    "cert_denominator": "4329728640000",
+    "cert_remote_readback": true
+  }
 }
