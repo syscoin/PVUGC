@@ -1,0 +1,13 @@
+{
+  "phase": "active",
+  "source_base": "913b94aec8170ae417bcfeaa11b17c27ebbd6d5c",
+  "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a",
+  "plan": "Exact conditional direct q2 for shift-register owner DAG; exploit first-edge requirement, group initial differences by forget time, compare suffix guard projections and eager unique-edge construction. Exhaustive tiny checks; no whole-game claims. No expensive Lean work.",
+  "baseline": {
+    "S": 2757,
+    "A": 18802,
+    "C": 551400,
+    "score": 185019156850
+  },
+  "next": "Implement coefficient DP with relative owner forget times and direct coverage; check brute force."
+}
