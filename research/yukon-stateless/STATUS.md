@@ -1,5 +1,9 @@
 # Current research status
 
+## R85 — adaptive original-parse context screen (completed, unqualified)
+
+#827 verified/promoted S2757/A18714 score185019156762; #837 benchmark failed, #832 A17130 and new #840 A18598 dispatch-only. 392 exact roundtrips on pinned #837 failed-reference guest streams; best hierarchical arithmetic saves200 gross padded data bytes, hashed version184 (152 with1024 buckets/level). Standalone RV64IM arithmetic bit routine compiles to196 bytes excluding context update/setup/integration. No net image result or Lean. Next parameterized LZ field deltas, not another arithmetic tune. [Report](runs/20261212T1256Z-r85-context-1e72/REPORT.md).
+
 ## R84 — VM compression and native outlining (completed, unqualified)
 
 #827 remains verified/promoted S2757/A18714 score185019156762; #837 A17114 and #832 A17130 dispatch-only. Pinned #837 exact 3509 slots replayed; 128 adaptive arithmetic roundtrips, best2215/3881 vs existing1979/3552 bytes. Marginal entropy saves only ~8/15 payload bytes at fixed parse; rich contexts have ideal gains but naive tables overwhelm them. Native outlining conservative screen finds only8 gross net bytes before relocation/proof. No candidate, Lean or submission. Next compact context backoff or parameterized biased-LZ grammar, then assembled overhead. [Report](runs/20261212T1155Z-r84-vm-stream-7d31/REPORT.md).
