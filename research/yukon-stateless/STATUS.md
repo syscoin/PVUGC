@@ -1,5 +1,9 @@
 # Current research status
 
+## R94 — structural owner-width refund (completed, unqualified)
+
+#832 still verified/promoted S2757/A17130 score185019155178; #846 failed, #851/#849 dispatch-only. 208 initial width profiles, all 4096 masks in exact XOR DP, 2010 alternate bit projections; remote exact replays. Seven late middle rounds at width256 give 180794 modeled unshared compression refund after sacrificing inherited shared merges, conditional reduced-acceptance moment62663.46<65536, q2 direct-coverage max ratio1.34101. Nine rounds gives237114 refund, conditional more-fuel moment65085.40, q2 ratio1.49525. No signature byte saved by geometry alone; nominal2741 allowance still needs6 calls saved after unsharing. Full q>=3, true closure, path/pair/firewall, completeness and executable proof unresolved. [Report](runs/20261212T2202Z-r94-fold-tree-7e91/REPORT.md).
+
 ## R93 — finite-horizon and conditional cost screen (completed, unqualified)
 
 #832 still verified/promoted S2757/A17130 score185019155178; #851 S2756/A21997 dispatch-only, #848 failed. 108 exact tiny checks and 679198 matrix product terms; finite-horizon moment equals inherited sufficient bound to displayed precision. At reduced acceptance 340/2^26, first-branch coefficient refund 38.7354% (165453 equivalent compressions) suffices on fixed witness grid; rare second branch alone insufficient. At tuple profile no-hit conditional factor 2^413.362, would require reach <=2.411e-120; actual reach/freshness not yet proved. No new candidate or upload. [Report](runs/20261212T2057Z-r93-finite-tail-59e2/REPORT.md).
