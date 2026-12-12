@@ -1,5 +1,9 @@
 # Current research status
 
+## R87 — exact fixed-role mask optimum and four-raw screen (completed, unqualified)
+
+#829 S2757/A18594 score185019156642 still verified, #841 S2756 dispatch-only. Exact 93456 DP transitions, 4096 tiny exhaustive masks and 14 full-width graph checks; random digit-representative lifting proves 16326 optimum at B6 even arbitrary state-dependent groups/subsets with fixed lane roles. Arbitrary lane one-edge extension: zero feasible among5616. Four raw/four synth at B6 gives19968 modeled savings but changes radix to2^128; 512 exact raw+node disclosure rank cases,104 inferred without both raw endpoints. No qualification or upload. Stop fixed-role mask tuning; closure-aware graph/radix bound or different resource-heavy layer. [Report](runs/20261212T1502Z-r87-mask-dp-b4e1/REPORT.md).
+
 ## R86 — additive-delta LZ and shared-merge mask frontier (completed, unqualified)
 
 #829 now officially verified/promoted S2757/A18594 score185019156642; new #841 claims S2756/A40912 dispatch-only, #832 A17130 and #842 A17366 dispatch-only. 1728 exact token-boundary additive-delta LZ cost profiles over4496 slots, three winning mixed-stream roundtrips. Current keygen grows12 unpadded bytes, failed reference signer saves12 gross unpadded but zero at16-byte alignment before decoder. Reject for material gain. 1592 shared-merge mask profiles, exact block partition DP and exhaustive selected-block path checks: existing #841 saves16326 merges at max6 extra calls, optimal in restricted later-digit threshold family. Four raw 256-bit answers imply joint-law point-mass ratio>=1.53105 for eight nodes of radix135*2^121; no whole-game impossibility. No new qualifying images, Lean or submission. Next arbitrary state-dependent masks and graph/fiber proof. [Report](runs/20261212T1356Z-r86-delta-lz-a4c9/REPORT.md).
