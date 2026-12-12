@@ -1,0 +1,16 @@
+{
+  "base": "5cf0a8e58aabe98b04306153e234dfb00198b291",
+  "phase": "active",
+  "plan": "Finite-horizon conditional signing moment; compute tight bounds for no-hit and offer refunds, without changing certificate assumptions.",
+  "live": {
+    "pr": 832,
+    "S": 2757,
+    "A": 17130,
+    "score": 185019155178,
+    "pending851": {
+      "S": 2756,
+      "A": 21997
+    }
+  },
+  "contract": "6eb4255a38bab259047509c28617fb2dd47a4789"
+}
