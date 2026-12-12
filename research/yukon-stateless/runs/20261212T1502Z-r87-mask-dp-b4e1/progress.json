@@ -1,0 +1,13 @@
+{
+  "run": "R87",
+  "phase": "active",
+  "base": "2bdd4da863f917a0f2966234ad361dcacb2b743e",
+  "verified": {
+    "pr": 829,
+    "S": 2757,
+    "A": 18594,
+    "score": 185019156642
+  },
+  "pending": 841,
+  "plan": "Exact backward max-plus optimization of binary lane-class state-dependent shared group masks on 12 layers, width 512, fixed three synthesized lanes. Derive transition reduction, validate against full eight-ary graph and tiny exhaustive masks. No submission without full qualification."
+}
