@@ -1,0 +1,16 @@
+{
+  "run": "r72-first-prefix-3a91",
+  "source_head": "33511b7cfcdf9d7be0dda60c20b13de8b86dad62",
+  "upstream_master": "fc39c908af1abcb191b30e38ada3f092def068c9",
+  "verified": {
+    "pr": 822,
+    "S": 2758,
+    "A": 18630,
+    "C": 547200,
+    "score": 185086265542,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/822#issuecomment-7639685942",
+    "promotion": "not established"
+  },
+  "status": "active",
+  "plan": "Explicit nonuniform first-prefix mass and correlated rank distribution for the R68 five-coordinate joint block. Exact mask histograms and iid coverage q1..6; compare old direct coverage, rank caps, digest capacity. Exact integer confirmation of selected profiles and tiny brute force checks. No new submission unless all qualification gates pass."
+}
