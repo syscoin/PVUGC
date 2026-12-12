@@ -1,0 +1,7 @@
+{
+  "phase": "active",
+  "base": "04b4e6a09ddf0ec2006dcd8cf0b66e3b33184ab5",
+  "contract": "6eb4255a38bab259047509c28617fb2dd47a4789",
+  "plan": "Read pinned pending #849 position/coverage laws; quantify exact digest position multiplicity, collision/load amplification and signing tail implications; test resource relaxation versus R90; no submission without full proof.",
+  "qualification": false
+}
