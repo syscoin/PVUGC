@@ -1,5 +1,9 @@
 # Current research status
 
+## R80 — real terminal transfer and terminal-only fusion (completed, unqualified)
+
+#826 still verified/promoted S2757/A18802 score185019156850; #830 new pending A18574. Exact 80098 checks and30 full-path q2 profiles; actual current early/terminal weights and leafSent cap12. Best R79 insertion still 16.3522x old direct q2 after actual terminal (not 1.556x middle-only). New terminal-only fusion capacity226450 profiles, nominal S2725 d9 cost111/N50415760/q1 upper .7392x; cost138/N329460589/q1 .1144x. No q2 or complete certificate for fusion. [Report](runs/20261212T0800Z-r80-terminal-transfer-6e2b/REPORT.md).
+
 ## R79 — shared-owner DAG and continuation penalty (completed, unqualified)
 
 #826 verified/promoted S2757/A18802 score185019156850; new #829 A18594 and #827 A18714 dispatch-only. Exact 27 profiles, 10440 tiny comparisons, 36 ordered boundary rows, 4096 old transition checks and 100 fine/coarse rows. Width512 DAG full final-owner guard modeled total60928 vs168960 old, refund108032. Local iid q2 penalty1.413x; after full twelve-middle-round transfer, 13.275–41.182x when any old rounds remain, 1.556x if final window (real terminal not yet included). Rank-space preserving map79/80 slots per word, iid q2 mass upper multiplier1.0181. No secure candidate, Lean or upload. [Report](runs/20261212T0700Z-r79-dag-direct-7a13/REPORT.md).

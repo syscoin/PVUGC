@@ -7043,5 +7043,45 @@
     "report": "research/yukon-stateless/runs/20261212T0700Z-r79-dag-direct-7a13/REPORT.md",
     "upstream_submission": false,
     "full_lean": false
+  },
+  "latest_r80": {
+    "status": "complete_unqualified",
+    "source_head": "fe29e9c2461347205eb268ed4fb0b7602bcdb3b7",
+    "run": "research/yukon-stateless/runs/20261212T0800Z-r80-terminal-transfer-6e2b/",
+    "verified": {
+      "pr": 826,
+      "S": 2757,
+      "A": 18802,
+      "C": 551400,
+      "score": 185019156850,
+      "contract": "bcb8c15bd9ec14bc41762f7013ea8d8e2080451a"
+    },
+    "pending": [
+      {
+        "pr": 830,
+        "A": 18574
+      },
+      {
+        "pr": 829,
+        "A": 18594
+      },
+      {
+        "pr": 827,
+        "A": 18714
+      }
+    ],
+    "our_verified": {
+      "pr": 820,
+      "S": 2758,
+      "A": 19300,
+      "score": 185086266212
+    },
+    "direct_q2_checks": 80098,
+    "minimum_q2_ratio": 16.352205330173085,
+    "fusion_capacity_profiles": 226450,
+    "nominal_target": 2725,
+    "next": "terminal-only d9 exact q2 coefficient DP at modeled costs111 and138, actual early+9 middle composition; then full screen if promising",
+    "proof": "not built",
+    "upload": false
   }
 }
