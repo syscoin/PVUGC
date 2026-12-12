@@ -1,6 +1,6 @@
 {
-  "status": "active",
-  "parent": "56df0e8d6665fbaab2593492c664e925771df3f7",
+  "run_id": "runs/20261211T2303Z-r71-robust-pair-6b2c",
+  "status": "complete_unqualified",
   "baseline": {
     "pr": 818,
     "S": 2758,
@@ -10,18 +10,31 @@
     "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
     "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0"
   },
-  "own": {
+  "our_verified": {
     "pr": 820,
-    "verified": true,
+    "S": 2758,
+    "A": 19300,
+    "C": 551600,
+    "score": 185086266212,
     "promoted": false
   },
   "pending": [
     821,
     822,
     823,
+    824,
     825,
     826
   ],
-  "task": "Exact cap-robust two-disclosure lower bound across all route divergence pairs for R68 five-coordinate book. Derive per-target mask histograms, greedy deficit bound and independent relaxation; test tiny exhaustive cases; compare to R70 old q2. Independent second lane: audit pending #821 double-leaf generalization for resource/wire tradeoff; no new proof job or unqualified submission.",
-  "next": "Implement exact bounds in V8, preserve source and results."
+  "uniform_cap40_q6_floor_ratio": 1.883936581445061,
+  "nonuniform_cap30_q6_floor_ratio": 0.9853839638011516,
+  "leaf_stretch_optimistic_full_budget_bits": 39.705895414685074,
+  "artifact_commits": [
+    "fb2e0b9cab77dea0c9e94a90fb4ec0450500fed4",
+    "a9fca07b3a3da970df15d10fb12804777239a87d",
+    "d4165404fa54d9c1c18493932beb06916a117ed9"
+  ],
+  "next": "Prefix-mass-coupled robust relaxation or explicit biased route/rank code, then full graph/digest and security/resource screen; no stale rebase.",
+  "source_head_before_final": "d4165404fa54d9c1c18493932beb06916a117ed9",
+  "report": "REPORT.md"
 }

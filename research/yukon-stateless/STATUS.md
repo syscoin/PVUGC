@@ -1,5 +1,9 @@
 # Current research status
 
+## R71 — cap-robust multi-disclosure bounds and leaf-stretch screen
+
+#818 still verified/promoted S2758/A18970, our #820 verified A19300 not promoted; #821–826 dispatch-only. For fixed five-coordinate book with uniform routes, a greedy Bellman relaxation bounds every route-specific capped weight distribution: cap40 still q6 >=1.88394x old, hence cap>=41 necessary to match old q1–6. Allowing nonuniform routes makes the relaxation inconclusive (cap30 q6 floor0.98538x; cap33 zero). 8655 tiny exhaustive comparisons across both DP screens. Independent pending #821 leaf-stretch reproduction: existing slack cannot save another byte; even optimistic spending all named budgets on serial leaf stretching gives <40 ideal bits, not128. No new candidate, proof, or submission. [Report](runs/20261211T2303Z-r71-robust-pair-6b2c/REPORT.md).
+
 ## R70 — #820 officially verified, not promoted; prefix/rank screens
 
 Official #820 benchmark passed S2758/A19300/C551600, score185086266212, 330 bytes behind live #818 (S2758/A18970). Closed, not promoted. [Official receipt](https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599). Pending #821 and #826 claim S2757; #826 A18802, unverified. 51 coupling profiles plus old/tiny checks, no q1..6 matching old. Arbitrary route-specific cap30 rank weights still incur >=8.77118x q1; cap<=33 excluded at uniform routes in fixed book. No new candidate, Lean or upload. [Report](runs/20261211T2256Z-r70-prefix-screen-9d73/REPORT.md).

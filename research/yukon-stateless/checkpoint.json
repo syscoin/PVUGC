@@ -6,7 +6,7 @@
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
   "source_base_commit": "ab19ed50306ef6eea47731233c39074c7b65f228",
-  "phase": "r70_official_820_verified_not_promoted_prefix_screens_complete",
+  "phase": "r71_robust_route_and_leaf_stretch_screens_complete",
   "active_research_run": {
     "run_id": "20261211T0426Z-r50-continuous-6f3d",
     "owner": "/root",
@@ -6737,5 +6737,43 @@
     "next": "Test prefix-dependent weighted rank maps with per-word multiplicity >=34, including new path/load costs; abandon unchanged five-coordinate profile if no full-game margin. Independently audit #821 window survival/leaf expansion and quantify a genuinely new larger signature reduction. #820 closed verified; no repeat upload.",
     "report": "runs/20261211T2256Z-r70-prefix-screen-9d73/REPORT.md",
     "score_evidence": "runs/20261211T2256Z-r70-prefix-screen-9d73/official-820.json"
+  },
+  "latest_r71": {
+    "run_id": "runs/20261211T2303Z-r71-robust-pair-6b2c",
+    "status": "complete_unqualified",
+    "baseline": {
+      "pr": 818,
+      "S": 2758,
+      "A": 18970,
+      "C": 551600,
+      "score": 185086265882,
+      "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+      "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0"
+    },
+    "our_verified": {
+      "pr": 820,
+      "S": 2758,
+      "A": 19300,
+      "C": 551600,
+      "score": 185086266212,
+      "promoted": false
+    },
+    "pending": [
+      821,
+      822,
+      823,
+      824,
+      825,
+      826
+    ],
+    "uniform_cap40_q6_floor_ratio": 1.883936581445061,
+    "nonuniform_cap30_q6_floor_ratio": 0.9853839638011516,
+    "leaf_stretch_optimistic_full_budget_bits": 39.705895414685074,
+    "artifact_commits": [
+      "fb2e0b9cab77dea0c9e94a90fb4ec0450500fed4",
+      "a9fca07b3a3da970df15d10fb12804777239a87d",
+      "d4165404fa54d9c1c18493932beb06916a117ed9"
+    ],
+    "next": "Prefix-mass-coupled robust relaxation or explicit biased route/rank code, then full graph/digest and security/resource screen; no stale rebase."
   }
 }
