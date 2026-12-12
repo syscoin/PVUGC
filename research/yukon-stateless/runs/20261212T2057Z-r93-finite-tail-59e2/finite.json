@@ -1,0 +1,124 @@
+{
+  "scale": "100000000000000000000000000000000000",
+  "tiny": 108,
+  "products": 679198,
+  "rows": [
+    {
+      "label": "reference",
+      "F": 67108864,
+      "accept": 0.000009249956111003941,
+      "lower": 65375.008763311744,
+      "upper": 65375.008763311744,
+      "intervalWidthUnits": "78446816536",
+      "steady": 65375.008763311744,
+      "thresholds": {
+        "both": {
+          "ppm": 1000000,
+          "coefficientReduction": 0,
+          "equivalentUniformCompressionRefund": 0
+        },
+        "first": {
+          "ppm": 1000000,
+          "coefficientReduction": 0,
+          "equivalentUniformCompressionRefund": 0
+        },
+        "second": {
+          "ppm": 1000000,
+          "coefficientReduction": 0,
+          "equivalentUniformCompressionRefund": 0
+        }
+      },
+      "noHitLog2": -608.8491828059351,
+      "maxReachProbabilityIfNoHitAlone": 1
+    },
+    {
+      "label": "reduced",
+      "F": 67108864,
+      "accept": 0.000005066394805908203,
+      "lower": 107029.99684185858,
+      "upper": 107029.99684185858,
+      "intervalWidthUnits": "386710522751",
+      "steady": 107029.99684185856,
+      "thresholds": {
+        "both": {
+          "ppm": 612646,
+          "coefficientReduction": 0.387354,
+          "equivalentUniformCompressionRefund": 165452.61261625757
+        },
+        "first": {
+          "ppm": 612646,
+          "coefficientReduction": 0.387354,
+          "equivalentUniformCompressionRefund": 165452.61261625757
+        },
+        "second": null
+      },
+      "noHitLog2": -203.80381259458812,
+      "maxReachProbabilityIfNoHitAlone": 1
+    },
+    {
+      "label": "more fuel",
+      "F": 75953885,
+      "accept": 0.0000044764003842594756,
+      "lower": 131435.17808092647,
+      "upper": 131435.17808092647,
+      "intervalWidthUnits": "664357627367",
+      "steady": 131435.1780809265,
+      "thresholds": {
+        "both": {
+          "ppm": 499048,
+          "coefficientReduction": 0.5009520000000001,
+          "equivalentUniformCompressionRefund": 234705.80643205243
+        },
+        "first": {
+          "ppm": 499048,
+          "coefficientReduction": 0.5009520000000001,
+          "equivalentUniformCompressionRefund": 234705.80643205243
+        },
+        "second": null
+      },
+      "noHitLog2": -166.01448574139374,
+      "maxReachProbabilityIfNoHitAlone": 1
+    },
+    {
+      "label": "relaxed geometry",
+      "F": 100439947,
+      "accept": 0.000003385107321890562,
+      "lower": 356445.26094715245,
+      "upper": 356445.26094715245,
+      "intervalWidthUnits": "6919008650152",
+      "steady": 356445.2609471524,
+      "thresholds": {
+        "both": {
+          "ppm": 184570,
+          "coefficientReduction": 0.81543,
+          "equivalentUniformCompressionRefund": 570587.594875936
+        },
+        "first": {
+          "ppm": 184570,
+          "coefficientReduction": 0.81543,
+          "equivalentUniformCompressionRefund": 570587.594875936
+        },
+        "second": null
+      },
+      "noHitLog2": -61.400757356127166,
+      "maxReachProbabilityIfNoHitAlone": 1
+    },
+    {
+      "label": "tuple relaxed",
+      "F": 186913152,
+      "accept": 0.0000014284709082429897,
+      "lower": 1.420351388418544e+129,
+      "upper": 1.420351388418544e+129,
+      "intervalWidthUnits": "265118440355485313796184374185114339746265794467660770840550224608091768625024692687511800243392781737048327688719191723666611983666935262773407",
+      "steady": null,
+      "thresholds": {
+        "both": null,
+        "first": null,
+        "second": null
+      },
+      "noHitLog2": 413.36186491295945,
+      "maxReachProbabilityIfNoHitAlone": 2.4107908153493207e-120
+    }
+  ],
+  "scope": "Finite-horizon of inherited sufficient affine envelope, not actual moment lower bound. Thresholds use steady-state sufficient witness; coefficient scaling hypothetical. No-hit formula conditional only."
+}
