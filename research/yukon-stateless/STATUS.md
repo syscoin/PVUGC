@@ -1,5 +1,9 @@
 # Current research status
 
+## R79 — shared-owner DAG and continuation penalty (completed, unqualified)
+
+#826 verified/promoted S2757/A18802 score185019156850; new #829 A18594 and #827 A18714 dispatch-only. Exact 27 profiles, 10440 tiny comparisons, 36 ordered boundary rows, 4096 old transition checks and 100 fine/coarse rows. Width512 DAG full final-owner guard modeled total60928 vs168960 old, refund108032. Local iid q2 penalty1.413x; after full twelve-middle-round transfer, 13.275–41.182x when any old rounds remain, 1.556x if final window (real terminal not yet included). Rank-space preserving map79/80 slots per word, iid q2 mass upper multiplier1.0181. No secure candidate, Lean or upload. [Report](runs/20261212T0700Z-r79-dag-direct-7a13/REPORT.md).
+
 ## R78 — root-local shared guard projection (completed, unqualified)
 
 #826 remains verified/promoted S2757/A18802 score185019156850; #827 dispatch-only A18714. Exact 60 prefix/suffix profiles +128 seven-bit projection evaluations, 330 exhaustive tiny checks. Last k bits minimize direct q2 for every k in selected r3 uniform book among all masks. k4 suffix ratio2.89109x current old book vs13.47402x prefix and2.21545x independent guard; guard-only deterministic cost131072 vs589824. Full eager r3 tree edge cost1039360 before guards; both r4 eager trees exceed entire sign budget. Fixed-width shared DAG and cross-root/remerger analysis needed. No exact candidate, Lean or upload. [Report](runs/20261212T0602Z-r78-shared-guard-4fd1/REPORT.md).
