@@ -1,5 +1,9 @@
 # Current research status
 
+## R103 — exact local one-hop occupancy correction (completed, unqualified)
+
+#850 remains verified/promoted S2756/A40912/C551200; #855 A21793 dispatch-only. New exact joint masked coupon transfer, 16 literal checks, 48 actual profiles, 384 inversions. q8 local correction zero; sampled max additional/direct ~1.032e-12, not a full-path ratio. Uniform local correction envelope 273280 owner/child checks, 192 literal checks; U64 modular q9/q14 log2 upper -56.322/-45.450. Heterogeneous coupon product identity 40 literal checks. Both scripts remotely replayed. No new images, Lean, wire saving or upload. Next labelled joint-state path transfer; cannot multiply unconditional local bounds. [Report](runs/20261213T0704Z-r103-onehop-9f2c/REPORT.md).
+
 ## R102 — arbitrary fixed-target q2 and one-hop closure through 14 disclosures (completed, unqualified)
 
 #850 remains verified/promoted S2756/A40912/C551200, #855 A21793 dispatch-only. Exact fixed-target q2 recurrence (64 target profiles ×6 geometries; 69,739,992 transfer slots,216 local+36 whole-path tiny checks) reproduces all six R95 mean numerators via independent weighted averaging. U64 modular relaxed uniform log2 bound -118.9775 vs old -120.4485; 845.5x sampled max, too loose for adoption. New deterministic proof: for q<=14, true known=one-hop known in R95 modular graph, arbitrary valid paths; sharp valid local q15 recursive counterexample. 2,026,571 tiny multisets,1,350 random actual paths sets,2,520 forced full-group sets all checked. Three scripts remotely replayed. No new signature savings, images, Lean or upload. Next explicit one-hop joint witness transfer for q8..14, full adaptive bill. [Report](runs/20261213T0608Z-r102-fixed-target-7a6e/REPORT.md).
