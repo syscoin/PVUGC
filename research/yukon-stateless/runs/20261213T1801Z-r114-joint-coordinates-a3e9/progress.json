@@ -1,0 +1,9 @@
+{
+  "base": "d2f58e6d8cf2fe5efd2f0ddc8c11f44176bd569f",
+  "phase": "active",
+  "candidate": "R95 width368 S2741 model",
+  "contract": "5f23c58ff041b1119895718ca5c57ba9f779e74a",
+  "verified": "863 S2756 A20041",
+  "partition": "R113 joint sibling-subtree coordinate gates; exact mask expansion and reduced cost by grouping",
+  "next": "read forced-local source, derive and validate joint-coordinate formula; publish results; no upload unless complete"
+}
