@@ -1,0 +1,3 @@
+# R101 plan — conditional owner transfer
+
+Pinned prior head 0052819b84d307c3c374dbc3332f59abe6c22b50. Read R95/R98/R100. Live master claim S2756/A40912, #850 receipt verified; all open solver receipts checked, #855 A21793 pending. Retain R95 modulo widths; investigate exact conditioned transfer rather than unconditioned reset. Compute likelihood ratios after fixing route-digit subsets, compare with R98 unconditional mixing, and derive a safe finite-domain bound for single path constraints. Do not assume this proves adaptive multi-disclosure security. No duplicate expensive qualification or secret use.
