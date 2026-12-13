@@ -1,0 +1,8 @@
+{
+  "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
+  "source_base_commit": "b756b4ae75784a38f3443ce2d035189a3391d49b",
+  "contract_commit": "4d7204e642e52ab207ec1601e44939835233e217",
+  "phase": "active",
+  "candidate": "R95 width368, unchanged signature format; fixed-target direct coverage",
+  "plan": "Implement fixed-target weighted q2 dynamic transfer without XOR target normalization; compute exact per-target values and a uniform Bellman upper bound allowing adaptive target choice as a relaxation. Compare power-of-two baseline and modular geometry; validate against literal small graph enumeration. Assess whether this gives a usable proof component. No upload unless full qualification."
+}
