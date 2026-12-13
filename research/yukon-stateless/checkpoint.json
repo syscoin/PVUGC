@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-13",
-  "run_id": "20261213T1310Z-r109-twohop-union-48d2",
+  "run_id": "20261213T1357Z-r110-endpoint-bridge-4e71",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
@@ -1131,7 +1131,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Preserve outgoing owner vector and target word masks in conditional two-hop kernel, check against literal tiny paths; q beyond depth scope and WOTS/carry resource gate.",
+  "next_step": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -8180,27 +8180,38 @@
     "next": "derive weighted coverage-conditioned transfer, identify cylinder cases in actual proof"
   },
   "latest_research": {
-    "run_id": "20261213T0704Z-r103-onehop-9f2c",
-    "report": "runs/20261213T0704Z-r103-onehop-9f2c/REPORT.md",
-    "status": "unqualified",
-    "joint_local": {
-      "profiles": 48,
-      "full_coupon_inversions": 384,
-      "literal_checks": 16,
-      "max_sample_extra_over_direct_log2": -39.818484426271084
+    "run_id": "20261213T1357Z-r110-endpoint-bridge-4e71",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "084ae88144dbdd07820b00ac4b6495c2a7afff99",
+    "evidence_commit": "22d3474d073005d0644555e38b1a9dbb7d39939b",
+    "report": "runs/20261213T1357Z-r110-endpoint-bridge-4e71/REPORT.md",
+    "baseline": {
+      "pr": 855,
+      "S": 2756,
+      "A": 21793,
+      "C": 551200,
+      "score": 184952050977,
+      "master": "4992f79965d3971acf50849d86e855a100b1c84d"
     },
-    "uniform_envelope": {
-      "owner_child_checks": 273280,
-      "literal_checks": 192,
-      "heterogeneous_checks": 40,
-      "unique_mass_tuples": 294,
-      "U64_modular_q9_log2": -56.321965145340585,
-      "U64_modular_q14_log2": -45.45008028147657
+    "pending": {
+      "pr": 868,
+      "S": 2756,
+      "A": 20017,
+      "verified": false
     },
-    "exact_images": false,
-    "lean_checked": false,
+    "bridgeChecks": 2243584,
+    "invalidChecks": 31824,
+    "tiny": 18688,
+    "forced_witnesses": 4,
+    "histogram_profiles": 48,
+    "histogram_allocations": 6560,
+    "histogram_states": 1904,
+    "literal_paths": 305536,
+    "remote_replay": true,
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
     "submitted": false,
-    "next": "Lift the subset/coupon transfer to fixed incoming labelled owner tuples with outgoing-owner/path constraints; calculate the full-path correction relative to the tiny full-path direct probability, not a local unconditional ratio. Account for adaptive selection, q>=15, all remaining path/pair/firewall charges and the separate 85-chain WOTS/carry and verifier-cost gates."
+    "next": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations."
   },
   "r102": {
     "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
@@ -8393,5 +8404,39 @@
     "complete_certificate": false,
     "submitted": false,
     "next": "Preserve outgoing owner vector and target word masks in conditional two-hop kernel, check against literal tiny paths; q beyond depth scope and WOTS/carry resource gate."
+  },
+  "latest_r110": {
+    "run_id": "20261213T1357Z-r110-endpoint-bridge-4e71",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "084ae88144dbdd07820b00ac4b6495c2a7afff99",
+    "evidence_commit": "22d3474d073005d0644555e38b1a9dbb7d39939b",
+    "report": "runs/20261213T1357Z-r110-endpoint-bridge-4e71/REPORT.md",
+    "baseline": {
+      "pr": 855,
+      "S": 2756,
+      "A": 21793,
+      "C": 551200,
+      "score": 184952050977,
+      "master": "4992f79965d3971acf50849d86e855a100b1c84d"
+    },
+    "pending": {
+      "pr": 868,
+      "S": 2756,
+      "A": 20017,
+      "verified": false
+    },
+    "bridgeChecks": 2243584,
+    "invalidChecks": 31824,
+    "tiny": 18688,
+    "forced_witnesses": 4,
+    "histogram_profiles": 48,
+    "histogram_allocations": 6560,
+    "histogram_states": 1904,
+    "literal_paths": 305536,
+    "remote_replay": true,
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
+    "submitted": false,
+    "next": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations."
   }
 }
