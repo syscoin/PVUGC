@@ -1,0 +1,7 @@
+{
+  "status": "active",
+  "base": "f759f0d862efc229336c9773917fb6193a9511ce",
+  "contract": "4992f79965d3971acf50849d86e855a100b1c84d",
+  "candidate": "R95 modular width 368, nominal S2741",
+  "plan": "For dominant inferred target leaf v=x, condition on target coupon multiplicity among eligible paths. Split remaining paths into current-only/third-only/both/neither and use exact weighted OR convolutions to count third direct predicate. q<=13 (q14 width512 only) by R104 spacing. Check tiny enumeration and R104 local numerators. No qualification unless full certificate."
+}
