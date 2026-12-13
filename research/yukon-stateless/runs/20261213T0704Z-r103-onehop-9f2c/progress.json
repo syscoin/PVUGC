@@ -1,0 +1,14 @@
+{
+  "run_id": "20261213T0704Z-r103-onehop-9f2c",
+  "source_head": "a64f75e2aff88c91c0f03eae7c1a34787f50c7be",
+  "contract": "4d7204e642e52ab207ec1601e44939835233e217",
+  "phase": "active",
+  "objective": "Derive target-conditioned direct and one-hop joint witness probabilities using occupancy subset transforms; exact toy cross-checks, full geometry local bounds; no claim until complete security and qualification.",
+  "baseline": {
+    "pr": 850,
+    "S": 2756,
+    "A": 40912,
+    "C": 551200
+  },
+  "next": "Read R102 implementation and actual transition weights; implement weighted coupon inclusion-exclusion with target path conditioning."
+}
