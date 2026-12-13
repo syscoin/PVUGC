@@ -1,11 +1,37 @@
 {
-  "phase": "active",
-  "source": "254c1ced4fe1a8d9135344674e7530653b367a7c",
-  "contract": "4992f79965d3971acf50849d86e855a100b1c84d",
-  "plan": "Exact two-hop local coverage upper bound by counting adjacent full-block witnesses with labelled path occupancy. Exploit deterministic R108 depth, test against literal toy enumeration. No upload absent certificate.",
+  "run_id": "20261213T1310Z-r109-twohop-union-48d2",
+  "phase": "research_complete_unqualified",
+  "source_base_commit": "254c1ced4fe1a8d9135344674e7530653b367a7c",
+  "evidence_commit": "9e82c51b5f12610c3a2e0ebfd9d646514e55ca08",
+  "report": "runs/20261213T1310Z-r109-twohop-union-48d2/REPORT.md",
   "baseline": {
+    "pr": 855,
     "S": 2756,
     "A": 21793,
-    "PR": 855
-  }
+    "C": 551200,
+    "score": 184952050977,
+    "master": "4992f79965d3971acf50849d86e855a100b1c84d"
+  },
+  "pending": {
+    "pr": 868,
+    "S": 2756,
+    "A": 20017,
+    "head": "b7712827d6bf7b7d36a71451eea0b1c8651d73ec",
+    "verified": false
+  },
+  "groups": 3955,
+  "patterns": 313,
+  "terms": 830657,
+  "tiny": 360,
+  "toy": 15,
+  "incidence": 1788240,
+  "conditional_tiny": 144,
+  "union_log2_368_q19": -68.82713600811519,
+  "conditional_log2_368_q19": -32.50643376540723,
+  "scope": "iid marginal and fixed incoming labelled owners with fresh independent digits; not full adaptive",
+  "remote_replay": true,
+  "signature_bytes_saved": 0,
+  "complete_certificate": false,
+  "submitted": false,
+  "next": "Preserve outgoing owner vector and target word masks in conditional two-hop kernel, check against literal tiny paths; q beyond depth scope and WOTS/carry resource gate."
 }

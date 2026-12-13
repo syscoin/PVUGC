@@ -1,5 +1,9 @@
 # Current research status
 
+## R109 — exact two-hop full-group correction and conditional pools (completed, unqualified)
+
+#855 remains verified/promoted S2756/A21793/C551200, #868 A20017 and #865 A21693 dispatch-only; #864 cancelled. R108 implies a full but not directly full group has exactly one missing owner for q15..19 width368 or q15..20 width512, with two disjoint supplier pools. Exact iid layer union upper q19 width368 2^-68.827136, fixed incoming specified-v conditional max 2^-32.506434 (not interchangeable). 3955 groups, 830657 coefficient terms, 360 OR and15 literal toy checks, 1788240 incidence and144 conditional OR checks. Both remotely replayed. No Lean/images/upload. Next outgoing-owner constrained joint word/coverage kernel and full adaptive/WOTS/carry. [Report](runs/20261213T1310Z-r109-twohop-union-48d2/REPORT.md).
+
 ## R108 — deterministic two-hop closure through q19/q20 (completed, unqualified)
 
 #855 remains verified/promoted S2756/A21793/C551200 score184952050977; #864 A20033 new dispatch-only, #863/#859/#862 dispatch-only, #860 cancelled. Direct-support disjointness and exact gap-two intersection bound prove two-hop closure for arbitrary valid paths q<=19 width368, q<=20 width512 (one-hop q<=14 retained). 15,531,520 geometry checks, 564040 count-DP transitions, 6120 path checks, 210 induction/last-triple checks. Both scripts remotely replayed. No full adaptive proof, images, Lean or upload. Next two-hop joint witness/terminal probabilities, full path and WOTS/carry. [Report](runs/20261213T1158Z-r108-closure-depth-6bd1/REPORT.md).
