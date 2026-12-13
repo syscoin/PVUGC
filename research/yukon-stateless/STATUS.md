@@ -1,5 +1,9 @@
 # Current research status
 
+## R113 — unique adjacent full groups and forced local word gate (completed, unqualified)
+
+#863 verified/promoted S2756/A20041/C551200 score184952049225; #871 A18599 dispatch-only. R108 threshold forces exactly one full group in each adjacent witness layer and none immediately outside. Additional mandatory direct-owner gates plus deepest-coordinate word gate: eight geometries x q15/17/19, 383140608 edge operations,13939476 grouped terms,12032 word-mask checks,24 exact R112 anchors; nonzero non-target sampled joint mass drops another 473–1063x. No uniform/adaptive bound, executable images, Lean or submission. Next all three coordinates, witness union and remaining security/resource gates. [Report](runs/20261213T1702Z-r113-forced-local-6f91/REPORT.md).
+
 ## R112 — sparse witness and exact necessary whole-route windows (completed, unqualified)
 
 #859 verified/promoted S2756/A20045/C551200 score184952049229; #870 A19673 dispatch-only, #868 A20017 dispatch-only. 576 specified-witness quotient profiles, 6,617,088 checks: max classes40→41 at368,19→21 at512. Deterministic R108 no-three-full-layers gives necessary direct-target hit in every sliding triple; exact iid joint specified missing-owner witness and 12 windows via272 signed union masks, 111,797,760 edge operations,3,960,852 coefficient terms,24 exact anchors; four q15 cases zero, nonzero sampled marginal reduction861–493014x. Both scripts remotely replayed. Not uniform/adaptive/full proof, no new bytes/images/Lean/upload. Next add leaf/word gates and charge witness union, q>=20, first/terminal/WOTS/carry. [Report](runs/20261213T1601Z-r112-sparse-witness-cc72/REPORT.md).
