@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-13",
-  "run_id": "20261213T1004Z-r106-uniform-third-5e21",
+  "run_id": "20261213T1104Z-r107-nontarget-transfer-a63c",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "1415d83dfad843fdf8570c284885391d3e2ac08c",
+  "source_base_commit": "16f92972836679ac50d7f07aeaf04e7e2e8298ba",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -8320,5 +8320,19 @@
       "node forced-sibling.js"
     ],
     "executed": "V8 connector runtime; remote replay identical, standalone Node not run"
+  },
+  "latest_r107": {
+    "report": "runs/20261213T1104Z-r107-nontarget-transfer-a63c/REPORT.md",
+    "experiment_commits": [
+      "4bb29a7cac0ee53ecbc80667987d2f974cd300d1",
+      "bb568af00ec772ffd8ee9fa0298dfceb91b27826"
+    ],
+    "scope": "iid conditional, not full-game",
+    "three_layer_upper_retained": [
+      0.001965155163017754,
+      0.00602506659663686
+    ],
+    "gap_two_exception": 1.1459633242338896e-9,
+    "next": "Full fixed-target recurrence, terminal and q>=15 closure, WOTS/carry, no upload before exact qualification."
   }
 }

@@ -1,8 +1,15 @@
 {
+  "status": "completed_unqualified",
   "run_id": "20261213T1104Z-r107-nontarget-transfer-a63c",
-  "status": "active",
   "source_base": "16f92972836679ac50d7f07aeaf04e7e2e8298ba",
-  "contract": "4992f79965d3971acf50849d86e855a100b1c84d",
-  "plan": "Study v!=x indirect coverage third-layer compatibility and exact uniform envelope; retain terminal/gap2 exceptions; no upload without complete certificate.",
-  "next": "Read R104/R105 code and derive conditional coupon recurrence."
+  "upstream": "4992f79965d3971acf50849d86e855a100b1c84d",
+  "verified_pr": 855,
+  "experiment_commits": [
+    "4bb29a7cac0ee53ecbc80667987d2f974cd300d1",
+    "bb568af00ec772ffd8ee9fa0298dfceb91b27826"
+  ],
+  "replay": "both fetched from remote and reexecuted identically",
+  "next": "Full fixed-target recurrence, terminal and q>=15 closure, WOTS/carry, no upload before exact qualification.",
+  "blocker": "complete adaptive certificate and WOTS/carry unresolved; Lean/Lake/Yukon not present locally",
+  "submission": false
 }
