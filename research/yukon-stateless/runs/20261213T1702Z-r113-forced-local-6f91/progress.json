@@ -1,0 +1,12 @@
+{
+  "phase": "active",
+  "base": "cf006335aa7a65d7e2d472707ae910372cc6dade",
+  "contract": "5f23c58ff041b1119895718ca5c57ba9f779e74a",
+  "baseline": {
+    "S": 2756,
+    "A": 20041,
+    "C": 551200,
+    "pr": 863
+  },
+  "plan": "Use R108 support inequalities to show an adjacent two-hop witness forces exactly one full group in each layer and zero in adjacent outer layers. Derive mandatory direct target gates from the exact known owner sets and quantify with R112 inclusion-exclusion; test finite counts and tiny OR checks. No upload without complete qualification."
+}
