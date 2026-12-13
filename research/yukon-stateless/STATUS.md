@@ -1,5 +1,9 @@
 # Current research status
 
+## R101 — endpoint-conditioned modular digit bridge (completed, unqualified)
+
+#850 verified/promoted S2756/A40912; #855 A21793 dispatch-only. Exact 4094 fixed-digit cylinder profiles,18434 digit-bridge profiles,567 raw checks. Width368=16*23 decomposes endpoint low4 bits and quotient mod23; 4 free early digits give density <=1.021973 vs uniform-start and conditional single-digit inflation <=1.195403; 6 give <=1.000390 and <=1.003424. Zero free early digits can give 23x; cannot use unconditional mixing after arbitrary coverage. Corrected integer ratio comparisons. No changed wire size, machine/Lean/upload. Next map actual coverage conditioning to weighted cylinder transfer. [Report](runs/20261213T0458Z-r101-conditioned-transfer-6f23/REPORT.md).
+
 ## R100 — nested four-digit reset partition (completed, unqualified)
 
 #850 remains verified/promoted S2756/A40912; #851 failed, #854 cancelled; #858 A36688 dispatch-only. Exact 231 occupancy profiles,116 tiny checks; best G46 P2=[3,5], 1.54198x ideal occupancy. Constructed actual group map: 1507328 reset and4096 congruence checks; q2 at U64=1.572011x old, q8=1.580411x R95 (R99 7.114243x). Arbitrary weighted incidence via Newton identities:68 brute checks, six unique geometries, conditional source 4.040166x allowance vs R99 379.3766x and R95 0.0621814x. Better reset geometry but still fails inherited allocation; no images/Lean/upload. All three scripts remotely replayed identically. Next R95 conditioned recurrence or heterogeneous nested partitions. [Report](runs/20261213T0359Z-r100-reset-partitions-b61f/REPORT.md).

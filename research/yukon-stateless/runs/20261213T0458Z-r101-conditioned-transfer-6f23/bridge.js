@@ -10,11 +10,11 @@ function conv(v,shift,n){let z=Array(P).fill(0);for(let i=0;i<P;i++)for(let d=0;
 let w=Array.from({length:12},(_,i)=>8**i%P);
 let checks=0,profiles=0,bridgeProfiles=0;
 const ratios=(a,b)=>({n:a,d:b,value:a/b});
-const gt=(a,b)=>a.n*b.d>b.n*a.d;
-const lt=(a,b)=>a.n*b.d<b.n*a.d;
+const gt=(a,b)=>BigInt(a.n)*BigInt(b.d)>BigInt(b.n)*BigInt(a.d);
+const lt=(a,b)=>BigInt(a.n)*BigInt(b.d)<BigInt(b.n)*BigInt(a.d);
 let rows=[];
 for(let t=2;t<=12;t++){
- let buckets=Array.from({length:t-1},(_,k)=>({freeEarly:k,upper:ratios(0,1),lower:ratios(1,1),bridgeUpper:ratios(0,1),upperPenultFree:ratios(0,1),lowerPenultFree:ratios(1,1),witness:null,bridgeWitness:null}));
+ let buckets=Array.from({length:t-1},(_,k)=>({freeEarly:k,upper:ratios(0,1),lower:ratios(1,1),bridgeUpper:ratios(0,1),bridgeLower:ratios(1,1),upperPenultFree:ratios(0,1),lowerPenultFree:ratios(1,1),witness:null,bridgeWitness:null}));
  for(let mask=0;mask<2**(t-2);mask++){
   let idx=[];for(let i=2;i<t;i++)if(mask&(1<<(i-2)))idx.push(i);
   for(let pen of [0,1]){
@@ -27,11 +27,11 @@ for(let t=2;t<=12;t++){
    if(gt(mx,b.upper)){b.upper=mx;b.witness={mask,pen,idx,counts:v};}
    if(lt(mn,b.lower))b.lower=mn;
    if(pen){if(gt(mx,b.upperPenultFree))b.upperPenultFree=mx;if(lt(mn,b.lowerPenultFree))b.lowerPenultFree=mn;}
-   profiles++;
+   assert(Number.isSafeInteger(D)&&v.every(Number.isSafeInteger)&&Number.isSafeInteger(mx.n),"safe count");profiles++;
    // Maximum conditional probability ratio for a single previously free
    // EARLY digit when start and endpoint are both fixed; compare to 1/8.
    for(let j of idx){let u=Array(P).fill(0);u[0]=1;for(let i of idx)if(i!==j)u=conv(u,w[i],8);if(pen)u=conv(u,16%P,4);
-    for(let y=0;y<P;y++){let s=0;for(let d=0;d<8;d++){let x=u[(y-d*w[j]+8*P*P)%P];s+=x;if(v[y]){let a=ratios(8*x,v[y]);if(gt(a,b.bridgeUpper)){b.bridgeUpper=a;b.bridgeWitness={mask,pen,j,y,d};}}}assert(s===v[y],"bridge sum");}
+    for(let y=0;y<P;y++){let s=0;for(let d=0;d<8;d++){let x=u[(y-d*w[j]+8*P*P)%P];s+=x;if(v[y]){let a=ratios(8*x,v[y]);if(lt(a,b.bridgeLower))b.bridgeLower=a;if(gt(a,b.bridgeUpper)){b.bridgeUpper=a;b.bridgeWitness={mask,pen,j,y,d};}}}assert(s===v[y],"bridge sum");}
     bridgeProfiles++;
    }
   }

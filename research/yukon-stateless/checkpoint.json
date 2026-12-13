@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:00:00Z",
-  "run_id": "20261213T0359Z-r100-reset-partitions-b61f",
+  "updated_at": "2026-12-13T04:58:23Z",
+  "run_id": "20261213T0458Z-r101-conditioned-transfer-6f23",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "024a7e33b14d392827d0c12c21aae591bce6285d",
+  "source_base_commit": "0052819b84d307c3c374dbc3332f59abe6c22b50",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -8249,5 +8249,14 @@
     "lean": false,
     "submitted": false,
     "next": "Return to target-conditioned full recurrence on R95 modular geometry or screen heterogeneous nested P2 partitions across digits/layers with actual weighted incidence before proof. New four-step exact-reset topology fails inherited source allocation; no complete certificate. Keep 85-chain WOTS/carry and actual verification cost as separate gates."
+  },
+  "r101": {
+    "profiles": 4094,
+    "bridge_profiles": 18434,
+    "raw_checks": 567,
+    "corrected_extrema": 0,
+    "report": "research/yukon-stateless/runs/20261213T0458Z-r101-conditioned-transfer-6f23/REPORT.md",
+    "status": "local conditional cylinder bridge only; no qualifying candidate",
+    "next": "derive weighted coverage-conditioned transfer, identify cylinder cases in actual proof"
   }
 }
