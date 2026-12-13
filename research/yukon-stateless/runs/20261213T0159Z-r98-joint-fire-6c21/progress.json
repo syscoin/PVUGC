@@ -1,0 +1,14 @@
+{
+  "run_id": "20261213T0159Z-r98-joint-fire-6c21",
+  "source_head": "ae5f7c7eecb4c3f15e7a66cacf57289818b669d1",
+  "contract": "4d7204e642e52ab207ec1601e44939835233e217",
+  "phase": "active",
+  "verified": {
+    "pr": 850,
+    "S": 2756,
+    "A": 40912,
+    "score": 184952070096
+  },
+  "plan": "Tighten last-full-round F4 witness by counting exact parent incidence of selected next groups; compare inherited coefficient bill; inspect alternative grouping topology, no upload without certificate.",
+  "next": "Compute grouped incidence generating polynomial and exact small cross-checks."
+}
