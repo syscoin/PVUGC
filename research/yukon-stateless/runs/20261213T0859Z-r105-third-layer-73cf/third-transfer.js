@@ -104,7 +104,7 @@ function third(U,width,r,t,x,i,x2,x3,i3){
     joint+=fac*ec*n;
    }
   }
-  assert(joint<=local,"joint subset");out.push({q,local:String(local),joint:String(joint),den:String(pow(total,q)),ratio:ratio(joint,local),log2:joint?log(joint)-log(pow(total,q)):null,exactClosure: q<=13||width===512});
+  assert(joint<=local,"joint subset");out.push({q,local:String(local),joint:String(joint),den:String(pow(total,q)),ratio:ratio(joint,local),log2:joint?log(joint)-log(pow(total,q)):null,exactClosure: r<=10&&(q<=13||width===512)});
  }
  return out;
 }
@@ -125,4 +125,4 @@ for(let width of [512,368])for(let r of [2,7,11])for(let [target,x,i] of [[0,0,2
   for(let row of third(64,width,r,t,x,i,x2,x3,i3))rows.push({width,r,t,x,i,x2,x3,i3,...row});
  }
 }
-console.log(JSON.stringify({scope:"Exact iid target-leaf correction AND third-layer direct success; q14 width368 direct-only, not full closure; no adaptive proof",tiny,tableTerms,rows}));
+console.log(JSON.stringify({scope:"Exact iid target-leaf correction AND third-layer direct success; r11 (terminal successor) and q14 width368 direct-only, not full closure; no adaptive proof",tiny,tableTerms,rows}));
