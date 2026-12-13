@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
-  "run_id": "20261213T1601Z-r112-sparse-witness-cc72",
+  "updated_at": "2026-12-13T17:00:00Z",
+  "run_id": "20261213T1702Z-r113-forced-local-6f91",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
@@ -1131,7 +1131,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry.",
+  "next_step": "Extend exact deepest-coordinate gate to all three coordinates by inclusion-exclusion over disjoint sibling leaves (4,2,1) and weighted word masks. Charge witness union, one-hop/no-witness, higher q and boundary laws; adaptive proof and WOTS/carry resource gates.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -8180,51 +8180,47 @@
     "next": "derive weighted coverage-conditioned transfer, identify cylinder cases in actual proof"
   },
   "latest_research": {
-    "run_id": "20261213T1601Z-r112-sparse-witness-cc72",
+    "run_id": "20261213T1702Z-r113-forced-local-6f91",
     "phase": "research_complete_unqualified",
-    "source_base_commit": "3c2ca44cf88515c3f497ec565c27e6eae372f02d",
-    "evidence_commit": "59ba7722a5078b21c0da52b05d4031f5627e8152",
-    "report": "runs/20261213T1601Z-r112-sparse-witness-cc72/REPORT.md",
+    "source_base_commit": "cf006335aa7a65d7e2d472707ae910372cc6dade",
+    "evidence_commit": "329a877df156e8e5c3984cd56450a3b3c88709f4",
+    "report": "runs/20261213T1702Z-r113-forced-local-6f91/REPORT.md",
     "baseline": {
-      "pr": 859,
+      "pr": 863,
       "S": 2756,
-      "A": 20045,
+      "A": 20041,
       "C": 551200,
-      "score": 184952049229,
-      "contract": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/859#issuecomment-7675129730"
+      "score": 184952049225,
+      "contract": "5f23c58ff041b1119895718ca5c57ba9f779e74a",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/863#issuecomment-7675752765",
+      "promoted": "ef45a8cd892b26b49d7521cad02a937f6fa37e17"
     },
     "pending": {
-      "pr": 870,
+      "pr": 871,
       "S": 2756,
-      "A": 19673,
+      "A": 18599,
       "verified": false
     },
-    "geometry_profiles": 576,
-    "geometry_checks": 6617088,
     "actual_profiles": 8,
     "q": [
       15,
       17,
       19
     ],
-    "four_window_transitions": 12425600,
-    "all_window_ops": 111797760,
-    "all_window_terms": 3960852,
-    "exact_anchors": 24,
-    "tiny_profiles_each": 9,
-    "sliding_union_masks": 272,
-    "zero_joint_cases": 4,
-    "nonzero_sampled_marginal_reduction": [
-      860.9822434869183,
-      493013.8073753896
+    "edge_operations": 383140608,
+    "grouped_terms": 13939476,
+    "word_mask_checks": 12032,
+    "exact_r112_anchors": 24,
+    "support_count_checks": 24,
+    "nonzero_non_target_combined_reduction": [
+      473.0419925845041,
+      1062.916787759912
     ],
-    "scope": "iid symbolic uniform-start fresh-digit model; deterministic necessary window gate only; no full security",
-    "remote_replay": true,
+    "scope": "deterministic necessary singleton owner gates and one necessary deepest coordinate; exact sampled iid model probabilities, not uniform/adaptive security",
     "signature_bytes_saved": 0,
     "complete_certificate": false,
     "submitted": false,
-    "next": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry."
+    "next": "Extend exact deepest-coordinate gate to all three coordinates by inclusion-exclusion over disjoint sibling leaves (4,2,1) and weighted word masks. Charge witness union, one-hop/no-witness, higher q and boundary laws; adaptive proof and WOTS/carry resource gates."
   },
   "r102": {
     "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
@@ -8530,5 +8526,48 @@
     "complete_certificate": false,
     "submitted": false,
     "next": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry."
+  },
+  "latest_r113": {
+    "run_id": "20261213T1702Z-r113-forced-local-6f91",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "cf006335aa7a65d7e2d472707ae910372cc6dade",
+    "evidence_commit": "329a877df156e8e5c3984cd56450a3b3c88709f4",
+    "report": "runs/20261213T1702Z-r113-forced-local-6f91/REPORT.md",
+    "baseline": {
+      "pr": 863,
+      "S": 2756,
+      "A": 20041,
+      "C": 551200,
+      "score": 184952049225,
+      "contract": "5f23c58ff041b1119895718ca5c57ba9f779e74a",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/863#issuecomment-7675752765",
+      "promoted": "ef45a8cd892b26b49d7521cad02a937f6fa37e17"
+    },
+    "pending": {
+      "pr": 871,
+      "S": 2756,
+      "A": 18599,
+      "verified": false
+    },
+    "actual_profiles": 8,
+    "q": [
+      15,
+      17,
+      19
+    ],
+    "edge_operations": 383140608,
+    "grouped_terms": 13939476,
+    "word_mask_checks": 12032,
+    "exact_r112_anchors": 24,
+    "support_count_checks": 24,
+    "nonzero_non_target_combined_reduction": [
+      473.0419925845041,
+      1062.916787759912
+    ],
+    "scope": "deterministic necessary singleton owner gates and one necessary deepest coordinate; exact sampled iid model probabilities, not uniform/adaptive security",
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
+    "submitted": false,
+    "next": "Extend exact deepest-coordinate gate to all three coordinates by inclusion-exclusion over disjoint sibling leaves (4,2,1) and weighted word masks. Charge witness union, one-hop/no-witness, higher q and boundary laws; adaptive proof and WOTS/carry resource gates."
   }
 }
