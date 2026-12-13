@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "patch": {
+    "repository": "syscoin/zksync-os",
+    "sourceType": "pull_request_diff",
+    "base": "87d1e2cead826958d3852569f92591dd16e5326a",
+    "head": "98c5f2dd94af62ab8d5c73ee4f297ec1e3aaef8c",
+    "changedFiles": [
+      ".github/workflows/zksys-mainnet-frame.yml",
+      "basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/da_commitment_generator/mod.rs",
+      "basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/da_commitment_generator/syscoin_commitment_generator.rs",
+      "basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/post_tx_op_proving_multiblock_batch.rs",
+      "basic_bootloader/src/bootloader/block_flow/zk/post_tx_op/post_tx_op_proving_singleblock_batch.rs"
+    ],
+    "sha256": "aa60ad431238889292855e2b327eb279fe0299f2c34dc042771b48b5759aeb44"
+  },
+  "recommendation": "revise",
+  "workflowLabel": "revise",
+  "impact": {
+    "rating": "high",
+    "rationale": "A permitted PoDA stream must not require allocator growth forbidden by the proving system."
+  },
+  "regressionLikelihood": {
+    "rating": "high",
+    "rationale": "The fifth completed 2 MiB tail grows the initially four-element Vec and reaches ProxyAllocator::grow panic. Total 12 MiB framed is within the 64 MiB generator limit."
+  },
+  "regressionProtection": {
+    "rating": "partial",
+    "rationale": "Four tails fit; Global permits growth and masks the mismatch. Preallocating 31 tail IDs prevents every tail-ID growth.",
+    "exactHeadChecksPassed": false
+  },
+  "recoverability": {
+    "rating": "managed",
+    "rationale": "A narrow correction is reviewable before promotion. Changed release artifacts and downstream composition require explicit qualification."
+  },
+  "confidence": {
+    "rating": "high",
+    "rationale": "Immutable source and controls establish this bounded defect; execution and deployment limits are explicit."
+  },
+  "applicability": {
+    "status": "confirmed",
+    "rationale": "Applies to this candidate head; no claim that a public deployment already runs it."
+  },
+  "statusQuoRisk": {
+    "rating": "unknown",
+    "rationale": "The complete deployed baseline was not independently qualified in this candidate review."
+  },
+  "autoMergeExclusions": [
+    "architecture_specific_rollout",
+    "broad_shared_default"
+  ],
+  "affectedRuntimeRoots": [
+    "SyscoinDACommitmentGenerator",
+    "ProofRunningSystemTypes::Allocator"
+  ],
+  "materialBoundaries": [
+    {
+      "id": "candidate_invariant",
+      "invariant": "A permitted PoDA stream must not require allocator growth forbidden by the proving system.",
+      "runtimeRoot": "SyscoinDACommitmentGenerator",
+      "counterexample": "The fifth completed 2 MiB tail grows the initially four-element Vec and reaches ProxyAllocator::grow panic. Total 12 MiB framed is within the 64 MiB generator limit.",
+      "legitimateControl": "Four tails fit; Global permits growth and masks the mismatch. Preallocating 31 tail IDs prevents every tail-ID growth.",
+      "result": "contradicted"
+    }
+  ],
+  "validation": [
+    {
+      "name": "Candidate, proving allocator and exact Rust source/blob chain",
+      "status": "passed",
+      "protects": "Establishes element capacity, actual allocator routing and deterministic incompatibility."
+    },
+    {
+      "name": "Guest-faithful Rust/RV32 executable regression",
+      "status": "unavailable",
+      "protects": "Would execute boundary/maximum streams under actual allocator; harness provided but toolchain absent."
+    }
+  ],
+  "unknowns": [
+    {
+      "summary": "Deployed batch-profile reachability of the threshold was not established.",
+      "decisionCritical": false
+    },
+    {
+      "summary": "Repaired guest replay and regenerated candidate identities remain required.",
+      "decisionCritical": true
+    }
+  ],
+  "evidencePlan": [
+    {
+      "question": "Has the established defect been repaired on the intended composed head?",
+      "action": "Apply the stated narrow repair and run the matching positive/negative controls and relevant exact-head jobs. Preserve current runtime guards.",
+      "outcomes": {
+        "defect persists": "revise",
+        "bounded repair passes but full release qualification is outstanding": "hold_for_evidence"
+      }
+    }
+  ]
+}

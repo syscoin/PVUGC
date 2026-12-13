@@ -1,0 +1,36 @@
+--- a/.github/workflows/main.yml
++++ b/.github/workflows/main.yml
+@@ -15,7 +15,8 @@
+          github.head_ref == 'codex/private-frame-exact-retry' ||
+          github.head_ref == 'codex/v33-5757-frame-vector' ||
+          github.head_ref == 'codex/frame-key-slots-replacements' ||
+-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))
++         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||
++         github.head_ref == 'codex/v33-frame-account-cleanup-review')))
+     uses: ./.github/workflows/reviewed-sdk.yml
+     permissions:
+       contents: read
+--- a/.github/workflows/mobile.yml
++++ b/.github/workflows/mobile.yml
+@@ -83,7 +83,8 @@
+          github.head_ref == 'codex/private-frame-exact-retry' ||
+          github.head_ref == 'codex/v33-5757-frame-vector' ||
+          github.head_ref == 'codex/frame-key-slots-replacements' ||
+-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))
++         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||
++         github.head_ref == 'codex/v33-frame-account-cleanup-review')))
+     uses: ./.github/workflows/reviewed-sdk.yml
+     permissions:
+       contents: read
+--- a/.github/workflows/mobile-native-qualification.yml
++++ b/.github/workflows/mobile-native-qualification.yml
+@@ -102,7 +102,8 @@
+          github.head_ref == 'codex/private-frame-exact-retry' ||
+          github.head_ref == 'codex/v33-5757-frame-vector' ||
+          github.head_ref == 'codex/frame-key-slots-replacements' ||
+-         github.head_ref == 'codex/shrincs-wasm-prefix-cache')))
++         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||
++         github.head_ref == 'codex/v33-frame-account-cleanup-review')))
+     uses: ./.github/workflows/reviewed-sdk.yml
+     permissions:
+       contents: read

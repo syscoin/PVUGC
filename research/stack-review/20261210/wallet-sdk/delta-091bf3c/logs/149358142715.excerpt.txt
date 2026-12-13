@@ -1,0 +1,40 @@
+2026-12-10T17:26:27.9989232Z 
+2026-12-10T17:26:27.9989859Z HEAD is now at e6298dd Merge 091bf3c511d8e87abcf203b63d5ebede55eb5363 into b49bf5b3671ed27ec41b5d88e14ce0f417ad8242
+2026-12-10T17:26:28.0003795Z ##[endgroup]
+2026-12-10T17:26:28.0047452Z [command]/usr/bin/git log -1 --format=%H
+2026-12-10T17:26:28.0066284Z e6298dd69098b12de542bd21e295b2c15b4fd5d2
+2026-12-10T17:26:58.2784478Z 
+2026-12-10T17:26:58.2785048Z 8 vulnerabilities (4 low, 4 moderate)
+2026-12-10T17:26:58.2785265Z 
+2026-12-10T17:26:58.2785474Z To address issues that do not require attention, run:
+2026-12-10T17:26:58.2785843Z   npm audit fix
+2026-12-10T17:28:28.1976612Z ✔ actual entry configures real NetInfo before runtime and SDK without a probe or connectivity override (51.319306ms)
+2026-12-10T17:28:28.1977032Z ℹ tests 323
+2026-12-10T17:28:28.1977223Z ℹ suites 0
+2026-12-10T17:28:28.1977428Z ℹ pass 321
+2026-12-10T17:28:28.1977605Z ℹ fail 0
+2026-12-10T17:28:28.1977223Z ℹ suites 0
+2026-12-10T17:28:28.1977428Z ℹ pass 321
+2026-12-10T17:28:28.1977605Z ℹ fail 0
+2026-12-10T17:28:28.1977788Z ℹ cancelled 0
+2026-12-10T17:28:28.1977980Z ℹ skipped 2
+2026-12-10T17:28:28.1977788Z ℹ cancelled 0
+2026-12-10T17:28:28.1977980Z ℹ skipped 2
+2026-12-10T17:28:28.1978171Z ℹ todo 0
+2026-12-10T17:28:28.1978379Z ℹ duration_ms 51369.343964
+2026-12-10T17:28:28.2005758Z ##[group]Run sdkmanager 'ndk;27.1.12297006' 'platforms;android-37.0' 'build-tools;37.0.0'
+2026-12-10T17:29:10.9848968Z 
+2026-12-10T17:29:10.9875322Z FAILURE: Build failed with an exception.
+2026-12-10T17:29:10.9910272Z 
+2026-12-10T17:29:10.9912423Z * Where:
+2026-12-10T17:29:10.9913415Z Settings file '/home/runner/work/pali-wallet/pali-wallet/apps/mobile/node_modules/@react-native/gradle-plugin/settings.gradle.kts' line: 16
+2026-12-10T17:29:10.9914442Z * What went wrong:
+2026-12-10T17:29:10.9915293Z Plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0'] was not found in any of the following sources:
+2026-12-10T17:29:10.9915939Z 
+2026-12-10T17:29:10.9916498Z - Gradle Core Plugins (plugin is not in 'org.gradle' namespace)
+2026-12-10T17:29:10.9917139Z - Included Builds (No included builds contain this plugin)
+2026-12-10T17:29:10.9925370Z 
+2026-12-10T17:29:10.9925574Z BUILD FAILED in 21s
+2026-12-10T17:29:11.1102978Z ##[error]Process completed with exit code 1.
+2026-12-10T17:29:11.1151421Z ##[group]Run adb emu kill || true
+2026-12-10T17:29:11.1151661Z adb emu kill || true

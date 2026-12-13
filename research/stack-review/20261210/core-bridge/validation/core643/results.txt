@@ -1,0 +1,6 @@
+backend=x86_shani(1way,2way)
+PASS exact_round_trip_and_every_scope_field
+PASS tampering_cannot_fill_or_promote_cache
+PASS concurrent_clear_eviction_and_exact_proof
+PASS valid_hits_promote_and_capacity_is_clamped
+cases=4 assertions=5338

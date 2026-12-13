@@ -1,0 +1,70 @@
+{
+  "patch_snapshots": [
+    {
+      "pr": 422,
+      "head": "aa400ab1c5039df056c55af946a01e98f5a230cf",
+      "base": "42c76bb58627c15ac165bee4923d8116e315b587",
+      "path": "root-patches/syscoin_zksync-os-server-422.json",
+      "sha256": "bda5f3a940e4e20f382bc3f4e437bcb4447536204065a656e5cac480606abd65",
+      "note": "Connector JSON patch snapshot, not a raw git diff."
+    },
+    {
+      "pr": 427,
+      "head": "3fa1cf4446ca11fc1cb205ce421ea110bcd20512",
+      "base": "aa400ab1c5039df056c55af946a01e98f5a230cf",
+      "path": "root-patches/syscoin_zksync-os-server-427.json",
+      "sha256": "109ae0cfd5ce1b32dd790ff9733ddba01a82d712301e9a3bc184440c0a5f2cb4",
+      "note": "Connector JSON patch snapshot, not a raw git diff."
+    },
+    {
+      "pr": 438,
+      "head": "92e08ceb782042f5e7def215d8cf8ba72e0fe6b5",
+      "base": "706592b1027aaa3fd2d05746b0f66f3de130ecb7",
+      "path": "root-patches/syscoin_zksync-os-server-438.json",
+      "sha256": "58219bcf7a97e3f73b632db261b796e082569db4a1f3512363677ed7bb02259b",
+      "note": "Connector JSON patch snapshot, not a raw git diff."
+    },
+    {
+      "pr": 439,
+      "head": "25c61f35c618ce063bac83d20552b4018a34fc02",
+      "base": "706592b1027aaa3fd2d05746b0f66f3de130ecb7",
+      "path": "root-patches/syscoin_zksync-os-server-439.json",
+      "sha256": "6d7f9232919ac93fbe52442343ad3a2b246269e05631a89371ab0c3956edb05e",
+      "note": "Connector JSON patch snapshot, not a raw git diff."
+    },
+    {
+      "pr": 441,
+      "head": "234857c621643a72023de551c654079493b83cfb",
+      "base": "42c76bb58627c15ac165bee4923d8116e315b587",
+      "path": "root-patches/syscoin_zksync-os-server-441.json",
+      "sha256": "8655f1d6ad345fb6960a761ac5922975d3bc926ff672b5cdc686539a4bc4f229",
+      "note": "Connector JSON patch snapshot, not a raw git diff."
+    }
+  ],
+  "source_rechecks": [
+    {
+      "pr": 439,
+      "path": "node/bin/src/batcher/direct_poda.rs",
+      "ref": "25c61f35c618ce063bac83d20552b4018a34fc02",
+      "blob_sha1": "cc907c882ed85bfe5c29b5dcc8612547a84c0f1e",
+      "sha256": "bd8ce36c1eb4d05f3dc31356bf6ec4b71e428faf687f6e651cb5b4017738d2d3",
+      "matches_api": true
+    },
+    {
+      "pr": 438,
+      "path": "node/bin/src/local_finality.rs",
+      "ref": "92e08ceb782042f5e7def215d8cf8ba72e0fe6b5",
+      "blob_sha1": "bee9ae78cd2976d74b8271f14fe7655b2051df96",
+      "sha256": "7914eb4fb4faa3411046308311b20c605a1031b5cd0ca17cbe078c300759206c",
+      "matches_api": true
+    },
+    {
+      "pr": 441,
+      "path": "node/bin/src/prover_api/direct_receipts.rs",
+      "ref": "234857c621643a72023de551c654079493b83cfb",
+      "blob_sha1": "4aca6c0d4514ef6dc26e1c6869ccc552779befd0",
+      "sha256": "fb9ad1c06da28a5bbfd79433ad6052223c6c4548c8397a20ada49b9d7f6ba4c0",
+      "matches_api": true
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+[
+  {
+    "finding": "CB-01",
+    "job_url": "https://github.com/syscoin/syscoin/actions/runs/48371099641/job/148543250611",
+    "downloaded_log": "syscoin-148543250611.log",
+    "log_sha256": "de69237edfae6fc1a2deb6300ead172e050f5b52a5d6e4dd67bc7336aee48b97",
+    "log_bytes": 328849,
+    "excerpts": [
+      {
+        "line": 2367,
+        "text": "2026-12-10T08:20:25.3818445Z D:\\a\\syscoin\\syscoin\\src\\crypto\\shrincs_dev.cpp(100,19): error C2679: binary '=': no operator found which takes a right-hand operand of type 'initializer list' (or there is no acceptable conversion) [D:\\a\\syscoin\\syscoin\\build_msvc\\libsyscoin_crypto\\libsyscoin_crypto.vcxproj]"
+      },
+      {
+        "line": 2382,
+        "text": "2026-12-10T08:20:27.4420722Z D:\\a\\syscoin\\syscoin\\src\\crypto\\shrincs_dev.cpp(100,19): error C2679: binary '=': no operator found which takes a right-hand operand of type 'initializer list' (or there is no acceptable conversion) [D:\\a\\syscoin\\syscoin\\build_msvc\\libsyscoin_crypto\\libsyscoin_crypto.vcxproj]"
+      }
+    ]
+  },
+  {
+    "finding": "CB-02",
+    "job_url": "https://github.com/syscoin/syscoin/actions/runs/48371101404/job/148543256704",
+    "downloaded_log": "syscoin-148543256704.log",
+    "log_sha256": "3617658b5c73836d10f3a1f6657cad567cc387ac44416f0392ef690cf17d9e13",
+    "log_bytes": 711967,
+    "excerpts": [
+      {
+        "line": 6105,
+        "text": "2026-12-10T10:15:01.2515574Z ##[error]test/pq_registry_tests.cpp(1395): error: in \"pq_registry_tests/configuration_requires_real_preparation_window\": check from_consensus == expected_config has failed"
+      },
+      {
+        "line": 6693,
+        "text": "2026-12-10T10:15:01.2928887Z test/pq_registry_tests.cpp(1395): \u001b[1;31;49merror: in \"pq_registry_tests/configuration_requires_real_preparation_window\": check from_consensus == expected_config has failed\u001b[0;39;49m"
+      },
+      {
+        "line": 6963,
+        "text": "2026-12-10T10:15:01.3110407Z test/pq_registry_tests.cpp(1470): \u001b[1;31;49merror: in \"pq_registry_tests/configuration_requires_refresh_roots_inside_snapshot_key_horizon\": check from_consensus == config has failed\u001b[0;39;49m"
+      }
+    ]
+  },
+  {
+    "finding": "CB-02",
+    "job_url": "https://github.com/syscoin/syscoin/actions/runs/48371101404/job/148543256744",
+    "downloaded_log": "syscoin-148543256744.log",
+    "log_sha256": "10607a639fe981631edd3510c5ad9d5e4b1993acfde70ac908d6a97bce8ccbc5",
+    "log_bytes": 3010301,
+    "excerpts": [
+      {
+        "line": 22744,
+        "text": "2026-12-10T09:12:20.6085513Z \u001b[0;39;49m\u001b[1;34;49mtest/pq_chainlock_handler_tests.cpp(9314): Entering test case \"updated_receipt_anchor_routes_exact_target_to_catchup\""
+      },
+      {
+        "line": 22745,
+        "text": "2026-12-10T09:12:20.6169327Z \u001b[0;39;49m==35103==WARNING: MemorySanitizer: use-of-uninitialized-value"
+      },
+      {
+        "line": 22751,
+        "text": "2026-12-10T09:12:21.0411974Z     #5 0x555af04533b5 in p2mr::ShrincsPreparationStart(Consensus::Params const&) src/script/p2mr.cpp:62:12"
+      },
+      {
+        "line": 22753,
+        "text": "2026-12-10T09:12:21.0413641Z     #7 0x555aee72b990 in llmq::MakePQChainLockFinalityStoreConfig(Consensus::Params const&) src/llmq/quorums_chainlocks.cpp:2359:9"
+      },
+      {
+        "line": 22754,
+        "text": "2026-12-10T09:12:21.0414587Z     #8 0x555aea735cbc in pq_chainlock_handler_tests::updated_receipt_anchor_routes_exact_target_to_catchup::test_method() src/test/pq_chainlock_handler_tests.cpp:9324:23"
+      },
+      {
+        "line": 22755,
+        "text": "2026-12-10T09:12:21.0415568Z     #9 0x555aea7347be in pq_chainlock_handler_tests::updated_receipt_anchor_routes_exact_target_to_catchup_invoker() src/test/pq_chainlock_handler_tests.cpp:9314:1"
+      },
+      {
+        "line": 22777,
+        "text": "2026-12-10T09:12:21.0436421Z     #0 0x555af045338e in p2mr::ShrincsPreparationStart(Consensus::Params const&) src/script/p2mr.cpp:62:21"
+      },
+      {
+        "line": 22779,
+        "text": "2026-12-10T09:12:21.0437317Z     #2 0x555aee72b990 in llmq::MakePQChainLockFinalityStoreConfig(Consensus::Params const&) src/llmq/quorums_chainlocks.cpp:2359:9"
+      },
+      {
+        "line": 22780,
+        "text": "2026-12-10T09:12:21.0438067Z     #3 0x555aea735cbc in pq_chainlock_handler_tests::updated_receipt_anchor_routes_exact_target_to_catchup::test_method() src/test/pq_chainlock_handler_tests.cpp:9324:23"
+      },
+      {
+        "line": 22781,
+        "text": "2026-12-10T09:12:21.0439010Z     #4 0x555aea7347be in pq_chainlock_handler_tests::updated_receipt_anchor_routes_exact_target_to_catchup_invoker() src/test/pq_chainlock_handler_tests.cpp:9314:1"
+      },
+      {
+        "line": 22803,
+        "text": "2026-12-10T09:12:21.0468096Z     #0 0x555aea735b15 in pq_chainlock_handler_tests::updated_receipt_anchor_routes_exact_target_to_catchup::test_method() src/test/pq_chainlock_handler_tests.cpp:9321:5"
+      },
+      {
+        "line": 22805,
+        "text": "2026-12-10T09:12:21.0469013Z SUMMARY: MemorySanitizer: use-of-uninitialized-value src/script/p2mr.cpp:62:12 in p2mr::ShrincsPreparationStart(Consensus::Params const&)"
+      }
+    ]
+  },
+  {
+    "finding": "CB-02",
+    "job_url": "https://github.com/syscoin/syscoin/actions/runs/48371101404/job/148543256640",
+    "downloaded_log": "syscoin-148543256640.log",
+    "log_sha256": "3d36565175ee239c62e499c9aa584886c6f244cc450bdae28f1c3ed023e00a88",
+    "log_bytes": 679255,
+    "excerpts": [
+      {
+        "line": 6134,
+        "text": "2026-12-10T10:27:35.4068008Z   File \"/ci_container_base/ci/scratch/build/syscoin-x86_64-pc-linux-gnu/test/functional/feature_btcheader_watchdog.py\", line 495, in run_test"
+      },
+      {
+        "line": 6142,
+        "text": "2026-12-10T10:27:35.4073746Z test_framework.test_node.FailedToStartError: [node 0] syscoind exited with status 1 during initialization. Error: SHRINCS schedule differs from the block index or cannot be pinned. Use -reindex or a fresh datadir."
+      },
+      {
+        "line": 6624,
+        "text": "2026-12-10T10:27:35.4946407Z \u001b[0;34m node0 2026-12-10T10:27:34.013692Z (mocktime: 2026-12-10T10:27:23Z) [init] [noui.cpp:43] [noui_ThreadSafeMessageBox] Error: SHRINCS schedule differs from the block index or cannot be pinned. Use -reindex or a fresh datadir. \u001b[0m"
+      },
+      {
+        "line": 6654,
+        "text": "2026-12-10T10:27:35.4977409Z \u001b[0;36m                                     File \"/ci_container_base/ci/scratch/build/syscoin-x86_64-pc-linux-gnu/test/functional/feature_btcheader_watchdog.py\", line 495, in run_test\u001b[0m"
+      },
+      {
+        "line": 6662,
+        "text": "2026-12-10T10:27:35.4984757Z \u001b[0;36m                                   test_framework.test_node.FailedToStartError: [node 0] syscoind exited with status 1 during initialization. Error: SHRINCS schedule differs from the block index or cannot be pinned. Use -reindex or a fresh datadir.\u001b[0m"
+      },
+      {
+        "line": 6668,
+        "text": "2026-12-10T10:27:35.4988339Z \u001b[0;34m node0 stderr Error: SHRINCS schedule differs from the block index or cannot be pinned. Use -reindex or a fresh datadir. \u001b[0m"
+      }
+    ]
+  },
+  {
+    "finding": "CB-02",
+    "job_url": "https://github.com/syscoin/syscoin/actions/runs/48432705636/job/148763283448",
+    "downloaded_log": "core636-windows.log",
+    "log_sha256": "78585ded09129c04b6894801b2d8e6cfaf558b803ca0843d434af43906a6631d",
+    "log_bytes": 443678,
+    "excerpts": [
+      {
+        "line": 3385,
+        "text": "2026-12-10T11:34:11.4044488Z D:/a/syscoin/syscoin/src/test/pq_registry_tests.cpp(1395): error: in \"pq_registry_tests/configuration_requires_real_preparation_window\": check from_consensus == expected_config has failed"
+      },
+      {
+        "line": 3388,
+        "text": "2026-12-10T11:34:11.4126441Z D:/a/syscoin/syscoin/src/test/pq_registry_tests.cpp(1470): error: in \"pq_registry_tests/configuration_requires_refresh_roots_inside_snapshot_key_horizon\": check from_consensus == config has failed"
+      }
+    ]
+  },
+  {
+    "finding": "CB-03",
+    "job_url": "https://github.com/syscoin/sysnode-info/actions/runs/48370719769/job/148541891356",
+    "downloaded_log": "sysnode-info-148541891356.log",
+    "log_sha256": "654a2ee0cf898be07efdeb396c63eb9a52460aee663032e36e501b42b2d2f955",
+    "log_bytes": 7310770,
+    "excerpts": [
+      {
+        "line": 63643,
+        "text": "2026-12-09T21:19:24.7891718Z Test Suites: 71 passed, 71 total"
+      },
+      {
+        "line": 63644,
+        "text": "2026-12-09T21:19:24.7892329Z Tests:       1194 passed, 1194 total"
+      },
+      {
+        "line": 64073,
+        "text": "2026-12-09T21:25:43.8462105Z     Error: locator.click: Test timeout of 30000ms exceeded."
+      },
+      {
+        "line": 64079,
+        "text": "2026-12-09T21:25:43.8466266Z           - element is not enabled"
+      },
+      {
+        "line": 64083,
+        "text": "2026-12-09T21:25:43.8468103Z           - element is not enabled"
+      },
+      {
+        "line": 64087,
+        "text": "2026-12-09T21:25:43.8470117Z            - element is not enabled"
+      },
+      {
+        "line": 64116,
+        "text": "2026-12-09T21:25:43.8498016Z     Error: locator.click: Test timeout of 30000ms exceeded."
+      },
+      {
+        "line": 64122,
+        "text": "2026-12-09T21:25:43.8501723Z           - element is not enabled"
+      },
+      {
+        "line": 64126,
+        "text": "2026-12-09T21:25:43.8503079Z           - element is not enabled"
+      },
+      {
+        "line": 64130,
+        "text": "2026-12-09T21:25:43.8504415Z            - element is not enabled"
+      },
+      {
+        "line": 64158,
+        "text": "2026-12-09T21:25:43.8515762Z     Error: locator.click: Test timeout of 30000ms exceeded."
+      },
+      {
+        "line": 64164,
+        "text": "2026-12-09T21:25:43.8518577Z           - element is not enabled"
+      },
+      {
+        "line": 64168,
+        "text": "2026-12-09T21:25:43.8519906Z           - element is not enabled"
+      },
+      {
+        "line": 64172,
+        "text": "2026-12-09T21:25:43.8521252Z            - element is not enabled"
+      },
+      {
+        "line": 64502,
+        "text": "2026-12-09T21:25:43.8682735Z   10 failed"
+      }
+    ]
+  }
+]

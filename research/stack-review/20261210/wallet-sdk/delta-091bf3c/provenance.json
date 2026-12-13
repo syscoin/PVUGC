@@ -1,0 +1,106 @@
+{
+  "repo": "syscoin/pali-wallet",
+  "pr": 1653,
+  "prior_reviewed_head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+  "reviewed_head": "091bf3c511d8e87abcf203b63d5ebede55eb5363",
+  "pr_base": "b49bf5b3671ed27ec41b5d88e14ce0f417ad8242",
+  "ahead_by": 1,
+  "delta_files": [
+    ".github/workflows/main.yml",
+    ".github/workflows/mobile-native-qualification.yml",
+    ".github/workflows/mobile.yml"
+  ],
+  "final_observation_utc": "2026-12-10 17:40:00 UTC",
+  "sources": [
+    {
+      "path": ".github/workflows/main.yml",
+      "sha": "dda7338b6499d848a05ddbafb6f8c599dd05df1b",
+      "local_path": "sources/.github/workflows/main.yml",
+      "sha256": "62871ed632a32c14ff452e8e54716bdf9429205fae5178c116c88454b557bcd0",
+      "bytes": 24743,
+      "verified": true
+    },
+    {
+      "path": ".github/workflows/mobile.yml",
+      "sha": "0e3de5214bd1dc5b0d6572909f7034f45de5d185",
+      "local_path": "sources/.github/workflows/mobile.yml",
+      "sha256": "61b87f5321e508d44004b8d9e3619bd9926353268c58f3557273ca2773de86bd",
+      "bytes": 10698,
+      "verified": true
+    },
+    {
+      "path": ".github/workflows/mobile-native-qualification.yml",
+      "sha": "232948aa9c42175b3c95eec5d6d1578df88b9286",
+      "local_path": "sources/.github/workflows/mobile-native-qualification.yml",
+      "sha256": "822fd25803933c0f767a9557d639017bd95545083965bf1273a11992c07fb8f1",
+      "bytes": 23662,
+      "verified": true
+    },
+    {
+      "path": "source/pages/index.ts",
+      "sha": "92aa9efb295081a545d0dd54bb1f92bfd71d0bc4",
+      "local_path": "sources/source/pages/index.ts",
+      "sha256": "1e2d2e402c3ad6dfa9fde2692ca54374a0b33b8db0a9780e2690c07b3f0e4506",
+      "bytes": 336,
+      "verified": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "retrieval.json",
+      "sha256": "b34dcd8a3aaf58a422566f02ce474e43cedfb3774d44ec931b4e41ee1c5b8018",
+      "bytes": 11569
+    },
+    {
+      "path": "final-recheck.json",
+      "sha256": "a30acf5b821479048b7bb95a58054c364235d85ece87eef8df9adaaab3917126",
+      "bytes": 143109
+    },
+    {
+      "path": "verified-workflow-delta.patch",
+      "sha256": "d634b31d0305913f91757000a8759037c86ec30eeecc6830ca6afc08495270d7",
+      "bytes": 1774
+    },
+    {
+      "path": "logs/149357363523.excerpt.txt",
+      "sha256": "95296246d4414b4ee4e44b87b3cfd716a85afc34288ed42b15bfa14279105da9",
+      "bytes": 1173
+    },
+    {
+      "path": "logs/149357363523.log",
+      "sha256": "3784c270bc613cceeba71317c3cb0e263a9df7c18b2fdc36ea12239ef7e5d4ca",
+      "bytes": 66908
+    },
+    {
+      "path": "logs/149358125461.excerpt.txt",
+      "sha256": "6dfc342b4f4792bd320167a59ab315e9d611e69c629c88516e037a564b08859b",
+      "bytes": 867
+    },
+    {
+      "path": "logs/149358125461.log",
+      "sha256": "4fe84ca26abc60fc812719d1b679a8f575abb0a75ed29919b8e40a7b726b6ebf",
+      "bytes": 30456
+    },
+    {
+      "path": "logs/149358142715.excerpt.txt",
+      "sha256": "9b72c29094acfc155f5d414d58f39b6bea1bd9ada4a561321ce9280f511d5f13",
+      "bytes": 2464
+    },
+    {
+      "path": "logs/149358142715.log",
+      "sha256": "e5501c5c525b4473baa488c60ea3495b0d01764ab0d68374df0381265ef286dd",
+      "bytes": 119769
+    },
+    {
+      "path": "logs/149358352354.excerpt.txt",
+      "sha256": "9087b68cb4ec5870c33c2a398536c5a76304037fed970cb7bb4ad37754961111",
+      "bytes": 1760
+    },
+    {
+      "path": "logs/149358352354.log",
+      "sha256": "73163771448105d42f26d1f47e231e2bb0d486e4daf482a3f77f682a1cfb5571",
+      "bytes": 106504
+    }
+  ],
+  "validation_note": "No subject-code rerun; all runtime sources, tests, package pins and WASM are unchanged across the three-workflow-only delta. Prior31-case execution applies to these identical files with original harness qualifications."
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "patch": {
+    "repository": "syscoin/zksync-era",
+    "sourceType": "pull_request_diff",
+    "base": "0be2f6c4e86f2192e3cefafa61bc795e63147e08",
+    "head": "4e4fb042653cda2ad161f612437f12a2b01b4401",
+    "changedFiles": [
+      ".github/workflows/sync-fork.yml"
+    ],
+    "sha256": "37fb928e25c4842fc7383e88dc18ebcdea89d218349f7d0b5138a75e2a9eb8df"
+  },
+  "recommendation": "revise",
+  "workflowLabel": "revise",
+  "impact": {
+    "rating": "moderate",
+    "rationale": "A clean upstream-ahead fork must select fast-forward synchronization."
+  },
+  "regressionLikelihood": {
+    "rating": "high",
+    "rationale": "The main-is-ancestor-of-upstream predicate returns no update; the opposite ancestor predicate selects fast-forward."
+  },
+  "regressionProtection": {
+    "rating": "partial",
+    "rationale": "Equal/divergent graph controls choose expected branches. Isolated ahead/behind controls expose the inversion.",
+    "exactHeadChecksPassed": false
+  },
+  "recoverability": {
+    "rating": "easy",
+    "rationale": "A narrow correction is reviewable before promotion. Changed release artifacts and downstream composition require explicit qualification."
+  },
+  "confidence": {
+    "rating": "high",
+    "rationale": "Immutable source and controls establish this bounded defect; execution and deployment limits are explicit."
+  },
+  "applicability": {
+    "status": "confirmed",
+    "rationale": "Applies to this candidate head; no claim that a public deployment already runs it."
+  },
+  "statusQuoRisk": {
+    "rating": "unknown",
+    "rationale": "The complete deployed baseline was not independently qualified in this candidate review."
+  },
+  "autoMergeExclusions": [
+    "other"
+  ],
+  "affectedRuntimeRoots": [
+    ".github/workflows/sync-fork.yml"
+  ],
+  "materialBoundaries": [
+    {
+      "id": "candidate_invariant",
+      "invariant": "A clean upstream-ahead fork must select fast-forward synchronization.",
+      "runtimeRoot": ".github/workflows/sync-fork.yml",
+      "counterexample": "The main-is-ancestor-of-upstream predicate returns no update; the opposite ancestor predicate selects fast-forward.",
+      "legitimateControl": "Equal/divergent graph controls choose expected branches. Isolated ahead/behind controls expose the inversion.",
+      "result": "contradicted"
+    }
+  ],
+  "validation": [
+    {
+      "name": "Four isolated Git ancestry graph cases",
+      "status": "passed",
+      "protects": "Reproduces workflow decision order; ahead/behind cases contradict intended behavior."
+    },
+    {
+      "name": "Hosted scheduled workflow execution",
+      "status": "unavailable",
+      "protects": "No exact-head check-runs observed; no remote workflow trigger or push performed."
+    }
+  ],
+  "unknowns": [
+    {
+      "summary": "Divergence PR creation has no attempted merge in the workflow and was not executed; correction should cover intended merge/PR behavior.",
+      "decisionCritical": true
+    }
+  ],
+  "evidencePlan": [
+    {
+      "question": "Has the established defect been repaired on the intended composed head?",
+      "action": "Apply the stated narrow repair and run the matching positive/negative controls and relevant exact-head jobs. Preserve current runtime guards.",
+      "outcomes": {
+        "defect persists": "revise",
+        "bounded repair passes but full release qualification is outstanding": "hold_for_evidence"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Airbender #20 current default-tree test full-round expected digest independently matches Python hashlib.blake2s.
+Input: sixteen little-endian u32 words 0..15.
+Output words: 0xc6449764,0xa856e2f9,0x1dd57ef7,0x1f310eb0,0xbd83507a,0xa9b498d6,0x387809a5,0x264a7830
+This validates the expected-value anchor only; no Rust Merkle implementation or proof was executed.

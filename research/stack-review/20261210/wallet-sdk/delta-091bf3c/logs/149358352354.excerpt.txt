@@ -1,0 +1,25 @@
+2026-12-10T17:26:40.8249695Z 
+2026-12-10T17:26:40.8250461Z HEAD is now at e6298dd Merge 091bf3c511d8e87abcf203b63d5ebede55eb5363 into b49bf5b3671ed27ec41b5d88e14ce0f417ad8242
+2026-12-10T17:26:40.8261085Z ##[endgroup]
+2026-12-10T17:26:40.8311961Z [command]/usr/bin/git log -1 --format=%H
+2026-12-10T17:26:40.8338514Z e6298dd69098b12de542bd21e295b2c15b4fd5d2
+2026-12-10T17:28:24.6828183Z   Type '{ sender: string; recipient: string; amount: string; genesis: string; parent: any; rotation: any; feeLimit: string; signatureBytes: number; successor: string; }' is not assignable to type 'Summary'.
+2026-12-10T17:28:24.6829679Z     Property 'signatureBytes' is incompatible with index signature.
+2026-12-10T17:28:24.6830397Z       Type 'number' is not assignable to type 'string'.
+2026-12-10T17:28:24.6830759Z 
+2026-12-10T17:28:24.6831210Z 68         s.review.summary
+2026-12-10T17:28:24.6832227Z 
+2026-12-10T17:28:24.6833405Z source/pages/index.ts:9:15 - error TS2307: Cannot find module './SmartAccount' or its corresponding type declarations.
+2026-12-10T17:28:24.6834279Z 
+2026-12-10T17:28:24.6834626Z 9 export * from './SmartAccount';
+2026-12-10T17:28:24.6835298Z                 ~~~~~~~~~~~~~~~~
+2026-12-10T17:28:24.7372105Z 
+2026-12-10T17:28:24.7372350Z Found 154 errors in 6 files.
+2026-12-10T17:28:24.7372543Z 
+2026-12-10T17:28:24.7372698Z Errors  Files
+2026-12-10T17:28:24.7373232Z      1  source/pages/Settings/PrivateZksysProfile.tsx:68
+2026-12-10T17:28:24.7372543Z 
+2026-12-10T17:28:24.7372698Z Errors  Files
+2026-12-10T17:28:24.7373232Z      1  source/pages/Settings/PrivateZksysProfile.tsx:68
+2026-12-10T17:28:24.7373798Z      1  source/pages/index.ts:9
+2026-12-10T17:28:24.7374461Z    148  source/scripts/Background/controllers/MainController.ts:2834

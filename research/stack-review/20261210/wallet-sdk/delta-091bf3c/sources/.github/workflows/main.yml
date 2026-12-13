@@ -1,0 +1,457 @@
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+concurrency:
+  group: pali-main-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  reviewed-sdk:
+    if: >-
+      github.event_name == 'pull_request' &&
+      (github.head_ref == 'codex/p2mr-sentry-wallet' || github.base_ref == 'codex/p2mr-sentry-wallet' ||
+       (github.event.pull_request.head.repo.full_name == github.repository &&
+        (github.head_ref == 'codex/eip8141-native-wallet' ||
+         github.head_ref == 'codex/eip8141-private-wallet-custody' ||
+         github.head_ref == 'codex/private-frame-exact-retry' ||
+         github.head_ref == 'codex/v33-5757-frame-vector' ||
+         github.head_ref == 'codex/frame-key-slots-replacements' ||
+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||
+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))
+    uses: ./.github/workflows/reviewed-sdk.yml
+    permissions:
+      contents: read
+
+  test:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: yarn test-all
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.12.1'
+          check-latest: true
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: yarn
+      - run: yarn install --frozen-lockfile
+      - name: Verify SHRINCS WASM vectors and isolated native signing bundle
+        run: |
+          node scripts/shrincs-dev/check.mjs scripts/shrincs-dev/private-signer.wasm
+          node scripts/shrincs-dev/frame-opening-cache.test.mjs
+      - run: yarn type-check
+      - run: yarn test-all
+      - name: Validate CI helper admission
+        run: node --test .github/scripts/tests/*.test.cjs
+  recovery-enrollment:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: Pali recovery enrollment interoperability
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.12.1'
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: yarn
+      - run: yarn install --frozen-lockfile
+      - name: Install pinned local EVM toolchain
+        uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf # v1
+        with:
+          version: v1.7.1
+        env:
+          FOUNDRYUP_VERSION: '0.0.9'
+      - name: Check out reviewed recovery backend
+        uses: actions/checkout@v7
+        with:
+          repository: syscoin/sysnode-backend
+          ref: 47aab836f81e74a2ddb019b523b026da2882c07c
+          path: .recovery-backend-fixture
+          persist-credentials: false
+      - name: Install backend fixture dependencies
+        working-directory: .recovery-backend-fixture
+        env:
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: url.https://github.com/.insteadOf
+          GIT_CONFIG_VALUE_0: ssh://git@github.com/
+        run: npm ci
+      - name: Verify actual Pali signing against real local ERC1271
+        env:
+          RECOVERY_BACKEND_ROOT: ${{ github.workspace }}/.recovery-backend-fixture
+          RECOVERY_ENROLLMENT_EVIDENCE_DIR: ${{ runner.temp }}/pali-recovery-enrollment
+        run: yarn test:recovery-enrollment
+      - name: Upload isolated integration evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: recovery-enrollment-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pali-recovery-enrollment/
+          retention-days: 14
+  visual:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: visual regression shard ${{ matrix.shard }}/4
+    runs-on: ubuntu-latest
+    # Isolated runners retain one worker and all required evidence.
+    # The 150-test shards can finish near 30 minutes; retain time for artifact uploads.
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.12.1'
+          check-latest: true
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: yarn
+      - run: yarn install
+      - name: Resolve Playwright browser version
+        id: playwright-version
+        run: echo "version=$(node -p "require('playwright-core/package.json').version")" >> "$GITHUB_OUTPUT"
+      - name: Cache Playwright browsers
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright-version.outputs.version }}
+      - name: Resolve OS package cache key
+        id: apt-cache-key
+        run: |
+          . /etc/os-release
+          echo "platform=${ID}-${VERSION_ID}-$(dpkg --print-architecture)" >> "$GITHUB_OUTPUT"
+          # No restore-keys fallback across week/dependency/image boundaries.
+          echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+          echo "image=${ImageVersion}" >> "$GITHUB_OUTPUT"
+      - name: Prepare sandboxed apt download archive
+        run: |
+          # Restrict permission changes to this cache, never RUNNER_TEMP or its parents.
+          sudo install -d -o "$(id -u)" -g "$(id -g)" -m 0711 /var/cache/pali-playwright-apt
+          sudo install -d -o _apt -g root -m 0700 /var/cache/pali-playwright-apt/partial
+      - name: Restore Playwright OS package downloads
+        id: apt-cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /var/cache/pali-playwright-apt/*.deb
+          key: playwright-apt-v1-${{ steps.apt-cache-key.outputs.platform }}-${{ steps.apt-cache-key.outputs.image }}-${{ steps.playwright-version.outputs.version }}-${{ hashFiles('yarn.lock', 'package.json', '.github/workflows/main.yml', '.github/scripts/verify-playwright-apt-cache.sh', '.github/scripts/configure-playwright-apt-mirror.py') }}-${{ steps.apt-cache-key.outputs.week }}
+      - name: Verify restored archives against fresh apt metadata
+        run: bash .github/scripts/with-playwright-apt-diagnostics.sh bash .github/scripts/verify-playwright-apt-cache.sh
+      - name: Configure temporary apt download archive
+        run: |
+          # Cache only package archives, never apt lists or installed dpkg state.
+          # A separate directory also avoids image hooks cleaning /var/cache/apt/archives.
+          printf 'Dir::Cache::archives "%s";\nAPT::Keep-Downloaded-Packages "true";\nBinary::apt::APT::Keep-Downloaded-Packages "true";\n' \
+            /var/cache/pali-playwright-apt | sudo tee /etc/apt/apt.conf.d/99pali-playwright-cache >/dev/null
+      # Still refreshes signed apt indexes and installs current dependencies on
+      # every runner. Cache hits do not skip package installation or verification.
+      - run: bash .github/scripts/with-playwright-apt-diagnostics.sh npx playwright install --with-deps chromium
+      - name: Remove temporary apt configuration
+        if: always()
+        run: sudo rm -f /etc/apt/apt.conf.d/99pali-playwright-cache
+      - name: Save Playwright OS package downloads
+        # One immutable-cache writer avoids shard races. PR caches remain scoped
+        # to their merge ref; no privileged trigger or shared writable cache.
+        if: success() && matrix.shard == 1 && steps.apt-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /var/cache/pali-playwright-apt/*.deb
+          key: ${{ steps.apt-cache.outputs.cache-primary-key }}
+      - name: Build extension
+        run: yarn build:chrome
+      - name: Verify installed Chromium sandbox helper
+        run: bash .github/scripts/configure-chromium-sandbox.sh
+      - name: Verify fresh and restored native frame custody
+        if: matrix.shard == 1
+        run: node --import ./apps/mobile/scripts/register-shared-test-dependencies.mjs apps/mobile/tests/privateFreshHost.live.ts
+      - name: Verify wallet HTTP identity on the wire
+        if: matrix.shard == 1
+        env:
+          PALI_HTTP_WIRE_REPORT: ${{ github.workspace }}/http-identity-wire.json
+        run: node scripts/test-wallet-http-identity.cjs
+      - name: Enforce production bundle budgets
+        # Check the shipped artifact, not late-emitted build-only metadata.
+        run: |
+          PACKAGE_DIR="$(mktemp -d "${RUNNER_TEMP}/pali-package-budget.XXXXXX")"
+          PACKAGE_VERSION="$(node -p "require('./package.json').version")"
+          unzip -q "build/pali-wallet-production-chrome-${PACKAGE_VERSION}.zip" -d "$PACKAGE_DIR"
+          node scripts/check-bundle-size.js "$PACKAGE_DIR"
+      - name: Require smart-account hydration browser regression discovery
+        run: yarn e2e:visual --list smartAccountHydration.spec.ts
+      - name: Run visual baselines
+        env:
+          PALI_E2E_RUN_ID: pr-visual-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.shard }}
+          PALI_TEST_DAPP_REVISION: ${{ github.sha }}
+          PALI_TEST_DAPP_EXTENSION_PATH: ${{ github.workspace }}/build/chrome
+        # Linux baselines are committed under e2e/visual/__screenshots__/linux/.
+        # A screen without a committed baseline FAILS the job but writes the
+        # generated baseline into the artifact below: download it, commit the
+        # new linux png(s), and re-run. Changed screens fail with a diff.
+        run: yarn e2e:visual --update-snapshots=missing --shard=${{ matrix.shard }}/4 --workers=1
+      - name: Require completed visual journey summaries
+        run: node e2e/scripts/check-summary-completion.cjs "e2e/artifacts/pr-visual-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.shard }}"
+      - name: Upload visual artifacts (diffs + new baselines)
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: visual-artifacts-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.shard }}
+          path: |
+            e2e/visual/__screenshots__/
+            e2e/artifacts/
+            !e2e/artifacts/**/profiles/**
+            http-identity-wire.json
+          retention-days: 14
+  visual-result:
+    name: visual regression suite
+    if: always()
+    needs: visual
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Require every visual shard to succeed
+        run: test '${{ needs.visual.result }}' = 'success'
+  conformance:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: test dapp conformance
+    runs-on: ubuntu-latest
+    # A cold Chromium and wallet build can take eleven minutes before tests start.
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    concurrency:
+      group: test-dapp-conformance-${{ github.event.pull_request.number }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.12.1'
+          check-latest: true
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: yarn
+      - run: yarn install --frozen-lockfile
+      - name: Resolve Playwright browser version
+        id: playwright-version
+        run: echo "version=$(node -p "require('playwright-core/package.json').version")" >> "$GITHUB_OUTPUT"
+      # Reuse the same verified download cache; visual shard 1 is the only writer.
+      - name: Resolve OS package cache key
+        id: apt-cache-key
+        run: |
+          . /etc/os-release
+          echo "platform=${ID}-${VERSION_ID}-$(dpkg --print-architecture)" >> "$GITHUB_OUTPUT"
+          # No restore-keys fallback across week/dependency/image boundaries.
+          echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+          echo "image=${ImageVersion}" >> "$GITHUB_OUTPUT"
+      - name: Prepare sandboxed apt download archive
+        run: |
+          # Restrict permission changes to this cache, never RUNNER_TEMP or its parents.
+          sudo install -d -o "$(id -u)" -g "$(id -g)" -m 0711 /var/cache/pali-playwright-apt
+          sudo install -d -o _apt -g root -m 0700 /var/cache/pali-playwright-apt/partial
+      - name: Restore Playwright OS package downloads
+        id: apt-cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /var/cache/pali-playwright-apt/*.deb
+          key: playwright-apt-v1-${{ steps.apt-cache-key.outputs.platform }}-${{ steps.apt-cache-key.outputs.image }}-${{ steps.playwright-version.outputs.version }}-${{ hashFiles('yarn.lock', 'package.json', '.github/workflows/main.yml', '.github/scripts/verify-playwright-apt-cache.sh', '.github/scripts/configure-playwright-apt-mirror.py') }}-${{ steps.apt-cache-key.outputs.week }}
+      - name: Verify restored archives against fresh apt metadata
+        run: bash .github/scripts/with-playwright-apt-diagnostics.sh bash .github/scripts/verify-playwright-apt-cache.sh
+      - name: Configure temporary apt download archive
+        run: |
+          # Cache only package archives, never apt lists or installed dpkg state.
+          # A separate directory also avoids image hooks cleaning /var/cache/apt/archives.
+          printf 'Dir::Cache::archives "%s";\nAPT::Keep-Downloaded-Packages "true";\nBinary::apt::APT::Keep-Downloaded-Packages "true";\n' \
+            /var/cache/pali-playwright-apt | sudo tee /etc/apt/apt.conf.d/99pali-playwright-cache >/dev/null
+      # Still refreshes signed apt indexes and installs current dependencies on
+      # every runner. Cache hits do not skip package installation or verification.
+      - run: bash .github/scripts/with-playwright-apt-diagnostics.sh npx playwright install --with-deps chromium
+      - name: Remove temporary apt configuration
+        if: always()
+        run: sudo rm -f /etc/apt/apt.conf.d/99pali-playwright-cache
+      - name: Verify installed Chromium sandbox helper
+        run: bash .github/scripts/configure-chromium-sandbox.sh
+      - name: Install local conformance chain fixture
+        uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf # v1
+        with:
+          version: v1.7.1
+        env:
+          FOUNDRYUP_VERSION: '0.0.9'
+      - name: Check out pinned Sentry backend for complete signing handoff
+        uses: actions/checkout@v7
+        with:
+          repository: syscoin/sysnode-backend
+          ref: 309d3f4d1a6ed4f64c250c4541f6dd6f780aeaad
+          path: .sentry-backend-fixture
+          persist-credentials: false
+      - name: Check out the SDK locked by the Sentry backend fixture
+        if: needs.reviewed-sdk.result == 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: sidhujag/sysweb3
+          ref: 8ed8caf7aff87a06f026fc7eb030016ae6c02bf6
+          path: .sentry-backend-sdk
+          persist-credentials: false
+      - name: Build the fixture's locked Sentry package
+        if: needs.reviewed-sdk.result == 'success'
+        working-directory: .sentry-backend-sdk/packages/sysweb3-sentry
+        run: |
+          mkdir -p "$RUNNER_TEMP/backend-sdk"
+          npm ci --ignore-scripts
+          npm run build
+          npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP/backend-sdk"
+      - name: Verify the reviewed Sentry package for the backend fixture
+        if: needs.reviewed-sdk.result == 'success'
+        working-directory: .sentry-backend-fixture
+        run: node scripts/cache-reviewed-sentry-sdk.cjs "$RUNNER_TEMP/backend-sdk"
+      - name: Install Sentry adapter fixture dependencies
+        working-directory: .sentry-backend-fixture
+        env:
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: url.https://github.com/.insteadOf
+          GIT_CONFIG_VALUE_0: ssh://git@github.com/
+        # Only the pure adapter runs; native SQLite and service lifecycle scripts are not used.
+        run: npm ci --omit=dev --ignore-scripts
+      - name: Build extension
+        run: yarn build:chrome
+      - name: Check isolated approval layout hit targets
+        run: yarn jest --runInBand --coverage=false --runTestsByPath e2e/layout/switchChainLayout.spec.tsx --testPathIgnorePatterns /node_modules/
+      - name: Prepare immutable legacy upgrade artifacts
+        id: upgrade_artifacts
+        run: |
+          STORE_CRX="${RUNNER_TEMP}/pali-store-4.0.0.crx"
+          LEGACY_ZIP="${RUNNER_TEMP}/pali-store-4.0.0.zip"
+          EVIDENCE_DIR="${GITHUB_WORKSPACE}/e2e/artifacts/pr-conformance-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "${EVIDENCE_DIR}"
+          curl --fail --location --retry 2 --output "${STORE_CRX}" \
+            'https://github.com/syscoin/pali-wallet/releases/download/v4.0.102/pali-wallet-store-upgrade-baseline-4.0.0.crx'
+          node e2e/scripts/prepare-store-upgrade-artifact.cjs \
+            "${STORE_CRX}" "${LEGACY_ZIP}" \
+            4f051937f8efec9a1f5bc4fa046a3c8f5c1cb1958021838ed967876328fee734 \
+            mgffkfbidihjpoaomajlbgchddlicgpn \
+            > "${EVIDENCE_DIR}/store-crx-provenance.json"
+          CURRENT_VERSION="$(node -p 'require("./package.json").version')"
+          CURRENT_ZIP="${GITHUB_WORKSPACE}/build/pali-wallet-production-chrome-${CURRENT_VERSION}.zip"
+          test -f "${CURRENT_ZIP}"
+          CURRENT_SHA256="$(sha256sum "${CURRENT_ZIP}" | cut -d ' ' -f 1)"
+          echo "current_zip=${CURRENT_ZIP}" >> "$GITHUB_OUTPUT"
+          echo "current_sha256=${CURRENT_SHA256}" >> "$GITHUB_OUTPUT"
+      - name: Verify hardware import and cancellation in the real extension worker
+        timeout-minutes: 4
+        env:
+          PALI_TEST_DAPP_EXTENSION_PATH: ${{ github.workspace }}/build/chrome
+        run: |
+          export PALI_TEST_SOURCE_REVISION="$(git rev-parse HEAD)"
+          export PALI_TEST_SOURCE_DIFF_SHA256="$(git diff --binary HEAD | sha256sum | cut -d ' ' -f 1)"
+          export PALI_TEST_BUILD_MANIFEST="${RUNNER_TEMP}/pali-trezor-build-manifest.json"
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const { createHash } = require('node:crypto');
+          const root = process.env.PALI_TEST_DAPP_EXTENSION_PATH;
+          const files = {};
+          function visit(relative = '') {
+            for (const name of fs.readdirSync(path.join(root, relative)).sort()) {
+              const entry = path.posix.join(relative, name);
+              const full = path.join(root, entry);
+              const stat = fs.lstatSync(full);
+              if (stat.isDirectory()) visit(entry);
+              else if (stat.isFile()) files[entry] = createHash('sha256').update(fs.readFileSync(full)).digest('hex');
+              else throw Error('Unexpected build entry');
+            }
+          }
+          visit();
+          fs.writeFileSync(process.env.PALI_TEST_BUILD_MANIFEST, JSON.stringify({
+            sourceRevision: process.env.PALI_TEST_SOURCE_REVISION,
+            sourceDiffSha256: process.env.PALI_TEST_SOURCE_DIFF_SHA256,
+            files,
+          }));
+          NODE
+          export PALI_TEST_BUILD_MANIFEST_SHA256="$(sha256sum "${PALI_TEST_BUILD_MANIFEST}" | cut -d ' ' -f 1)"
+          EVIDENCE_DIR="${GITHUB_WORKSPACE}/e2e/artifacts/pr-conformance-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          node tests/integration/trezorConnect10/run.cjs > "${EVIDENCE_DIR}/trezor-connect10.json"
+          node tests/integration/ledgerHost/run.cjs > "${EVIDENCE_DIR}/ledger-host.json"
+      - name: Run isolated test dapp conformance
+        env:
+          PALI_E2E_RUN_ID: pr-conformance-${{ github.run_id }}-${{ github.run_attempt }}
+          PALI_TEST_DAPP_REVISION: ${{ github.sha }}
+          PALI_TEST_DAPP_EXTENSION_PATH: ${{ github.workspace }}/build/chrome
+          SENTRY_BACKEND_ROOT: ${{ github.workspace }}/.sentry-backend-fixture
+          PALI_QA_STRESS_MODE: quick
+          PALI_LEGACY_EXTENSION_VERSION: 4.0.0
+          PALI_LEGACY_EXTENSION_ZIP: ${{ runner.temp }}/pali-store-4.0.0.zip
+          PALI_LEGACY_EXTENSION_SHA256: d2330273ec05a73f655e870c442b3be587e74fd5600d0028ed32df879e925253
+          PALI_CURRENT_EXTENSION_ZIP: ${{ steps.upgrade_artifacts.outputs.current_zip }}
+          PALI_CURRENT_EXTENSION_SHA256: ${{ steps.upgrade_artifacts.outputs.current_sha256 }}
+        run: yarn e2e:harness test-dapp-conformance.journey.spec.ts provider-edge-cases.journey.spec.ts expanded-dapp-approval.journey.spec.ts provider-property-toggle.journey.spec.ts utxo-psbt.journey.spec.ts utxo-activity-replacement.journey.spec.ts native-send-preview.journey.spec.ts pending-native-max.journey.spec.ts delayed-indexer-native-max.journey.spec.ts offline-utxo-history.journey.spec.ts offline-spt-exact-history.journey.spec.ts offline-evm-exact-history.journey.spec.ts native-history-account-switch.journey.spec.ts spt-send-preview.journey.spec.ts spt-asset-matrix.journey.spec.ts sentry-operator.journey.spec.ts sentry-management-fees.journey.spec.ts sentry-wallet-authority.journey.spec.ts sentry-batch-import.journey.spec.ts sentry-governance-vote.journey.spec.ts offline-wallet-lifecycle.journey.spec.ts offline-cold-restart.journey.spec.ts offline-vault-isolation.journey.spec.ts offline-sustained-wallet-stress.journey.spec.ts offline-legacy-upgrade.journey.spec.ts smart-account-dapp-switch.journey.spec.ts
+      - name: Check RPC request budget and transfer receipts
+        env:
+          PALI_E2E_RUN_ID: rpc-budget-${{ github.run_id }}-${{ github.run_attempt }}
+          PALI_TEST_DAPP_REVISION: ${{ github.sha }}
+          PALI_TEST_DAPP_EXTENSION_PATH: ${{ github.workspace }}/build/chrome
+          PALI_RPC_EXTENDED: '1'
+          PALI_RPC_ERC1155: '1'
+          PALI_RPC_CANCELLATION: '1'
+        run: yarn e2e:harness rpc-request-budget.journey.spec.ts
+      - name: Check RPC fallback budget and transfer receipts
+        env:
+          PALI_E2E_RUN_ID: rpc-fallback-${{ github.run_id }}-${{ github.run_attempt }}
+          PALI_TEST_DAPP_REVISION: ${{ github.sha }}
+          PALI_TEST_DAPP_EXTENSION_PATH: ${{ github.workspace }}/build/chrome
+          PALI_RPC_EXTENDED: '1'
+          PALI_RPC_ERC1155: '1'
+          PALI_RPC_NO_MULTICALL: '1'
+          PALI_RPC_REJECT_BATCH: '1'
+        run: yarn e2e:harness rpc-request-budget.journey.spec.ts
+      - name: Check gas-tank and deployment-prefund request budgets
+        env:
+          PALI_TEST_DAPP_EXTENSION_PATH: ${{ github.workspace }}/build/chrome
+          PALI_TEST_DAPP_REVISION: ${{ github.sha }}
+        run: |
+          PALI_E2E_RUN_ID=rpc-gas-tank-${{ github.run_id }}-${{ github.run_attempt }} PALI_RPC_GAS_TANK=1 yarn e2e:harness rpc-request-budget.journey.spec.ts
+          PALI_E2E_RUN_ID=rpc-prefund-${{ github.run_id }}-${{ github.run_attempt }} PALI_RPC_PREFUND=1 yarn e2e:harness rpc-request-budget.journey.spec.ts
+      - name: Upload conformance evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: conformance-artifacts-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            e2e/artifacts/
+            !e2e/artifacts/**/profiles/**
+          retention-days: 14
+  secrets:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: Create env file with gh secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26.12.1'
+          check-latest: true
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: yarn
+      - run: yarn install
+      - run: |
+          touch .env
+          echo REACT_APP_SEED_LAW_COOK=${{ secrets.SEED_LAW_COOK }} >> .env
+          echo REACT_APP_SEED_PEACE_GLOBE=${{ secrets.SEED_PEACE_GLOBE }} >> .env
+          echo REACT_APP_SEED_SWALLOW_HEALTH=${{ secrets.SEED_SWALLOW_HEALTH }} >> .env

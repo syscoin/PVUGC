@@ -1,0 +1,30 @@
+[
+  {
+    "id": "W1",
+    "priority": "P2",
+    "impact": "medium",
+    "confidence": "high",
+    "recommendation": "revise",
+    "pr": "syscoin/pali-wallet#1653",
+    "head": "22ffaf4880767484026ab55ca3bb4492e04cbec8",
+    "summary": "New Frame branch omits reviewed-SDK workflow admission, causing unpublished registry404s and preventing dependency-resolved qualification",
+    "logs": [
+      149332672994,
+      149332672948
+    ],
+    "control": "Parent1647 SDK admitted/succeeded"
+  },
+  {
+    "id": "W2",
+    "priority": "P3",
+    "impact": "low",
+    "confidence": "high",
+    "recommendation": "revise",
+    "pr": "syscoin/pali-wallet#1652",
+    "head": "59b5a8bce2ac9dafbce08602b59b1bedcb510648",
+    "summary": "Introduced MainController standalone-key rejection string fails Prettier required lint gate",
+    "logs": [
+      149198352977
+    ]
+  }
+]

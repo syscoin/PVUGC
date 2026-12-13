@@ -1,0 +1,464 @@
+name: Mobile native qualification
+
+on:
+  workflow_dispatch:
+    inputs:
+      full_slh:
+        description: Run the full native SLH public-fixture setup, signing and Android cold restart (1800s per phase)
+        type: boolean
+        default: false
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - 'scripts/apply-walletconnect-terminal.cjs'
+      - 'scripts/walletconnect-request-isolation.patch'
+      - 'scripts/walletconnect-terminal.json'
+      - 'apps/mobile/src/**'
+      - 'apps/mobile/modules/**'
+      - 'apps/mobile/qualification/**'
+      - 'apps/mobile/tests/crypto-vectors.json'
+      - 'apps/mobile/index.ts'
+      - 'apps/mobile/package*.json'
+      - '.github/scripts/cache-reviewed-native-sdk.cjs'
+      - '.github/actions/install-reviewed-sdk/action.yml'
+      - '.github/workflows/reviewed-sdk.yml'
+      - 'apps/mobile/app.json'
+      - 'apps/mobile/app.config.cjs'
+      - 'apps/mobile/babel.config.cjs'
+      - 'apps/mobile/metro.config.js'
+      - 'apps/mobile/tsconfig.json'
+      - 'apps/mobile/plugins/**'
+      - 'apps/mobile/scripts/configure-native-qualification.cjs'
+      - 'scripts/build-number.cjs'
+      - 'apps/mobile/scripts/run-native-build.cjs'
+      - 'apps/mobile/scripts/qualification-sdk.cjs'
+      - 'apps/mobile/scripts/qualificationSdkIdentity.ts'
+      - 'apps/mobile/scripts/register-shared-test-dependencies.mjs'
+      - 'apps/mobile/vendor/*.tgz'
+      - 'package.json'
+      - 'yarn.lock'
+      - 'source/shared/**'
+      - 'source/scripts/sentryCrypto/**'
+      - 'scripts/build-native-sentry-crypto.cjs'
+      - 'source/wallet/**'
+      - 'source/utils/sentry/**'
+      - 'source/assets/locales/**'
+      - 'source/constants/trustedApps.json'
+      - 'source/types/network.ts'
+      - 'source/types/security.ts'
+      - 'source/types/utxoTransaction.ts'
+      - 'source/utils/accountCompatibility.ts'
+      - 'source/utils/asyncMutex.ts'
+      - 'source/utils/cleanErrorStack.ts'
+      - 'source/utils/dappApprovalLifetime.ts'
+      - 'source/utils/dappOrigin.ts'
+      - 'source/utils/defaultNetworks.ts'
+      - 'source/utils/ethersV6Compat.ts'
+      - 'source/utils/smartAccount/**'
+      - 'source/utils/evmNonce.ts'
+      - 'source/utils/evmReplacement.ts'
+      - 'source/utils/evmTransactionContext.ts'
+      - 'source/utils/nativeBalance.ts'
+      - 'source/utils/nftTokenId.ts'
+      - 'source/utils/personalSignReview.ts'
+      - 'source/utils/passkey/**'
+      - 'source/utils/requestPayloadBudget.ts'
+      - 'source/utils/security/blacklistService.ts'
+      - 'source/utils/psbtWorkBudget.ts'
+      - 'source/utils/slhDsa/**'
+      - 'source/utils/syscoinAssetAmount.ts'
+      - 'source/utils/syscoinPsbtValues.ts'
+      - 'source/utils/utxoAcknowledgedInputs.ts'
+      - 'source/utils/tokenDiscovery.ts'
+      - 'source/utils/typedDataWorkBudget.ts'
+      - 'source/utils/typedOrderReview.ts'
+      - 'source/utils/watchOnlyIdentifier.ts'
+      - 'source/assets/all_assets/favicon-128.png'
+      - '.nvmrc'
+      - '.github/workflows/mobile-native-qualification.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mobile-native-qualification-${{ github.ref }}${{ inputs.full_slh && '-full-slh' || '' }}
+  cancel-in-progress: true
+
+env:
+  EXPO_NO_TELEMETRY: '1'
+  EXPO_NO_DOTENV: '1'
+  PALI_NATIVE_QUALIFICATION: '1'
+  PALI_NATIVE_HTTP_QUALIFICATION: ${{ inputs.full_slh && '0' || '1' }}
+  PALI_NATIVE_FULL_SLH_QUALIFICATION: ${{ inputs.full_slh && '1' || '0' }}
+
+jobs:
+  reviewed-sdk:
+    if: >-
+      github.event_name == 'pull_request' &&
+      (github.head_ref == 'codex/p2mr-sentry-wallet' || github.base_ref == 'codex/p2mr-sentry-wallet' ||
+       (github.event.pull_request.head.repo.full_name == github.repository &&
+        (github.head_ref == 'codex/eip8141-native-wallet' ||
+         github.head_ref == 'codex/eip8141-private-wallet-custody' ||
+         github.head_ref == 'codex/private-frame-exact-retry' ||
+         github.head_ref == 'codex/v33-5757-frame-vector' ||
+         github.head_ref == 'codex/frame-key-slots-replacements' ||
+         github.head_ref == 'codex/shrincs-wasm-prefix-cache' ||
+         github.head_ref == 'codex/v33-frame-account-cleanup-review')))
+    uses: ./.github/workflows/reviewed-sdk.yml
+    permissions:
+      contents: read
+
+  ios-build:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: Build iOS qualification app
+    outputs:
+      app_digest: ${{ steps.bundle.outputs.sha256 }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
+    runs-on: macos-26
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: apps/mobile
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+      PALI_IOS_SIMULATOR_RUNTIME: com.apple.CoreSimulator.SimRuntime.iOS-26-5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: both
+      - run: npm ci --ignore-scripts
+      - run: npm run postinstall
+      - run: node scripts/qualification-sdk.cjs
+      - name: Package pinned Sentry signing worker
+        working-directory: .
+        run: |
+          yarn install --frozen-lockfile --ignore-scripts
+          node scripts/build-native-sentry-crypto.cjs
+      - run: node --import ./scripts/register-shared-test-dependencies.mjs --test qualification/*.test.cjs
+      - run: xcodebuild -version
+      - name: Verify native SLH scheduler ordering and retirement
+        run: python3 modules/pali-wallet-crypto/tests/run-slh-swift-scheduler.py
+      - run: node scripts/configure-native-qualification.cjs
+      - run: npx --no-install expo prebuild --platform ios --no-install
+      - run: pod install --project-directory=ios
+      - name: Verify native SLH SHA256 compression conformance
+        env:
+          PALI_SLH_FULL_EQUIVALENCE: ${{ inputs.full_slh && '1' || '0' }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pali-native-ios/slh-sha256"
+          export TMPDIR="$RUNNER_TEMP/pali-native-ios/slh-sha256"
+          export PALI_SLH_OPENSSL_ROOT="$PWD/node_modules/react-native-quick-crypto/ios/openssl"
+          sh modules/pali-wallet-crypto/tests/run-slh-sha256-conformance.sh 2>&1 | tee "$RUNNER_TEMP/pali-native-ios/slh-sha256/conformance.log"
+          if [ "$PALI_SLH_FULL_EQUIVALENCE" = 1 ]; then
+            python3 modules/pali-wallet-crypto/tests/run-slh-fors-concurrency.py 2>&1 | tee "$RUNNER_TEMP/pali-native-ios/slh-sha256/fors-concurrency.log"
+          fi
+      - name: Build real iOS simulator binary
+        env:
+          SOURCEMAP_FILE: ${{ runner.temp }}/pali-native-ios/ios-main.jsbundle.map
+        run: |
+          mkdir -p "$RUNNER_TEMP/pali-native-ios"
+          node qualification/ios-resource-sampler.cjs "$RUNNER_TEMP/pali-native-ios/resources-before-build.jsonl" --once || true
+          xcodebuild -workspace ios/PaliQualification.xcworkspace \
+            -scheme PaliQualification -configuration Release -sdk iphonesimulator \
+            -derivedDataPath "$RUNNER_TEMP/pali-native-ios-build" \
+            ARCHS="$(uname -m)" ONLY_ACTIVE_ARCH=YES -jobs 2 CODE_SIGNING_ALLOWED=NO build
+          node qualification/source-map-evidence.cjs preserve ios \
+            "$RUNNER_TEMP/pali-native-ios-build/Build/Products/Release-iphonesimulator/PaliQualification.app/main.jsbundle" \
+            "$SOURCEMAP_FILE" "$RUNNER_TEMP/pali-native-ios"
+      - name: Preserve the exact qualification app and build evidence
+        id: bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          tar -cf "$RUNNER_TEMP/ios-qualification.tar" \
+            -C "$RUNNER_TEMP/pali-native-ios-build/Build/Products/Release-iphonesimulator" PaliQualification.app \
+            -C "$RUNNER_TEMP" pali-native-ios
+          digest=$(shasum -a 256 "$RUNNER_TEMP/ios-qualification.tar" | cut -d ' ' -f 1)
+          echo "sha256=$digest" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        id: upload
+        with:
+          name: ios-qualification-app-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/ios-qualification.tar
+          if-no-files-found: error
+          retention-days: 3
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: failure()
+        with:
+          name: ios-qualification-build-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pali-native-ios/
+          if-no-files-found: warn
+          retention-days: 14
+
+  ios:
+    needs: [reviewed-sdk, ios-build]
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: ${{ inputs.full_slh && 'iOS full SLH fixture protected-storage refusal (no durability claim)' || 'iOS Simulator HTTP, crypto and protected-storage refusal' }}
+    runs-on: macos-26
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: apps/mobile
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+      PALI_IOS_SIMULATOR_RUNTIME: com.apple.CoreSimulator.SimRuntime.iOS-26-5
+    steps:
+      - name: Require a successful iOS build
+        if: needs.ios-build.result != 'success'
+        working-directory: ${{ runner.temp }}
+        shell: bash
+        run: |
+          echo 'The iOS qualification app did not build successfully.' >&2
+          exit 1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Boot the disposable import simulator
+        if: ${{ !inputs.full_slh }}
+        id: import_simulator
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          set -euo pipefail
+          device=$(xcrun simctl create "PaliQualification-import-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            com.apple.CoreSimulator.SimDeviceType.iPhone-17 "$PALI_IOS_SIMULATOR_RUNTIME")
+          [[ "$device" =~ ^[[:xdigit:]]{8}(-[[:xdigit:]]{4}){3}-[[:xdigit:]]{12}$ ]] || exit 1
+          echo "device=$device" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$device"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run postinstall
+      - run: node scripts/qualification-sdk.cjs
+      - run: node scripts/configure-native-qualification.cjs
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          artifact-ids: ${{ needs.ios-build.outputs.artifact_id }}
+          path: ${{ runner.temp }}/ios-qualification-download
+          merge-multiple: true
+      - name: Verify and restore the built qualification app
+        shell: bash
+        working-directory: ${{ runner.temp }}/ios-qualification-download
+        env:
+          EXPECTED_APP_DIGEST: ${{ needs.ios-build.outputs.app_digest }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_APP_DIGEST" =~ ^[0-9a-f]{64}$ ]]
+          printf '%s  ios-qualification.tar\n' "$EXPECTED_APP_DIGEST" | shasum -a 256 -c -
+          tar -xf ios-qualification.tar -C "$RUNNER_TEMP"
+      - name: Verify native HTTP, crypto and expected protected-storage refusal
+        env:
+          QUALIFICATION_ARTIFACTS: ${{ runner.temp }}/pali-native-ios
+          PALI_CI_IMPORT_DEVICE: ${{ steps.import_simulator.outputs.device }}
+          PALI_RUNNER_ENVIRONMENT: ${{ runner.environment }}
+        run: |
+          if [ "$PALI_NATIVE_FULL_SLH_QUALIFICATION" = 0 ] && [ -z "$PALI_CI_IMPORT_DEVICE" ]; then
+            echo 'Missing disposable import simulator' >&2
+            exit 1
+          fi
+          node qualification/ios-resource-sampler.cjs "$QUALIFICATION_ARTIFACTS/ios-resources.jsonl" &
+          resource_sampler=$!
+          trap 'kill "$resource_sampler" 2>/dev/null || true; wait "$resource_sampler" 2>/dev/null || true' EXIT
+          node --import ./scripts/register-shared-test-dependencies.mjs qualification/run-native.cjs ios \
+            "$RUNNER_TEMP/PaliQualification.app" \
+            --ios-simulator-contract
+      - name: Remove the disposable import simulator
+        if: ${{ always() && steps.import_simulator.outputs.device != '' }}
+        env:
+          DEVICE: ${{ steps.import_simulator.outputs.device }}
+        run: |
+          xcrun simctl shutdown "$DEVICE" || true
+          xcrun simctl delete "$DEVICE"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: native-ios-simulator-limited-${{ github.run_id }}-${{ github.run_attempt }}${{ inputs.full_slh && '-full-slh-refusal' || '' }}
+          path: ${{ runner.temp }}/pali-native-ios/
+          if-no-files-found: warn
+          retention-days: 14
+
+  android:
+    needs: reviewed-sdk
+    if: ${{ !cancelled() && (needs.reviewed-sdk.result == 'success' || needs.reviewed-sdk.result == 'skipped') }}
+    name: ${{ inputs.full_slh && 'Android full native SLH execution and cold restart' || 'Android native custody and cold restart' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: apps/mobile
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up verified Android command-line tools
+        shell: bash
+        run: |
+          PALI_SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          PALI_TOOLS_ARCHIVE="$RUNNER_TEMP/pali-command-line-tools.zip"
+          PALI_TOOLS_STAGE="$RUNNER_TEMP/pali-command-line-tools"
+          curl --fail --location --retry 3 --retry-all-errors --connect-timeout 15 \
+            https://dl.google.com/android/repository/commandlinetools-linux-15859902_latest.zip \
+            --output "$PALI_TOOLS_ARCHIVE"
+          echo "4e4c464f145a7512b57d088ac6c278c03c9eea610886b35a5e0804e74eedf583  $PALI_TOOLS_ARCHIVE" | sha256sum --check --strict
+          mkdir -p "$PALI_TOOLS_STAGE" "$PALI_SDK_ROOT/cmdline-tools"
+          unzip -q "$PALI_TOOLS_ARCHIVE" -d "$PALI_TOOLS_STAGE"
+          mv "$PALI_TOOLS_STAGE/cmdline-tools" "$PALI_SDK_ROOT/cmdline-tools/pali-15859902"
+          rm -f -- "$PALI_TOOLS_ARCHIVE"
+          echo "ANDROID_HOME=$PALI_SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$PALI_SDK_ROOT" >> "$GITHUB_ENV"
+          echo "$PALI_SDK_ROOT/cmdline-tools/pali-15859902/bin" >> "$GITHUB_PATH"
+          echo "$PALI_SDK_ROOT/platform-tools" >> "$GITHUB_PATH"
+          echo "$PALI_SDK_ROOT/emulator" >> "$GITHUB_PATH"
+      - uses: ./.github/actions/install-reviewed-sdk
+        if: needs.reviewed-sdk.result == 'success'
+        with:
+          manager: both
+      - run: npm ci --ignore-scripts
+      - run: npm run postinstall
+      - run: node scripts/qualification-sdk.cjs
+      - name: Package pinned Sentry signing worker
+        working-directory: .
+        run: |
+          yarn install --frozen-lockfile --ignore-scripts
+          node scripts/build-native-sentry-crypto.cjs
+      - run: node --import ./scripts/register-shared-test-dependencies.mjs --test qualification/*.test.cjs
+      - name: Install pinned native toolchain
+        run: sdkmanager 'ndk;27.1.12297006' 'platforms;android-37.0' 'build-tools;37.0.0'
+      - run: node scripts/configure-native-qualification.cjs
+      - run: npx --no-install expo prebuild --platform android --no-install
+      - name: Configure Gradle distribution download timeout
+        run: node qualification/gradle-wrapper-download.cjs
+      - name: Run Android JVM SLH and WebSocket ownership checks
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pali-native-android"
+          (cd android && ./gradlew :pali-wallet-crypto:testDebugUnitTest \
+            --tests expo.modules.paliwalletcrypto.PaliSlhLeafOperationTest \
+            --no-daemon --max-workers 2 -PreactNativeArchitectures=arm64-v8a,x86_64) \
+            2>&1 | tee "$RUNNER_TEMP/pali-native-android/slh-leaf-ownership.log"
+          (cd android && ./gradlew :pali-walletconnect-socket:testDebugUnitTest \
+            --tests org.syscoin.pali.websocket.SocketRegistryTest \
+            --no-daemon --max-workers 2 -PreactNativeArchitectures=arm64-v8a,x86_64) \
+            2>&1 | tee "$RUNNER_TEMP/pali-native-android/websocket-ownership.log"
+      - name: Verify native SLH queue and resource retirement
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pali-native-android"
+          export KOTLIN_COMPILER_LIB="$(python3 - <<'PYTHON'
+          import os
+          from pathlib import Path
+          root = Path(os.environ.get('GRADLE_USER_HOME', str(Path.home() / '.gradle')))
+          matches = [p for p in root.glob('wrapper/dists/gradle-9.4.1-bin/*/gradle-9.4.1/lib') if (p / 'kotlin-compiler-embeddable-2.3.0.jar').is_file()]
+          if len(matches) != 1:
+              raise SystemExit('Pinned Gradle Kotlin compiler was not found uniquely')
+          print(matches[0])
+          PYTHON
+          )"
+          python3 modules/pali-wallet-crypto/tests/run-slh-native-resources.py 2>&1 | tee "$RUNNER_TEMP/pali-native-android/slh-queue-ownership.log"
+      - name: Build real Android binary
+        run: |
+          (cd android && ./gradlew :app:assembleRelease --no-daemon --max-workers 2 -PreactNativeArchitectures=arm64-v8a,x86_64)
+          node qualification/source-map-evidence.cjs preserve android \
+            android/app/build/generated/assets/react/release/index.android.bundle \
+            android/app/build/generated/sourcemaps/react/release/index.android.bundle.map \
+            "$RUNNER_TEMP/pali-native-android"
+          # The emulator only needs the completed APK, platform tools and build tools.
+          # Discard build-only files on this fresh hosted runner before installing the image.
+          test -s android/app/build/outputs/apk/release/app-release.apk
+          rm -rf -- android/app/build/intermediates android/app/.cxx "$HOME/.gradle/caches"
+          sdkmanager --uninstall 'ndk;27.1.12297006'
+      - name: Start isolated API 35 emulator
+        timeout-minutes: 15
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pali-native-android"
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/pali-android-avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          trap 'status=$?; if [ -f "$RUNNER_TEMP/pali-emulator.log" ]; then cp "$RUNNER_TEMP/pali-emulator.log" "$RUNNER_TEMP/pali-native-android/emulator.log"; if [ "$status" -ne 0 ]; then tail -100 "$RUNNER_TEMP/pali-emulator.log"; fi; fi; exit "$status"' EXIT
+          sudo chmod a+rw /dev/kvm
+          sdkmanager 'platform-tools' 'emulator' 'system-images;android-35;google_apis;x86_64'
+          echo no | avdmanager create avd --name PaliQualification --path "$ANDROID_AVD_HOME/PaliQualification.avd" --package 'system-images;android-35;google_apis;x86_64' --force 2>&1 | tee "$RUNNER_TEMP/pali-native-android/avd-create.log"
+          {
+            printf 'ANDROID_AVD_HOME=%s\n' "$ANDROID_AVD_HOME"
+            printf 'ANDROID_USER_HOME=%s\n' "${ANDROID_USER_HOME:-unset}"
+            printf 'ANDROID_EMULATOR_HOME=%s\n' "${ANDROID_EMULATOR_HOME:-unset}"
+            printf 'ANDROID_SDK_HOME=%s\n' "${ANDROID_SDK_HOME:-unset}"
+            avdmanager list avd
+            find "$ANDROID_AVD_HOME" -maxdepth 2 -type f -name '*.ini' -print
+          } > "$RUNNER_TEMP/pali-native-android/avd-inventory.log" 2>&1
+          "$ANDROID_HOME/emulator/emulator" -list-avds > "$RUNNER_TEMP/pali-native-android/emulator-avds.log" 2>&1
+          test -f "$ANDROID_AVD_HOME/PaliQualification.ini"
+          grep -Fxq PaliQualification "$RUNNER_TEMP/pali-native-android/emulator-avds.log"
+          # Match the emulator's first-boot minimum for API 35, without its larger device default.
+          PALI_AVD_CONFIG="$ANDROID_AVD_HOME/PaliQualification.avd/config.ini"
+          sed '/^disk\.dataPartition\.size=/d' "$PALI_AVD_CONFIG" > "$PALI_AVD_CONFIG.new"
+          printf 'disk.dataPartition.size=6G\n' >> "$PALI_AVD_CONFIG.new"
+          mv "$PALI_AVD_CONFIG.new" "$PALI_AVD_CONFIG"
+          df -h "$ANDROID_AVD_HOME" | tee "$RUNNER_TEMP/pali-native-android/emulator-disk.log"
+          "$ANDROID_HOME/emulator/emulator" -avd PaliQualification -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader > "$RUNNER_TEMP/pali-emulator.log" 2>&1 &
+          PALI_EMULATOR_PID=$!
+          for attempt in $(seq 1 60); do
+            if ! kill -0 "$PALI_EMULATOR_PID" 2>/dev/null; then exit 1; fi
+            PALI_BOOT_STATE=$(timeout 5s adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            if [ "$PALI_BOOT_STATE" = '1' ]; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - name: Exercise native bridge and two-process persistence
+        env:
+          QUALIFICATION_ARTIFACTS: ${{ runner.temp }}/pali-native-android
+        run: node --import ./scripts/register-shared-test-dependencies.mjs qualification/run-native.cjs android android/app/build/outputs/apk/release/app-release.apk
+      - name: Exercise isolated Android watch notice permission and delivery
+        timeout-minutes: 8
+        shell: bash
+        run: |
+          set -euo pipefail
+          fixture=qualification/watch-notice-android
+          output="$RUNNER_TEMP/pali-watch-notice-apk"
+          evidence="$RUNNER_TEMP/pali-native-android/watch-notice"
+          mkdir -p "$evidence"
+          emulator_serial=$("$ANDROID_HOME/platform-tools/adb" -H 127.0.0.1 -P 5037 devices | awk '
+            $1 ~ /^emulator-[0-9]+$/ && $2 == "device" { serial = $1; count++ }
+            END { if (count != 1) exit 1; print serial }')
+          bash "$fixture/build.sh" "$GITHUB_WORKSPACE" "$output" 2>&1 | tee "$evidence/build.log"
+          cp "$output"/{transport-source.txt,apk.sha256,apk-signature.txt,apk-badging.txt} "$evidence/"
+          python3 "$fixture/run-emulator.py" --serial "$emulator_serial" --avd PaliQualification \
+            "$output/watch-notice-probe.apk" "$evidence/runtime" 2>&1 | tee "$evidence/test.log"
+      - name: Stop isolated emulator
+        if: always()
+        run: adb emu kill || true
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: native-android-${{ github.run_id }}-${{ github.run_attempt }}${{ inputs.full_slh && '-full-slh' || '' }}
+          path: ${{ runner.temp }}/pali-native-android/
+          if-no-files-found: warn
+          retention-days: 14
