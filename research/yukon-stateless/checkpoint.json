@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:58:23Z",
-  "run_id": "20261213T0458Z-r101-conditioned-transfer-6f23",
+  "updated_at": "2026-12-13T06:08:30Z",
+  "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "0052819b84d307c3c374dbc3332f59abe6c22b50",
+  "source_base_commit": "b756b4ae75784a38f3443ce2d035189a3391d49b",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -87,31 +87,30 @@
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
     "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
     "latest_open_entry_scan": {
-      "observed_utc": "2026-12-11T16:02:34Z",
-      "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
-      "verified": {
-        "pr": 813,
-        "S": 2758,
-        "A": 19332,
-        "C": 551600,
-        "score": 185086266244,
-        "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
-        "promoted": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
-        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
-        "promotion_status": "officially_accepted_and_promoted"
-      },
+      "observed_utc": "2026-12-13T06:08:30Z",
+      "master": "4d7204e642e52ab207ec1601e44939835233e217",
       "promoted_claim": {
-        "S": 2758,
-        "C": 551600,
-        "A": 19332
+        "S": 2756,
+        "A": 40912,
+        "C": 551200
+      },
+      "verified": {
+        "pr": 850,
+        "S": 2756,
+        "A": 40912,
+        "C": 551200,
+        "score": 184952070096,
+        "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+        "source": "4d7204e642e52ab207ec1601e44939835233e217",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+        "promotion_status": "officially_verified_and_promoted"
       },
       "open_entry_numbers": [
-        819,
-        818,
-        817,
-        816,
-        815,
-        814,
+        858,
+        857,
+        856,
+        855,
+        853,
         756,
         51
       ],
@@ -121,102 +120,36 @@
       ],
       "pending_forecasts": [
         {
-          "pr": 814,
-          "S": 2758,
-          "A": 19034,
-          "C": 551600,
-          "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
-          "dispatch_comment": 7617389451,
-          "verified": false,
-          "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T16:02:34Z"
+          "pr": 855,
+          "S": 2756,
+          "A": 21793,
+          "verified": false
         },
         {
-          "pr": 815,
-          "S": 2758,
-          "A": 19030,
-          "C": 551600,
-          "source": "9b239789fd90ddce6308da8ccabe72149211d764",
-          "dispatch_comment": 7619592935,
-          "verified": false,
-          "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T16:02:34Z"
+          "pr": 853,
+          "S": 2756,
+          "A": 21797,
+          "verified": false
         },
         {
-          "pr": 816,
-          "S": 2758,
-          "A": 19320,
-          "C": 551600,
-          "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
-          "dispatch_comment": 7620917904,
-          "verified": false,
-          "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T16:02:34Z"
+          "pr": 857,
+          "S": 2756,
+          "A": 22002,
+          "verified": false
         },
         {
-          "pr": 817,
-          "S": 2758,
-          "A": 18990,
-          "C": 551600,
-          "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
-          "dispatch_comment": 7623111372,
-          "verified": false,
-          "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T16:02:34Z"
+          "pr": 856,
+          "S": 2756,
+          "A": 23378,
+          "verified": false
         },
         {
-          "pr": 818,
-          "S": 2758,
-          "A": 18970,
-          "C": 551600,
-          "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
-          "dispatch_comment": 7623459818,
-          "verified": false,
-          "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T16:02:34Z"
-        },
-        {
-          "pr": 819,
-          "S": 2758,
-          "A": 19160,
-          "C": 551600,
-          "source": "a2d38fe9596f25e208c3c20edb2d631927f4fdf6",
-          "dispatch_comment": 7624999321,
-          "run_id": 48811587258,
-          "verified": false,
-          "observation": "dispatch_only_no_accepting_receipt",
-          "observed_at": "2026-12-11T16:02:34Z"
+          "pr": 858,
+          "S": 2756,
+          "A": 36688,
+          "verified": false
         }
-      ],
-      "other_scored_open": [
-        {
-          "pr": 51,
-          "S": 5776,
-          "A": 7212,
-          "C": 1155200,
-          "score": 387620805676,
-          "accepting_comment": 7391587747
-        }
-      ],
-      "manual756_scored_receipt_visible": false,
-      "rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
-      "rules_last_read_utc": "2026-12-11T15:45:06Z",
-      "scope": "Master re-read at16:01;814–819 comments re-read after that and remain dispatch-only. All-entry listing/scored51/rules retained from15:45 read, not relabeled new.",
-      "our_new_submission_observed": {
-        "pr": 820,
-        "S": 2758,
-        "A": 19300,
-        "C": 551600,
-        "score": 185086266212,
-        "source": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
-        "submission_id": "9e6c4c40-109c-4cea-8120-a924b271f8e0",
-        "dispatch_comment": 7626675955,
-        "run_id": 48821545734,
-        "verified": false,
-        "observation": "submitted_and_dispatch_observed_no_accepting_receipt",
-        "observed_at": "2026-12-11T16:11:22Z"
-      },
-      "observation_note": "Existing lowest verified813 unchanged; PR820 added by actual normal publication and direct PR/comment/run reads. Earlier814–819 entries remain forecasts."
+      ]
     },
     "latest_official820_observation": {
       "master": "fc39c908af1abcb191b30e38ada3f092def068c9",
@@ -8258,5 +8191,25 @@
     "report": "research/yukon-stateless/runs/20261213T0458Z-r101-conditioned-transfer-6f23/REPORT.md",
     "status": "local conditional cylinder bridge only; no qualifying candidate",
     "next": "derive weighted coverage-conditioned transfer, identify cylinder cases in actual proof"
+  },
+  "latest_research": {
+    "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
+    "report": "runs/20261213T0608Z-r102-fixed-target-7a6e/REPORT.md",
+    "status": "unqualified",
+    "fixed_target_q2": {
+      "exact_samples": 384,
+      "mean_matches": 6,
+      "relaxed_upper_modular_U64_log2": -118.97752315703087,
+      "relaxed_upper_over_sample": 845.497672050966
+    },
+    "one_hop_closure": {
+      "deterministic_threshold": 14,
+      "local_sharp_witness_q": 15,
+      "tiny_multisets": 2026571,
+      "random_sets": 1350,
+      "forced_sets": 2520,
+      "lean_checked": false
+    },
+    "next": "Compute q8..14 joint target-conditioned direct and one-hop closure witness transfer. Full adaptive and WOTS/carry obligations remain."
   }
 }

@@ -1,5 +1,9 @@
 # Current research status
 
+## R102 — arbitrary fixed-target q2 and one-hop closure through 14 disclosures (completed, unqualified)
+
+#850 remains verified/promoted S2756/A40912/C551200, #855 A21793 dispatch-only. Exact fixed-target q2 recurrence (64 target profiles ×6 geometries; 69,739,992 transfer slots,216 local+36 whole-path tiny checks) reproduces all six R95 mean numerators via independent weighted averaging. U64 modular relaxed uniform log2 bound -118.9775 vs old -120.4485; 845.5x sampled max, too loose for adoption. New deterministic proof: for q<=14, true known=one-hop known in R95 modular graph, arbitrary valid paths; sharp valid local q15 recursive counterexample. 2,026,571 tiny multisets,1,350 random actual paths sets,2,520 forced full-group sets all checked. Three scripts remotely replayed. No new signature savings, images, Lean or upload. Next explicit one-hop joint witness transfer for q8..14, full adaptive bill. [Report](runs/20261213T0608Z-r102-fixed-target-7a6e/REPORT.md).
+
 ## R101 — endpoint-conditioned modular digit bridge (completed, unqualified)
 
 #850 verified/promoted S2756/A40912; #855 A21793 dispatch-only. Exact 4094 fixed-digit cylinder profiles,18434 digit-bridge profiles,567 raw checks. Width368=16*23 decomposes endpoint low4 bits and quotient mod23; 4 free early digits give density <=1.021973 vs uniform-start and conditional single-digit inflation <=1.195403; 6 give <=1.000390 and <=1.003424. Zero free early digits can give 23x; cannot use unconditional mixing after arbitrary coverage. Corrected integer ratio comparisons. No changed wire size, machine/Lean/upload. Next map actual coverage conditioning to weighted cylinder transfer. [Report](runs/20261213T0458Z-r101-conditioned-transfer-6f23/REPORT.md).

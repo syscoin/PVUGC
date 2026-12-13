@@ -2,7 +2,19 @@
   "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
   "source_base_commit": "b756b4ae75784a38f3443ce2d035189a3391d49b",
   "contract_commit": "4d7204e642e52ab207ec1601e44939835233e217",
-  "phase": "active",
-  "candidate": "R95 width368, unchanged signature format; fixed-target direct coverage",
-  "plan": "Implement fixed-target weighted q2 dynamic transfer without XOR target normalization; compute exact per-target values and a uniform Bellman upper bound allowing adaptive target choice as a relaxation. Compare power-of-two baseline and modular geometry; validate against literal small graph enumeration. Assess whether this gives a usable proof component. No upload unless full qualification."
+  "phase": "complete",
+  "qualification": "unqualified",
+  "candidate": "R95 modular graph width368, no changed wire format",
+  "completed": [
+    "fixed-target q2 transfer + relaxed upper",
+    "six exact R95 mean checks",
+    "deterministic one-hop closure proof and q15 boundary"
+  ],
+  "seed": [
+    "0x721907ab",
+    "0x9d3a24bf"
+  ],
+  "replay": "All three scripts executed from published source in V8 with equal JSON",
+  "next": "Compute q8..14 joint target-conditioned direct and one-hop closure witness transfer. Full adaptive and WOTS/carry obligations remain.",
+  "no_submission": true
 }
