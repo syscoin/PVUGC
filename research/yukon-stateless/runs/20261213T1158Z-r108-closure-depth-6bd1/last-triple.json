@@ -1,0 +1,34 @@
+{
+  "checks": 18,
+  "tailChecks": 192,
+  "rows": [
+    {
+      "width": 368,
+      "q": 19,
+      "minimumRequiredByLastTriple": 20,
+      "witness": {
+        "r": 2,
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "sa": 7,
+        "sb": 7,
+        "sc": 8
+      }
+    },
+    {
+      "width": 512,
+      "q": 20,
+      "minimumRequiredByLastTriple": 21,
+      "witness": {
+        "r": 2,
+        "a": 1,
+        "b": 1,
+        "c": 1,
+        "sa": 7,
+        "sb": 7,
+        "sc": 8
+      }
+    }
+  ]
+}

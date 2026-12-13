@@ -85,7 +85,7 @@ function checkPaths(W,A,paths){
  return {maxRun,maxF:Math.max(...F.map(s=>s.size)),support:P.map(s=>s.size),counts:F.map(s=>s.size)};
 }
 let geometries=[],rows=[],randomChecks=0,forcedChecks=0,seed=0x72c133d1;
-const rand=n=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n};
+const rand=n=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;seed>>>=0;return seed%n};
 for(let U of [16,32,64])for(let width of [368,512]){
  let g=geometry(U,width),r=[];for(let q=8;q<=24;q++)r.push(screen(g,q));
  geometries.push(g);rows.push({U,width,rows:r});
