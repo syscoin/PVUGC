@@ -1,5 +1,9 @@
 # Current research status
 
+## R114 — joint sibling-coordinate gate and positive coupon DP (completed, unqualified)
+
+#863 remains verified/promoted S2756/A20041/C551200 score184952049225; #871 A18599 dispatch-only, #872/873 A20037 dispatch-only. New exact joint 7-bit sibling-leaf coverage identity and subset-zeta transfer; 15 mandatory coupons counted by a positive multinomial surplus DP. Eight geometries x q15/17/19, 90,447,616 edge operations, 180,400 positive coupon calls, 48 exact R113 anchors; four non-target q15 profiles zero, nonzero q17/19 mass reduced another 4.466–5.655x; target witnesses unchanged. No uniform/adaptive proof, executable images, Lean or upload. Next direct-only adjacent boundary gates, uniform witness union and remaining security/resources. [Report](runs/20261213T1801Z-r114-joint-coordinates-a3e9/REPORT.md).
+
 ## R113 — unique adjacent full groups and forced local word gate (completed, unqualified)
 
 #863 verified/promoted S2756/A20041/C551200 score184952049225; #871 A18599 dispatch-only. R108 threshold forces exactly one full group in each adjacent witness layer and none immediately outside. Additional mandatory direct-owner gates plus deepest-coordinate word gate: eight geometries x q15/17/19, 383140608 edge operations,13939476 grouped terms,12032 word-mask checks,24 exact R112 anchors; nonzero non-target sampled joint mass drops another 473–1063x. No uniform/adaptive bound, executable images, Lean or submission. Next all three coordinates, witness union and remaining security/resource gates. [Report](runs/20261213T1702Z-r113-forced-local-6f91/REPORT.md).
