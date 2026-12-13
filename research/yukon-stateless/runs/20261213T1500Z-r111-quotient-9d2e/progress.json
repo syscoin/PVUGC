@@ -1,0 +1,14 @@
+{
+  "phase": "active",
+  "base": "54875272d2e5cf772fdc6be983c438690834a589",
+  "contract": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5",
+  "baseline": {
+    "S": 2756,
+    "A": 21793,
+    "C": 551200,
+    "pr": 855
+  },
+  "candidate": "R95 width368 / S2741 nominal",
+  "plan": "Derive exact backward relevance quotient for full path suffix recurrence, validate against R110 tiny enumeration, quantify actual geometry state widths; no expensive build or submission without qualification.",
+  "next": "read histogram implementation, compute reachable dependency cones and projected transition classes"
+}
