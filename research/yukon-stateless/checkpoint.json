@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-13",
-  "run_id": "20261213T1357Z-r110-endpoint-bridge-4e71",
+  "run_id": "20261213T1601Z-r112-sparse-witness-cc72",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
@@ -1131,7 +1131,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations.",
+  "next_step": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -8180,36 +8180,51 @@
     "next": "derive weighted coverage-conditioned transfer, identify cylinder cases in actual proof"
   },
   "latest_research": {
-    "run_id": "20261213T1500Z-r111-quotient-9d2e",
+    "run_id": "20261213T1601Z-r112-sparse-witness-cc72",
     "phase": "research_complete_unqualified",
-    "source_base_commit": "54875272d2e5cf772fdc6be983c438690834a589",
-    "evidence_commit": "319bac7abedddb60980c2edfd35acd604c37a15c",
-    "report": "runs/20261213T1500Z-r111-quotient-9d2e/REPORT.md",
+    "source_base_commit": "3c2ca44cf88515c3f497ec565c27e6eae372f02d",
+    "evidence_commit": "59ba7722a5078b21c0da52b05d4031f5627e8152",
+    "report": "runs/20261213T1601Z-r112-sparse-witness-cc72/REPORT.md",
     "baseline": {
-      "pr": 855,
+      "pr": 859,
       "S": 2756,
-      "A": 21793,
+      "A": 20045,
       "C": 551200,
-      "score": 184952050977,
-      "contract": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5"
+      "score": 184952049229,
+      "contract": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/859#issuecomment-7675129730"
     },
     "pending": {
-      "pr": 868,
+      "pr": 870,
       "S": 2756,
-      "A": 20017,
+      "A": 19673,
       "verified": false
     },
-    "geometry_profiles": 288,
-    "geometry_checks": 1654272,
-    "tiny_profiles": 36,
+    "geometry_profiles": 576,
+    "geometry_checks": 6617088,
     "actual_profiles": 8,
-    "actual_states": 10874,
-    "actual_transitions": 5189824,
+    "q": [
+      15,
+      17,
+      19
+    ],
+    "four_window_transitions": 12425600,
+    "all_window_ops": 111797760,
+    "all_window_terms": 3960852,
+    "exact_anchors": 24,
+    "tiny_profiles_each": 9,
+    "sliding_union_masks": 272,
+    "zero_joint_cases": 4,
+    "nonzero_sampled_marginal_reduction": [
+      860.9822434869183,
+      493013.8073753896
+    ],
+    "scope": "iid symbolic uniform-start fresh-digit model; deterministic necessary window gate only; no full security",
     "remote_replay": true,
     "signature_bytes_saved": 0,
     "complete_certificate": false,
     "submitted": false,
-    "next": "Sparse specified inferred-block witness cones with explicit union/canonical selection. Full first/terminal, adaptive, WOTS/carry."
+    "next": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry."
   },
   "r102": {
     "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
@@ -8468,5 +8483,52 @@
     "complete_certificate": false,
     "submitted": false,
     "next": "Sparse specified inferred-block witness cones with explicit union/canonical selection. Full first/terminal, adaptive, WOTS/carry."
+  },
+  "latest_r112": {
+    "run_id": "20261213T1601Z-r112-sparse-witness-cc72",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "3c2ca44cf88515c3f497ec565c27e6eae372f02d",
+    "evidence_commit": "59ba7722a5078b21c0da52b05d4031f5627e8152",
+    "report": "runs/20261213T1601Z-r112-sparse-witness-cc72/REPORT.md",
+    "baseline": {
+      "pr": 859,
+      "S": 2756,
+      "A": 20045,
+      "C": 551200,
+      "score": 184952049229,
+      "contract": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/859#issuecomment-7675129730"
+    },
+    "pending": {
+      "pr": 870,
+      "S": 2756,
+      "A": 19673,
+      "verified": false
+    },
+    "geometry_profiles": 576,
+    "geometry_checks": 6617088,
+    "actual_profiles": 8,
+    "q": [
+      15,
+      17,
+      19
+    ],
+    "four_window_transitions": 12425600,
+    "all_window_ops": 111797760,
+    "all_window_terms": 3960852,
+    "exact_anchors": 24,
+    "tiny_profiles_each": 9,
+    "sliding_union_masks": 272,
+    "zero_joint_cases": 4,
+    "nonzero_sampled_marginal_reduction": [
+      860.9822434869183,
+      493013.8073753896
+    ],
+    "scope": "iid symbolic uniform-start fresh-digit model; deterministic necessary window gate only; no full security",
+    "remote_replay": true,
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
+    "submitted": false,
+    "next": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry."
   }
 }
