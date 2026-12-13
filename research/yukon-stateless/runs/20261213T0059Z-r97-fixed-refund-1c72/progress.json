@@ -1,0 +1,8 @@
+{
+  "phase": "active",
+  "base": "461f555ec17b8d3c6f01ea85b06b6e22a11d9552",
+  "contract": "75c8af8a08f87afa855426d84787887c2bb36e20",
+  "goal": "retain R95 refund 173754; screen width distributions at U16/32/64, derive exact occupancy bound and compare conditional security requirements",
+  "pending853": "S2756 A21797 dispatch only",
+  "no_submission_until_full_qualification": true
+}
