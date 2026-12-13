@@ -1,0 +1,11 @@
+{
+  "phase": "active",
+  "source": "254c1ced4fe1a8d9135344674e7530653b367a7c",
+  "contract": "4992f79965d3971acf50849d86e855a100b1c84d",
+  "plan": "Exact two-hop local coverage upper bound by counting adjacent full-block witnesses with labelled path occupancy. Exploit deterministic R108 depth, test against literal toy enumeration. No upload absent certificate.",
+  "baseline": {
+    "S": 2756,
+    "A": 21793,
+    "PR": 855
+  }
+}
