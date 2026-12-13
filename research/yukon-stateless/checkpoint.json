@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-13",
-  "run_id": "20261213T1104Z-r107-nontarget-transfer-a63c",
+  "run_id": "20261213T1158Z-r108-closure-depth-6bd1",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "16f92972836679ac50d7f07aeaf04e7e2e8298ba",
+  "source_base_commit": "2af41f0cca1bfec58031e2dbcd1ea746113330fa",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -37,6 +37,13 @@
     },
     "pending": [
       {
+        "pr": 864,
+        "S": 2756,
+        "A": 20033,
+        "verified": false,
+        "head": "b74478bc895846b1f78786b4ebca114c1770faa4"
+      },
+      {
         "pr": 863,
         "S": 2756,
         "A": 20041,
@@ -52,12 +59,6 @@
         "pr": 862,
         "S": 2756,
         "A": 21769,
-        "verified": false
-      },
-      {
-        "pr": 860,
-        "S": 2756,
-        "A": 21785,
         "verified": false
       }
     ],
@@ -90,6 +91,13 @@
       },
       "pending_forecasts": [
         {
+          "pr": 864,
+          "S": 2756,
+          "A": 20033,
+          "verified": false,
+          "head": "b74478bc895846b1f78786b4ebca114c1770faa4"
+        },
+        {
           "pr": 863,
           "S": 2756,
           "A": 20041,
@@ -106,26 +114,18 @@
           "S": 2756,
           "A": 21769,
           "verified": false
-        },
-        {
-          "pr": 860,
-          "S": 2756,
-          "A": 21785,
-          "verified": false
         }
       ],
-      "open_entry_numbers": [
-        863,
-        862,
-        860,
-        859,
-        756,
-        51
+      "cancelled": [
+        860
       ],
-      "open_non_entry_numbers": [
-        26,
-        25
-      ]
+      "other_scored": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "scope": "Bounded direct PR receipt scan; broad search incomplete"
     },
     "latest_official820_observation": {
       "master": "fc39c908af1abcb191b30e38ada3f092def068c9",
@@ -1131,7 +1131,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Lift the subset/coupon transfer to fixed incoming labelled owner tuples with outgoing-owner/path constraints; calculate the full-path correction relative to the tiny full-path direct probability, not a local unconditional ratio. Account for adaptive selection, q>=15, all remaining path/pair/firewall charges and the separate 85-chain WOTS/carry and verifier-cost gates.",
+  "next_step": "Use deterministic two-hop closure for q15..19 (q20 at width512) to replace unrestricted recursive coverage by direct, one-hop and two-hop events. Count terminal and two-hop joint witness probabilities, integrate whole-path adaptive bound, then WOTS/carry resource gate. No submission before exact qualification.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -8334,5 +8334,27 @@
     ],
     "gap_two_exception": 1.1459633242338896e-9,
     "next": "Full fixed-target recurrence, terminal and q>=15 closure, WOTS/carry, no upload before exact qualification."
+  },
+  "latest_r108": {
+    "run_id": "20261213T1158Z-r108-closure-depth-6bd1",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "2af41f0cca1bfec58031e2dbcd1ea746113330fa",
+    "evidence_commit": "77ecf851b0f62faab387d52db87a4755a933e30d",
+    "geometry_checks": 15531520,
+    "dp_transitions": 564040,
+    "accepted_count_transitions": 21501,
+    "path_checks": 6120,
+    "induction_checks": 18,
+    "last_triple_checks": 192,
+    "deterministic_two_hop_threshold": {
+      "368": 19,
+      "512": 20
+    },
+    "remote_replay": true,
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
+    "submitted": false,
+    "next": "Use deterministic two-hop closure for q15..19 (q20 at width512) to replace unrestricted recursive coverage by direct, one-hop and two-hop events. Count terminal and two-hop joint witness probabilities, integrate whole-path adaptive bound, then WOTS/carry resource gate. No submission before exact qualification.",
+    "report": "runs/20261213T1158Z-r108-closure-depth-6bd1/REPORT.md"
   }
 }

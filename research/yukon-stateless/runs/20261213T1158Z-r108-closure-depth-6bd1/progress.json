@@ -1,0 +1,21 @@
+{
+  "run_id": "20261213T1158Z-r108-closure-depth-6bd1",
+  "phase": "research_complete_unqualified",
+  "source_base_commit": "2af41f0cca1bfec58031e2dbcd1ea746113330fa",
+  "evidence_commit": "77ecf851b0f62faab387d52db87a4755a933e30d",
+  "geometry_checks": 15531520,
+  "dp_transitions": 564040,
+  "accepted_count_transitions": 21501,
+  "path_checks": 6120,
+  "induction_checks": 18,
+  "last_triple_checks": 192,
+  "deterministic_two_hop_threshold": {
+    "368": 19,
+    "512": 20
+  },
+  "remote_replay": true,
+  "signature_bytes_saved": 0,
+  "complete_certificate": false,
+  "submitted": false,
+  "next": "Use deterministic two-hop closure for q15..19 (q20 at width512) to replace unrestricted recursive coverage by direct, one-hop and two-hop events. Count terminal and two-hop joint witness probabilities, integrate whole-path adaptive bound, then WOTS/carry resource gate. No submission before exact qualification."
+}

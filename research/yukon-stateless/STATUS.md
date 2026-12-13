@@ -1,5 +1,9 @@
 # Current research status
 
+## R108 — deterministic two-hop closure through q19/q20 (completed, unqualified)
+
+#855 remains verified/promoted S2756/A21793/C551200 score184952050977; #864 A20033 new dispatch-only, #863/#859/#862 dispatch-only, #860 cancelled. Direct-support disjointness and exact gap-two intersection bound prove two-hop closure for arbitrary valid paths q<=19 width368, q<=20 width512 (one-hop q<=14 retained). 15,531,520 geometry checks, 564040 count-DP transitions, 6120 path checks, 210 induction/last-triple checks. Both scripts remotely replayed. No full adaptive proof, images, Lean or upload. Next two-hop joint witness/terminal probabilities, full path and WOTS/carry. [Report](runs/20261213T1158Z-r108-closure-depth-6bd1/REPORT.md).
+
 ## R107 — non-target continuation and modular gap-two exception (completed, unqualified)
 
 #855 remains verified/promoted S2756/A21793/C551200 score184952050977; #863 A20041, #859 A20045, #862 A21769, #860 A21785 dispatch-only. Uniform v!=x conditional third-direct bound over 376 target profiles, q9..14; width512 no eligible group overlap, width368 at most one coupon. 394240 geometry checks,585984 spacing checks,7756128 coefficients,120 OR comparisons. New q14 modular exceptional full-block conditional probability <=8*8!/8^16=1.145963324e-9 for r2..10 (not terminal). Combined all inferred v at r2/7:224 exact anchors,192 positive sampled profiles,3-layer upper retains .1965–.6025% of two-layer mass, non-target up to43.786% of bound. Both remotely replayed. No full path/adaptive proof, images, Lean or upload. Next path recurrence, terminal and q>=15, WOTS/carry. [Report](runs/20261213T1104Z-r107-nontarget-transfer-a63c/REPORT.md).
