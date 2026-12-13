@@ -1,6 +1,6 @@
 {
   "run": "r112-sparse-witness-cc72",
-  "phase": "active",
+  "phase": "complete_unqualified",
   "observed_head": "3c2ca44cf88515c3f497ec565c27e6eae372f02d",
   "contract": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
   "baseline": {
@@ -16,5 +16,52 @@
     "Check Boolean witness expansion against closure on tiny exhaustive and actual seeded paths; assess union bound or canonical partition without falsely conditioning on iid after selection.",
     "If time, improve direct-only transfer by grouping exchangeable digit assignments; no new expensive qualification or upload without full proof."
   ],
-  "next": "Implement deterministic witness DNF and cone profiling; use independent enumeration checks."
+  "next": "Implement deterministic witness DNF and cone profiling; use independent enumeration checks.",
+  "result": {
+    "run_id": "20261213T1601Z-r112-sparse-witness-cc72",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "3c2ca44cf88515c3f497ec565c27e6eae372f02d",
+    "evidence_commit": "59ba7722a5078b21c0da52b05d4031f5627e8152",
+    "report": "runs/20261213T1601Z-r112-sparse-witness-cc72/REPORT.md",
+    "baseline": {
+      "pr": 859,
+      "S": 2756,
+      "A": 20045,
+      "C": 551200,
+      "score": 184952049229,
+      "contract": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/859#issuecomment-7675129730"
+    },
+    "pending": {
+      "pr": 870,
+      "S": 2756,
+      "A": 19673,
+      "verified": false
+    },
+    "geometry_profiles": 576,
+    "geometry_checks": 6617088,
+    "actual_profiles": 8,
+    "q": [
+      15,
+      17,
+      19
+    ],
+    "four_window_transitions": 12425600,
+    "all_window_ops": 111797760,
+    "all_window_terms": 3960852,
+    "exact_anchors": 24,
+    "tiny_profiles_each": 9,
+    "sliding_union_masks": 272,
+    "zero_joint_cases": 4,
+    "nonzero_sampled_marginal_reduction": [
+      860.9822434869183,
+      493013.8073753896
+    ],
+    "scope": "iid symbolic uniform-start fresh-digit model; deterministic necessary window gate only; no full security",
+    "remote_replay": true,
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
+    "submitted": false,
+    "next": "Add direct target-leaf/word requirements to witness-free checkpoints via forbidden-window union and bridge factorization; union over witnesses, one-hop and q>=20, actual first/terminal, adaptive and WOTS/carry."
+  }
 }
