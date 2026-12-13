@@ -1,5 +1,9 @@
 # Current research status
 
+## R96 — nonuniform owner grouping and width redistribution (completed, unqualified)
+
+#845 remains verified/promoted S2757/A17094 score185019155142; open #851 S2756/A21997 remains dispatch-only. Exact q8..15 nonuniform first-closure 36 profiles,24 tiny checks; greedy marginal balancing no material gain, q2 worse. 10 width redistributions at U64, exact q3 on three plus two references. First320+4x384+7x376 gives refund165834, q2=1.321400,q3=1.631218,q8=7.780160 vs R95 1.325807/1.654558/9.345250; conditional moment65484.48 near limit. First352 q2=1.312818,q3=1.618829,q8=8.137616. No signature savings or proof; next retain R95 refund173754 and calculate actual conditional path/pair/firewall. [Report](runs/20261213T0028Z-r96-balanced-fold-6ea2/REPORT.md).
+
 ## R95 — partial owner folding and multi-disclosure coverage (completed, unqualified)
 
 #845 now verified/promoted S2757/A17094 score185019155142, 36 upstream program bytes better than #832; #851 S2756/A21997 remains pending. Exact q2–5 for 7×256 shows max ratios1.341/1.854/2.399/2.984; old Mt cells nearly tight. Deterministic q<8 true=direct lemma, 21 exact occupancy brute checks. New nonpower-width geometry exact q2 and q3: 12×368 refund173754, q2 max1.325807, q3 max1.654558, first-closure q8 union bound9.3453x old vs75.0833x for7×256, conditional moment63950.07<65536. 9×328 q2/q3 better but moment65484.48 near limit. Exact 36 numerator comparisons, 26.77M q5 orbits, 63.99M partial q2 terms, 280.81M partial q3 terms. No signature savings by geometry alone, no new images or Lean, full-game/path/pair/firewall and 85-chain WOTS/carry unresolved. Prioritize 12×368, no submission until qualified. [Report](runs/20261212T2259Z-r95-multi-coverage-2d71/REPORT.md).

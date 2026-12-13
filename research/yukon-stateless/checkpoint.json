@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T22:59:09Z",
-  "run_id": "20261212T2259Z-r95-multi-coverage-2d71",
+  "updated_at": "2026-12-13T00:28:38Z",
+  "run_id": "20261213T0028Z-r96-balanced-fold-6ea2",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "a8cb2bf4a789f17a1b67313e78c8e8e2693743ed",
+  "source_base_commit": "90ff0ef3e06260fcc3b37c157c2be5fd86b08062",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -836,6 +836,36 @@
         }
       ],
       "rules_blob": "dc14f5afe52ab217bdb7ac55d1cea8505059ea28"
+    },
+    "latest_open_entry_scan_r96": {
+      "master": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "open_entries": [
+        852,
+        851,
+        850,
+        849,
+        756,
+        51
+      ],
+      "verified": {
+        "pr": 845,
+        "S": 2757,
+        "A": 17094,
+        "C": 551400,
+        "score": 185019155142,
+        "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+        "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        852,
+        851,
+        850,
+        849
+      ],
+      "rules_read": true,
+      "scope": "Complete returned open PR list and direct comments read."
     }
   },
   "artifacts": {
@@ -7909,5 +7939,70 @@
     "next": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification.",
     "qualified": false,
     "submitted": false
+  },
+  "latest_r96": {
+    "run_id": "20261213T0028Z-r96-balanced-fold-6ea2",
+    "source_head": "90ff0ef3e06260fcc3b37c157c2be5fd86b08062",
+    "phase": "research_complete_unqualified",
+    "contract": "75c8af8a08f87afa855426d84787887c2bb36e20",
+    "baseline": {
+      "pr": 845,
+      "S": 2757,
+      "A": 17094,
+      "C": 551400,
+      "score": 185019155142
+    },
+    "our_verified": {
+      "pr": 820,
+      "S": 2758,
+      "A": 19300,
+      "score": 185086266212,
+      "promoted": false
+    },
+    "selected_screen": {
+      "first": 320,
+      "other_widths": [
+        384,
+        384,
+        384,
+        384,
+        376,
+        376,
+        376,
+        376,
+        376,
+        376,
+        376
+      ],
+      "refund": 165834,
+      "q2": 1.321399712093,
+      "q3": 1.631218165343,
+      "q8": 7.780159592721,
+      "conditional_moment": 65484.47849456366,
+      "scope": "U64 only; no full proof"
+    },
+    "file_readback": [
+      {
+        "name": "balanced",
+        "sourceBytes": 2359,
+        "resultBytes": 136106
+      },
+      {
+        "name": "balanced-q2",
+        "sourceBytes": 6054,
+        "resultBytes": 1848
+      },
+      {
+        "name": "redistribute",
+        "sourceBytes": 6569,
+        "resultBytes": 4524
+      },
+      {
+        "name": "redistribute-q3",
+        "sourceBytes": 7361,
+        "resultBytes": 1465
+      }
+    ],
+    "next": "Hold refund at173754, first width 256..400 aligned16, later widths aligned8, evaluate q2/q3 U16/32/64 and actual KeyW firewall/path/pair bill. No submission until qualified."
   }
 }
