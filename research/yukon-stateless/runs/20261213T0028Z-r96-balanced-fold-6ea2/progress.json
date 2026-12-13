@@ -1,0 +1,65 @@
+{
+  "run_id": "20261213T0028Z-r96-balanced-fold-6ea2",
+  "source_head": "90ff0ef3e06260fcc3b37c157c2be5fd86b08062",
+  "phase": "research_complete_unqualified",
+  "contract": "75c8af8a08f87afa855426d84787887c2bb36e20",
+  "baseline": {
+    "pr": 845,
+    "S": 2757,
+    "A": 17094,
+    "C": 551400,
+    "score": 185019155142
+  },
+  "our_verified": {
+    "pr": 820,
+    "S": 2758,
+    "A": 19300,
+    "score": 185086266212,
+    "promoted": false
+  },
+  "selected_screen": {
+    "first": 320,
+    "other_widths": [
+      384,
+      384,
+      384,
+      384,
+      376,
+      376,
+      376,
+      376,
+      376,
+      376,
+      376
+    ],
+    "refund": 165834,
+    "q2": 1.321399712093,
+    "q3": 1.631218165343,
+    "q8": 7.780159592721,
+    "conditional_moment": 65484.47849456366,
+    "scope": "U64 only; no full proof"
+  },
+  "file_readback": [
+    {
+      "name": "balanced",
+      "sourceBytes": 2359,
+      "resultBytes": 136106
+    },
+    {
+      "name": "balanced-q2",
+      "sourceBytes": 6054,
+      "resultBytes": 1848
+    },
+    {
+      "name": "redistribute",
+      "sourceBytes": 6569,
+      "resultBytes": 4524
+    },
+    {
+      "name": "redistribute-q3",
+      "sourceBytes": 7361,
+      "resultBytes": 1465
+    }
+  ],
+  "next": "Hold refund at173754, first width 256..400 aligned16, later widths aligned8, evaluate q2/q3 U16/32/64 and actual KeyW firewall/path/pair bill. No submission until qualified."
+}

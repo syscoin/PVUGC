@@ -1,0 +1,42 @@
+{
+  "scope": "optimistic unconstrained class-load allocation; piecewise linear convex envelope on mean-load grid <=40; Poisson approximation, no rigorous lower bound on true security or full certificate; no integer digest, failure losses, or firewall included",
+  "step": 0.025,
+  "grid": 1600,
+  "profiles": 4245,
+  "budgetProfiles": 2208,
+  "belowOne": 0,
+  "best": {
+    "n1": 992,
+    "n3": 340,
+    "P": 88415928320,
+    "loads": [
+      11.900000000000102,
+      14.420831611407992,
+      16.37500000000014
+    ],
+    "cost": 1.4966718334051103,
+    "direct": 1.4966587195893208,
+    "work": 2582920,
+    "top": 384200
+  },
+  "budgetBest": {
+    "n1": 852,
+    "n3": 348,
+    "P": 77724647424,
+    "loads": [
+      13.325000000000122,
+      16.001973251136324,
+      18.075000000000042
+    ],
+    "cost": 3.5578055112686156,
+    "direct": 3.5577920832959724,
+    "work": 2433760,
+    "top": 393240
+  },
+  "segments": 4800,
+  "hullSizes": [
+    1600,
+    1600,
+    1600
+  ]
+}

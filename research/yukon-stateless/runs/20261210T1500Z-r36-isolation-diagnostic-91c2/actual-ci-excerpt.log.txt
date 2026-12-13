@@ -1,0 +1,12 @@
+2026-12-10T14:08:56.5579535Z Linux runnervm5g69j 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 GNU/Linux
+2026-12-10T14:08:56.5606758Z systemd 259 (259.9-0ubuntu0.1)
+2026-12-10T14:08:56.5660547Z Mem:           15983         868       14498          46         946       15114
+2026-12-10T14:10:47.3000423Z   "candidate_source_tree_sha256": "6841ca4dfb0a3de4afaaee07ce4682f29f1edc56e2f7346629de7db2602b9d83",
+2026-12-10T14:10:47.3000870Z   "candidate_source_files": 976,
+2026-12-10T14:11:05.0295944Z systemd 259 (259.9-0ubuntu0.1)
+2026-12-10T14:17:56.9922623Z Build completed successfully (2712 jobs).
+2026-12-10T14:18:51.5519591Z Cache saved with key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+2026-12-10T14:19:52.9915809Z {"claim": {"A": 23532, "C": 551800, "S": 2759, "layout": {"message": 48, "public_key": 32, "secret_key": 0, "signature": 80}}, "commit": null, "contract_commit": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2", "log": "/srv/sig-benchmark/.work/882f23425f6c4ba7a37f02e0128444dc/verify.log", "reason": "Failed to start transient service unit: Connection reset by peer\n", "status": "rejected"}
+2026-12-10T14:19:52.9991598Z ##[error]Process completed with exit code 1.
+2026-12-10T14:19:54.3550194Z SHA256 digest of uploaded artifact zip is c985f1d73335c0809624a13d32f8f33fb6dfe3ece431c734e5f1989057bff56e
+2026-12-10T14:19:54.7277459Z Artifact yukon-r25-verification-evidence.zip successfully finalized. Artifact ID 16415441226

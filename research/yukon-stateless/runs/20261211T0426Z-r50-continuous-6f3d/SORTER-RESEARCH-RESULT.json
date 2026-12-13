@@ -1,0 +1,316 @@
+{
+  "status": "bounded screen only; no candidate change, assembler, Lean, or new executable bound",
+  "guest_public_base": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "frozen_current_source_tree_sha256": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "native_vm_code_sha256": "5a1dc320f10a351b19b59770c3b3a8430b69e348c29e1a1f7a000751c5f2ae1a",
+  "native_vm_data_sha256": "24059d9a508c5fa443ec11e43be61ded005499f74efed395d751fd3e8e337391",
+  "sort_footprint": {
+    "whole_words": 72,
+    "whole_bytes": 288,
+    "setup_words": 6,
+    "fill_merge_words": 48,
+    "fill_merge_bytes": 192,
+    "duplicate_mark_return_words": 18,
+    "separate_sort_only_helpers_found": 0,
+    "shared_ms_base_words_not_removable": 5,
+    "ecall_in_sort": false,
+    "raw_net_reduction_bound_if_tail_and_wrapper_retained": "strictly less than 192 bytes for any nonempty replacement"
+  },
+  "comparison": {
+    "order": "unsigned (first64,second64), equivalently first64*2^64+second64",
+    "tie": "left-first merge of the initially ordered entry-pointer list",
+    "insertion_requirement": "shift only a strictly greater key to retain equal-key original order",
+    "entry_bytes": 24,
+    "duplicate_mark": "byte 6 of third word, entry byte offset22, set to1",
+    "marked_entries": "all entries belonging to any equal-key multiplicity >=2"
+  },
+  "table3": {
+    "tip0": 206,
+    "nonce": 12,
+    "nonroot_nodes": 410,
+    "internal_nodes": 204,
+    "leaf_nodes": 206,
+    "lazy_cap_max": 7183,
+    "batch_cap_max": 14366,
+    "depth_groups": [
+      {
+        "depth": 1,
+        "kind": "join",
+        "nodes": 2,
+        "lazy_max": 7183,
+        "batch_max": 14366,
+        "lazy_pairs": 51588306,
+        "batch_pairs": 206367590
+      },
+      {
+        "depth": 2,
+        "kind": "join",
+        "nodes": 4,
+        "lazy_max": 1492,
+        "batch_max": 2984,
+        "lazy_pairs": 4449144,
+        "batch_pairs": 17802544
+      },
+      {
+        "depth": 3,
+        "kind": "join",
+        "nodes": 8,
+        "lazy_max": 543,
+        "batch_max": 1086,
+        "lazy_pairs": 1177224,
+        "batch_pairs": 4713240
+      },
+      {
+        "depth": 4,
+        "kind": "join",
+        "nodes": 16,
+        "lazy_max": 274,
+        "batch_max": 548,
+        "lazy_pairs": 598416,
+        "batch_pairs": 2398048
+      },
+      {
+        "depth": 5,
+        "kind": "join",
+        "nodes": 32,
+        "lazy_max": 134,
+        "batch_max": 268,
+        "lazy_pairs": 285152,
+        "batch_pairs": 1144896
+      },
+      {
+        "depth": 6,
+        "kind": "join",
+        "nodes": 64,
+        "lazy_max": 115,
+        "batch_max": 230,
+        "lazy_pairs": 419520,
+        "batch_pairs": 1685440
+      },
+      {
+        "depth": 7,
+        "kind": "join",
+        "nodes": 78,
+        "lazy_max": 112,
+        "batch_max": 224,
+        "lazy_pairs": 484848,
+        "batch_pairs": 1948128
+      },
+      {
+        "depth": 7,
+        "kind": "leaf",
+        "nodes": 50,
+        "lazy_max": 12,
+        "batch_max": 12,
+        "lazy_pairs": 3300,
+        "batch_pairs": 3300
+      },
+      {
+        "depth": 8,
+        "kind": "leaf",
+        "nodes": 156,
+        "lazy_max": 12,
+        "batch_max": 12,
+        "lazy_pairs": 10296,
+        "batch_pairs": 10296
+      }
+    ]
+  },
+  "universal_schedule_screen": {
+    "calls_at_most": 820,
+    "scope": "one lazy twin scan and one batch tail per non-root node; early rejection can only omit work",
+    "lazy_insertion_pair_envelope": 59016206,
+    "batch_insertion_pair_envelope": 236073482,
+    "total_insertion_pair_envelope": 295089688,
+    "sum_maximum_items_across_both_phases": 153282,
+    "old_sort_ceiling_sum_both_phases": 30683864,
+    "note": "separate per-node maxima need not be jointly attainable; this is a conservative source-level schedule bound, not an oracle witness or Lean proof"
+  },
+  "original_resource_constants": {
+    "nGrps3": 103,
+    "trCyc3": 23296819,
+    "htShape3_hard": 101364,
+    "trBl3": 483391,
+    "msCyc3": 67000000,
+    "KG_STEPS": 90782310,
+    "original_native_cycle_ceiling": 153141079,
+    "existing_vm2_cycle_ceiling": 11683683911,
+    "cycle_limit": 68719476736,
+    "existing_vm2_slack": 57035792825,
+    "extra_guest_steps_affordable_under_existing_128x_transport": 445592131
+  },
+  "parametric_new_sort_screen": {
+    "meaning": "additional hypothetical q host/guest instructions per comparison, with zero additional linear work; added to the intact original ceiling for a conservative sufficient-budget screen only",
+    "no_new_sort_cost_is_certified": true,
+    "rows": [
+      {
+        "q": 1,
+        "direct_native_old_plus_q_pairs": 448230767,
+        "interpreted_old_plus_128_q_pairs": 49455163975,
+        "direct_native_sufficient_budget": true,
+        "interpreted_sufficient_budget": true
+      },
+      {
+        "q": 2,
+        "direct_native_old_plus_q_pairs": 743320455,
+        "interpreted_old_plus_128_q_pairs": 87226644039,
+        "direct_native_sufficient_budget": true,
+        "interpreted_sufficient_budget": false
+      },
+      {
+        "q": 4,
+        "direct_native_old_plus_q_pairs": 1333499831,
+        "interpreted_old_plus_128_q_pairs": 162769604167,
+        "direct_native_sufficient_budget": true,
+        "interpreted_sufficient_budget": false
+      },
+      {
+        "q": 8,
+        "direct_native_old_plus_q_pairs": 2513858583,
+        "interpreted_old_plus_128_q_pairs": 313855524423,
+        "direct_native_sufficient_budget": true,
+        "interpreted_sufficient_budget": false
+      },
+      {
+        "q": 12,
+        "direct_native_old_plus_q_pairs": 3694217335,
+        "interpreted_old_plus_128_q_pairs": 464941444679,
+        "direct_native_sufficient_budget": true,
+        "interpreted_sufficient_budget": false
+      },
+      {
+        "q": 16,
+        "direct_native_old_plus_q_pairs": 4874576087,
+        "interpreted_old_plus_128_q_pairs": 616027364935,
+        "direct_native_sufficient_budget": true,
+        "interpreted_sufficient_budget": false
+      }
+    ]
+  },
+  "memory": {
+    "entry_stride": 24,
+    "sort_a": 1286144,
+    "sort_b": 1425408,
+    "sort_end": 1564672,
+    "array_capacity_each_entries": 17408,
+    "table3_largest_active_pointer_bytes": 114928,
+    "table3_largest_entry_span": 344784,
+    "sort_saved_return_word": "T.F+120..T.F+128",
+    "no_new_workspace_assumed": true,
+    "new_insertion_memory_proof": "not attempted because size gate rejects this boundary"
+  },
+  "existing_codec": {
+    "packed_huffman_bytes": 2286,
+    "streams": [
+      {
+        "decoded_bytes": 914,
+        "max_code_bits": 10,
+        "symbols": 33,
+        "header_and_book_bytes": 47,
+        "bitstream_bytes": 440,
+        "total_bytes": 487
+      },
+      {
+        "decoded_bytes": 1861,
+        "max_code_bits": 8,
+        "symbols": 31,
+        "header_and_book_bytes": 43,
+        "bitstream_bytes": 1037,
+        "total_bytes": 1080
+      },
+      {
+        "decoded_bytes": 881,
+        "max_code_bits": 10,
+        "symbols": 130,
+        "header_and_book_bytes": 144,
+        "bitstream_bytes": 575,
+        "total_bytes": 719
+      }
+    ],
+    "record_regions": [
+      {
+        "name": "whole_twins",
+        "first_word": 495,
+        "end_word_exclusive": 567,
+        "words": 72,
+        "raw_bytes": 288,
+        "decoded_stream_bytes": [
+          72,
+          147,
+          67
+        ],
+        "fixed_book_bits": [
+          268,
+          676,
+          320
+        ],
+        "fixed_book_total_bits": 1264,
+        "ideal_empty_deletion_recomputed_book_saving": 166,
+        "deletion_is_valid_program": false
+      },
+      {
+        "name": "setup",
+        "first_word": 495,
+        "end_word_exclusive": 501,
+        "words": 6,
+        "raw_bytes": 24,
+        "decoded_stream_bytes": [
+          6,
+          9,
+          9
+        ],
+        "fixed_book_bits": [
+          21,
+          43,
+          56
+        ],
+        "fixed_book_total_bits": 120,
+        "ideal_empty_deletion_recomputed_book_saving": 17,
+        "deletion_is_valid_program": false
+      },
+      {
+        "name": "fill_merge_sort",
+        "first_word": 501,
+        "end_word_exclusive": 549,
+        "words": 48,
+        "raw_bytes": 192,
+        "decoded_stream_bytes": [
+          48,
+          102,
+          41
+        ],
+        "fixed_book_bits": [
+          174,
+          479,
+          180
+        ],
+        "fixed_book_total_bits": 833,
+        "ideal_empty_deletion_recomputed_book_saving": 110,
+        "deletion_is_valid_program": false
+      },
+      {
+        "name": "duplicate_mark_return",
+        "first_word": 549,
+        "end_word_exclusive": 567,
+        "words": 18,
+        "raw_bytes": 72,
+        "decoded_stream_bytes": [
+          18,
+          36,
+          17
+        ],
+        "fixed_book_bits": [
+          73,
+          154,
+          84
+        ],
+        "fixed_book_total_bits": 311,
+        "ideal_empty_deletion_recomputed_book_saving": 40,
+        "deletion_is_valid_program": false
+      }
+    ],
+    "caution": "fixed-book contributions and invalid empty deletion are upper-potential diagnostics only; branch relocations, replacement records and global codebook changes still require measurement"
+  },
+  "decision": "Reject stable-insertion replacement of fill/merge core for this material-size lane. Even zero replacement code saves only192 raw bytes; its current compressed contribution is smaller. Do not assemble or qualify a marginal sorter port.",
+  "scope_limit": "Not an impossibility theorem for whole ms_twins redesign, compression co-design, or duplicate-only algorithms. Those change the requested retained boundary and need a separate hypothesis."
+}

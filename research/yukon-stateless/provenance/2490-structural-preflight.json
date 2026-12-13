@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "recovered_at": "2026-12-09T05:54:53Z",
+  "source_archive_created_at": "2026-12-09T05:51:18Z",
+  "description": "Original newer dot structural preflight, preserved unchanged. It is a rejected model to repair, not a qualified signature.",
+  "archive": {
+    "filename": "Yukon-2490-structural-preflight.zip",
+    "bytes": 15418,
+    "sha256": "786bbc14e898a8dd260b2546e1b15043af0f5af0cdfcd964ae5076fa1ab1918b",
+    "git_blob_sha": "a969cd10382f5f882270f6972746df19463bca69"
+  },
+  "historical_upstream_commit": "ff48d4aa0c615a2b764e5d5953c978b2abf8312e",
+  "extracted_files": [
+    {
+      "path": "Asym.lean",
+      "bytes": 4230,
+      "sha256": "c9d63f49f9d9baccab2ab2d0bcae15eb909217bb459194424f812cf9b6de4571"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5495,
+      "sha256": "82fa7687649a2be34e29fe330412efe1ec76e18995f325c56a21fad85e77ef3e"
+    },
+    {
+      "path": "certificate-results.txt",
+      "bytes": 1879,
+      "sha256": "60ce411ae4234f95f52fa58cc216d0337d72f70748148729278b9a690147db46"
+    },
+    {
+      "path": "certify.py",
+      "bytes": 2447,
+      "sha256": "4be78f04652e0b322b8e42fc042b767ad9bec75d2de1d389c8a08fc5a2465028"
+    },
+    {
+      "path": "hybrid-results.txt",
+      "bytes": 2081,
+      "sha256": "806f88fba62e8df78fc64b5165f02d6a8fc66c52af53809eb29a8d8987b1cf65"
+    },
+    {
+      "path": "hybrid.py",
+      "bytes": 2093,
+      "sha256": "1190f0693f75f93b9ee6e1bdb06e5d1d55ed7202692a930368f37a755b90176a"
+    },
+    {
+      "path": "joint-count.txt",
+      "bytes": 68,
+      "sha256": "97c2dcc3986dda4bc8f24fd9b9c17ad72da7c12626758097ee013febac427c75"
+    },
+    {
+      "path": "joint.cpp",
+      "bytes": 2759,
+      "sha256": "91acc8cfeea716b5e07a50a8e610eaa06265e651b73d8c47be2e40ca0a24123c"
+    },
+    {
+      "path": "lean-results.txt",
+      "bytes": 371,
+      "sha256": "a94ca60218411f35b49b971cd064dcb0819d2f968b4c277118bed3e596d9cf28"
+    },
+    {
+      "path": "screen-results.txt",
+      "bytes": 4268,
+      "sha256": "d321b322fedd712782c34d81c2d4d1bcc5e683b8d872070d4998c415e0f193aa"
+    },
+    {
+      "path": "screen.py",
+      "bytes": 3894,
+      "sha256": "dbf28f7296dd9cf39311677ae105c46f5b82849eba41544ed2c5988dfd9e4cda"
+    },
+    {
+      "path": "tiny-results.txt",
+      "bytes": 276,
+      "sha256": "69207b01eb55e1e1cfdc132b7f653f620e325cf5ab8c1f17aaf0122c720ef975"
+    },
+    {
+      "path": "tiny_check.py",
+      "bytes": 734,
+      "sha256": "35afd1b4318c2f1c094dbc4f83775430bd8998baac23759bcc9adda5abf104a1"
+    }
+  ],
+  "experiments_rerun_during_import": false,
+  "claim_scope": "The balanced-variant 2^-107.63 calculation is one conditional idealized fixed-target contribution, not the scheme's overall security or a full adaptive reduction."
+}

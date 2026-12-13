@@ -1,0 +1,55 @@
+{
+  "review_kind": "read-only source and proof-interface review; not a compiler result",
+  "base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "files": {
+    "VfBoot.lean": "cefa26e1b3d1189ecdc804fc12e730cd97d5094c016b1074f39178af67e3d5b4",
+    "SignBoot.lean": "0a10c76b24bf961907330ad14c3f366b2a1100b3aae59d21b5b0563b658c1be7",
+    "TailLZ.lean": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185"
+  },
+  "checks": [
+    "VfBoot hprefix3 transfers all 103 decoded words through the pure setPC jump.",
+    "Both callers pass the prefix argument immediately before the compressed-tail argument.",
+    "Both callers consume all 178 output words directly, with no stale split-index arithmetic.",
+    "The frame below 0xfffa70 covers all middle-table and input addresses used downstream.",
+    "SignBoot roJump is a pure jump, so its state has definitionally unchanged memory.",
+    "Register clobber composition includes x15 and retains x1/sp facts required by callers."
+  ],
+  "verifier_steps": {
+    "components": [
+      1,
+      1223,
+      1,
+      2196,
+      1,
+      3865,
+      1,
+      2
+    ],
+    "sum": 7290
+  },
+  "sign_cycle_upper_bound": {
+    "components": [
+      1,
+      40,
+      4625,
+      1,
+      2,
+      1223,
+      1,
+      2196,
+      1,
+      3865,
+      2
+    ],
+    "sum": 11957,
+    "limit": 12000,
+    "room": 43
+  },
+  "sign_step_upper_bound": 11607,
+  "concrete_changed_caller_errors_found": [],
+  "limitations": [
+    "No changed caller has been kernel-checked by this review.",
+    "The generic TailLZ component was separately kernel-checked and axiom-audited at the listed source hash.",
+    "Pending upstream #745 and the combined candidate still require complete compilation, certificate audit, and official verification."
+  ]
+}

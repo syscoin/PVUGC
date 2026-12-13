@@ -1,0 +1,79 @@
+{
+  "scope": "exact necessary resource arithmetic only; security and executable costs unproved",
+  "source": "https://github.com/Layr-Labs/shrincs.golf/blob/20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0/RULES.md",
+  "base_signature_bytes": 2758,
+  "base_verify_compressions": 2262,
+  "targets": [
+    {
+      "signature_bytes_saved": 0,
+      "target_signature_bytes": 2758,
+      "max_verify_compressions": 2262,
+      "required_verify_compressions_saved": 0,
+      "max_verify_cycles": 551600,
+      "ordinary_cycle_allowance_if_at_max_hashes": 257540
+    },
+    {
+      "signature_bytes_saved": 16,
+      "target_signature_bytes": 2742,
+      "max_verify_compressions": 2249,
+      "required_verify_compressions_saved": 13,
+      "max_verify_cycles": 548400,
+      "ordinary_cycle_allowance_if_at_max_hashes": 256030
+    },
+    {
+      "signature_bytes_saved": 32,
+      "target_signature_bytes": 2726,
+      "max_verify_compressions": 2236,
+      "required_verify_compressions_saved": 26,
+      "max_verify_cycles": 545200,
+      "ordinary_cycle_allowance_if_at_max_hashes": 254520
+    },
+    {
+      "signature_bytes_saved": 48,
+      "target_signature_bytes": 2710,
+      "max_verify_compressions": 2222,
+      "required_verify_compressions_saved": 40,
+      "max_verify_cycles": 542000,
+      "ordinary_cycle_allowance_if_at_max_hashes": 253140
+    },
+    {
+      "signature_bytes_saved": 64,
+      "target_signature_bytes": 2694,
+      "max_verify_compressions": 2209,
+      "required_verify_compressions_saved": 53,
+      "max_verify_cycles": 538800,
+      "ordinary_cycle_allowance_if_at_max_hashes": 251630
+    },
+    {
+      "signature_bytes_saved": 96,
+      "target_signature_bytes": 2662,
+      "max_verify_compressions": 2183,
+      "required_verify_compressions_saved": 79,
+      "max_verify_cycles": 532400,
+      "ordinary_cycle_allowance_if_at_max_hashes": 248610
+    },
+    {
+      "signature_bytes_saved": 128,
+      "target_signature_bytes": 2630,
+      "max_verify_compressions": 2157,
+      "required_verify_compressions_saved": 105,
+      "max_verify_cycles": 526000,
+      "ordinary_cycle_allowance_if_at_max_hashes": 245590
+    },
+    {
+      "signature_bytes_saved": 256,
+      "target_signature_bytes": 2502,
+      "max_verify_compressions": 2052,
+      "required_verify_compressions_saved": 210,
+      "max_verify_cycles": 500400,
+      "ordinary_cycle_allowance_if_at_max_hashes": 233640
+    }
+  ],
+  "one_middle_round_removal_hypothesis": {
+    "assumed_signature_saving_bytes": 48,
+    "assumed_verify_compressions_saved": 34,
+    "remaining_verify_compressions": 2228,
+    "additional_verify_compressions_to_save": 6,
+    "qualification": "Size and 34-call deltas are a structural hypothesis; see structural screen for source derivation. This arithmetic proves neither attainable encoding nor multi-disclosure security."
+  }
+}

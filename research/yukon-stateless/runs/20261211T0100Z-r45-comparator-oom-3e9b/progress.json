@@ -1,0 +1,40 @@
+{
+  "status": "complete_scoped_oom_diagnosis_and_uncompiled_proof_repair",
+  "verified_floor": {
+    "pr": 790,
+    "S": 2758,
+    "A": 37944,
+    "C": 551600,
+    "score": 185086284856,
+    "contractCommit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+    "promoted": "77365c73668d2ae7288bb1b7112b69157738baad",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/790#issuecomment-7605933975"
+  },
+  "official_792": {
+    "status": "rejected_comparator_cgroup_oom",
+    "artifact": 16473871467,
+    "archive_sha256": "e1de5e94714df9dec725e5846ff2510cc96fc42b773780f29467ca8f3bcae059",
+    "anon_rss_kb": 25000032,
+    "lean_jobs": 9786,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/792#issuecomment-7605698947"
+  },
+  "independent_r38": {
+    "status": "rejected_comparator_host_oom",
+    "artifact": 16466298802,
+    "archive_sha256": "7296ab3986cb3c4d52f5c573cfd6ec761fc148b33f1291161af9a872d6418e31",
+    "anon_rss_kb": 15505364
+  },
+  "candidate": {
+    "id": "R45",
+    "base": "R44",
+    "S": 2758,
+    "A": 25112,
+    "C": 551600,
+    "score": 185086272024,
+    "proof_only_delta": true,
+    "complete_lean": false,
+    "allowed_axioms": false,
+    "official_verified": false
+  },
+  "next": "Overlay draft/TailLZ.lean onto exact R44 source; check imports and callers, run unchanged policy then lake build ShrincsGolfCandidate.Match.Machine.TailLZ Solution; audit five exports; run unchanged official isolated comparator within 24 GiB; compare live record before any submission. Preserve pending R42/R43 and active R39. No automatic rerun of rejected #792."
+}

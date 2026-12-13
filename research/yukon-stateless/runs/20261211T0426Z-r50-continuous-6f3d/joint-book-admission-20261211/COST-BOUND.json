@@ -1,0 +1,215 @@
+{
+  "kind": "NECESSARY_COST_FOR_2209_WORDS_FROM_PROJECTION_UPPER_BOUND",
+  "seconds": 4.93,
+  "target_words": 2209,
+  "largest_excluded_weighted_budget": 637,
+  "excluded_max": 2201,
+  "first_not_excluded_weighted_budget": 638,
+  "first_max": 2215,
+  "example_caps_for_upper_bound": {
+    "caps3": [
+      53,
+      53,
+      40
+    ],
+    "caps2": [
+      0,
+      0
+    ],
+    "used_cost": 638,
+    "bound": 2215,
+    "w3": 2214,
+    "w2": 1,
+    "unused": 0
+  },
+  "actual_minimum_budget_proved": false,
+  "interpretation": "A universal cover-free code with2209 words needs weighted cap cost at least this boundary. Reaching this upper bound does not imply such a code exists.",
+  "fixed_hashes": 20,
+  "necessary_per_owner_construction": 658,
+  "old_per_owner_construction": 220,
+  "necessary_additional_construction_across512owners": 224256,
+  "best_possible_239_word_q1_ratio_vs_old_two_books": 8.496306257899521,
+  "with_one_lost_route_bit": 16.992612515799042,
+  "search": [
+    {
+      "B": 612,
+      "max": 2041,
+      "caps": {
+        "caps3": [
+          50,
+          50,
+          39
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 612,
+        "bound": 2041,
+        "w3": 2040,
+        "w2": 1,
+        "unused": 0
+      }
+    },
+    {
+      "B": 818,
+      "max": 3605,
+      "caps": {
+        "caps3": [
+          67,
+          67,
+          52
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 818,
+        "bound": 3605,
+        "w3": 3604,
+        "w2": 1,
+        "unused": 0
+      }
+    },
+    {
+      "B": 715,
+      "max": 2761,
+      "caps": {
+        "caps3": [
+          59,
+          59,
+          45
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 714,
+        "bound": 2761,
+        "w3": 2760,
+        "w2": 1,
+        "unused": 1
+      }
+    },
+    {
+      "B": 663,
+      "max": 2379,
+      "caps": {
+        "caps3": [
+          57,
+          57,
+          40
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 662,
+        "bound": 2379,
+        "w3": 2378,
+        "w2": 1,
+        "unused": 1
+      }
+    },
+    {
+      "B": 637,
+      "max": 2201,
+      "caps": {
+        "caps3": [
+          54,
+          54,
+          39
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 636,
+        "bound": 2201,
+        "w3": 2200,
+        "w2": 1,
+        "unused": 1
+      }
+    },
+    {
+      "B": 650,
+      "max": 2297,
+      "caps": {
+        "caps3": [
+          55,
+          55,
+          40
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 650,
+        "bound": 2297,
+        "w3": 2296,
+        "w2": 1,
+        "unused": 0
+      }
+    },
+    {
+      "B": 643,
+      "max": 2241,
+      "caps": {
+        "caps3": [
+          55,
+          55,
+          39
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 642,
+        "bound": 2241,
+        "w3": 2240,
+        "w2": 1,
+        "unused": 1
+      }
+    },
+    {
+      "B": 640,
+      "max": 2227,
+      "caps": {
+        "caps3": [
+          52,
+          52,
+          41
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 640,
+        "bound": 2227,
+        "w3": 2226,
+        "w2": 1,
+        "unused": 0
+      }
+    },
+    {
+      "B": 638,
+      "max": 2215,
+      "caps": {
+        "caps3": [
+          53,
+          53,
+          40
+        ],
+        "caps2": [
+          0,
+          0
+        ],
+        "used_cost": 638,
+        "bound": 2215,
+        "w3": 2214,
+        "w2": 1,
+        "unused": 0
+      }
+    }
+  ]
+}

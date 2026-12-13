@@ -1,0 +1,65 @@
+{
+  "prepared_utc": "2026-12-10T07:11:01.619292+00:00",
+  "status": "prepared_only",
+  "audit_executed": false,
+  "audit_passed": false,
+  "candidate_base_head": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "solution_source_sha256": "2b4cdcf34b8dd816e26307a3b0d219d38cb64ef57ef5f0f43836a670ab089fc5",
+  "prepared_files_sha256": {
+    "decoder/Retarget738FinalAxioms.lean": "40455398c9dc0f444169e220f985f14fb4482b4a02e261cad41083b3a37a64f7",
+    "decoder/run_retarget738_final_axiom_audit.py": "75775e1d5e473ac89446abb4a03e9349d4745ec15b25ccb999d994b0395a8a8f",
+    "decoder/RETARGET738_FINAL_CERTIFICATE_AUDIT.md": "f939a3eec11ac5d913c13aaebfce93752e7ea7cb5a8354ea5e4236eaff321e33"
+  },
+  "trusted_files_sha256": {
+    "verifier/comparator.json": "7730dff5cda8ac04e438ac0f258bca5a08c83e261079798030966bab308ac53a",
+    "verifier/Challenge.lean.in": "76c768cac538eb80119a2051acf68dbbc0ca3224eb329bdf9dfcbd040b92d199",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+    "lakefile.lean": "577d22515c002ad3f1d72a5a0050e9f3d43fe342ab5d7af375bf1d03e897e7ea"
+  },
+  "required_exports": [
+    "ShrincsGolf.Challenge.submission",
+    "ShrincsGolf.Challenge.signature_bytes",
+    "ShrincsGolf.Challenge.layout_offsets",
+    "ShrincsGolf.Challenge.algorithm_bytes",
+    "ShrincsGolf.Challenge.certificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "required_fresh_build": "Successful direct pinned-Lean compilation of checkout/Solution.lean to checkout/.lake/build/lib/lean/Solution.olean after exact dependency endpoints, with genuine recorded source/tree/output/log evidence",
+  "official_acceptance": false,
+  "refresh_rule": "Regenerate the prepared hashes and source-specific type assertions after any selected source or claim change; rerun the audit only after the complete new Solution builds.",
+  "preparation_revision": "738_hybrid_direct_compile_receipt_v1_inherited_build_guard",
+  "solution_build_receipt": "toolchain/final-solution738-build.json",
+  "solution_build_receipt_required_fields": [
+    "status",
+    "exit_code",
+    "source",
+    "source_sha256",
+    "source_unchanged",
+    "candidate_source_tree_sha256",
+    "candidate_tree_unchanged",
+    "command",
+    "cwd",
+    "output",
+    "output_sha256",
+    "log",
+    "trusted_files_unchanged",
+    "dependency_build_receipt_sha256"
+  ],
+  "lake_solution_target_required": false,
+  "lake_solution_trace_required": false,
+  "execution_guards": {
+    "shared_lock": "toolchain/shared-build.lock",
+    "nonblocking_exclusive_flock": true,
+    "descriptor_inherited_by_lean_child": true,
+    "memory_floor_mib": 1536,
+    "memory_poll_seconds": 0.5,
+    "guard_execution_status": "prepared_only_not_exercised_by_audit"
+  },
+  "source_continuity": "retarget738/source-continuity.json"
+}

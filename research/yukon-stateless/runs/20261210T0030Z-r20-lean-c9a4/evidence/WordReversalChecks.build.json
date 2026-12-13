@@ -1,0 +1,20 @@
+{
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordReversalChecks.lean",
+  "source_sha256": "380e605e9b89c48319746308c324a11dfe79af344e65d38ceb3447524e6c6e23",
+  "started_at": "2026-12-10T01:56:43.373641+00:00",
+  "status": "finished",
+  "exit_code": 0,
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-M",
+    "5000",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordReversalChecks.olean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordReversalChecks.lean"
+  ],
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/integration/WordReversalChecks.build.log",
+  "duration_seconds": 40.935,
+  "source_unchanged": true
+}

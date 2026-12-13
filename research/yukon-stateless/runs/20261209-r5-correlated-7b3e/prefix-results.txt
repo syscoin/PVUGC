@@ -1,0 +1,7 @@
+all nonempty binary 3-lane label supports 255 minimum ratio 1
+weighted label laws 60 seed 2026120905 minimum ratio 74557548/72734375
+prefix arbitrary 2 exponent upper 106.4375 gap 20.5625
+prefix arbitrary 3 exponent upper 110.375 gap 16.625
+prefix arbitrary 4 exponent upper 108.75 gap 18.25
+prefix arbitrary 5 exponent upper 106.9375 gap 20.0625
+prefix arbitrary 6 exponent upper 104.8125 gap 22.1875

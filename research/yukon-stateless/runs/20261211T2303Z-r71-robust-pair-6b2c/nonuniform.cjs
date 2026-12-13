@@ -1,0 +1,18 @@
+function nonuniformScreen(){
+ const SCALE=2**30;
+ function words(c,e){if(!c.length)return e===0?[[]]:[];let a=[];for(let x=0;x<=Math.min(c[0],e);x++)for(let v of words(c.slice(1),e-x))a.push([x,...v]);return a}
+ function hist(book){const d=book[0].length,M=1<<d;return book.map(i=>{let h=Array(M).fill(0);for(const j of book){let m=0;for(let k=0;k<d;k++)if(j[k]>=i[k])m|=1<<k;h[m]++;for(let k=0;k<d;k++)h[(m&((1<<k)-1))|(1<<k)]+=1<<(d-k-1)}return h})}
+ function floorDiv(a,b){if(!Number.isSafeInteger(a)||a<0)throw Error("not exact");return (a-a%b)/b}
+ function perTarget(h,cap,D,Q){const M=h.length,F=M-1;let f=Array(M).fill(0);f[F]=SCALE;let ix=Array.from({length:M},(_,i)=>i),out=[];
+ for(let q=1;q<=Q;q++){let g=Array(M).fill(0);g[F]=SCALE;for(let s=0;s<F;s++){let order=ix.slice().sort((a,b)=>f[s|a]-f[s|b]||a-b),left=D,num=0;for(const m of order){const t=Math.min(left,h[m]*cap);num+=t*f[s|m];left-=t;if(!left)break}if(left)throw Error("mass");g[s]=floorDiv(num,D)}f=g;out.push(f[0])}return out}
+ function bound(h,cap,D,Q){let v=h.map(x=>perTarget(x,cap,D,Q)),M=h[0].length;return Array.from({length:Q},(_,j)=>{let vals=v.map(x=>x[j]).sort((a,b)=>a-b),left=D,num=0;for(let z of vals){let t=Math.min(left,cap*M);num+=t*z;left-=t;if(!left)break}if(left||!Number.isSafeInteger(num))throw Error("target mass");return {n:String(num),d:String(D*SCALE),p:num/(D*SCALE)}})}
+ function brute(book,D,cap,Q){const d=book[0].length,M=1<<d,n=book.length,T=M*n,lb=bound(hist(book),cap,D,Q);let checks=0,min=Array(Q).fill(1);function go(w,left){if(w.length<T){for(let x=Math.max(0,left-cap*(T-w.length-1));x<=Math.min(left,cap);x++)go([...w,x],left-x);return}if(left)return;let sums=Array(Q).fill(0);for(let a=0;a<M;a++)for(let i=0;i<n;i++)if(w[a*n+i]){let counts=Array(M).fill(0);for(let b=0;b<M;b++)for(let j=0;j<n;j++){let m=0,k=0;while(k<d&&!((a^b)&(1<<k))){if(book[j][k]>=book[i][k])m|=1<<k;k++}if(k<d)m|=1<<k;counts[m]+=w[b*n+j]}let v=Array(M).fill(0);v[0]=1;for(let q=0;q<Q;q++){let z=Array(M).fill(0);for(let s=0;s<M;s++)for(let m=0;m<M;m++)z[s|m]+=v[s]*counts[m];v=z;sums[q]+=w[a*n+i]*v[M-1]}}for(let q=0;q<Q;q++){let p=sums[q]/D**(q+2);if(p+1e-15<lb[q].p)throw Error("bad lower bound");min[q]=Math.min(min[q],p);checks++}}go([],D);return {n,d,D,cap,checks,min,lb}}
+ const tiny=[];for(let cap of [1,2])for(let D of [2,4,6,8])tiny.push(brute(words([1,1],1),D,cap,3));
+ const book=words([7,7,7,7,7],15),h=hist(book),D=32*65025,Q=6;
+ if(h.some(x=>x.reduce((a,b)=>a+b,0)!==book.length*32))throw Error("hist mass");
+ const old=[0.00007643513474322493,0.0026108335863510588,0.008294732078905928,0.01635109247074151,0.026297840924071732,0.03781472263873567];
+ const profiles=[];for(let cap of [30,33,34,36,40,44,48,52,56,60,64]){let v=bound(h,cap,D,Q);profiles.push({cap,coverage:v,ratios:v.map((x,i)=>x.p/old[i])})}
+ for(let i=1;i<profiles.length;i++)for(let j=0;j<Q;j++)if(profiles[i].coverage[j].p>profiles[i-1].coverage[j].p+1e-15)throw Error("monotonic");
+ return{scope:"Arbitrary joint route/rank distribution, total mass 32*65025, cap per (route,word); conditional on same initial owner, same fixed-sum word book and direct sibling-only coverage. Not whole-game security.",method:"For each target route/word, aggregate all route divergences into a mask histogram. Relax source distribution to depend on target and current union mask. Minimize each Bellman step over total mass and per-mask caps by greedy allocation. Floor at 2^-30 precision; target distribution also minimized with aggregate cap over 32 identical route rows.",scale:SCALE,D,words:book.length,orderedWordPairs:book.length**2,profiles,tiny,tinyChecks:tiny.reduce((s,x)=>s+x.checks,0)}
+}
+console.log(JSON.stringify(nonuniformScreen(),null,2));

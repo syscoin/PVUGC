@@ -1,0 +1,608 @@
+{
+  "measured_utc": "2026-12-10T06:51:53.493395+00:00",
+  "full_closure_modules": 980,
+  "full_missing_artifact_or_trace": 504,
+  "closed_kernel_table_families": {
+    "CodeWL": {
+      "total": 39,
+      "artifact_present": 1,
+      "missing_artifact_or_trace": 38,
+      "kernel_check_declarations": 1966
+    },
+    "CodeWP": {
+      "total": 78,
+      "artifact_present": 78,
+      "missing_artifact_or_trace": 0,
+      "kernel_check_declarations": 160
+    }
+  },
+  "remaining_other_modules": 466,
+  "classification_note": "Source-based rough classification, not a runtime guarantee. Other families can also contain expensive proofs.",
+  "modules": [
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL10c0",
+      "kernel_checks": 288,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL14c0",
+      "kernel_checks": 288,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL18c0",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL18c1",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL19c0",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL19c1",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL20c0",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL20c1",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL21c0",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL21c1",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL22c0",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL22c1",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL23c0",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL23c1",
+      "kernel_checks": 36,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL24c0",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL24c1",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL24c2",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL25c0",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL25c1",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL25c2",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL26c0",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL26c1",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL26c2",
+      "kernel_checks": 24,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL27c0",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL27c1",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL27c2",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL27c3",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL28c0",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL28c1",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL28c2",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL28c3",
+      "kernel_checks": 18,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWL2c0",
+      "kernel_checks": 576,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLaw",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLocA",
+      "kernel_checks": 4,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLocB",
+      "kernel_checks": 4,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLocC",
+      "kernel_checks": 4,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLocD",
+      "kernel_checks": 3,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLocE",
+      "kernel_checks": 3,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWLocF",
+      "kernel_checks": 3,
+      "artifact_present": false
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP0",
+      "kernel_checks": 28,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP1",
+      "kernel_checks": 6,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP17a",
+      "kernel_checks": 8,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP17b",
+      "kernel_checks": 8,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP19a",
+      "kernel_checks": 8,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP19b",
+      "kernel_checks": 8,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP21a",
+      "kernel_checks": 4,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP21b",
+      "kernel_checks": 4,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP22a",
+      "kernel_checks": 4,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP22b",
+      "kernel_checks": 4,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP23a",
+      "kernel_checks": 3,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP23a0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP23b",
+      "kernel_checks": 3,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP23b0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24a",
+      "kernel_checks": 2,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24a0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24a1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24aj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24ak",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24b",
+      "kernel_checks": 2,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24b0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24b1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24bj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP24bk",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25a",
+      "kernel_checks": 2,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25a0",
+      "kernel_checks": 2,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25a1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25aj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25ak",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25b",
+      "kernel_checks": 2,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25b0",
+      "kernel_checks": 2,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25b1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25bj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP25bk",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26a",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26a0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26a1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26a2",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26a4",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26aj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26ak",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26b",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26b0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26b1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26b2",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26b4",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26bj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP26bk",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27a",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27a0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27a1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27a2",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27a4",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27aj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27ak",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27b",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27b0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27b1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27b2",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27b4",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27bj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP27bk",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28a",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28a0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28a1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28a2",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28a3",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28a5",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28aj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28ak",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28b",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28b0",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28b1",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28b2",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28b3",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28b5",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28bj",
+      "kernel_checks": 1,
+      "artifact_present": true
+    },
+    {
+      "module": "ShrincsGolfCandidate.Match.CodeWP28bk",
+      "kernel_checks": 1,
+      "artifact_present": true
+    }
+  ]
+}

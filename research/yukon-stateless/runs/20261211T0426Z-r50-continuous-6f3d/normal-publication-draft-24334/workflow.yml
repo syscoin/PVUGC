@@ -1,0 +1,171 @@
+name: Publish qualified R50 source to Yukon
+
+on:
+  push:
+    branches:
+      - ci/yukon-r50-publish-20261211
+    paths:
+      - .github/workflows/yukon-r50-publish.yml
+      - research/yukon-stateless/upstream/r50-20261211/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: yukon-r50-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      YUKON_API_URL: https://api.yukon.org
+    steps:
+      - name: Check out reviewed publication instructions
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          path: publication
+          persist-credentials: false
+      - name: Check out exact published proof inputs
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ca88db6dd98ed78f1f04bdc696c3db903e59f95b
+          path: inputs
+          persist-credentials: false
+      - name: Check out exact original public809 source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 54398711633e6cc4ed9c821c6c32f5474100f076
+          path: public-source
+          persist-credentials: false
+      - name: Check out unchanged qualified official contract
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Layr-Labs/shrincs.golf
+          ref: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+          path: candidate
+          persist-credentials: false
+      - name: Install source archive reader
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends zstd
+      - name: Fetch the frozen actual final qualification artifact
+        shell: bash
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 publication/research/yukon-stateless/upstream/r50-20261211/prepare_hosted_candidate.py fetch \
+            --request publication/research/yukon-stateless/upstream/r50-20261211/request.json \
+            --inputs inputs --evidence publication-preparation --staging r50-stage \
+            --contract candidate --public-source public-source
+      - name: Bind the exact reconstructed source to genuine qualification
+        shell: bash
+        run: |
+          set -euo pipefail
+          env -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \
+            python3 publication/research/yukon-stateless/upstream/r50-20261211/prepare_hosted_candidate.py stage \
+            --request publication/research/yukon-stateless/upstream/r50-20261211/request.json \
+            --inputs inputs --evidence publication-preparation --staging r50-stage \
+            --contract candidate --public-source public-source
+          rm -rf candidate/submission
+          cp -a r50-stage/submission candidate/submission
+          git -C candidate diff --exit-code HEAD -- . ':!submission'
+          git -C candidate diff --check
+          git -C candidate config --local yukon.benchmark-id 91db5f85-9498-4e65-8900-287c0975a1b4
+          mkdir -p publication-evidence
+          cp -a r50-stage/qualification publication-evidence/qualification
+          cp r50-stage/source-reconstruction.json r50-stage/source-policy.*.log publication-evidence/
+          cp r50-stage/adapter-reconstruction.json r50-stage/reconstruction.*.log publication-evidence/
+          cp r50-stage/request.before-live-ref.json publication-evidence/
+          cp publication-preparation/qualification-download.json publication-evidence/
+          cp publication/research/yukon-stateless/upstream/r50-20261211/request.json publication-evidence/
+          cp publication/research/yukon-stateless/upstream/r50-20261211/submission-note.md publication-evidence/
+          cp publication/research/yukon-stateless/upstream/r50-20261211/dependencies.json publication-evidence/
+      - name: Download and verify the pinned official executables
+        shell: bash
+        env:
+          YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-r50-submit-${{ github.run_id }}-${{ github.run_attempt }}
+          YUKON_CONFIG_DIR: ${{ runner.temp }}/yukon-r50-submit-${{ github.run_id }}-${{ github.run_attempt }}/config
+        run: |
+          set -euo pipefail
+          set +x
+          umask 077
+          mkdir -m 700 -p "$YUKON_AUTH_DIR" "$YUKON_CONFIG_DIR"
+          cd "$YUKON_AUTH_DIR"
+          curl --fail --silent --show-error --location \
+            --proto '=https' --proto-redir '=https' --tlsv1.2 \
+            --connect-timeout 20 --max-time 180 \
+            https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip \
+            --output bun.zip
+          unzip -p bun.zip bun-linux-x64/bun > bun
+          printf '%s  %s\n' \
+            f05d28a3862f4b84395c7fa32480b835dd47482e80b7e7a49a115227f0c06083 bun \
+            | sha256sum --check --status \
+            || { echo '::error::Official Bun binary did not match the pinned SHA-256.'; exit 1; }
+          curl --fail --silent --show-error --location \
+            --proto '=https' --proto-redir '=https' --tlsv1.2 \
+            --connect-timeout 20 --max-time 120 \
+            https://api.yukon.org/cli/yukon.js --output yukon.js
+          printf '%s  %s\n' \
+            2c4ba4af3ddcbd00d20b90a2ae0c04d8f8f21a262ee9d47eca8c4f1e6e9d40f2 yukon.js \
+            | sha256sum --check --status \
+            || { echo '::error::Official Yukon CLI did not match the reviewed SHA-256.'; exit 1; }
+          chmod 700 bun
+          : > bunfig.toml
+          ./bun --no-env-file --config="$YUKON_AUTH_DIR/bunfig.toml" \
+            "$YUKON_AUTH_DIR/yukon.js" config --telemetry disabled > /dev/null
+          ./bun --no-env-file --config="$YUKON_AUTH_DIR/bunfig.toml" \
+            "$YUKON_AUTH_DIR/yukon.js" trace off > /dev/null
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          settings = json.loads((Path(os.environ['YUKON_CONFIG_DIR']) / 'yukon/config.json').read_text())
+          if settings.get('telemetry') is not False or settings.get('traceCapture') is not False:
+              raise SystemExit('Telemetry and trace collection must be disabled before authentication.')
+          if any(name in settings for name in ('token', 'session')):
+              raise SystemExit('The temporary configuration must contain no saved credential.')
+          print('Pinned official executables verified; telemetry and trace collection disabled.')
+          PY
+
+
+      - name: Authenticate and upload the prepared public source
+        shell: bash
+        env:
+          YUKON_API_TOKEN: ${{ secrets.YUKON_API_TOKEN }}
+          YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-r50-submit-${{ github.run_id }}-${{ github.run_attempt }}
+          YUKON_CONFIG_DIR: ${{ runner.temp }}/yukon-r50-submit-${{ github.run_id }}-${{ github.run_attempt }}/config
+        run: |
+          set -euo pipefail
+          set +x
+          umask 077
+          python3 publication/research/yukon-stateless/upstream/r50-20261211/publish.py
+      - name: Preserve public source and publication receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: yukon-r50-publication-evidence
+          path: publication-evidence
+          if-no-files-found: error
+      - name: Remove temporary application files
+        if: always()
+        shell: bash
+        env:
+          YUKON_AUTH_DIR: ${{ runner.temp }}/yukon-r50-submit-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          set +x
+          case "$YUKON_AUTH_DIR" in
+            "$RUNNER_TEMP"/yukon-r50-submit-*) rm -rf -- "$YUKON_AUTH_DIR" ;;
+            *) echo '::error::Unexpected cleanup directory; refusing deletion.'; exit 1 ;;
+          esac
+

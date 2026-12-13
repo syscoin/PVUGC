@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-10T07:11:01.619292+00:00",
+  "ok": true,
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "source_files": 982,
+  "source_policy_entries": 993,
+  "source_bytes": 15028486,
+  "reconstructor_sha256": "04fe151bcc95531773c703d5f9e3af2d7f70d6631a77a4af5a9dc5304e7f5921",
+  "emitted_report_sha256": "67b811d1d342336a78b5790772ddf8e334f785929519a731edffde36eb04c4e5",
+  "emitted_per_file_hashes_sha256": "6bd79e8bea3f28c1790aa4553840b03d227c1520f8ae306a44e2c357b5f0b1d1",
+  "compiler_started": false
+}

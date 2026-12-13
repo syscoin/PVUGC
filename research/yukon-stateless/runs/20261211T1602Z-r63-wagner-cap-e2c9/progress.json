@@ -1,0 +1,19 @@
+{
+  "status": "complete_unqualified",
+  "observed_head": "66250ede4e5292958a6f16dd9b2996398b3e8d50",
+  "baseline": {
+    "pr": 813,
+    "S": 2758,
+    "A": 19332,
+    "C": 551600,
+    "score": 185086266244,
+    "contract": "693bd8fcec97539f2fa7c46b76c32d0545cff41e"
+  },
+  "partition": "Necessary resource screen for balanced prefix-blind Wagner XOR matching with fixed per-pool caps and intermediate list caps; exact dynamic programming, small cross-check; independent of R50 repair.",
+  "next": "asymmetric memory/cycle/metadata-inclusive matching model; preserve sole R50 publication owner",
+  "qualification": "R63 no candidate; R50 exact96fe full Solution/type/axiom/policy passed per live checkpoint and run48818565412; official upload not yet observed",
+  "checks": 81,
+  "profiles": 80,
+  "transitions": 112293210,
+  "report": "runs/20261211T1602Z-r63-wagner-cap-e2c9/REPORT.md"
+}

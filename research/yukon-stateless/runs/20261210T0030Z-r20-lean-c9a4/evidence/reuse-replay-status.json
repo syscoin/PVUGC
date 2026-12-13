@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-12-10T03:43:40.392962+00:00",
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+    "build",
+    "+ShrincsGolfCandidate.Match.Machine.TailLZ"
+  ],
+  "lean_num_threads": 1,
+  "visible_cpu_count": 9,
+  "affinity_cpu_count": 9,
+  "completed": true,
+  "log_offset_bytes": 206284,
+  "finished_utc": "2026-12-10T03:45:05.439538+00:00",
+  "exit_code": 0,
+  "elapsed_seconds": 85.04618103400207,
+  "child_peak_rss_kib": 5447836
+}

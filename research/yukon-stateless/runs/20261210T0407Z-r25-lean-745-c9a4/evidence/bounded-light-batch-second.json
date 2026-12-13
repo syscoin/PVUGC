@@ -1,0 +1,34 @@
+{
+  "status": {
+    "started_utc": "2026-12-10T05:41:43.994587+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.Match.CodeWPair0",
+      "+ShrincsGolfCandidate.S2795.PairKSGen",
+      "+ShrincsGolfCandidate.S2795.PairTSGen",
+      "+ShrincsGolfCandidate.S2795.PairKSProg",
+      "+ShrincsGolfCandidate.S2795.PairTSProg",
+      "+ShrincsGolfCandidate.Match.PairEval",
+      "+ShrincsGolfCandidate.Match.PairStop"
+    ],
+    "lean_num_threads": 2,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": true,
+    "memory_floor_mib": 1536,
+    "log_offset_bytes": 384377,
+    "inherited_build_lock": {
+      "descriptor": 3,
+      "verified_in_lake_child": true
+    },
+    "minimum_available_memory_mib": 8332,
+    "finished_utc": "2026-12-10T05:41:54.012238+00:00",
+    "exit_code": 1,
+    "elapsed_seconds": 10.016561383999942,
+    "child_peak_rss_kib": 1914696
+  },
+  "log": "toolchain/bounded-light-batch-second.log",
+  "log_sha256": "9571a61aa208ead1c6a6aa2adc7de7ea1d1da09f23d841524ea4f74684bf8dda",
+  "classification": "PairLaw explicit import passed; PairEval missing three transitive import modules"
+}

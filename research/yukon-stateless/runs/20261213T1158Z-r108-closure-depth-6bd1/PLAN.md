@@ -1,0 +1,3 @@
+# R108 plan — deterministic multi-hop closure depth
+
+Read R102 and R107, live rules/master and receipts. Master 4992f79965d3971acf50849d86e855a100b1c84d, #855 verified S2756/A21793; new #864 claims A20033 dispatch only, #860 cancelled. Study arbitrary path sets beyond q14 using counts of full inferred child groups and labelled direct support paths. Derive adjacent and distance-two necessary inequalities, exact geometry intersection bounds, then finite backward count DP for q15+. Aim to bound recursion depth without iid assumptions. No signature-byte savings or full adaptive certificate claimed; no heavy build or submission without gates.

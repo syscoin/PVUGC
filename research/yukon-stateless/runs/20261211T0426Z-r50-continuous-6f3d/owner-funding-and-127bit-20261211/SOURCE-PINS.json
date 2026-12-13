@@ -1,0 +1,89 @@
+{
+  "kind": "PUBLIC_SOURCE_PINS",
+  "repository": "Layr-Labs/shrincs.golf",
+  "commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "files": [
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Next60Num.lean",
+      "git_blob": "3c5c0f8ce67042b3a1543ebd073241a5ab5288b7",
+      "bytes": 75889,
+      "sha256": "fcdb2a4136106d042ec595954e0f19824e6d864e6695cbb17c6d8f56c2417ac0"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/NumSheet.lean",
+      "git_blob": "b20738882a26a3b7919cd312b8a51576df0cc012",
+      "bytes": 10183,
+      "sha256": "7d8e07bc37f26d864e4b9d1d22acb73c87879f5b8e754b95ec428e0e7aef2f62"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/NumSec.lean",
+      "git_blob": "c62bc77fbb55f7fbfb1efe28de9e1641ac064b3c",
+      "bytes": 30662,
+      "sha256": "58d522329d5dd4a5a0ff748c5f25e1f7cc0dbc0f35aa96c8df93b110a61c1cfd"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/SkelParams.lean",
+      "git_blob": "b7d2fad2eef9b0a714e2d214a5580a6274556235",
+      "bytes": 11202,
+      "sha256": "e4da94b633a22b7a171e94f9ab77c08ab66327fefa67350ac353f23c8a10a020"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/SkelCodec.lean",
+      "git_blob": "2ede25a69cd129b31c35542416a6eb293f114167",
+      "bytes": 15497,
+      "sha256": "99b4cf2abb0fbdf26859a70bdc035e6ac026fb643e911d2670470d4e4e50a1ca"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/CodeWBase.lean",
+      "git_blob": "45b46ce9f27fcc1cedbb6111bfc0c07e88999a3e",
+      "bytes": 32251,
+      "sha256": "3b1685dc81885e5025c3708cded0551cc58cedede44a561c0c75d61207fe7bff"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/FtsVerLevel.lean",
+      "git_blob": "e926092784893a3b430de388b6f1088ffde6e4d3",
+      "bytes": 22767,
+      "sha256": "f89ad18eea0d7030e9f7e42c2a9cf6d4f4c876573a04fbf985ecbb95a4b296bc"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/FtsVerRound.lean",
+      "git_blob": "3277c3a0aece9f680fbe32df7e5cb68c9671c91f",
+      "bytes": 25619,
+      "sha256": "6be85983cc4b757901875c9949f6031bf8c9926d38d8e29f3c7b92fd911b3293"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/RedPkESite.lean",
+      "git_blob": "52f5688a039976bf9db0b506d4a44ad68a38ca1a",
+      "bytes": 14422,
+      "sha256": "49ab9782747d2804bbfa0ecf667411e77669744d8ba91e953553b823474b2f87"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/RedBillLaw3.lean",
+      "git_blob": "c8f3f4c44f30564dce3c22a28c2ef9184de5fb53",
+      "bytes": 4749,
+      "sha256": "7ed4b924cd01df189db541a5779fe3b23cc82da037a090221663a2f31b0c815d"
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/S2795/Cost.lean",
+      "git_blob": "2f9ae14a09f4728aee54a144d93f92fdf83e5df1",
+      "bytes": 42279,
+      "sha256": "16947939d640fb0f7c2b69a8db267659411df5134f1117bc2cb9dd8f108d46e5"
+    }
+  ],
+  "previous_u8_checkpoint": "550dd7cbdfec03545a703f8af9f60d1a8b87d390",
+  "joint_bound_checkpoint": "ed809f1c21033eec2c28b2c30c941886d4d86c28",
+  "prior_reports": [
+    {
+      "run": 61,
+      "sha256": "0a35d8a5972c2464ef19405f6634f2cb4b3063bc168e8da8ae1d37223b17e17d"
+    },
+    {
+      "run": 62,
+      "sha256": "89cb2a87d5e1f47a90a7d776e8cda97e3933a458b50f477fdddd4f8f544ffaa0"
+    },
+    {
+      "run": 63,
+      "sha256": "ffe0113945cadfdca0830a4bb82629b87ac8679f43295a061269124bf2c3d064"
+    }
+  ]
+}

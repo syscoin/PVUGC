@@ -1,0 +1,2 @@
+# R110 plan
+Start 084ae88144dbdd07820b00ac4b6495c2a7afff99; upstream master 4992f79965d3971acf50849d86e855a100b1c84d. Rules unchanged. Build an exact two-transition endpoint-conditioned local coverage kernel using injectivity of intermediate digit given fixed labelled incoming and outgoing owners, R102 middle-book weights, R108 two-hop closure scope. Validate independently on tiny enumerations, forced full blocks and actual widths. No submission unless full certificate and live score gates pass. Preserve all prior research; no compiler jobs or credential access.

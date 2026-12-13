@@ -1,0 +1,46 @@
+{
+  "recorded_utc": "2026-12-10T04:17:41.151401+00:00",
+  "releases": [
+    {
+      "path": "toolchain/lean-4.33.1-linux.tar.zst",
+      "url": "https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst",
+      "sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+      "bytes": 570405234
+    },
+    {
+      "path": "toolchain/bun-linux-x64-baseline.zip",
+      "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64-baseline.zip",
+      "sha256": "dcb23a18a1c2fff12d57bcef696dbbb42eb67fde29f43816ecb595459a24c463",
+      "bytes": 51336091
+    }
+  ],
+  "mathlib_cache": {
+    "source": "https://lakecache.blob.core.windows.net/mathlib4-master",
+    "pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "files": 8690,
+    "bytes": 443418400,
+    "decompression_evidence": "toolchain/cache-get.log"
+  },
+  "hash_manifest": "toolchain/download-archive-prune-manifest.tsv",
+  "hash_manifest_sha256": "bb550c0442e7c55cc4c4bb77cfe389fe33946e5d73f29c2d54f8135ad907211c",
+  "active_build_command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+    "build",
+    "+ShrincsGolfCandidate.Match.Machine.VfBoot",
+    "+ShrincsGolfCandidate.Match.Machine.SignBoot",
+    "+ShrincsGolfCandidate.Match.TopP",
+    "+ShrincsGolfCandidate.Match.SearchP6",
+    "+ShrincsGolfCandidate.Match.SkelSolution",
+    "+ShrincsGolfCandidate.Match.Machine.USearch"
+  ],
+  "active_programs": [
+    "lake",
+    "lean"
+  ],
+  "archive_use_check": "Installed executables and all cached dependencies already extracted; coordinated active workload contains only pinned Lake build/Lean compilers, not download or decompression tasks.",
+  "deleted_bytes": 1065159725,
+  "deleted_files": 8692,
+  "compiled_and_editor_artifacts_preserved": true,
+  "completed_utc": "2026-12-10T04:17:41.249791+00:00",
+  "disk_free_bytes": 2746978304
+}

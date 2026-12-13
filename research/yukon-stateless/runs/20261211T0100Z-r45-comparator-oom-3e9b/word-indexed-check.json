@@ -1,0 +1,15 @@
+{
+  "status": "draft_not_lean_checked",
+  "words": 178,
+  "bytes": 1424,
+  "token_checks": 94,
+  "copy_bytes": 536,
+  "prefix_reads": 3,
+  "rewritten_accesses": 20,
+  "source_base_blob": "a3d1b893fabfc49be1cf43a0d2005e5d0492b495",
+  "img_blob": "f8afbe551b149182600b94747aea3b6b97040e25",
+  "baseline_pr": 800,
+  "S": 2758,
+  "A": 25112,
+  "score": 185086272024
+}

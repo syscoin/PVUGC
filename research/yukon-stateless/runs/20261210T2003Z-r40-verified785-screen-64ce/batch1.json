@@ -1,0 +1,37 @@
+[
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+    "base": "61fcb5a69f07eb5c1460a95b3757d1adbca3c5cd",
+    "old": "e6b9049291b87f3881da90573cfc25993adde5e2",
+    "prior": "21ce4f14bfea17bb18792f8d23e681834afa0a0f",
+    "bytes": 60403
+  },
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/ImgSign.lean",
+    "base": "1619172d787d0c695fddc93293854d2271a7d05b",
+    "old": "da68869150908d95244a4af12e4d918d23e27245",
+    "prior": "228b3bb0b893c3b8e36d8c0562d885b2b70b130c",
+    "bytes": 131068
+  },
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/MtExpand.lean",
+    "base": "5bcaae7ab185edbffef3e796a7804947346b9281",
+    "old": "5bcaae7ab185edbffef3e796a7804947346b9281",
+    "prior": "e337feea3240e26e39beb42ecf5d61a421617b65",
+    "bytes": 38762
+  },
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/RestoreSign.lean",
+    "base": "8ad0e8d5c6567c61aef3d2846b840c29ea34c9ab",
+    "old": "fe59ffff008a48a3ec576aeb00d3d9973e47a8ee",
+    "prior": "5bd8c8f6bd898cf180d488c3c815ef963772e1a6",
+    "bytes": 2404
+  },
+  {
+    "path": "submission/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+    "base": "6707ac4a15e8be234cb534632e767dbffe1efb19",
+    "old": "6707ac4a15e8be234cb534632e767dbffe1efb19",
+    "prior": "f49a8e4af41550a5377c4f61d7932908c2f0b491",
+    "bytes": 12461
+  }
+]

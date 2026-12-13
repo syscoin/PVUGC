@@ -1,0 +1,76 @@
+{
+  "observed_utc": "2026-12-11T12:53:29Z",
+  "status": "PARTIAL_GENUINE_COMPONENT_PASSES_WITH_ACTUAL_NATIVE_PROOF_FAILURE_REPAIRED_LOCALLY",
+  "native_initial_run": {
+    "run_id": 48782402666,
+    "workflow_head": "24063e7b36b2edab2a5926830f6d849ed40a166f",
+    "status": "completed",
+    "conclusion": "failure",
+    "candidate_compilation_started": false,
+    "cause": "Missing local mirror of unchanged common workflow YAML; original failure preserved."
+  },
+  "native_corrected_run": {
+    "run_id": 48783453452,
+    "workflow_head": "066a595a9c663b842d69e3012b9c0858b53b4b8e",
+    "job_id": 149977578558,
+    "attempt": 1,
+    "preparation_passed": true,
+    "seed_modules_checked": 312,
+    "native_modules_passed": [
+      "ShrincsGolfCandidate.Match.Machine.NibbleTail",
+      "ShrincsGolfCandidate.Match.Machine.Rodec",
+      "ShrincsGolfCandidate.Match.Machine.MtExpand"
+    ],
+    "native_modules_strictly_staged_and_adopted": 3,
+    "strict_stage_sha256": "4f01b2002462bfe08121b6708653cb0e76b7efe6ab2636e1361e610caffaaf3a",
+    "owner_no_build_seconds": 37.597,
+    "owner_no_build_receipt_sha256": "2577bd3261a6c5caad9574960a99f452e8ada3d125d702df55c52cf46a7d1059",
+    "actual_failure": "stale proof JAL immediate 0x1058/4184, actual unchanged instruction decodes to0x1054/4180; target PC8276",
+    "failed_module": "ShrincsGolfCandidate.Match.Machine.VfBoot",
+    "failure_receipt_sha256": "9df4682622a2db797bed003582ae8e90c62d0770764e16561478eef4c39651c0",
+    "resource_failure": false,
+    "all_107_passed": false
+  },
+  "vfboot_repair": {
+    "old_source_sha256": "df917bcd8eaeecbeea953dac57e77216e296fa800d266a1593ba4611ea0e94c5",
+    "new_source_sha256": "63b772aa40dd7e70deb4b4512105fbf49e6aee068b00c099adc94aab4aa01b33",
+    "replacement": {
+      "from": "0x1058#21",
+      "to": "0x1054#21",
+      "occurrences": 2
+    },
+    "actual_local_normal_lake_pass": true,
+    "seconds": 138.137,
+    "minimum_available_memory_mib": 7508,
+    "receipt_sha256": "81de065d7e8d7c00ecad154be7bda49b24f021ef12952a6636460529e35a5038",
+    "log_sha256": "896ef5f3d87c2525a42ca3383d6a28d4a862242f1a6401f58686dd11ebed9a0d",
+    "executable_changed": false,
+    "prospective_final_package_freeze_pending": true
+  },
+  "signboot_targeted_check": {
+    "status": "running_at_root_observation_no_result_claimed"
+  },
+  "public_common": {
+    "run_id": 48750398977,
+    "workflow_head": "ff3563d3fddf2fe77517b14acccb3917fb824921",
+    "through_checkpoint": 19,
+    "ready_delta_modules": 395,
+    "ready_seed_modules": 150,
+    "total_ready_modules": 545,
+    "remaining_common_modules": 229,
+    "blocked_modules": 0,
+    "owner_adopted": true,
+    "handoff_sha256": "d40a5faca80c1d888ecd402603011ef5df2d1f69cf39c1d233ce46acd607a0fd",
+    "stage_manifest_sha256": "cf28bfa787e6e422dafc5e112a8341525494c8df2c691e117010858ffa8549cc",
+    "normal_lake_seconds": 17.531,
+    "normal_lake_exit_code": 0,
+    "normal_lake_receipt_sha256": "cdcf138b6c74d0757e205da9c80f446af523e94653306705983af591039f9665",
+    "original_source_and_trace_bytes_changed": false
+  },
+  "frozen_previous_source_tree_sha256": "60fae2efd96b4650414afcbcc54c23cbd5905b6af93d5e7468336200bfd975e7",
+  "selected_images_changed": false,
+  "full_solution": false,
+  "final_five_export_audit": false,
+  "upstream_submission": false,
+  "official_acceptance": false
+}

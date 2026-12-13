@@ -1,0 +1,767 @@
+{
+  "pairChecks": 127780,
+  "q2strict": 5,
+  "q3strict": 7,
+  "rows": [
+    {
+      "a": 2,
+      "d": 1,
+      "k": 2,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 1,
+      "k": 3,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 1,
+      "k": 4,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 1,
+      "k": 5,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 2,
+      "k": 2,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 2,
+      "k": 3,
+      "leaf": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "seed": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      }
+    },
+    {
+      "a": 2,
+      "d": 2,
+      "k": 4,
+      "leaf": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "seed": {
+        "n": 6,
+        "q2Numerator": 98,
+        "q2Denominator": 216,
+        "q3Numerator": 834,
+        "q3Denominator": 1296,
+        "q2": 0.4537037037037037,
+        "q3": 0.6435185185185185
+      }
+    },
+    {
+      "a": 2,
+      "d": 2,
+      "k": 5,
+      "leaf": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "seed": {
+        "n": 6,
+        "q2Numerator": 98,
+        "q2Denominator": 216,
+        "q3Numerator": 834,
+        "q3Denominator": 1296,
+        "q2": 0.4537037037037037,
+        "q3": 0.6435185185185185
+      }
+    },
+    {
+      "a": 2,
+      "d": 3,
+      "k": 2,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 3,
+      "k": 3,
+      "leaf": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "seed": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      }
+    },
+    {
+      "a": 2,
+      "d": 3,
+      "k": 4,
+      "leaf": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      },
+      "seed": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      }
+    },
+    {
+      "a": 2,
+      "d": 3,
+      "k": 5,
+      "leaf": {
+        "n": 24,
+        "q2Numerator": 3288,
+        "q2Denominator": 13824,
+        "q3Numerator": 149640,
+        "q3Denominator": 331776,
+        "q2": 0.2378472222222222,
+        "q3": 0.45102719907407407
+      },
+      "seed": {
+        "n": 24,
+        "q2Numerator": 3048,
+        "q2Denominator": 13824,
+        "q3Numerator": 134808,
+        "q3Denominator": 331776,
+        "q2": 0.2204861111111111,
+        "q3": 0.40632233796296297
+      }
+    },
+    {
+      "a": 2,
+      "d": 4,
+      "k": 2,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 4,
+      "k": 3,
+      "leaf": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "seed": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      }
+    },
+    {
+      "a": 2,
+      "d": 4,
+      "k": 4,
+      "leaf": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      },
+      "seed": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      }
+    },
+    {
+      "a": 2,
+      "d": 4,
+      "k": 5,
+      "leaf": {
+        "n": 24,
+        "q2Numerator": 3288,
+        "q2Denominator": 13824,
+        "q3Numerator": 149640,
+        "q3Denominator": 331776,
+        "q2": 0.2378472222222222,
+        "q3": 0.45102719907407407
+      },
+      "seed": {
+        "n": 24,
+        "q2Numerator": 3048,
+        "q2Denominator": 13824,
+        "q3Numerator": 134808,
+        "q3Denominator": 331776,
+        "q2": 0.2204861111111111,
+        "q3": 0.40632233796296297
+      }
+    },
+    {
+      "a": 2,
+      "d": 5,
+      "k": 2,
+      "leaf": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "seed": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      }
+    },
+    {
+      "a": 2,
+      "d": 5,
+      "k": 3,
+      "leaf": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "seed": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      }
+    },
+    {
+      "a": 2,
+      "d": 5,
+      "k": 4,
+      "leaf": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      },
+      "seed": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      }
+    },
+    {
+      "a": 2,
+      "d": 5,
+      "k": 5,
+      "leaf": {
+        "n": 24,
+        "q2Numerator": 3288,
+        "q2Denominator": 13824,
+        "q3Numerator": 149640,
+        "q3Denominator": 331776,
+        "q2": 0.2378472222222222,
+        "q3": 0.45102719907407407
+      },
+      "seed": {
+        "n": 24,
+        "q2Numerator": 3048,
+        "q2Denominator": 13824,
+        "q3Numerator": 134808,
+        "q3Denominator": 331776,
+        "q2": 0.2204861111111111,
+        "q3": 0.40632233796296297
+      }
+    },
+    {
+      "a": 3,
+      "d": 1,
+      "k": 3,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 1,
+      "k": 4,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 1,
+      "k": 5,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 2,
+      "k": 3,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 2,
+      "k": 4,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 2,
+      "k": 5,
+      "leaf": {
+        "n": 18,
+        "q2Numerator": 1890,
+        "q2Denominator": 5832,
+        "q3Numerator": 58878,
+        "q3Denominator": 104976,
+        "q2": 0.32407407407407407,
+        "q3": 0.5608710562414266
+      },
+      "seed": {
+        "n": 18,
+        "q2Numerator": 1890,
+        "q2Denominator": 5832,
+        "q3Numerator": 58122,
+        "q3Denominator": 104976,
+        "q2": 0.32407407407407407,
+        "q3": 0.5536694101508917
+      }
+    },
+    {
+      "a": 3,
+      "d": 3,
+      "k": 3,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 3,
+      "k": 4,
+      "leaf": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "seed": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      }
+    },
+    {
+      "a": 3,
+      "d": 3,
+      "k": 5,
+      "leaf": {
+        "n": 18,
+        "q2Numerator": 1890,
+        "q2Denominator": 5832,
+        "q3Numerator": 58878,
+        "q3Denominator": 104976,
+        "q2": 0.32407407407407407,
+        "q3": 0.5608710562414266
+      },
+      "seed": {
+        "n": 18,
+        "q2Numerator": 1890,
+        "q2Denominator": 5832,
+        "q3Numerator": 58122,
+        "q3Denominator": 104976,
+        "q2": 0.32407407407407407,
+        "q3": 0.5536694101508917
+      }
+    },
+    {
+      "a": 4,
+      "d": 1,
+      "k": 4,
+      "leaf": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "seed": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      }
+    },
+    {
+      "a": 4,
+      "d": 1,
+      "k": 5,
+      "leaf": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "seed": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      }
+    },
+    {
+      "a": 4,
+      "d": 2,
+      "k": 4,
+      "leaf": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "seed": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      }
+    },
+    {
+      "a": 4,
+      "d": 2,
+      "k": 5,
+      "leaf": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "seed": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      }
+    }
+  ],
+  "scope": "Exact forward seed availability, not proof of entire authentication transcript or adaptive game; excludes guessed/preimage secrets. Single-disclosure poset checked against leaf masks."
+}

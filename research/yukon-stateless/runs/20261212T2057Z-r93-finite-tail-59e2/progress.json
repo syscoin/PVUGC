@@ -1,0 +1,7 @@
+{
+  "phase": "complete_unqualified",
+  "base": "5cf0a8e58aabe98b04306153e234dfb00198b291",
+  "evidence": "8984a635e31f5f868b750f163a1956aa7ccd90c0",
+  "next": "Prove actual digest freshness/reach and investigate large first-branch FS structural refund; no retry-only retuning.",
+  "remoteReplay": true
+}

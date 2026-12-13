@@ -1,0 +1,57 @@
+[
+  {
+    "path": "ShrincsGolfCandidate/Match/BudCode.lean",
+    "previous_sha256": "bf46d2b180831c678e416a31e2488d3d03185b2519dfa83ac27704b92e801a43",
+    "candidate_sha256": "73c81418b5a9053de03697e1eb0ad8817b7164563c79f1cb28693137b0bd857c"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/FoldRun.lean",
+    "previous_sha256": "863fa80dfd407a1de92ab4708d3c623f00df8b3c000e05ac27c61ded1b6304e6",
+    "candidate_sha256": "20d8b142b00936646766c410d4a47e92ec09ae4a504e35b9fbdc3711118f2241"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/ImgKeygen.lean",
+    "previous_sha256": "5c075a7e33e85678c9fdae67ee6fbf4d00a0e3ce83d23b30e72a572e1f5175ea",
+    "candidate_sha256": "b0cdf6be1c98f68f744810f999f8dbe080a90ec39eb38021cecfff95d4b3377a"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/KeygenTop.lean",
+    "previous_sha256": "b112d9d5d4be5a2709241e695d27868d881d8186b3c382d465444f29716131fe",
+    "candidate_sha256": "ab9223e49ccbf5403aa9ce36b987100766d59af293cb740dc3c99c83555ee79e"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/KgDec.lean",
+    "previous_sha256": "398632bf18fa6f46cf2d7d00aaf538da89ec8eecd8b318675b898bcdb0a3c1af",
+    "candidate_sha256": "3de252d94538314ed60ddfdf4d9e271c38c35311f528109a3a5dc0ffcdde1ab9"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+    "previous_sha256": "cf0fbf090a7c088b887650e9e6f719a36dd1562351ae74758b47b5ebdf27bbc7",
+    "candidate_sha256": "1ba4e518731f862e7f8c82f99a619245864d197ead893650f7a762fd19f910d9"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/SrBatch.lean",
+    "previous_sha256": "73992de2531faf0e46487191aeef1904e16ca03deeb96e69d53bc4e8f1873962",
+    "candidate_sha256": "16947da67561f37274488bf88529caaeb08e46a4501d8d92955cfee0a8294060"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/SrCall.lean",
+    "previous_sha256": "826305fe4c646faa9551b62416244df8b203a790d49637b5d5622399fe47789c",
+    "candidate_sha256": "56f2fa7aca6cda1109afa3445f24dd6091f55cc39b1a74fc5734832f8a9599ec"
+  },
+  {
+    "path": "ShrincsGolfCandidate/Match/Machine/TreeAllAt.lean",
+    "previous_sha256": "f3613b3ae51afe05034b95139478eadd673a59b10503d868b8086f8c9e392db6",
+    "candidate_sha256": "c00b0c404a50c53e04ad052f4fc20fa1afc9a128c8dfe0c04fd658b989e17349"
+  },
+  {
+    "path": "Solution.lean",
+    "previous_sha256": "7c6fd75ea6b6abfc9097f063c3d12d654583674618d85e2578952eb706739e1c",
+    "candidate_sha256": "2b4cdcf34b8dd816e26307a3b0d219d38cb64ef57ef5f0f43836a670ab089fc5"
+  },
+  {
+    "path": "claim.json",
+    "previous_sha256": "c673a287e1fbe245cf8704b0a64940f801b1ab4a2a463628e9e8b3add922fea5",
+    "candidate_sha256": "94a7b623e8fc30c83dc7b78351e326e834b873bcfa1cf9faead4d0add4be1eff"
+  }
+]

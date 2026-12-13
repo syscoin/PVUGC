@@ -1,0 +1,618 @@
+{
+  "base": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0",
+  "promoted": "77365c73668d2ae7288bb1b7112b69157738baad",
+  "baseBlobs": [
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/ImgKeygen.lean",
+      "accepted": "1afddf0af7acdc6d372cc4758a71df82ffa74575",
+      "promoted": "1afddf0af7acdc6d372cc4758a71df82ffa74575",
+      "identical": true
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+      "accepted": "801bd788d39a342054bc8acef526fef29ffc7d4e",
+      "promoted": "801bd788d39a342054bc8acef526fef29ffc7d4e",
+      "identical": true
+    },
+    {
+      "path": "submission/Solution.lean",
+      "accepted": "badfa667c98c6eece8cf99da7bd7f0e078980474",
+      "promoted": "badfa667c98c6eece8cf99da7bd7f0e078980474",
+      "identical": true
+    },
+    {
+      "path": "submission/claim.json",
+      "accepted": "4945a9e9a2ff25ad2c79237f60bb1142f0c42505",
+      "promoted": "4945a9e9a2ff25ad2c79237f60bb1142f0c42505",
+      "identical": true
+    }
+  ],
+  "rawBytes": 768,
+  "packedBytes": 753,
+  "originalTrailingZeros": 69,
+  "allMemoryBytesCompared": 16777216,
+  "mismatch": 0,
+  "wordComparisons": 96,
+  "baseAddress": 16776448,
+  "trimScreen": [
+    {
+      "trim": 0,
+      "length": 768,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 1,
+      "length": 767,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 2,
+      "length": 766,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 3,
+      "length": 765,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 4,
+      "length": 764,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 5,
+      "length": 763,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 6,
+      "length": 762,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 7,
+      "length": 761,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 8,
+      "length": 760,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 9,
+      "length": 759,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 10,
+      "length": 758,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 11,
+      "length": 757,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 12,
+      "length": 756,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 13,
+      "length": 755,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 14,
+      "length": 754,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 15,
+      "length": 753,
+      "dataBase": 16776448,
+      "sameBase": true,
+      "byteEqualityAtFixedBase": true,
+      "valid": true
+    },
+    {
+      "trim": 16,
+      "length": 752,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 17,
+      "length": 751,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 18,
+      "length": 750,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 19,
+      "length": 749,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 20,
+      "length": 748,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 21,
+      "length": 747,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 22,
+      "length": 746,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 23,
+      "length": 745,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 24,
+      "length": 744,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 25,
+      "length": 743,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 26,
+      "length": 742,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 27,
+      "length": 741,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 28,
+      "length": 740,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 29,
+      "length": 739,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 30,
+      "length": 738,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 31,
+      "length": 737,
+      "dataBase": 16776464,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 32,
+      "length": 736,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 33,
+      "length": 735,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 34,
+      "length": 734,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 35,
+      "length": 733,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 36,
+      "length": 732,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 37,
+      "length": 731,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 38,
+      "length": 730,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 39,
+      "length": 729,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 40,
+      "length": 728,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 41,
+      "length": 727,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 42,
+      "length": 726,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 43,
+      "length": 725,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 44,
+      "length": 724,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 45,
+      "length": 723,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 46,
+      "length": 722,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 47,
+      "length": 721,
+      "dataBase": 16776480,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 48,
+      "length": 720,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 49,
+      "length": 719,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 50,
+      "length": 718,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 51,
+      "length": 717,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 52,
+      "length": 716,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 53,
+      "length": 715,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 54,
+      "length": 714,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 55,
+      "length": 713,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 56,
+      "length": 712,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 57,
+      "length": 711,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 58,
+      "length": 710,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 59,
+      "length": 709,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 60,
+      "length": 708,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 61,
+      "length": 707,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 62,
+      "length": 706,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 63,
+      "length": 705,
+      "dataBase": 16776496,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 64,
+      "length": 704,
+      "dataBase": 16776512,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 65,
+      "length": 703,
+      "dataBase": 16776512,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 66,
+      "length": 702,
+      "dataBase": 16776512,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 67,
+      "length": 701,
+      "dataBase": 16776512,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 68,
+      "length": 700,
+      "dataBase": 16776512,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    },
+    {
+      "trim": 69,
+      "length": 699,
+      "dataBase": 16776512,
+      "sameBase": false,
+      "byteEqualityAtFixedBase": true,
+      "valid": false
+    }
+  ],
+  "claim": {
+    "S": 2758,
+    "C": 551600,
+    "A": 37929,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "score": 185086284841,
+  "baselineScore": 185086284856,
+  "imagesChanged": "keygen embedded data only",
+  "proofStatus": "draft uncompiled",
+  "runtimeStatus": "exact initialization byte/word equality only; no full Lean or checker",
+  "r39": "cancelled",
+  "r42": "queued",
+  "r43": "queued"
+}

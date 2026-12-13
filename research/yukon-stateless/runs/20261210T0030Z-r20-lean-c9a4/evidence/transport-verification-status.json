@@ -1,0 +1,130 @@
+{
+  "lean_version": "4.33.1",
+  "upstream_commit": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+  "checked_modules": [
+    {
+      "source": "ShrincsGolfCandidate/R19/TraceTransport.lean",
+      "source_sha256": "0f8cf85209657e6573f2028baf0f8d926fe644738c1c2d0aa904f5196662a624",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "ShrincsGolfCandidate/R19/CodeAgreement.lean",
+      "source_sha256": "b25853f3a7a3a37ea31814c995266767edd2a7d3a08ca3e616b58d9dcc005c97",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "ShrincsGolfCandidate/R19/StepsTransport.lean",
+      "source_sha256": "a9f16f94a986c3cd4ea39a74ddae64f9cc1252e7301316019f1b90f0ac6288ab",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "ShrincsGolfCandidate/R19/Relocation.lean",
+      "source_sha256": "d1e0d6c23c6e8af8fab087caf51e60703096f933a70f3b28b34edcec2a7250e3",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "ShrincsGolfCandidate/R19/ContinuationCode.lean",
+      "source_sha256": "6b03e006dc5165c39b9b4a44b331c0fe98a79bbb4205a5dfe117052a53dbb5b6",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "ShrincsGolfCandidate/R19/DecoderPrefix.lean",
+      "source_sha256": "865f58aa73145be09b2aaad6c14e3f70fd2b254ad5ea248fddb49430d3df4071",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "LocalOverlay.lean",
+      "source_sha256": "0a92bf6600469cd1c4315574df000b93d7849b1e270e687ad18c6d4961ced71e",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "LocalCoverage.lean",
+      "source_sha256": "bfd3004f14e15cd6e758c973b606054a25bcae17b0cd3026aa71896876429f1f",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true
+    },
+    {
+      "source": "MemoryReversal.lean",
+      "source_sha256": "753cdcfc715835542e3f824c1eab266ae82ebc4480c865d6d8a196179071fc52",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true,
+      "axiom_audit": "reversal-and-range-axioms.log"
+    },
+    {
+      "source": "WordReversal.lean",
+      "source_sha256": "44a4147f74aa3675e24c2d65dd44e6cdb2b97520fcd462138ca23c55a7833e58",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true,
+      "axiom_audit": "reversal-and-range-axioms.log"
+    },
+    {
+      "source": "SignCoverageRange.lean",
+      "source_sha256": "21304c55a738007903d5e658efb00dced4f2c542011aa0d5f333e9bbb5f5f253",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true,
+      "axiom_audit": "reversal-and-range-axioms.log"
+    },
+    {
+      "source": "ShrincsGolfCandidate/R19/ImageDataTransport.lean",
+      "source_sha256": "dc69f20b0b9935af0efa633a0d67aacd3232c210afcc673da0dd6ae6e0694946",
+      "object_exists": true,
+      "object_path": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/.lake/build/lib/lean/ShrincsGolfCandidate/R19/ImageDataTransport.olean",
+      "kernel_checked_with_pinned_lean": true,
+      "checked_by": "lean_toolchain; pinned Lake build exit0",
+      "axiom_audit": "late-transport-axioms.log"
+    },
+    {
+      "source": "AgreementChunks.lean",
+      "source_sha256": "c1ff99ce902e2c6bd67708dc38da0739b9d2f12388d08eafed30ac5e7449c029",
+      "object_exists": true,
+      "kernel_checked_with_pinned_lean": true,
+      "axiom_audit": "late-transport-axioms.log"
+    }
+  ],
+  "pending_modules": [
+    "ShrincsGolfCandidate/R19/BudgetRoom.lean"
+  ],
+  "replay_generator": "generate_replay.py",
+  "replay_status": "Migrated ImgKeygen and ImgSign passed; reduced runtime continuation/BudgetRoom build is active",
+  "axiom_audit_logs": [
+    "axiom-audit.log",
+    "local-coverage-axioms.log",
+    "reversal-and-range-axioms.log",
+    "late-transport-axioms.log"
+  ],
+  "only_audited_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "full_submission_certificate_complete": false,
+  "official_submission_accepted": false,
+  "coverage_status": "coverage-verification-status.json",
+  "replay_declaration_namespace": "ShrincsGolfCandidate.S2769.R19Replay.Machine",
+  "replay_module_prefix": "ShrincsGolfCandidate.R19.Replay",
+  "runtime_closure_analysis": "replay-runtime-closure-analysis.json",
+  "replay_images_checked": [
+    {
+      "source": "replay/ShrincsGolfCandidate/R19/Replay/ImgKeygen.lean",
+      "source_sha256": "8bee12570d274d3f24bb83bdf98d2d1b58567cf1c6cc9e95ca26ba82276d598d",
+      "kernel_checked_with_pinned_lean": true,
+      "checked_by": "lean_toolchain priority build exit0",
+      "object_path": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/.lake/build/lib/lean/ShrincsGolfCandidate/R19/Replay/ImgKeygen.olean"
+    },
+    {
+      "source": "replay/ShrincsGolfCandidate/R19/Replay/ImgSign.lean",
+      "source_sha256": "e6388de01e031ceb34055e8e723b5068cb3864759240de0331aadc57a723ef6e",
+      "kernel_checked_with_pinned_lean": true,
+      "checked_by": "lean_toolchain priority build exit0",
+      "object_path": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/.lake/build/lib/lean/ShrincsGolfCandidate/R19/Replay/ImgSign.olean"
+    }
+  ],
+  "staged_helpers_check": "staged-checks/helpers.status.json"
+}

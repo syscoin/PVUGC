@@ -1,0 +1,11 @@
+{
+  "phase": "complete_unqualified",
+  "run": "20261213T0259Z-r99-conditioned-path-7bc2",
+  "base": "ccedeb9075d2de48860ca02c749e3a5aacf27810",
+  "contract": "4d7204e642e52ab207ec1601e44939835233e217",
+  "results": [
+    "quotient.json",
+    "quotient-fire.json"
+  ],
+  "next": "balanced four-digit reset or target-conditioned recurrence on R95 modulo"
+}

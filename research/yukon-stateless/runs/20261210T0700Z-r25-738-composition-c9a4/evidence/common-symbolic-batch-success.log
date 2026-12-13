@@ -1,0 +1,44 @@
+⚠ [3398/3414] Replayed ShrincsGolfCandidate.Match.SearchProb
+warning: ShrincsGolfCandidate/Match/SearchProb.lean:137:0: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.ex_pull`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3399/3414] Replayed ShrincsGolfCandidate.Match.SearchNode
+warning: ShrincsGolfCandidate/Match/SearchNode.lean:18:0: automatically included section variable(s) unused in theorem `ShrincsGolfCandidate.Match.wt_eq`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ShrincsGolfCandidate/Match/SearchNode.lean:46:42: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ShrincsGolfCandidate/Match/SearchNode.lean:169:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+✔ [3412/3429] Built ShrincsGolfCandidate.S2795.PairProgB (1.3s)
+⚠ [3423/3431] Replayed ShrincsGolfCandidate.S2795.PairD0
+warning: ShrincsGolfCandidate/S2795/PairD0.lean:156:5: Variable name `X0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [3426/3431] Built ShrincsGolfCandidate.S2795.PairM1Prog (1.2s)
+✔ [3429/3447] Built ShrincsGolfCandidate.Match.BudDig (2.9s)
+✔ [3439/3449] Built ShrincsGolfCandidate.S2795.PairMDef (2.9s)
+✔ [3444/3451] Built ShrincsGolfCandidate.S2795.BudFPr (2.8s)
+⚠ [3447/3484] Built ShrincsGolfCandidate.S2795.PairSmall (2.1s)
+warning: ShrincsGolfCandidate/S2795/PairSmall.lean:49:2: Unused tactic linter: `change (h.lf r).val = (t.lf r).val` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3544/3545] Built ShrincsGolfCandidate.S2795.BudFPat (2.9s)
+warning: ShrincsGolfCandidate/S2795/BudFPat.lean:19:0: Definition `ShrincsGolfCandidate.S2795.BudF.fintypeLeaf` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: ShrincsGolfCandidate/S2795/BudFPat.lean:20:17: Definition `ShrincsGolfCandidate.S2795.BudF.fintypeLeaf` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+✔ [3545/3545] Built ShrincsGolfCandidate.S2795.PairKPs (6.9s)
+Build completed successfully (3545 jobs).

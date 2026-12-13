@@ -1,0 +1,1611 @@
+{
+  "originalBlob": "10d9cc9825874de1ce7ec16537cc4b7e44c6647e",
+  "originalFailures": [
+    92,
+    93
+  ],
+  "originalRows": [
+    {
+      "d": 92,
+      "a": 249,
+      "b": 253,
+      "steps": 29,
+      "checks": {
+        "range": true,
+        "continuations": false,
+        "terminal": true,
+        "value": true,
+        "exit": true,
+        "unread": true
+      },
+      "value": "0",
+      "target": "0"
+    },
+    {
+      "d": 93,
+      "a": 253,
+      "b": 251,
+      "steps": 9,
+      "checks": {
+        "range": false,
+        "continuations": true,
+        "terminal": true,
+        "value": true,
+        "exit": true,
+        "unread": true
+      },
+      "value": "0",
+      "target": "0"
+    }
+  ],
+  "corrected": {
+    "offsetCount": 97,
+    "bytes": 244,
+    "logicalEnd": 253,
+    "words": 96,
+    "failures": [],
+    "loopSteps": 2017,
+    "startupSteps": 2020,
+    "rows": [
+      {
+        "d": 0,
+        "a": 0,
+        "b": 1,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "9",
+        "target": "9"
+      },
+      {
+        "d": 1,
+        "a": 1,
+        "b": 3,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "19c",
+        "target": "19c"
+      },
+      {
+        "d": 2,
+        "a": 3,
+        "b": 4,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "1c",
+        "target": "1c"
+      },
+      {
+        "d": 3,
+        "a": 4,
+        "b": 5,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "16",
+        "target": "16"
+      },
+      {
+        "d": 4,
+        "a": 5,
+        "b": 7,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2b",
+        "target": "2b"
+      },
+      {
+        "d": 5,
+        "a": 7,
+        "b": 9,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "18f",
+        "target": "18f"
+      },
+      {
+        "d": 6,
+        "a": 9,
+        "b": 12,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "d827",
+        "target": "d827"
+      },
+      {
+        "d": 7,
+        "a": 12,
+        "b": 15,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "13f1e5",
+        "target": "13f1e5"
+      },
+      {
+        "d": 8,
+        "a": 15,
+        "b": 20,
+        "steps": 32,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "190fa690a",
+        "target": "190fa690a"
+      },
+      {
+        "d": 9,
+        "a": 20,
+        "b": 29,
+        "steps": 52,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "6c7a35c02dfc2524",
+        "target": "6c7a35c02dfc2524"
+      },
+      {
+        "d": 10,
+        "a": 29,
+        "b": 36,
+        "steps": 42,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "a370642c8d9b",
+        "target": "a370642c8d9b"
+      },
+      {
+        "d": 11,
+        "a": 36,
+        "b": 46,
+        "steps": 57,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "c87d9c6a2f0b3a95",
+        "target": "c87d9c6a2f0b3a95"
+      },
+      {
+        "d": 12,
+        "a": 46,
+        "b": 48,
+        "steps": 19,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "10000",
+        "target": "10000"
+      },
+      {
+        "d": 13,
+        "a": 48,
+        "b": 50,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "138",
+        "target": "138"
+      },
+      {
+        "d": 14,
+        "a": 50,
+        "b": 52,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2de0",
+        "target": "2de0"
+      },
+      {
+        "d": 15,
+        "a": 52,
+        "b": 53,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 16,
+        "a": 53,
+        "b": 55,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "ce",
+        "target": "ce"
+      },
+      {
+        "d": 17,
+        "a": 55,
+        "b": 56,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "f",
+        "target": "f"
+      },
+      {
+        "d": 18,
+        "a": 56,
+        "b": 57,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 19,
+        "a": 57,
+        "b": 58,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 20,
+        "a": 58,
+        "b": 59,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 21,
+        "a": 59,
+        "b": 60,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 22,
+        "a": 60,
+        "b": 61,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 23,
+        "a": 61,
+        "b": 62,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 24,
+        "a": 62,
+        "b": 65,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "e7a60",
+        "target": "e7a60"
+      },
+      {
+        "d": 25,
+        "a": 65,
+        "b": 68,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "542d0",
+        "target": "542d0"
+      },
+      {
+        "d": 26,
+        "a": 68,
+        "b": 70,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "1c0f",
+        "target": "1c0f"
+      },
+      {
+        "d": 27,
+        "a": 70,
+        "b": 73,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "7ffff",
+        "target": "7ffff"
+      },
+      {
+        "d": 28,
+        "a": 73,
+        "b": 82,
+        "steps": 54,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "ffffffffffdb8000",
+        "target": "ffffffffffdb8000"
+      },
+      {
+        "d": 29,
+        "a": 82,
+        "b": 83,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "16",
+        "target": "16"
+      },
+      {
+        "d": 30,
+        "a": 83,
+        "b": 87,
+        "steps": 29,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "6ffe3200",
+        "target": "6ffe3200"
+      },
+      {
+        "d": 31,
+        "a": 87,
+        "b": 96,
+        "steps": 54,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "ffffffffffdb8000",
+        "target": "ffffffffffdb8000"
+      },
+      {
+        "d": 32,
+        "a": 96,
+        "b": 99,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "1e60a0",
+        "target": "1e60a0"
+      },
+      {
+        "d": 33,
+        "a": 99,
+        "b": 102,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "14940",
+        "target": "14940"
+      },
+      {
+        "d": 34,
+        "a": 102,
+        "b": 104,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "6dc",
+        "target": "6dc"
+      },
+      {
+        "d": 35,
+        "a": 104,
+        "b": 106,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "ff",
+        "target": "ff"
+      },
+      {
+        "d": 36,
+        "a": 106,
+        "b": 109,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "db6000",
+        "target": "db6000"
+      },
+      {
+        "d": 37,
+        "a": 109,
+        "b": 110,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "b",
+        "target": "b"
+      },
+      {
+        "d": 38,
+        "a": 110,
+        "b": 114,
+        "steps": 29,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "5ffc3200",
+        "target": "5ffc3200"
+      },
+      {
+        "d": 39,
+        "a": 114,
+        "b": 117,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "db8000",
+        "target": "db8000"
+      },
+      {
+        "d": 40,
+        "a": 117,
+        "b": 121,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2463a0",
+        "target": "2463a0"
+      },
+      {
+        "d": 41,
+        "a": 121,
+        "b": 124,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "88e0",
+        "target": "88e0"
+      },
+      {
+        "d": 42,
+        "a": 124,
+        "b": 126,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2da",
+        "target": "2da"
+      },
+      {
+        "d": 43,
+        "a": 126,
+        "b": 128,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "7f",
+        "target": "7f"
+      },
+      {
+        "d": 44,
+        "a": 128,
+        "b": 131,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dba000",
+        "target": "dba000"
+      },
+      {
+        "d": 45,
+        "a": 131,
+        "b": 132,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "a",
+        "target": "a"
+      },
+      {
+        "d": 46,
+        "a": 132,
+        "b": 136,
+        "steps": 29,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "4ff83200",
+        "target": "4ff83200"
+      },
+      {
+        "d": 47,
+        "a": 136,
+        "b": 139,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dbc000",
+        "target": "dbc000"
+      },
+      {
+        "d": 48,
+        "a": 139,
+        "b": 143,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2838a0",
+        "target": "2838a0"
+      },
+      {
+        "d": 49,
+        "a": 143,
+        "b": 146,
+        "steps": 22,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "4b90",
+        "target": "4b90"
+      },
+      {
+        "d": 50,
+        "a": 146,
+        "b": 148,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "193",
+        "target": "193"
+      },
+      {
+        "d": 51,
+        "a": 148,
+        "b": 150,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "3f",
+        "target": "3f"
+      },
+      {
+        "d": 52,
+        "a": 150,
+        "b": 153,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dbe000",
+        "target": "dbe000"
+      },
+      {
+        "d": 53,
+        "a": 153,
+        "b": 154,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "9",
+        "target": "9"
+      },
+      {
+        "d": 54,
+        "a": 154,
+        "b": 158,
+        "steps": 29,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "3ff03200",
+        "target": "3ff03200"
+      },
+      {
+        "d": 55,
+        "a": 158,
+        "b": 161,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dc0000",
+        "target": "dc0000"
+      },
+      {
+        "d": 56,
+        "a": 161,
+        "b": 165,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2ccaa0",
+        "target": "2ccaa0"
+      },
+      {
+        "d": 57,
+        "a": 165,
+        "b": 167,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2700",
+        "target": "2700"
+      },
+      {
+        "d": 58,
+        "a": 167,
+        "b": 169,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "d0",
+        "target": "d0"
+      },
+      {
+        "d": 59,
+        "a": 169,
+        "b": 170,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "f",
+        "target": "f"
+      },
+      {
+        "d": 60,
+        "a": 170,
+        "b": 173,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dc3000",
+        "target": "dc3000"
+      },
+      {
+        "d": 61,
+        "a": 173,
+        "b": 174,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "7",
+        "target": "7"
+      },
+      {
+        "d": 62,
+        "a": 174,
+        "b": 178,
+        "steps": 29,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2fe03200",
+        "target": "2fe03200"
+      },
+      {
+        "d": 63,
+        "a": 178,
+        "b": 181,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dc4000",
+        "target": "dc4000"
+      },
+      {
+        "d": 64,
+        "a": 181,
+        "b": 185,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2e4aa0",
+        "target": "2e4aa0"
+      },
+      {
+        "d": 65,
+        "a": 185,
+        "b": 187,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2100",
+        "target": "2100"
+      },
+      {
+        "d": 66,
+        "a": 187,
+        "b": 189,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "b0",
+        "target": "b0"
+      },
+      {
+        "d": 67,
+        "a": 189,
+        "b": 190,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "f",
+        "target": "f"
+      },
+      {
+        "d": 68,
+        "a": 190,
+        "b": 193,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dc4000",
+        "target": "dc4000"
+      },
+      {
+        "d": 69,
+        "a": 193,
+        "b": 194,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "7",
+        "target": "7"
+      },
+      {
+        "d": 70,
+        "a": 194,
+        "b": 198,
+        "steps": 29,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "1fc03200",
+        "target": "1fc03200"
+      },
+      {
+        "d": 71,
+        "a": 198,
+        "b": 201,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dc6000",
+        "target": "dc6000"
+      },
+      {
+        "d": 72,
+        "a": 201,
+        "b": 205,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "2ef2a0",
+        "target": "2ef2a0"
+      },
+      {
+        "d": 73,
+        "a": 205,
+        "b": 207,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "1fb0",
+        "target": "1fb0"
+      },
+      {
+        "d": 74,
+        "a": 207,
+        "b": 209,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "a9",
+        "target": "a9"
+      },
+      {
+        "d": 75,
+        "a": 209,
+        "b": 210,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "f",
+        "target": "f"
+      },
+      {
+        "d": 76,
+        "a": 210,
+        "b": 213,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dc6000",
+        "target": "dc6000"
+      },
+      {
+        "d": 77,
+        "a": 213,
+        "b": 214,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "7",
+        "target": "7"
+      },
+      {
+        "d": 78,
+        "a": 214,
+        "b": 218,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "f803200",
+        "target": "f803200"
+      },
+      {
+        "d": 79,
+        "a": 218,
+        "b": 221,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dca000",
+        "target": "dca000"
+      },
+      {
+        "d": 80,
+        "a": 221,
+        "b": 225,
+        "steps": 27,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "4d3aa0",
+        "target": "4d3aa0"
+      },
+      {
+        "d": 81,
+        "a": 225,
+        "b": 227,
+        "steps": 17,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "168",
+        "target": "168"
+      },
+      {
+        "d": 82,
+        "a": 227,
+        "b": 228,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "f",
+        "target": "f"
+      },
+      {
+        "d": 83,
+        "a": 228,
+        "b": 229,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 84,
+        "a": 229,
+        "b": 232,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dd1800",
+        "target": "dd1800"
+      },
+      {
+        "d": 85,
+        "a": 232,
+        "b": 233,
+        "steps": 12,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "3",
+        "target": "3"
+      },
+      {
+        "d": 86,
+        "a": 233,
+        "b": 242,
+        "steps": 54,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "ffffffffff003200",
+        "target": "ffffffffff003200"
+      },
+      {
+        "d": 87,
+        "a": 242,
+        "b": 245,
+        "steps": 24,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "dd2000",
+        "target": "dd2000"
+      },
+      {
+        "d": 88,
+        "a": 245,
+        "b": 246,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 89,
+        "a": 246,
+        "b": 247,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 90,
+        "a": 247,
+        "b": 248,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 91,
+        "a": 248,
+        "b": 249,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 92,
+        "a": 249,
+        "b": 250,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 93,
+        "a": 250,
+        "b": 251,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 94,
+        "a": 251,
+        "b": 252,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      },
+      {
+        "d": 95,
+        "a": 252,
+        "b": 253,
+        "steps": 14,
+        "checks": {
+          "range": true,
+          "continuations": true,
+          "terminal": true,
+          "value": true,
+          "exit": true,
+          "unread": true
+        },
+        "value": "0",
+        "target": "0"
+      }
+    ]
+  },
+  "exactRecordedOffsetsMatch": true,
+  "portability760": {
+    "head": "ad21d767d952f3516cf1c06f61d4930d0ef12820",
+    "blob": "175738a9d21dc337d4c75d6eb80e1ed9304b39bc",
+    "changedTableWords": [
+      {
+        "i": 6,
+        "old": "d827",
+        "new": "d505"
+      },
+      {
+        "i": 7,
+        "old": "13f1e5",
+        "new": "13a7f0"
+      },
+      {
+        "i": 8,
+        "old": "190fa690a",
+        "new": "190f99e65"
+      }
+    ]
+  },
+  "scope": "Independent exact finite arithmetic; not Lean kernel proof or full runtime check"
+}

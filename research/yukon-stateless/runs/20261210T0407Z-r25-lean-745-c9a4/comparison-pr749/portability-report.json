@@ -1,0 +1,127 @@
+{
+  "exact_pending_head": "943c543bac225a5e1a8f6c472a5406c487f87271",
+  "selected_source_tree_sha256": "bcf5c5e89e185d36c7416e42f14120f23a140c3283bf4b4fceef50637f0df2f4",
+  "pending_source_tree_sha256": "63a90f09bcb9b0856b665a87a6cfa8bcd71d078528389cece6b9be455b6d8bd2",
+  "pending_claim": {
+    "S": 2759,
+    "C": 551800,
+    "A": 25264,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "pending_status": "validating; no accepted receipt at 2026-12-10T04:27:36Z",
+  "direct_witness_compatible": false,
+  "generic_proof_drop_in_compatible": false,
+  "data": {
+    "table_words": 178,
+    "table_bytes": 1424,
+    "changed_bytes": 70,
+    "changed_prefix_bytes": 50,
+    "changed_tail_bytes": 20,
+    "pending_ro_bytes_sha256": "9906861c29f6a526ddca6e4bd2b56d90e80e7ccc5c482e326ec1e5e227639a8e",
+    "known_119_byte_stream_target_mismatches": 20,
+    "prefix_reference_734_736_remains": [
+      8,
+      9,
+      8
+    ]
+  },
+  "actual_boot": {
+    "stages": [
+      "MtExpand 28 words",
+      "Rodec 21 words",
+      "NibbleTail 8 words plus 1 preparation word"
+    ],
+    "mt_packed_bytes": 200,
+    "ro_leb_bytes": 400,
+    "nibble_tail_bytes": 72,
+    "stored_boot_bytes": 672,
+    "steps": 14360,
+    "full_verification_source_bound": 551750,
+    "claimed_cycle_cap": 551800,
+    "cycle_margin": 50,
+    "TailLZ_module_present": false,
+    "RodecQ_module_present": false,
+    "MtExpandQ_module_present": false
+  },
+  "fixed_cut_encoding_checks": {
+    "tail600_without_prefix": {
+      "bytes": 121,
+      "cycles": 3861,
+      "tokens": 93,
+      "requires_prefix_dictionary": false,
+      "stream_sha256": "b927b110dc9873801fe9fa682d41f663f1007891b1e978198d9b596587735085",
+      "placement_or_proof_checked": false
+    },
+    "tail600_with_prefix": {
+      "bytes": 120,
+      "cycles": 3865,
+      "tokens": 91,
+      "requires_prefix_dictionary": true,
+      "stream_sha256": "2d4dac0e7ac10bedb6aaa0fa1530aa2cc4de3b673dbb3c34bbabfeb4a302553c",
+      "placement_or_proof_checked": false
+    },
+    "tail144_without_prefix": {
+      "bytes": 38,
+      "cycles": 947,
+      "tokens": 29,
+      "requires_prefix_dictionary": false,
+      "stream_sha256": "eaeb303591402f0b2f196eb9ca114ef88bb53869bc045badbacf461703ef104d",
+      "placement_or_proof_checked": false
+    },
+    "tail144_with_prefix": {
+      "bytes": 35,
+      "cycles": 949,
+      "tokens": 25,
+      "requires_prefix_dictionary": true,
+      "stream_sha256": "2b2443ab5efd9aa81976c4aa0f0a73e14c9b183431c9f7a8ae37db7ea76c563d",
+      "placement_or_proof_checked": false
+    }
+  },
+  "source_cost_arithmetic": {
+    "leb_prefix_103_words_bytes": 256,
+    "leb_prefix_103_words_cost_including_setup": 2140,
+    "leb_all_160_words_cost": 3271,
+    "current_leb_and_nibble_cost": 3848,
+    "hypothetical_prefix103_and_new600_tail_cost": 6006,
+    "hypothetical_600_tail_extra_cycles": 2158,
+    "current_nibble_plus_preparation_cost": 577,
+    "hypothetical_new144_tail_cost": 950,
+    "hypothetical_144_tail_extra_cycles": 373,
+    "warning": "Counterfactual data/semantic-cost arithmetic only. No instruction placement, in-place safety, finite proof witness or modified full certificate has been checked."
+  },
+  "security_sources": {
+    "selected_closure": 754,
+    "pending_closure": 748,
+    "shared_module_names": 748,
+    "byte_identical_shared_sources": 605,
+    "different_shared_sources": 143,
+    "import_only_differences": 5,
+    "body_differences": 138,
+    "removed_from_closure": 6,
+    "added_to_closure": 0,
+    "warning": "Identical source text does not establish reuse of compiled artifacts when imported dependencies changed."
+  },
+  "decision": "No retarget or candidate generated. Prefix reuse still helps this token format, but it needs new data-specific proof and startup integration and exceeds the present verifier-cycle margin under straightforward replacement.",
+  "compiler_started": false,
+  "active_source_or_cache_mutations": false,
+  "candidate_generated": false,
+  "trusted_semantics_and_manifest_hashes_match_selected_contract": true,
+  "evidence_files": [
+    "source-manifest.json",
+    "table-comparison.json",
+    "common-security-comparison.json",
+    "encoding-portability.json"
+  ],
+  "primary_sources": [
+    "https://github.com/Layr-Labs/shrincs.golf/pull/749",
+    "https://github.com/Layr-Labs/shrincs.golf/blob/943c543bac225a5e1a8f6c472a5406c487f87271/submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+    "https://github.com/Layr-Labs/shrincs.golf/blob/943c543bac225a5e1a8f6c472a5406c487f87271/submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+    "https://github.com/Layr-Labs/shrincs.golf/blob/943c543bac225a5e1a8f6c472a5406c487f87271/submission/ShrincsGolfCandidate/Match/Machine/Rodec.lean",
+    "https://github.com/Layr-Labs/shrincs.golf/blob/943c543bac225a5e1a8f6c472a5406c487f87271/submission/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean"
+  ]
+}

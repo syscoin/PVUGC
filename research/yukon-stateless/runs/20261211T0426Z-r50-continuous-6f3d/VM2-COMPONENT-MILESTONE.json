@@ -1,0 +1,72 @@
+{
+  "observation_utc": "2026-12-11T12:11:19Z",
+  "profile": {
+    "status": "actual_export_allowed_axiom_and_fresh_kernel_replay_pass",
+    "source_modules": 97,
+    "exact_import_objects": 107,
+    "audited_targets": 9,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "export_seconds": 112.909,
+    "export_peak_rss_kib": 4823812,
+    "export_peak_rss_gib": 4.600345611572266,
+    "replay_seconds": 452.982,
+    "replay_peak_rss_kib": 1890200,
+    "replay_peak_rss_gib": 1.8026351928710938,
+    "export_bytes": 64920205,
+    "export_sha256": "e5b90714499e04f6ff23ab43e4d7dca5b794fc49eb2af4cbc73e7d053b3220f0",
+    "receipt_sha256": "4b6f0a8c41d18eca03693d0afc2532f784814da2727019596ada3c315d4092bf",
+    "frozen_sources_and_objects_unchanged": true,
+    "whole_Solution_or_official_comparator": false
+  },
+  "early_keygen": {
+    "status": "four_actual_component_passes",
+    "components": 4,
+    "unique_allowed_axiom_audits": 7,
+    "receipt_sha256": "f638790ec6f84b8e15d967472d6f3554f5c4d8e3ec7626ae40f512e0d5fcbed3",
+    "whole_final_solution": false,
+    "early_namespaces_are_not_final_proof_substitutes": true,
+    "final_normal_KeygenTop_GuestKeygenTrace_VmKeygen_still_required": true
+  },
+  "final_closure": {
+    "modules": 101,
+    "full_final_leaves": [
+      "GuestKeygenTrace",
+      "VmKeygen"
+    ],
+    "early_diagnostics_excluded": true,
+    "report_sha256": "c5a08cbfbaeda8169cf715479b757947458812c371131ad7481ea5d6ed881a09",
+    "latest_report_sha256": "dbef6b60541c9233f81440c02ba2b64b721e1e916f159416bbc1edf261e3c161",
+    "available_final_modules": 99,
+    "exact_vm2_passes": 85,
+    "compatible_inputs": 14,
+    "remaining_final_leaves": [
+      "GuestKeygenTrace",
+      "VmKeygen"
+    ],
+    "full_KeygenTop_TopP_required": true
+  },
+  "accepted813_receipt": {
+    "observed_by_root_utc": "2026-12-11T11:56Z",
+    "verified_pr": 813,
+    "S": 2758,
+    "A": 19332,
+    "C": 551600,
+    "score": 185086266244,
+    "verified_source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "promoted": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679",
+    "receipt_created_utc": "2026-12-11T11:52:56Z",
+    "trusted_files_byte_identical": 37,
+    "trusted_rules_pins_unchanged": true,
+    "evidence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
+    "candidate_rebase_or_image_change": false,
+    "pending814_accepting_receipt_observed": false,
+    "pending815_accepting_receipt_observed": false
+  },
+  "full_certificate": false,
+  "official_submission": false
+}

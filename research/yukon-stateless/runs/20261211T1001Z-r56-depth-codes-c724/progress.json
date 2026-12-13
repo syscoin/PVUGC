@@ -1,0 +1,22 @@
+{
+  "observedHead": "2336edaf6ac0d314b19cba29ec3b81008c4c7632",
+  "phase": "complete_scoped_negative",
+  "baseline": {
+    "pr": 809,
+    "S": 2758,
+    "A": 19816,
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126"
+  },
+  "partition": "Independent nonmerging heterogeneous depth codebook screen; vary edge depth, word population and per-owner work; validate exact q2 transition against R55. Do not touch R50 owner or launch duplicate build.",
+  "gate": "not a full security proof or candidate",
+  "next": "Correlated rank code / changed disclosure primitive; R50 remains active",
+  "result": {
+    "codebooks": 151,
+    "pareto": 73,
+    "schedules": 23733,
+    "exactReferenceChecks": 6,
+    "bestLog2U16": -120.52032848685957,
+    "qualified": false,
+    "report": "REPORT.md"
+  }
+}

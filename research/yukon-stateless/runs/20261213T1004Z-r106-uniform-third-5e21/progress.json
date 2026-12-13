@@ -1,0 +1,15 @@
+{
+  "status": "completed_unqualified",
+  "run_id": "20261213T1004Z-r106-uniform-third-5e21",
+  "source_base": "1415d83dfad843fdf8570c284885391d3e2ac08c",
+  "upstream": "4992f79965d3971acf50849d86e855a100b1c84d",
+  "verified_pr": 855,
+  "experiment_commits": [
+    "2fa465a7a3d8ed90bd51e9622ceea370c376a17f",
+    "052f669038d80ff86be634827baa05c470c9fa75"
+  ],
+  "replay": "both exact V8 reexecutions matched",
+  "next": "Integrate fixed-target conditional bound with remaining full-path recurrence; compute v!=x and terminal/gap-two cases; WOTS/carry resource screen.",
+  "blocker": "complete adaptive certificate and WOTS/carry unresolved; Lean/Lake/Yukon absent locally",
+  "submission": false
+}

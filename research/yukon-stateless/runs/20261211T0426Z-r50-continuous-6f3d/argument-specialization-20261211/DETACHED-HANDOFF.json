@@ -1,0 +1,52 @@
+{
+  "kind": "DETACHED_RESEARCH_BLOB_HANDOFF",
+  "repository": "syscoin/PVUGC",
+  "proposed_subdirectory": "argument-specialization-20261211",
+  "ref_updated": false,
+  "source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "result": "Unassembled/unproved34-word and51-relocation projection:3346 to3266,80-byte optimistic gain; rejected as material lane.",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 6126,
+      "sha256": "ca7632620fc66325f7251b4ccce390d7c3eabf22035ac294937bc33911ab1f0a",
+      "git_blob_sha": "b03fd4367eddb557bdee19f68a01636dc5c8b0fd",
+      "remote_readback": true
+    },
+    {
+      "path": "screen.cjs",
+      "bytes": 10927,
+      "sha256": "8ad67dd14b38ee51905095466c6f7044e9b71515b0c9575aec8ec99425a748d7",
+      "git_blob_sha": "fb256ef7313a9ef858f4f1475ea98da636bf85bc",
+      "remote_readback": true
+    },
+    {
+      "path": "public-inputs.json",
+      "bytes": 423022,
+      "sha256": "19423b282e624e87a82b257362cd60b8bbeb96a608a3a97ce973e99b0ec823f8",
+      "git_blob_sha": "74a1aa311da43a599f1d7745ea03632f2186e8fa",
+      "remote_readback": true
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 587849,
+      "sha256": "6a45c9f77023cda0a9dcdf82ae268519ada0d89427ee0b69f6521baa927b8aac",
+      "git_blob_sha": "f16b90ead4c8e86202cea1a6d1a351d4c27a5226",
+      "remote_readback": true
+    },
+    {
+      "path": "SOURCE-ATTRIBUTION.md",
+      "bytes": 1021,
+      "sha256": "d256e6fc1f1c3ea16a16de5626d032940c90ac323a2be7037a75fbdde46e9bf6",
+      "git_blob_sha": "7834804ad2ed9278f4d56238fddebd36fe3ba701",
+      "remote_readback": true
+    },
+    {
+      "path": "LICENSE.upstream",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "git_blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "remote_readback": true
+    }
+  ]
+}

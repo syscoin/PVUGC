@@ -1,0 +1,77 @@
+{
+  "run_id": "20261211T0426Z-r50-continuous-6f3d",
+  "status": "active",
+  "owner": "/root",
+  "heartbeat_utc": "2026-12-11T06:58:00Z",
+  "source_head": "9a8004183155fad05253812a5c9ee6d62a50d6bf",
+  "verified_floor": {
+    "pr": 800,
+    "S": 2758,
+    "A": 25114,
+    "C": 551600,
+    "score": 185086272026,
+    "contract": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+    "promoted": "721eb1ef768d7a80b1fe85584948f258de0e18c6",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/800#issuecomment-7612066814",
+    "promotion_status": "promoted"
+  },
+  "private_recovery": {
+    "r49_sha256": "21f800ab03a2788c6255441622333c474d3d5f29af03cd107bf199792a3e31d8",
+    "r48_sha256": "f118e1ae099c2b4b3fdb40effb9f6656d0ceeb41362fd964c25d41c955581f8d",
+    "recovered": true
+  },
+  "partitions": [
+    "construction/security",
+    "concrete implementation",
+    "proof environment",
+    "live qualification receipts"
+  ],
+  "new_expensive_jobs": [],
+  "new_submission": false,
+  "next": "Continue recovered candidate and concrete qualification path; do not repeat completed exploratory ranges.",
+  "progress": {
+    "trusted_core": "passed",
+    "experimental_execution": "passed independent full-program checks; not official verification",
+    "component_Lean": "VM1: complete native3book execution and memory frame passed; source-erasure/entry VmRelated theorem passed; 115bounded exact normalizer chunks and whole loop passed, final wrappers/wholeboot pending",
+    "whole_candidate": "not qualified",
+    "existing_R42": "unchanged isolated verifier in progress at06:05UTC",
+    "concurrency": "R51/R52 independent completed screens preserved; one compiler owner",
+    "memory_footprint": "compact original52-word fold safety adaptation genuinely passed normal Lake572.457s/min3191MiB, plus7allowed-axiom audits; whole keygen closure pending",
+    "comparator": {
+      "status": "passed",
+      "scope": "development component closure only; not isolated full comparison",
+      "audited_declarations": 108,
+      "components": 13,
+      "export_bytes": 30629152,
+      "export_sha256": "65c8bdb2bf9650651525c15d767b79b91e7cdc66e2779b1cbf5f528aacfa2516",
+      "export_peak_rss_kib": 3347328,
+      "replay_peak_rss_kib": 1984612,
+      "replay_seconds": 20.089,
+      "full_solution": false,
+      "official_acceptance": false
+    },
+    "resource_repair": "80genuinecomponent recovery cache saved/digest verified; exact normalizer first8/final2model probes passed5.038s; reader genericproof passed but6finite length gates hit recursiondepth and are explicitly repaired/unrechecked",
+    "private_checkpoint": {
+      "sha256": "d147153b3aeb28cbb1f7bd655e528c76484cedee20e611ce4453bff0d10403b4",
+      "bytes": 30895703,
+      "matching_component_objects": 118,
+      "whole_certificate": false
+    },
+    "live_forecast": "pending813claimsA19332 below current private unqualified candidate; do not treat pending asverified",
+    "cache_reuse": "124 exact-compatible R25 modules genuinely validated through normal Lake; no other reusable normal-Lake cache found",
+    "material_followup": {
+      "status": "isolated_experimental_not_formally_qualified",
+      "actual_native_boot": true,
+      "instruction_differential_cases": 12796,
+      "full_keygen_cases": 1,
+      "oracle": "SHA256",
+      "seed": 50,
+      "identical_hash_queries": 394241,
+      "exact_output_and_external_memory_equal": true,
+      "own_program_bytes_saved": 508,
+      "images_changed": "keygen only",
+      "complete_Solution": false,
+      "official_submission": false
+    }
+  }
+}

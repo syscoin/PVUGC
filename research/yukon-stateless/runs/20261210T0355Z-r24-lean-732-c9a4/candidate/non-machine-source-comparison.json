@@ -1,0 +1,11 @@
+{
+  "same_non_machine_modules": 755,
+  "different_non_machine_modules": [
+    {
+      "path": "ShrincsGolfCandidate/Match/SkelSolution.lean",
+      "candidate_sha256": "fcb8cc329242148fde18d847e76333c6e18c59ff20710ae4289392bd5505dd08",
+      "shared_sha256": "adae9ab74dca44a6bdab2c939a44b4e0a4a9c6ef16ecae92d67e984fcd6998a7"
+    }
+  ],
+  "missing_from_shared": []
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "job": 149389033993,
+    "receipt": {
+      "claim": {
+        "A": 22756,
+        "C": 551800,
+        "S": 2759,
+        "layout": {
+          "message": 48,
+          "public_key": 32,
+          "secret_key": 0,
+          "signature": 80
+        }
+      },
+      "commit": null,
+      "contract_commit": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+      "log": "/srv/sig-benchmark/.work/322a58ec8b3d4feaada9f9685ee42a24/verify.log",
+      "reason": "r can be disabled with `set_option linter.unusedVariables false`\n⚠ [9776/9786] Built ShrincsGolfCandidate.Match.Machine.PackBase (14s)\nwarning: ShrincsGolfCandidate/Match/Machine/PackBase.lean:585:95: exponent 1280 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n✔ [9777/9786] Built ShrincsGolfCandidate.Match.Machine.UPhase2 (28s)\n✔ [9778/9786] Built ShrincsGolfCandidate.Match.Machine.UJoin (6.7s)\n✔ [9779/9786] Built ShrincsGolfCandidate.Match.Machine.PackBody (21s)\n✔ [9780/9786] Built ShrincsGolfCandidate.Match.Machine.USearch (22s)\n⚠ [9781/9786] Built ShrincsGolfCandidate.Match.Machine.Pack (13s)\nwarning: ShrincsGolfCandidate/Match/Machine/Pack.lean:180:121: exponent 4127 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n✔ [9782/9786] Built ShrincsGolfCandidate.Match.Machine.UFts (8.6s)\n✔ [9783/9786] Built ShrincsGolfCandidate.Match.Machine.SignAll (4.1s)\n✔ [9784/9786] Built ShrincsGolfCandidate.Match.SkelSolution (4.0s)\n✔ [9785/9786] Built Solution (5.3s)\nBuild completed successfully (9786 jobs).\n",
+      "status": "rejected"
+    },
+    "artifact": "https://github.com/syscoin/PVUGC/actions/runs/48612688715/artifacts/16466298802"
+  },
+  {
+    "job": 149253352269,
+    "receipt": {
+      "claim": {
+        "A": 23532,
+        "C": 551800,
+        "S": 2759,
+        "layout": {
+          "message": 48,
+          "public_key": 32,
+          "secret_key": 0,
+          "signature": 80
+        }
+      },
+      "commit": null,
+      "contract_commit": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+      "log": "/srv/sig-benchmark/.work/472963b864714e23abdf524d5570f1db/verify.log",
+      "reason": "nter can be disabled with `set_option linter.unusedVariables false`\n⚠ [9775/9785] Built ShrincsGolfCandidate.Match.Machine.PackBase (13s)\nwarning: ShrincsGolfCandidate/Match/Machine/PackBase.lean:585:95: exponent 1280 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n✔ [9776/9785] Built ShrincsGolfCandidate.Match.Machine.UPhase2 (27s)\n✔ [9777/9785] Built ShrincsGolfCandidate.Match.Machine.UJoin (6.6s)\n✔ [9778/9785] Built ShrincsGolfCandidate.Match.Machine.PackBody (23s)\n✔ [9779/9785] Built ShrincsGolfCandidate.Match.Machine.USearch (22s)\n⚠ [9780/9785] Built ShrincsGolfCandidate.Match.Machine.Pack (14s)\nwarning: ShrincsGolfCandidate/Match/Machine/Pack.lean:180:121: exponent 4127 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n✔ [9781/9785] Built ShrincsGolfCandidate.Match.Machine.UFts (8.2s)\n✔ [9782/9785] Built ShrincsGolfCandidate.Match.Machine.SignAll (3.4s)\nSome required targets logged failures:\n- ShrincsGolfCandidate.Match.Machine.KgDec\nerror: build failed\nuncaught exception: Child exited with 1\n",
+      "status": "rejected"
+    },
+    "artifact": "https://github.com/syscoin/PVUGC/actions/runs/48575103118/artifacts/16447945860"
+  }
+]

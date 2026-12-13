@@ -1,0 +1,22 @@
+# R105 — target-coupon multiplicity through the third layer (unqualified)
+
+Live master 4992f79965d3971acf50849d86e855a100b1c84d; #855 verified/promoted S2756/A21793/C551200, score184952050977, official receipt https://github.com/Layr-Labs/shrincs.golf/pull/855#issuecomment-7668444342. Read live RULES and README; unchanged contract. Open #859 S2756/A20045, #860 S2756/A21785 and #857 S2756/A22002 have dispatch-only comments; #51 much worse verified, #756 no receipt, #25/26 nonentries. Our #820 verified but not promoted S2758/A19300/C551600, score185086266212. No qualifying new image or submission. Authentication route unchanged.
+
+## Exact third-layer transfer
+
+Continue R104's dominant v=x event, with r middle, target t,x, target next digit x2, third owner t2=8*(t1 mod H)+x2, where t1=8*(t mod G)+x. Every eligible path supplies one of the eight coupons at r+1, and its owner at r+2 is the corresponding member of the full block. For modulus J>=8 these eight owners have distinct residues. Exactly the x2 coupon suppliers therefore reach the third target group; they have the exact third target owner, not just a matching residue. Noneligible paths cannot have that exact owner, though they may reach other owners in its group. Exclude a directly disclosed x at r.
+
+Condition on k eligible paths and h>=1 suppliers of the target coupon. Their assignment multiplicity is binom(k,h)*onto(k-h,7). For the remaining q-k paths classify C (current only), B (both), D (third only), O (neither). Current mask of B and third leaf-only mask factor because third word and digit are fresh in the stipulated iid weighted path distribution. Sum over c+b+d+z=q-k; compute current correction OR table CT[c][b] and third success OR table TT[b+d][h]. With E mass per eligible coupon before third digit/word, M=8*255, D scalar third-only pre-third mass, O neither total mass, the contribution is
+
+binom(q,k) E^k binom(k,h) onto(k-h,7) M^(k-h) *
+sum_(c+b+d+z=q-k) multinomial(q-k;c,b,d,z) O^z D^d CT[c][b] TT[b+d][h].
+
+All counts exact BigInt. OR tables use subset-zeta / superset Mobius. For r=2,7, q<=13 at both widths and q14 at512, R104 spacing excludes a full group at r+3 after the full block at r+1; R102 one-hop property makes the third-layer direct predicate exact. At r=11 terminal successor not covered by spacing proof, and q14 at368 admits gap-two coexistence: direct-only counts, not upper bounds on true known. Initial label omitted terminal caveat; corrected and confirmed all numerical counts unchanged.
+
+## Results
+
+336 profiles, 208 in stated exact-closure scope (176 nonzero), 4,538,688 table coefficient terms, 60 independent tiny coupon-multiplicity DP comparisons. All 224 matching R104 local target-leaf numerators and denominators agree after multiplying by 2040^q. The corrected code and output fetched at 47b69f10f96c363b7b6c871b5e175f0cbc8a1a2e replayed identically in V8. Among nonzero exact profiles third success retains 0.196078%–0.342724% of the local target-leaf correction mass; roughly 292–510-fold suppression for this event and sampled target profiles. At q9 exactly 1/510 (display rounding only). This is not a uniform bound over all targets or an adaptive SUF theorem. Third-layer event for v!=x not computed. No full-path bound from multiplication of these ratios.
+
+Reproduce: node third-transfer.js (actual execution V8 via connector runtime; Node v22.16.0 available but standalone Node not used). lean/lake/yukon absent from PATH, historical workspace not mounted. No heavy proof run, actual images, full Solution, source-policy, axiom or official verifier check. Initial plan 2f32cd44343ea6fd8db657dc2fe28786f1b413c4, first experiment 8ff5ca97cba473e3446e88a85794e985eee65ef9, corrected scope 47b69f10f96c363b7b6c871b5e175f0cbc8a1a2e. R104 helpers reused, no upstream program savings claimed.
+
+Next: obtain uniform or averaged (appropriately weighted) target-coupon bound for the remaining path using the exact transfer; account for v!=x and terminal/gap-two exceptions. Do not substitute independent local ratios for path-conditioned probabilities. In parallel assess 85-chain WOTS/carry budget before implementation. Nominal S2741 is 15 bytes below verified leader but not qualified.

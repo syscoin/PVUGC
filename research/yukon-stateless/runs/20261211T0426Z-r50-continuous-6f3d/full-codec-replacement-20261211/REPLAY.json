@@ -1,0 +1,15 @@
+{
+  "status": "ACTUAL_CLOUD_HAND_ENCODED_COMPONENT_REPLAY_PASSED",
+  "source_sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+  "result_sha256": "022e9b95e9c6b529fb14fbba405f5d73abfe9c6a083392744197ee9d6064268d",
+  "script_sha256": "0792c609fd7703b8206cfbc75ba01b640d9d9eea251cb2d3f51f340d714ce9ec",
+  "native_code_sha256": "3869f3c910705d3c5c35784b946cc0dfd4e1704a6513fd71b6ab83fda88173e3",
+  "two_replays_identical": true,
+  "total_elapsed_ms": 3672,
+  "native_instructions": 1071672,
+  "native_model_cycles": 1334559,
+  "no_external_assembler": true,
+  "no_Lean_certificate": true,
+  "no_official_execution": true,
+  "selected_source_changed": false
+}

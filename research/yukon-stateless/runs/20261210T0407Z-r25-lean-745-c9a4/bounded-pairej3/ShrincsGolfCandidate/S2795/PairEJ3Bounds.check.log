@@ -1,0 +1,158 @@
+import took 2.39s
+[Elab.command] ✅️ /-!Proposed bounded proof of the unchanged PairEJ3 calculation.
+    The generic lemmas below only reassemble independently kernel-checked equalities.
+    The original upstream definitions and exported theorem types are preserved. -/
+    
+[Elab.command] ✅️ set_option Elab.async false
+[Elab.command] ✅️ set_option maxRecDepth 1000000
+[Elab.command] ✅️ set_option exponentiation.threshold 1000000
+[Elab.command] ✅️ set_option maxHeartbeats 4000000
+[Elab.command] ✅️ namespace P512G.PairEJ3Bounded
+[Elab.command] ✅️ /-- Reassemble finite lists from equal fixed-width blocks. -/
+    theorem eq_of_blocks {α : Type} (xs ys : List α) (width count : Nat) (hx : xs.length ≤ width * count)
+        (hy : ys.length ≤ width * count)
+        (h : ∀ i < count, (xs.drop (width * i)).take width = (ys.drop (width * i)).take width) : xs = ys := by
+      induction count generalizing xs ys with
+      | zero =>
+        have ex : xs = [] := List.eq_nil_of_length_eq_zero (by simpa using hx)
+        have ey : ys = [] := List.eq_nil_of_length_eq_zero (by simpa using hy)
+        exact ex.trans ey.symm
+      | succ count
+        ih =>
+        have hfirst : xs.take width = ys.take width := by
+          simpa only [Nat.mul_zero, List.drop_zero] using h 0 (Nat.zero_lt_succ count)
+        have hrest : xs.drop width = ys.drop width :=
+          by
+          apply ih (xs.drop width) (ys.drop width)
+          · simp only [List.length_drop, Nat.mul_succ] at hx ⊢
+            omega
+          · simp only [List.length_drop, Nat.mul_succ] at hy ⊢
+            omega
+          · intro i hi
+            rw [List.drop_drop, List.drop_drop]
+            simpa only [Nat.mul_succ, Nat.add_comm] using h (i + 1) (by omega)
+        calc
+          xs = xs.take width ++ xs.drop width := (List.take_append_drop width xs).symm
+          _ = ys.take width ++ ys.drop width := (congrArg₂ List.append hfirst hrest)
+          _ = ys := List.take_append_drop width ys
+[Elab.command] ✅️ /-- A map can be checked in bounded blocks without one monolithic reduction. -/
+    theorem map_eq_of_blocks {α β : Type} (f : α → β) (xs : List α) (ys : List β) (width count : Nat)
+        (hx : xs.length ≤ width * count) (hy : ys.length ≤ width * count)
+        (h : ∀ i < count, (((xs.drop (width * i)).take width).map f) = (ys.drop (width * i)).take width) :
+        xs.map f = ys := by
+      apply eq_of_blocks (xs.map f) ys width count
+      · simpa only [List.length_map] using hx
+      · exact hy
+      · intro i hi
+        simpa only [List.map_take, List.map_drop] using h i hi
+[Elab.command] ✅️ /-- Extensionality of the upstream tabulation helper through its proved getter. -/
+    theorem tab_eq_of_get {α : Type} (d : α) (n : Nat) (f : Nat → α) (ys : List α) (hlen : ys.length = n)
+        (h : ∀ i < n, f i = get d ys i) : tab n f = ys :=
+      by
+      apply List.ext_getElem
+      · simp only [tab, mp_eq, List.length_map, List.length_range, hlen]
+      · intro i hi hj
+        have hn : i < n := by simpa only [tab, mp_eq, List.length_map, List.length_range] using hi
+        calc
+          (tab n f)[i] = get d (tab n f) i := by rw [get_eq, List.getD_eq_getElem _ _ hi]
+          _ = f i := (get_tab d f hn)
+          _ = get d ys i := (h i hn)
+          _ = ys[i] := by rw [get_eq, List.getD_eq_getElem _ _ hj]
+[Elab.command] ✅️ run_cmd
+      addLit✝ `weight15 (mk WXa 16 B560 1)
+[Elab.command] ✅️ clit weight15 := mk WXa 16 B560 1
+[Elab.command] ✅️ run_cmd
+      addLit✝ `sums15 (swL weight15 0)
+[Elab.command] ✅️ clit sums15 := swL weight15 0
+[Elab.command] ✅️ run_cmd
+      addLit✝ `choices15 (CBJ weight15 (sI 15))
+[Elab.command] ✅️ clit choices15 := CBJ weight15 (sI 15)
+compilation (LCNF base) took 175ms
+compilation (LCNF mono) took 304ms
+compilation (LCNF impure) took 210ms
+compilation (IR) took 182ms
+interpretation of _private.ShrincsGolfCandidate.S2795.PairEJ3Bounds.0._eval._boxed took 5.51s
+[Elab.command] ✅️ run_cmd
+      addLit✝ `owners15 (mp (tJ 8 R01 sums15 15) choices15)
+[Elab.c.olean serialization took 14.8s
+ommand] ✅️ clit owners15 := mp (tJ 8 R01 sums15 15) choices15
+type checking took 106ms
+compilation (LCNF base) took 5.05s
+compilation (LCNF mono) took 1.68s
+compilation (LCNF mono) took 6.09s
+compilation (LCNF impure) took 5.3s
+compilation (IR) took 94s
+interpretation of _private.ShrincsGolfCandidate.S2795.PairEJ3Bounds.0._eval._boxed took 2.9s
+[Elab.command] ✅️ run_cmd
+      addLit✝ `projected15 (mp (prJ 8 PI) owners15)
+[Elab.command] ✅️ clit projected15 := mp (prJ 8 PI) owners15
+type checking took 136ms
+compilation (LCNF base) took 6.22s
+compilation (LCNF mono) took 2.33s
+compilation (LCNF mono) took 3.4s
+interpretation of _private.ShrincsGolfCandidate.S2795.PairEJ3Bounds.0._eval._boxed took 2.72s
+[Elab.command] ✅️ run_cmd
+      addLit✝ `grouped15 (GPJ projected15)
+[Elab.command] ✅️ clit grouped15 := GPJ projected15
+elaboration took 343ms
+[Elab.command] ✅️ theorem weight15_eq : mk WXa 16 B560 1 = weight15 :=
+      eqL_eq (fun _ _ h => Nat.eq_of_beq_eq_true h) _ _ (by decide +kernel)
+[Elab.command] ✅️ theorem sums15_eq : swL weight15 0 = sums15 :=
+      eqL_eq (fun _ _ h => Nat.eq_of_beq_eq_true h) _ _ (by decide +kernel)
+[Elab.command] ✅️ theorem choices15_eq : CBJ weight15 (sI 15) = choices15 :=
+      eqL_eq (eqL_eq (fun _ _ h => Nat.eq_of_beq_eq_true h)) _ _ (by decide +kernel)
+type checking took 257ms
+[Elab.command] ✅️ end P512G.PairEJ3Bounded
+[Elab.command] ✅️ 
+cumulative profiling times:
+	.olean serialization 14.8s
+	attribute application 0.101ms
+	compilation (IR) 94.2s
+	compilation (LCNF base) 11.5s
+	compilation (LCNF impure) 5.57s
+	compilation (LCNF mono) 13.9s
+	congr simp thm 1.13ms
+	do element elaborator 4.02ms
+	elaboration 468ms
+	fix level params 0.277ms
+	import 2.39s
+	initialization 32.9ms
+	instantiate metavars 0.346ms
+	interpretation 11.4s
+	let-to-have transformation 0.0592ms
+	linting 9.63ms
+	module linting 0.00181ms
+	overlappingInstancesLinter 5.94ms
+	parsing 5.91ms
+	process pre-definitions 14.1ms
+	share common exprs 0.975ms
+	simp 23ms
+	tactic execution 41.3ms
+	tacticAnalysis 12.8ms
+	type checking 550ms
+	typeclass inference 35.4ms
+heap stats:     peak       total     current       block      total#   
+  reserved:     4.1 GiB     4.1 GiB     4.1 GiB                          
+ committed:     1.0 GiB     4.1 GiB  -192.6 GiB                          
+     reset:     0      
+    purged:   196.8 GiB
+   touched:     3.5 MiB     4.5 MiB    -2.4 GiB                          
+  segments:    67          73          35                                not all freed
+-abandoned:     0           0           0                                ok
+   -cached:     0           0           0                                ok
+     pages:     0           0         -39.8 Ki                           not all freed
+-abandoned:     0           0           0                                ok
+ -extended:     0      
+   -retire:     0      
+    arenas:     4      
+ -rollback:     0      
+     mmaps:     9      
+   commits:     0      
+    resets:     0      
+    purges:    39.9 Ki 
+   guarded:     0      
+   threads:     2           2           2                                not all freed
+  searches:     0.0 avg
+numa nodes:     1
+   elapsed:   156.337 s
+   process: user: 151.141 s, system: 4.250 s, faults: 1803, rss: 4.7 GiB, commit: 1.0 GiB

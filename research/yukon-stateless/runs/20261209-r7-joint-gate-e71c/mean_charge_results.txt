@@ -1,0 +1,2 @@
+mean-only effective honest/adversary charge ratio, budget 2049 minimum integer factor 622 prev 2050 at 2049
+mean-only effective honest/adversary charge ratio, budget 1686 minimum integer factor 13371 prev 1690 at 1686

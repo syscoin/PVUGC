@@ -1,0 +1,18 @@
+{
+  "kind": "PREFIX_REUSE_SOURCE_REVIEW_NOT_EXECUTED_PASS",
+  "source": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "tree": "6674c892971c68db0289e691d7e033dbfdf04a5f",
+  "requestSha256": "18666b51f06dfc41a1984d5be407e2ed30250c53cb6b75309879decce133f96f",
+  "workflowSha256": "9c0b433bcfecc39bcba0ffc83afcd6fc13845b0ef9f381a3844093fefc2aecd2",
+  "workflowOnlyAdds": 3,
+  "actualArtifactMetadataRead": true,
+  "actualJobFailureAndPreservationRead": true,
+  "actualLoggedBuildRequestAndLogPinsMatch": true,
+  "unchangedProofDrivers": true,
+  "unchangedNormalLakeBuild": true,
+  "onlyFiveOriginalModulesStaged": true,
+  "SolutionArtifactsExcluded": true,
+  "credentialSeparated": true,
+  "sourceOnlyReview": true,
+  "fullBuildAndAxiomAuditStillRequired": true
+}

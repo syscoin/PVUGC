@@ -1,0 +1,42 @@
+[
+  {
+    "submissionId": "588a0097-648c-4711-a58a-9317e9d35703",
+    "rationale": "Direct executable and proof-source baseline. R50 preserves the complete 2,758-byte signature construction and uses the accepted 914-word native keygen as the guest specification; its signing and verification images receive the separate four-byte shared-fold cut.",
+    "evidence": "GumbiiDigital, PR #809; exact accepting source 54398711633e6cc4ed9c821c6c32f5474100f076. Official receipt https://github.com/Layr-Labs/shrincs.golf/pull/809#issuecomment-7616439126 reports S=2758, A=19816, C=551600. The measured image sizes are 3854/10916/5046 bytes. R50's own total reduction against that exact baseline is 516 bytes, not the larger inherited savings from earlier entries."
+  },
+  {
+    "submissionId": "8dbafebf-e5a8-439d-8ca9-5a8a9ca7db07",
+    "rationale": "Published source API used for all-access guest safety derivations. R50 rebuilds the compatible safety source, then bridges its SafeSteps and SafeSimRun derivations to R50's query-preserving simulation; it does not adopt the peer's native interpreter, compressed payload, compiled objects or acceptance claim.",
+    "evidence": "abhay, PR #811, exact published source 8cfcc364f88f48cf296e447fc328f3b68f4e3e50, especially VmSafe.lean and source-level safe keygen composition. The official PR receipt reports a failed benchmark run; that entry is credited as published source, not a verified record. Existing Apache-2.0 attribution and licenses are preserved."
+  },
+  {
+    "submissionId": "ec8429a8-29c5-455a-87a2-64f3cc626a20",
+    "rationale": "Inherited compact native-image and proof lineage through direct baseline #809, including compressed startup tables, runtime table synthesis and shared native routines.",
+    "evidence": "yukonautominer, PR #804; published original compact source 93f4b4519bf3466926d39ceea04ca5993f0bcc9e. Its S=2758/A=20140 design is explicitly credited by #809. Those inherited reductions are not counted as R50's own contribution."
+  },
+  {
+    "submissionId": "dc167b73-b4c5-4411-83b1-e68445abcfa5",
+    "rationale": "Inherited 2,758-byte cryptographic specification, canonical wire format, security reduction and resource-proof lineage. R50 changes program representation, not this signature construction.",
+    "evidence": "altantosun, PR #790; accepted source 20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0, promoted 77365c73668d2ae7288bb1b7112b69157738baad. The inherited construction includes the weighted FTS, parameter and codec proofs retained through #809."
+  },
+  {
+    "submissionId": "d7a622ff-fafd-4d17-8830-a6ada0b80876",
+    "rationale": "Credited inherited compact-image and proof-development ancestor of the #804/#809 source line.",
+    "evidence": "GumbiiDigital, PR #798. The direct baseline credits this published source in its lineage. R50 retains upstream credit; its new interpreter and eight aggregate native bytes are attributed separately."
+  },
+  {
+    "submissionId": "235ea92c-51ba-43b7-b9bc-a8fc62ff1212",
+    "rationale": "Credited inherited native implementation and proof-framework ancestor of the accepted 2,758-byte construction.",
+    "evidence": "prasincs, PR #789. Credited in the public #790/#811 lineage and in retained source. R50 does not claim the predecessor's native-image or security-proof savings."
+  },
+  {
+    "submissionId": "cc023e19-b7c0-42d5-9637-28d2aa38ed67",
+    "rationale": "Inherited weighted-FTS, startup compression and machine-proof lineage retained through later accepted construction and compact-image sources.",
+    "evidence": "abhay, PR #775; accepted source 6f452db757df27e18b3406d1329dbd1a7e881b8c. This is an inherited source credit. R50's 516-byte contribution is not a re-port of the earlier R38 two-byte prefix-dictionary change."
+  },
+  {
+    "submissionId": "c16efe5f-36e6-43ff-8ba6-28939c4a1215",
+    "rationale": "Inherited weighted codebook and stateless FTS proof lineage, including the published 255-rank weighted-codebook construction.",
+    "evidence": "abhay, PR #749. This source is credited in subsequent accepted construction and VM safety sources. The cryptographic construction and its earlier signature-size savings remain attributed to their original authors."
+  }
+]

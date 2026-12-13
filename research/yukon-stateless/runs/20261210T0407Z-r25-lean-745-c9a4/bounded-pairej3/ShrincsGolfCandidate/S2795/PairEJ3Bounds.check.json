@@ -1,0 +1,53 @@
+{
+  "module": "ShrincsGolfCandidate.S2795.PairEJ3Bounds",
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3Bounds.lean",
+  "inputs": {
+    "source_sha256": "a20b2ce1e63490a4d754ee3f59d5ece96e4097d94fe142c581ab240feabdfd0f",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "direct_import_artifacts": {
+      "ShrincsGolfCandidate.S2795.PairEJ3Data": {
+        "path": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3Data.olean",
+        "sha256": "421a600ea73bc0399fdd0608981aefc7426546570c09cb9d5bf42d925ed9c48c"
+      }
+    }
+  },
+  "status": "passed",
+  "exit_code": 0,
+  "started_utc": "2026-12-10T05:56:09.890496+00:00",
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-j1",
+    "-M6500",
+    "-DautoImplicit=false",
+    "--profile",
+    "-Dtrace.Elab.command=true",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3Bounds.olean",
+    "-i",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3Bounds.ilean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3Bounds.lean"
+  ],
+  "cwd": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout",
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/ShrincsGolfCandidate/S2795/PairEJ3Bounds.check.log",
+  "output": "/workspace/scratch/208b9feaa22d/yukon-proof/decoder/pairej3-bounded/artifacts/ShrincsGolfCandidate/S2795/PairEJ3Bounds.olean",
+  "memory_floor_mib": 1536,
+  "selected_original_sha256": "2c0b563c0b0589e2f852ab7bb2fc881efbc7f284e24b40042c0ad658f28eb837",
+  "selected_candidate_mutated": false,
+  "pid": 9,
+  "inherited_build_lock": {
+    "descriptor": 3,
+    "verified_in_lean_child": true
+  },
+  "finished_utc": "2026-12-10T05:58:46.875908+00:00",
+  "elapsed_seconds": 156.985,
+  "source_unchanged": true,
+  "selected_original_unchanged": true,
+  "direct_import_artifacts_unchanged": true,
+  "minimum_available_memory_mib": 6757,
+  "peak_rss_kib": 5015824,
+  "stop_reason": null,
+  "log_sha256": "815cbafaab6efd8fc46c135bbaf74cbf9de5a32f5fcca69869a25149a9be21cc",
+  "output_sha256": "be3e2b8029d710da4bdf8f10ecd9483554e920e4fe5d18934570361b952268f0"
+}

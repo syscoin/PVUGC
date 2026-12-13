@@ -1,0 +1,52 @@
+{
+  "observed_utc": "2026-12-11T15:16:52Z",
+  "common_ready": 774,
+  "native_ready": 107,
+  "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+  "claim": {
+    "S": 2758,
+    "A": 19300,
+    "C": 551600
+  },
+  "hosted_final": {
+    "run_id": 48811190033,
+    "attempt": 1,
+    "job_id": 150074687635,
+    "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+    "branch": "ci/yukon-r42-verify-20261210",
+    "request_sha256": "8ba14f04cbd89cebd81e1cbf59477169910446a446d9839436a6300fc197ca11",
+    "status": "in_progress",
+    "conclusion": null,
+    "created_utc": "2026-12-11T15:14:06Z",
+    "started_utc": "2026-12-11T15:14:09Z",
+    "latest_metadata_observation_utc": "2026-12-11T15:16:52Z",
+    "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+    "current_phase": "Corrected provenance-aware hydration and final qualification pending; no new full Solution result yet.",
+    "changed_paths_scope": "Hydration helper plus plan/request only; selected source and images unchanged from the reviewed one-line repair.",
+    "full_Solution_pass": false,
+    "final_five_export_audit_pass": false,
+    "official_submission": false,
+    "proof_only": true,
+    "Yukon_secret_used": false,
+    "root_review_blob": "7d49ce696697cc2496221e3baf8a486cc2a15e3a",
+    "publication_receipt_blob": "b51271db57854e1e92df814eadca5a3a9104c5bb"
+  },
+  "prior_failed_repaired_attempt": {
+    "run_id": 48809695821,
+    "attempt": 1,
+    "job_id": 150069455629,
+    "head": "33ac129e39541dedc9e58ea077a7746ebbc2533b",
+    "status": "completed",
+    "conclusion": "failure",
+    "failed_utc": "2026-12-11T15:10:18Z",
+    "failure": "EXTRA_GUEST_SCOPE_CHANGED: unchanged four-module seed's ae01 provenance was compared to selected repaired-source24334.",
+    "Solution_compiler_started": false,
+    "source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+    "artifact_id": 16535372050,
+    "artifact_bytes": 1464183,
+    "artifact_sha256": "b407698fa60a0b6720d36a4ab5cb9d06d7465b9c237a1c4964163e1b19b4f7c3",
+    "observation_scope": "Actual failed job and artifact identities reported by the root and sole artifact owner; original evidence is preserved."
+  },
+  "full_certificate": false,
+  "new_official_submission": false
+}

@@ -1,0 +1,82 @@
+{
+  "kind": "OFFLINE_RECOVERY_NOTE_ONLY",
+  "observed_utc": "2026-12-11T14:30:40Z",
+  "source_files_retained_locally_but_unreadable_during_offline_state": true,
+  "completed_before_disconnect": {
+    "directory": "security/half-top-owner-20261211T1416Z",
+    "wire_bytes": 2744,
+    "signature_delta_bytes": 14,
+    "raw_bits": 20680,
+    "small_radix_ratio": "4/135",
+    "small_bytes": 159,
+    "matched_tip_old": 3,
+    "matched_tip_new": 2,
+    "book_pairs_checked": 25,
+    "q17_control_mean": "2.0801883959006674645e-32",
+    "q17_control_bits_vs_accepted": "2.3355851975937887643",
+    "q17_best_new_mean": "2.4502377026599241603e-32",
+    "q17_best_new_bits_vs_accepted": "2.5717927179765896117",
+    "best_first_book": {
+      "caps": [
+        6,
+        6,
+        6,
+        5
+      ],
+      "E": 10,
+      "words": 191,
+      "verify": 37,
+      "build": 194
+    },
+    "best_second_book": {
+      "caps": [
+        8,
+        8,
+        6,
+        4
+      ],
+      "E": 12,
+      "words": 240,
+      "verify": 42,
+      "build": 190
+    },
+    "outer_cuts_required": 14,
+    "tip_check": {
+      "arguments": [
+        2,
+        114,
+        1890,
+        291022,
+        3927,
+        191,
+        36
+      ],
+      "python_exact_integer_result": true,
+      "lean_checked": false,
+      "lhs_sha256": "69bd37b98a086cafe52f629187f366b4fe3ec7ac43c88e6df2a3302f9d1781d4",
+      "rhs_sha256": "90ff7d6c728b9d1de36ecf9435c0dac45bf82582753337c177d6c6ec3acb225a",
+      "possible_existing_theorem_consequence": "pT (Fin 4) 114 114 1891 <= 1023 / 2^46, only after genuine Lean checking and composition; not established here"
+    },
+    "no_selected_image_or_source_change": true,
+    "exact_old_tip_witness_reproduced": [
+      3,
+      114,
+      1076,
+      140677,
+      3795,
+      105,
+      36
+    ],
+    "scope": "Conditional encoding and one-load direct-coverage diagnostics only. No complete changed security, correctness, cost, completeness or canonical-encoding certificate.",
+    "baseline_domination_is_admission_gate": false
+  },
+  "pending": {
+    "six_load_inherited_bill_floor": "NOT_EXECUTED",
+    "complete_security_bound": "OPEN",
+    "keygen_signing_moments": "OPEN",
+    "canonical_wire_proof": "OPEN",
+    "full_selected_Solution": "PENDING",
+    "competition_submission": "NOT_STARTED"
+  },
+  "record_scope": "Summary of previously completed local computations retained through conversation recovery; original raw source/result/log files are not re-created in this checkpoint and await workspace reconnection."
+}

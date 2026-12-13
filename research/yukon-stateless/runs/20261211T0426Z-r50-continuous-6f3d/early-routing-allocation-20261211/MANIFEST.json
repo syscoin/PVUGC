@@ -1,0 +1,59 @@
+{
+  "kind": "R50_EARLY_ROUTING_ALLOCATION_PUBLIC_PACKAGE",
+  "source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "files": [
+    {
+      "path": "screen.cjs",
+      "bytes": 19205,
+      "sha256": "c6db3a16625a14c13958e6fefb1c4334815effc911a34550b98ca433c98f1c70"
+    },
+    {
+      "path": "public-inputs.json",
+      "bytes": 15412,
+      "sha256": "1f74dfcb23d3393311acfe81ba52d788d1202090134059da4710fa9aaabae113"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 619147,
+      "sha256": "aa69f59505875f541251efcdc934ca0f1f8b1d165577765b1ad6b9870f173306"
+    },
+    {
+      "path": "ALLOCATION-GRID.json",
+      "bytes": 916937,
+      "sha256": "1e4a292ad2e7768e09536643610ba9ba7f83a8aa077190fb998ccfcb2b909f64"
+    },
+    {
+      "path": "SIX-LOAD-RESULT.json",
+      "bytes": 301358,
+      "sha256": "98ab036075311693dfbbd8c4e5c765cfd206e78f0d0825218043094508ecb069"
+    },
+    {
+      "path": "EXECUTION.json",
+      "bytes": 2582,
+      "sha256": "18a7f5a392f6e056d6c5d9b783b8481a9b5998e510774a5b021cb0f595855e38"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 7576,
+      "sha256": "5a082a64b5ed0d225d6bb53b915093e713b7d8ad783907f1ba0eddbfa37eee55"
+    },
+    {
+      "path": "SOURCE-ATTRIBUTION.md",
+      "bytes": 966,
+      "sha256": "51f5d3fb1b03de16477eb6212ee193b74645f1805ce1627d098b8d07c412f533"
+    },
+    {
+      "path": "LICENSE.upstream",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 895,
+      "sha256": "230ea128c95d6c1f0275fc1fdaa121ca7ef9db3ec3c1bb102cd93994a5d2a621"
+    }
+  ],
+  "selected_candidate_changed": false,
+  "Lean_certificate": false,
+  "official_submission": false
+}

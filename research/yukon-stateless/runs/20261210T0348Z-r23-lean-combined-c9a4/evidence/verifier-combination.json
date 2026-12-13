@@ -1,0 +1,129 @@
+{
+  "baseline_head": "76fb85aa91eaba8a74a7193580a086f97002123e",
+  "verifier_source_head": "0c97626d3503db7632b342a234f85d229a2f7b13",
+  "comparison_kind": "Static source and byte comparison, not a Lean acceptance receipt",
+  "shared_tables": [
+    {
+      "name": "mtBytes",
+      "bytes": 256,
+      "identical_in_all_three": true,
+      "sha256": "40baa6a7220bf58e227e199a68fe6db5854629a0d4cba66028fd0cb6cdb2fe14"
+    },
+    {
+      "name": "roBytes",
+      "bytes": 1424,
+      "identical_in_all_three": true,
+      "sha256": "90f29a6a889ccba22aefd2018adcbfbdb16d819081c235e93d0a2ea8f1064522"
+    },
+    {
+      "name": "roWords",
+      "bytes": 1424,
+      "identical_in_all_three": true,
+      "sha256": "90f29a6a889ccba22aefd2018adcbfbdb16d819081c235e93d0a2ea8f1064522"
+    },
+    {
+      "name": "mtPacked",
+      "bytes": 24,
+      "identical_in_all_three": true,
+      "sha256": "4ede61f054f4d937c8b27ba287927c0536aa4cb1301016e6efb5388a3b4ea68d"
+    },
+    {
+      "name": "vfData",
+      "bytes": 472,
+      "identical_in_all_three": true,
+      "sha256": "89200f8bdc1c7954b8172c1852dfe872bd11dc36206a0488b02e9e40d5e27332"
+    }
+  ],
+  "shared_verifier_prefix_source_sha256": "33f1f5a30a4907172f0c2e9685056e2874929a959ddf93afb57f7b8cfbce1e68",
+  "shared_verifier_prefix_words": 1444,
+  "legacy_signPackedData_equals_preserved_bootData": true,
+  "legacy_boot_data_sha256": "6e5da20fcfd1b78737b5dc3e14cb3562e64c2214f35ccb6d2f64274aa5480710",
+  "legacy_boot_data_bytes": 496,
+  "candidate_verifier_data_bytes": 399,
+  "candidate_verifier_data_sha256": "b0327922e4b5ae31de6fc3d7d752c88473c685c592bd512f74c1b9cb3c5c2af3",
+  "candidate_tail_stream_bytes": 119,
+  "candidate_tail_stream_sha256": "14a9d836cb74624065b23b84ea36631e6f39bc4766ca4272268b493821943002",
+  "tail_output_exactly_matches_raw_table": true,
+  "tail_token_count": 90,
+  "tail_steps_including_entry_lui": 3865,
+  "prefix_dictionary_copies": [
+    {
+      "token_index": 27,
+      "kind": "copy",
+      "dst": 871,
+      "stream_offset": 28,
+      "length": 3,
+      "distance": 137,
+      "source": 734,
+      "steps": 25
+    }
+  ],
+  "image_sizes": {
+    "keygen": 5124,
+    "sign": 12888,
+    "verify": 6395,
+    "total": 24407
+  },
+  "baseline_total": 24468,
+  "improvement_bytes": 61,
+  "new_verifier_proof_cycle_bound": 551676,
+  "cycle_limit": 552000,
+  "cycle_headroom": 324,
+  "replace_baseline_files": [
+    "Img",
+    "Rod",
+    "VfBoot",
+    "VerifyTopStart",
+    "VerifyTop"
+  ],
+  "add_files": [
+    "MtExpandQ",
+    "RodecQ",
+    "TailLZ"
+  ],
+  "preserve_baseline_files": [
+    "RodInit",
+    "NibbleTail",
+    "MtExpand",
+    "Rodec",
+    "SignBoot",
+    "ImgKeygen",
+    "ImgSign",
+    "ImgSignData",
+    "all keygen/sign continuation and search proofs"
+  ],
+  "source_snapshots": {
+    "Img": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "sha256": "0527e3ad793e3bf2029d94bdde06716a8b833f2673424383b9d543a5d87e4734"
+    },
+    "Rod": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "sha256": "3ea6e15da24f2ad1eebe6fcbd3f312a3be3ead0d316c52608514edf2b8d53e45"
+    },
+    "MtExpandQ": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/MtExpandQ.lean",
+      "sha256": "3f41ffc7abdf55a47b1306de583686680c7492e0c5c02f682eed8dba113f134c"
+    },
+    "RodecQ": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/RodecQ.lean",
+      "sha256": "436c8fabcde028b570421bc053e05e517e04bf1be7d2f030b888e67d496b9822"
+    },
+    "TailLZ": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "sha256": "9a8a0ab4d568ddbe3afcc448f400c6969e73593d465d079ef9d1b94061f69300"
+    },
+    "VfBoot": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+      "sha256": "747304f8cfcb43134c3903e2d252e0987d3f8258b83772d19b1b70288b08e010"
+    },
+    "VerifyTopStart": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+      "sha256": "8b000a4732be9b3482e9a81915e7db315bda0d0f011cb6e2ebeb42d373c14fa3"
+    },
+    "VerifyTop": {
+      "path": "/workspace/scratch/208b9feaa22d/yukon-proof/retarget729/submission/ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+      "sha256": "3500c6c6ecf45da141a63aa0a616195d65932803811ab418b290d3d696354cdb"
+    }
+  }
+}

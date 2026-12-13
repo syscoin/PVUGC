@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "module": "ShrincsGolfCandidate.Match.PairEval",
+  "source_sha256": "b74ffe501e01a198e77b11ad51e347dcfb245374e7ac757f88368cbf2f5973fe",
+  "olean_sha256": "7d4109bc1c4310bf20030c2049acf4946cbc7dff2d3bd02acdd911237a694ac4",
+  "trace_sha256": "46c3eed83a6fe751330860988934a7f466d7973b585758d87477b9ee274705f7",
+  "actual_success_log_line": "\u2714 [1328/1328] Built ShrincsGolfCandidate.Match.PairEval (4.8s)",
+  "build_log": "toolchain/bounded-light-batch-success.log",
+  "overall_batch_exit_code": 0,
+  "candidate_source_tree_sha256": "d5e6a19c3a192d33788f61c53cd9f8bfafbbd856a6287e0b6bd688b1b81deb90",
+  "full_certificate_checked": false,
+  "recorded_utc": "2026-12-10T05:47:39.146482+00:00"
+}

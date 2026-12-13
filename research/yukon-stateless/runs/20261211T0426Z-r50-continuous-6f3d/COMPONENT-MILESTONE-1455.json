@@ -1,0 +1,183 @@
+{
+  "kind": "ACTUAL_FINAL_PROOF_FAILURE_AND_EXACT_U8_RESEARCH_MILESTONE",
+  "observed_utc": "2026-12-11T14:54:40Z",
+  "live": {
+    "observed_utc": "2026-12-11T14:54:40Z",
+    "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+    "verified": {
+      "pr": 813,
+      "S": 2758,
+      "A": 19332,
+      "C": 551600,
+      "score": 185086266244,
+      "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679"
+    },
+    "rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
+    "agents_sha256": "03e8a9ee12fe3cb2cd435795706c89836d99f8dd85348e4384589240732f5f14",
+    "README_sha256": "02df77e2a839d19bdc5ad410a69f4163102f4b78d2ef4b5c15ef9cf46c508e58",
+    "open_entry_numbers": [
+      818,
+      817,
+      816,
+      815,
+      814,
+      756,
+      51
+    ],
+    "open_non_entry_numbers": [
+      26,
+      25
+    ],
+    "other_scored_open": [
+      {
+        "pr": 51,
+        "S": 5776,
+        "A": 7212,
+        "C": 1155200,
+        "score": 387620805676,
+        "accepting_comment": 7391587747
+      }
+    ],
+    "manual756_scored_receipt_visible": false,
+    "pending_forecasts": [
+      {
+        "pr": 814,
+        "S": 2758,
+        "A": 19034,
+        "C": 551600,
+        "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+        "dispatch_comment": 7617389451,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      },
+      {
+        "pr": 815,
+        "S": 2758,
+        "A": 19030,
+        "C": 551600,
+        "source": "9b239789fd90ddce6308da8ccabe72149211d764",
+        "dispatch_comment": 7619592935,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      },
+      {
+        "pr": 816,
+        "S": 2758,
+        "A": 19320,
+        "C": 551600,
+        "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
+        "dispatch_comment": 7620917904,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      },
+      {
+        "pr": 817,
+        "S": 2758,
+        "A": 18990,
+        "C": 551600,
+        "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
+        "dispatch_comment": 7623111372,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      },
+      {
+        "pr": 818,
+        "S": 2758,
+        "A": 18970,
+        "C": 551600,
+        "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+        "dispatch_comment": 7623459818,
+        "verified": false,
+        "observation": "dispatch_only_no_accepting_receipt",
+        "observed_at": "2026-12-11T14:54:40Z"
+      }
+    ]
+  },
+  "selected_source": "ae01d0ccdd77034c62776ee4bdcecff4061608dc99034d3968ddb94dac895926",
+  "claim": {
+    "S": 2758,
+    "A": 19300,
+    "C": 551600
+  },
+  "full_Solution_failure": {
+    "run_id": 48801388926,
+    "attempt": 1,
+    "job_id": 150040038773,
+    "head": "186e08ba244379c10a282231c2f0d5b4ac2f4a2a",
+    "status": "completed",
+    "conclusion": "failure",
+    "failed_utc": "2026-12-11T14:41:55Z",
+    "exit_code": 1,
+    "seconds": 797.397,
+    "minimum_available_memory_mib": 12578,
+    "resource_guard_triggered": false,
+    "actual_failure": "R50Vm.keygen_ok line15840: goal retains an if True branch versus the congrArg some output; narrow tactic normalization correction is being prepared.",
+    "failed_proof_placeholder_sorryAx_is_not_allowed_audit_pass": true,
+    "full_Solution_pass": false,
+    "final_five_export_audit_pass": false,
+    "official_submission": false,
+    "artifact_id": 16534347027,
+    "artifact_bytes": 24166974,
+    "artifact_sha256": "39c51eee522af68a8c13385881c50ef5c82355e080c0c80d582f6dbd040a7fad",
+    "log_sha256": "203cae79bd65eec0b796e3ade08d8568b20325fc997038fe3a1b1b970a442cc0",
+    "input_reuse982_and_ae01_reconstruction_passed": true,
+    "corrective_run_or_new_source_pass_observed": false
+  },
+  "common_ready": 774,
+  "native_ready": 107,
+  "whole_certificate": false,
+  "official_submission": false,
+  "U8_control_floor": {
+    "status": "exact_unchanged_book_U8_control_floor_exceeds_one_under_inherited_weights",
+    "public_package": "runs/20261211T0426Z-r50-continuous-6f3d/half-top-owner-offline-20261211",
+    "source_script_sha256": "031bcdb33360f3184a81d9943b1628cdc4bc65848cdba3dac1dc0899d50cdc13",
+    "public_inputs_sha256": "92fd04a2c102e6e73412a4ce4c65f3a54a050d3df5cf8afd18b48829544e44bd",
+    "result_sha256": "6474dbe00d57d05d9ac597da1297ea23f5e0792bf9068cfa674bb060c26cbfe8",
+    "lower": "1.269311183693985260356825021974150489679646",
+    "upper": "1.269311183693985260356825021974150489679646",
+    "loads": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "fixed_point_bits": 256,
+    "new_books_ported": false,
+    "complete_changed_bill": false,
+    "Lean_checked": false,
+    "acceptance_sensitivity": {
+      "necessary_ratio_at_most": "0.787828873523174792742210773011501681052735",
+      "existing_fuel_minimum_ratio": "0.674792555263545333035211868913891187061921",
+      "floor_at_existing_fuel_minimum": "0.856521737069459690600472502814867967923038",
+      "fuel_alone_rejects": false,
+      "floor_at_old_fixed_cost_moment_ratio_3976_3998": "1.262326479831737217403385764724667920701919",
+      "changed_topology_cost_envelope_evaluated": false
+    },
+    "scope": "Finite recurrence and inherited coefficient arithmetic only. Excludes the unchanged-books half-owner control under the retained position/load/digest weights from this certificate formula; not an actual adversarial probability lower bound, Lean result, or general impossibility.",
+    "selected_candidate_changed": false
+  },
+  "argument_specialization": {
+    "status": "completed_bounded_negative_material_screen",
+    "path": "runs/20261211T0426Z-r50-continuous-6f3d/argument-specialization-20261211",
+    "source_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+    "original_keygen_bytes": 3346,
+    "optimistic_unassembled_keygen_bytes": 3266,
+    "gross_projected_saving": 80,
+    "deleted_words": 34,
+    "rewrites": 10,
+    "relocations": 51,
+    "caller_invariants_proved": false,
+    "assembled": false,
+    "Lean_checked": false,
+    "selected_images_changed": false,
+    "source_handoff_git_blob": "8e319f6ea4711c44064d9b27569022c8357278ab"
+  },
+  "local_workspace_offline": true
+}

@@ -1,0 +1,19 @@
+{
+  "algorithm_bytes": 19300,
+  "claim": {
+    "A": 19300,
+    "C": 551600,
+    "S": 2758,
+    "layout": {
+      "message": 48,
+      "public_key": 32,
+      "secret_key": 0,
+      "signature": 80
+    }
+  },
+  "commit": null,
+  "contract_commit": "9e280997fbb3579d6747499e013dc9c7e9b230e7",
+  "log": "/srv/sig-benchmark/.work/6dc9028c807c46dc916cf3d80c1f869c/verify.log",
+  "score": 185086266212,
+  "status": "verified"
+}

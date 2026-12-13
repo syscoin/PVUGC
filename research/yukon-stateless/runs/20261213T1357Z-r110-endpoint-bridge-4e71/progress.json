@@ -1,0 +1,34 @@
+{
+  "run_id": "20261213T1357Z-r110-endpoint-bridge-4e71",
+  "phase": "research_complete_unqualified",
+  "source_base_commit": "084ae88144dbdd07820b00ac4b6495c2a7afff99",
+  "evidence_commit": "22d3474d073005d0644555e38b1a9dbb7d39939b",
+  "report": "runs/20261213T1357Z-r110-endpoint-bridge-4e71/REPORT.md",
+  "baseline": {
+    "pr": 855,
+    "S": 2756,
+    "A": 21793,
+    "C": 551200,
+    "score": 184952050977,
+    "master": "4992f79965d3971acf50849d86e855a100b1c84d"
+  },
+  "pending": {
+    "pr": 868,
+    "S": 2756,
+    "A": 20017,
+    "verified": false
+  },
+  "bridgeChecks": 2243584,
+  "invalidChecks": 31824,
+  "tiny": 18688,
+  "forced_witnesses": 4,
+  "histogram_profiles": 48,
+  "histogram_allocations": 6560,
+  "histogram_states": 1904,
+  "literal_paths": 305536,
+  "remote_replay": true,
+  "signature_bytes_saved": 0,
+  "complete_certificate": false,
+  "submitted": false,
+  "next": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations."
+}

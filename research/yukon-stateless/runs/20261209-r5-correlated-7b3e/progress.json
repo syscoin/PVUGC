@@ -1,0 +1,16 @@
+{
+  "status": "active",
+  "source_head": "1cbc175eccaa1228aad3eb541754e519ef36b5bf",
+  "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "candidate": "2495 forest / correlated depth code",
+  "completed": [
+    "General prefix correlation theorem, all 255 support and 60 weighted checks",
+    "Frameproof capacity bound, 6384 rows and 475 entropy dual bounds",
+    "Guard-depth parity: 1152 evaluated settings, best 0.030625-bit gain and 0.481770 density"
+  ],
+  "next": "Targeted multi-guard leaf structural model: replace one route edge with a second authenticated guard at leaf; compute exact mixed-cap fixed-sum coverage, wire and verifier cost. Then final report and shared checkpoint.",
+  "seed": [
+    2026120905,
+    2026120906
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "run": "runs/20261209T2155Z-r17-transfer-6c9d",
+  "status": "complete_partial",
+  "sourceHead": "e7a2b36b6893f624291b041c9eeb3f67ed57b0c1",
+  "upstream": "1b6c90573c0fda51a42dffee5ba0a0d5ab5b58c9",
+  "contract": "d641281a97a484d51165d9c95ba10fcf92d6ca85",
+  "baseline": {
+    "S": 2761,
+    "A": 25080,
+    "C": 552200,
+    "score": 185287598584
+  },
+  "candidate": {
+    "S": 2761,
+    "A": 25074,
+    "C": 552200,
+    "score": 185287598578,
+    "qualified": false
+  },
+  "source_output_commit": "f4f4bcf97e2fc9551236f5c484c5766d4a5399c0",
+  "search": {
+    "biases": 128,
+    "emulations": 118,
+    "min_raw": 262,
+    "min_padded": 266,
+    "best_steps": 1915
+  },
+  "proof_status": "transferred R16 WIP; no kernel check",
+  "next": "Supported isolated verifier; test exact partial-word loader lemma and full certificate; recheck live leaderboard; no upstream before qualification."
+}

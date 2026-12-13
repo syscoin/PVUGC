@@ -1,0 +1,73 @@
+{
+  "kind": "R50_CONTEXT_STREAM_CODING_DETACHED_RESEARCH_HANDOFF",
+  "repository": "syscoin/PVUGC",
+  "suggested_relative_directory": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/context-stream-coding-20261211",
+  "status": "Measured negative screen; selected source unchanged; no native engine or Lean qualification",
+  "exact_source_blob": "48c3a71922c8e8ac805058576ac8b5b5475c73d6",
+  "source_sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+  "engine_bytes": 796,
+  "data_bytes": 2550,
+  "total_keygen_bytes": 3346,
+  "largest_measured_gross_data_reduction": 266,
+  "native_increment_allowance": 128,
+  "projected_net_reduction": 138,
+  "maximum_native_increment_for_200_net": 66,
+  "actual_empirical_replays": 2,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 9106,
+      "sha256": "4824e4375ca732019691f8eb68034550e3bd1f2dd3f0af4db0f82bea764ed003",
+      "blob_sha": "2f06eb87164468687aba0cea708c18e56ea87c16",
+      "readback_exact": true
+    },
+    {
+      "path": "screen.cjs",
+      "bytes": 23502,
+      "sha256": "25b851ee9c83393a0f6f8247164c6c658f14f589b7c57be62e276bf8c13bb75b",
+      "blob_sha": "cdd0ae96e4a830510a271b99c9d484f2520588b7",
+      "readback_exact": true
+    },
+    {
+      "path": "INPUT.json",
+      "bytes": 926,
+      "sha256": "9e6d599b179c288b28f6d38991b8ce2125cf626dbd41a92d4aad72f84eb5ae3f",
+      "blob_sha": "439cef1b51b6b39ec28540a92733b9eab6b1be11",
+      "readback_exact": true
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 219391,
+      "sha256": "46879241dfb91c3e7cac7786a1147cfa834cf3e0b65bfd0b3e1644004bf3ff83",
+      "blob_sha": "73f086b5d79eee805aaa6b4164ebcd41cbcf7eb3",
+      "readback_exact": true
+    },
+    {
+      "path": "REPLAY.json",
+      "bytes": 1461,
+      "sha256": "d9016b8787426881a68e974a2022ddabe919915ea196e3bf6bda97f8e815014e",
+      "blob_sha": "efa07bdfb94872629f45159a8c4a0c4b372b2a38",
+      "readback_exact": true
+    },
+    {
+      "path": "SOURCE-ATTRIBUTION.md",
+      "bytes": 952,
+      "sha256": "52e3dc1a32a5c04f7186fa404539a402c78be476487babfe2f36ebed9170e737",
+      "blob_sha": "441bd4a0aed54c12e117cb8009ed167ea142d08a",
+      "readback_exact": true
+    },
+    {
+      "path": "LICENSE.upstream",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "readback_exact": true
+    }
+  ],
+  "branch_ref_updated": false,
+  "notes": [
+    "Only detached blobs were created; research CAS publication belongs to r49_security.",
+    "The source itself is not duplicated; the exact existing Git blob is the replay input.",
+    "No failed Lean object or hypothetical engine is represented as a verified certificate."
+  ]
+}

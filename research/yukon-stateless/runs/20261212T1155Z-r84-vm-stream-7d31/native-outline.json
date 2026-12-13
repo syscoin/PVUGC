@@ -1,0 +1,50 @@
+{
+  "ref": "550533d92a5ade9097938f12045099f048695501",
+  "blob": "48c77f5d44d5eb42a44817c875991cda86e25419",
+  "vmWords": 222,
+  "nativeWords": 1078,
+  "targets": 166,
+  "groups": 2,
+  "top": [
+    {
+      "len": 4,
+      "reg": 27,
+      "occ": [
+        429,
+        524
+      ],
+      "netWords": 1
+    },
+    {
+      "len": 4,
+      "reg": 8,
+      "occ": [
+        1173,
+        1202
+      ],
+      "netWords": 1
+    }
+  ],
+  "selected": [
+    {
+      "len": 4,
+      "reg": 27,
+      "occ": [
+        429,
+        524
+      ],
+      "netWords": 1
+    },
+    {
+      "len": 4,
+      "reg": 8,
+      "occ": [
+        1173,
+        1202
+      ],
+      "netWords": 1
+    }
+  ],
+  "netBytes": 8,
+  "warning": "Direct target and conservative unknown/call liveness screen only. Indirect targets, return addresses, image relocation, PC-relative native references, exact cycle proofs and proof rebuild not established."
+}

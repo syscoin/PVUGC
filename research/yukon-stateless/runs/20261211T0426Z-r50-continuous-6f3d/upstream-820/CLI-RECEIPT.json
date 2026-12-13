@@ -1,0 +1,30 @@
+{
+  "kind": "upstream_submission_attempt",
+  "source_research_commit": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+  "benchmark_id": "91db5f85-9498-4e65-8900-287c0975a1b4",
+  "idempotency_key": "a2af9c5d-8cde-5213-8d1e-b45db4443880",
+  "official_acceptance_observed": false,
+  "status": "submitted",
+  "live_base": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+  "live_best_score": 185086266244,
+  "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "note_sha256": "904ac59ab69d4d3f458cbd3456966f77a9837919985559748043c2fd022c83d2",
+  "dependencies_sha256": "36b9a386e11a9d17ed376e56ee29efe1b67fc093c205739fc08a620b7586aedc",
+  "archive_sha256": "f57fd2720ae8066fa99a07a7d23a039dc21b14958807a2d70f37c23d700bf0e3",
+  "archive_bytes": 4534009,
+  "dry_run_passed": true,
+  "submission_id": "9e6c4c40-109c-4cea-8120-a924b271f8e0",
+  "submission_status": "validating",
+  "deduplicated": false,
+  "attribution_declaration": "provided",
+  "declared_dependencies": [
+    "588a0097-648c-4711-a58a-9317e9d35703",
+    "8dbafebf-e5a8-439d-8ca9-5a8a9ca7db07",
+    "ec8429a8-29c5-455a-87a2-64f3cc626a20",
+    "dc167b73-b4c5-4411-83b1-e68445abcfa5",
+    "d7a622ff-fafd-4d17-8830-a6ada0b80876",
+    "235ea92c-51ba-43b7-b9bc-a8fc62ff1212",
+    "cc023e19-b7c0-42d5-9637-28d2aa38ed67",
+    "c16efe5f-36e6-43ff-8ba6-28939c4a1215"
+  ]
+}

@@ -1,0 +1,6 @@
+Costed lane budget = 2046 - 1732 - 2 = 312; use k=3,n=34 result only
+security lanes 2 wire 2463 nodes 32 verify-lanes 312 build 2424800 upper-score 104.1875 event-exp 103.99082876954816 raw-bits 102.89401897197733 choices [(15, 7, 20, 27), (15, 8, 20, 30)]
+security lanes 3 wire 2495 nodes 34 verify-lanes 312 build 325075 upper-score 107.125 event-exp 106.80531768443623 raw-bits 108.6520150119855 choices [(8, 8, 20, 21), (10, 7, 20, 23), (13, 6, 20, 25)]
+security lanes 4 wire 2495 nodes 34 verify-lanes 312 build 37508 upper-score 104.5625 event-exp 104.08995210506794 raw-bits 106.62298618373529 choices [(5, 8, 20, 16), (8, 6, 20, 18), (8, 7, 20, 20), (9, 7, 20, 21)]
+security lanes 5 wire 2495 nodes 34 verify-lanes 312 build 12021 upper-score 101.6875 event-exp 101.18250817482007 raw-bits 104.16805066727929 choices [(4, 7, 20, 14), (6, 7, 20, 16), (6, 7, 20, 16), (6, 7, 20, 16), (7, 7, 20, 18)]
+security lanes 6 wire 2495 nodes 34 verify-lanes 312 build 6822 upper-score 98.625 event-exp 98.04389538163105 raw-bits 102.3421090276977 choices [(4, 7, 20, 14), (4, 7, 20, 14), (4, 7, 20, 14), (4, 7, 20, 14), (6, 7, 20, 16), (6, 7, 20, 16)]

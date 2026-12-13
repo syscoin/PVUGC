@@ -1,0 +1,36 @@
+{
+  "repository": "BlockstreamResearch/SPHINCS-Parameters",
+  "commit": "b84af7a921639217e6f5e3368294bca5facd735a",
+  "files": [
+    {
+      "path": "model/model.py",
+      "sha256": "70fc67c0a00e632e0e20b6769de577ce00abe94964c506be2c2ea7a23062d716",
+      "bytes": 28751,
+      "git_blob_sha": "3cfb615e1eaf3dbb8a51b6294d6b02ac098d62af"
+    },
+    {
+      "path": "docs/model.md",
+      "sha256": "7edd3f3f19fc3882522755e5adf5afff49e051a4ae821ca2aa38f127e99dc5b6",
+      "bytes": 17646,
+      "git_blob_sha": "30aabddc634b5e9deedb5e5f8d61e582de95ab0c"
+    },
+    {
+      "path": "parameters.json",
+      "sha256": "0c4d2f8be2739a04b5bea72e5b16f51c76c727efe7624883b086e978055087c8",
+      "bytes": 1393,
+      "git_blob_sha": "57f4bb3ad726f9e4883f9c03e765ac7435e927d6"
+    },
+    {
+      "path": "third_party/octopus_pmf.py",
+      "sha256": "457ff071c3099042a952be648ed608f6da526829e58e50f9d2cf2588de1f1def",
+      "bytes": 12684,
+      "git_blob_sha": "23e4d461337dd21cb45c2a98944c27ee8d4e381a"
+    },
+    {
+      "path": "tests/fixtures.json",
+      "sha256": "b0a64039a46bdda317700903efc23271379b8c09bf8cdb47ac4ad4c9e0ac3dd2",
+      "bytes": 12422,
+      "git_blob_sha": "517e758c0dba4b77ac3400b56da41030afbfb199"
+    }
+  ]
+}

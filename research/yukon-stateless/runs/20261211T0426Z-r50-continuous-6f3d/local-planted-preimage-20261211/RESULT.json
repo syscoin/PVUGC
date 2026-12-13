@@ -1,0 +1,156 @@
+{
+  "kind": "EXACT_ABSTRACT_PLANTED_PREIMAGE_GAME_NOT_CONTEST_ATTACK",
+  "game": "Uniform hidden x in [M], uniform random f:[M]->[M], public y=f(x); fixed q distinct queries win iff any returned output equals y.",
+  "formula": "1 - (1-q/M)*(1-1/M)^q",
+  "one_query": "2/M - 1/M^2",
+  "exhaustiveRows": [
+    {
+      "m": 2,
+      "q": 1,
+      "actualWinningPairs": 6,
+      "oracleSecretPairs": 8,
+      "formulaWinningPairs": 6
+    },
+    {
+      "m": 2,
+      "q": 2,
+      "actualWinningPairs": 8,
+      "oracleSecretPairs": 8,
+      "formulaWinningPairs": 8
+    },
+    {
+      "m": 3,
+      "q": 1,
+      "actualWinningPairs": 45,
+      "oracleSecretPairs": 81,
+      "formulaWinningPairs": 45
+    },
+    {
+      "m": 3,
+      "q": 2,
+      "actualWinningPairs": 69,
+      "oracleSecretPairs": 81,
+      "formulaWinningPairs": 69
+    },
+    {
+      "m": 3,
+      "q": 3,
+      "actualWinningPairs": 81,
+      "oracleSecretPairs": 81,
+      "formulaWinningPairs": 81
+    },
+    {
+      "m": 4,
+      "q": 1,
+      "actualWinningPairs": 448,
+      "oracleSecretPairs": 1024,
+      "formulaWinningPairs": 448
+    },
+    {
+      "m": 4,
+      "q": 2,
+      "actualWinningPairs": 736,
+      "oracleSecretPairs": 1024,
+      "formulaWinningPairs": 736
+    },
+    {
+      "m": 4,
+      "q": 3,
+      "actualWinningPairs": 916,
+      "oracleSecretPairs": 1024,
+      "formulaWinningPairs": 916
+    },
+    {
+      "m": 4,
+      "q": 4,
+      "actualWinningPairs": 1024,
+      "oracleSecretPairs": 1024,
+      "formulaWinningPairs": 1024
+    },
+    {
+      "m": 5,
+      "q": 1,
+      "actualWinningPairs": 5625,
+      "oracleSecretPairs": 15625,
+      "formulaWinningPairs": 5625
+    },
+    {
+      "m": 5,
+      "q": 2,
+      "actualWinningPairs": 9625,
+      "oracleSecretPairs": 15625,
+      "formulaWinningPairs": 9625
+    },
+    {
+      "m": 5,
+      "q": 3,
+      "actualWinningPairs": 12425,
+      "oracleSecretPairs": 15625,
+      "formulaWinningPairs": 12425
+    },
+    {
+      "m": 5,
+      "q": 4,
+      "actualWinningPairs": 14345,
+      "oracleSecretPairs": 15625,
+      "formulaWinningPairs": 14345
+    },
+    {
+      "m": 5,
+      "q": 5,
+      "actualWinningPairs": 15625,
+      "oracleSecretPairs": 15625,
+      "formulaWinningPairs": 15625
+    },
+    {
+      "m": 6,
+      "q": 1,
+      "actualWinningPairs": 85536,
+      "oracleSecretPairs": 279936,
+      "formulaWinningPairs": 85536
+    },
+    {
+      "m": 6,
+      "q": 2,
+      "actualWinningPairs": 150336,
+      "oracleSecretPairs": 279936,
+      "formulaWinningPairs": 150336
+    },
+    {
+      "m": 6,
+      "q": 3,
+      "actualWinningPairs": 198936,
+      "oracleSecretPairs": 279936,
+      "formulaWinningPairs": 198936
+    },
+    {
+      "m": 6,
+      "q": 4,
+      "actualWinningPairs": 234936,
+      "oracleSecretPairs": 279936,
+      "formulaWinningPairs": 234936
+    },
+    {
+      "m": 6,
+      "q": 5,
+      "actualWinningPairs": 261186,
+      "oracleSecretPairs": 279936,
+      "formulaWinningPairs": 261186
+    },
+    {
+      "m": 6,
+      "q": 6,
+      "actualWinningPairs": 279936,
+      "oracleSecretPairs": 279936,
+      "formulaWinningPairs": 279936
+    }
+  ],
+  "exhaustiveAllPassed": true,
+  "example": {
+    "M": 1024,
+    "q": 16,
+    "success": 0.030893718362339284,
+    "ratioToQOverM": 1.9771979751897142
+  },
+  "scope": "Local planted-preimage game only. This is not a whole-game SHRINCS forgery or a proof that the current certificate events are identical; it does not substitute for counting all challenge hash calls."
+}

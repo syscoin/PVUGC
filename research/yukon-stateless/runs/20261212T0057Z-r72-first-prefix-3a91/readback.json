@@ -1,0 +1,57 @@
+{
+  "head": "7e6e7f81b2cf691bbf1c9f52525333abcdf29b7b",
+  "master": "fc39c908af1abcb191b30e38ada3f092def068c9",
+  "promoted_claim": {
+    "S": 2758,
+    "C": 551600,
+    "A": 18970,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "certificate": {
+    "m": 54,
+    "edge_count": 128931,
+    "dual_numerator": "89760000960",
+    "numerator": "411420364",
+    "denominator": "4329728640000",
+    "verified": true
+  },
+  "files": [
+    {
+      "path": "prefix.cjs",
+      "blob": "f7f7486f697e5f35015655875de0ca6ae4d654eb"
+    },
+    {
+      "path": "prefix-results.json",
+      "blob": "0a46ff39674dea9f9b42ad6bb65ee8e1d92b3073"
+    },
+    {
+      "path": "global-q1.cjs",
+      "blob": "83267e5ed9cb5d97fb1c11a0dd08ad2e7dc1a123"
+    },
+    {
+      "path": "global-q1-results.json",
+      "blob": "c1f9e2dbfa75445e7ddaa4218a23f3f9c2c7b693"
+    },
+    {
+      "path": "dual-q1.cjs",
+      "blob": "0653f1845e65f402a3593734596bdca2383ea10d"
+    },
+    {
+      "path": "dual-q1-results.json",
+      "blob": "49c0f38544d695da98acbc8d6a260d0a0671258d"
+    },
+    {
+      "path": "dual-extend.cjs",
+      "blob": "ac41616f6cea09299b7349b6885d981e45a2f6f6"
+    },
+    {
+      "path": "dual-extend-results.json",
+      "blob": "dccff86c55c46a190f9ab9572a6241fe3aaea8cb"
+    }
+  ]
+}

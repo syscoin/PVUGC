@@ -1,0 +1,3150 @@
+{
+  "source": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+  "paths": [
+    "S2795/Machine/Img.lean",
+    "Match/Machine/Img.lean",
+    "Match/Machine/ImgKeygen.lean",
+    "Match/Machine/ImgSign.lean"
+  ],
+  "blobs": [
+    "490532bdef6db9676b4673bbac5dd5b834349f72",
+    "2af6b92bb0d4367e88978447f14ff70bc456bbd2",
+    "246d5c64b44df4dbacfd4c0a7205249a9946cc68",
+    "dd448b73562f66bb92260125ee656de4f1c8dfe2"
+  ],
+  "wordCount": 2557,
+  "rangeCount": 58,
+  "expectedWords": 2557,
+  "edges": 167,
+  "indirect": [
+    [
+      145,
+      "CODE_sg_start",
+      "8067"
+    ],
+    [
+      158,
+      "CODE_sg_start",
+      "f0067"
+    ],
+    [
+      185,
+      "CODE_leaf_pos",
+      "8067"
+    ],
+    [
+      192,
+      "CODE_store_le_bytes",
+      "8067"
+    ],
+    [
+      494,
+      "CODE_SG_ms_search",
+      "e8067"
+    ],
+    [
+      509,
+      "CODE_u_const",
+      "8067"
+    ],
+    [
+      515,
+      "CODE_fold_buf",
+      "8067"
+    ],
+    [
+      520,
+      "CODE_ms_base",
+      "8067"
+    ],
+    [
+      532,
+      "CODE_ms_kids",
+      "8067"
+    ],
+    [
+      547,
+      "CODE_ms_hjoin",
+      "8067"
+    ],
+    [
+      581,
+      "CODE_ms_append",
+      "8067"
+    ],
+    [
+      597,
+      "CODE_ms_link",
+      "8067"
+    ],
+    [
+      606,
+      "CODE_ms_link",
+      "8067"
+    ],
+    [
+      631,
+      "CODE_ms_mark",
+      "8067"
+    ],
+    [
+      703,
+      "CODE_ms_twins",
+      "8067"
+    ],
+    [
+      713,
+      "CODE_ms_pair",
+      "8067"
+    ],
+    [
+      729,
+      "CODE_ms_next_pair",
+      "8067"
+    ],
+    [
+      757,
+      "CODE_ms_read",
+      "8067"
+    ],
+    [
+      775,
+      "CODE_hash_merge_m",
+      "8067"
+    ],
+    [
+      788,
+      "CODE_hout_nodem",
+      "8067"
+    ],
+    [
+      840,
+      "CODE_mulmod",
+      "8067"
+    ],
+    [
+      1066,
+      "CODE_divmod_128_64",
+      "8067"
+    ],
+    [
+      1091,
+      "CODE_unrank_cw",
+      "8067"
+    ],
+    [
+      1134,
+      "CODE_check_hmsg",
+      "8067"
+    ],
+    [
+      1234,
+      "CODE_decode_hmsg_fields",
+      "8067"
+    ],
+    [
+      1271,
+      "CODE_build_dp0_only",
+      "8067"
+    ],
+    [
+      1324,
+      "CODE_unrank_half",
+      "8067"
+    ],
+    [
+      1338,
+      "CODE_muladd_limbs32",
+      "8067"
+    ],
+    [
+      1540,
+      "CODE_bgs_build_owner",
+      "e8067"
+    ],
+    [
+      1626,
+      "CODE_restore",
+      "8067"
+    ],
+    [
+      1674,
+      "CODE_hs_ub",
+      "8067"
+    ],
+    [
+      1819,
+      "CODE_hs_path",
+      "8067"
+    ],
+    [
+      1839,
+      "CODE_hs_path",
+      "e8067"
+    ],
+    [
+      2084,
+      "CODE_run_chain",
+      "8067"
+    ],
+    [
+      2095,
+      "CODE_run_chain",
+      "f8067"
+    ],
+    [
+      2112,
+      "CODE_run_chain",
+      "30067"
+    ],
+    [
+      2195,
+      "CODE_fold_ok",
+      "8067"
+    ],
+    [
+      2197,
+      "CODE_fold_ok",
+      "8067"
+    ],
+    [
+      2230,
+      "CODE_u_offer",
+      "8067"
+    ],
+    [
+      2394,
+      "CODE_save",
+      "e8067"
+    ]
+  ],
+  "ranges": {
+    "CODE_sg_start": [
+      0,
+      159
+    ],
+    "CODE_SG_ms_far": [
+      159,
+      163
+    ],
+    "CODE_ms_go": [
+      163,
+      179
+    ],
+    "CODE_leaf_pos": [
+      179,
+      186
+    ],
+    "CODE_store_le_bytes": [
+      186,
+      193
+    ],
+    "CODE_SG_ms_search": [
+      193,
+      497
+    ],
+    "CODE_u_const": [
+      497,
+      510
+    ],
+    "CODE_fold_buf": [
+      510,
+      516
+    ],
+    "CODE_ms_base": [
+      516,
+      521
+    ],
+    "CODE_ms_kids": [
+      521,
+      533
+    ],
+    "CODE_ms_hjoin": [
+      533,
+      548
+    ],
+    "CODE_ms_htip": [
+      548,
+      569
+    ],
+    "CODE_ms_append": [
+      569,
+      582
+    ],
+    "CODE_ms_link": [
+      582,
+      607
+    ],
+    "CODE_ms_mark": [
+      607,
+      632
+    ],
+    "CODE_ms_twins": [
+      632,
+      704
+    ],
+    "CODE_ms_pair": [
+      704,
+      714
+    ],
+    "CODE_ms_next_pair": [
+      714,
+      730
+    ],
+    "CODE_ms_read": [
+      730,
+      758
+    ],
+    "CODE_hash_merge_m": [
+      758,
+      776
+    ],
+    "CODE_hout_nodem": [
+      776,
+      789
+    ],
+    "CODE_SG_hout_node_c1": [
+      789,
+      791
+    ],
+    "CODE_mulmod": [
+      791,
+      841
+    ],
+    "CODE_coefs": [
+      841,
+      899
+    ],
+    "CODE_poly_at": [
+      899,
+      915
+    ],
+    "CODE_SG_ht_leaf": [
+      915,
+      988
+    ],
+    "CODE_SG_ht_tree": [
+      988,
+      1052
+    ],
+    "CODE_divmod_128_64": [
+      1052,
+      1067
+    ],
+    "CODE_unrank_cw": [
+      1067,
+      1092
+    ],
+    "CODE_check_hmsg": [
+      1092,
+      1135
+    ],
+    "CODE_decode_hmsg_fields": [
+      1135,
+      1235
+    ],
+    "CODE_build_dp0_only": [
+      1235,
+      1272
+    ],
+    "CODE_unrank_wots": [
+      1272,
+      1310
+    ],
+    "CODE_unrank_half": [
+      1310,
+      1325
+    ],
+    "CODE_muladd_limbs32": [
+      1325,
+      1339
+    ],
+    "CODE_bgs_build_owner": [
+      1339,
+      1541
+    ],
+    "CODE_bgs_sign": [
+      1541,
+      1612
+    ],
+    "CODE_restore": [
+      1612,
+      1627
+    ],
+    "CODE_ht_open3": [
+      1627,
+      1636
+    ],
+    "CODE_hs_coefs": [
+      1636,
+      1641
+    ],
+    "CODE_hs_leaf": [
+      1641,
+      1658
+    ],
+    "CODE_hs_ub": [
+      1658,
+      1675
+    ],
+    "CODE_ht_sign": [
+      1675,
+      1815
+    ],
+    "CODE_hs_path": [
+      1815,
+      1840
+    ],
+    "CODE_pack_sig": [
+      1840,
+      2014
+    ],
+    "CODE_run_fold": [
+      2014,
+      2066
+    ],
+    "CODE_run_chain": [
+      2066,
+      2113
+    ],
+    "CODE_u1_offers": [
+      2113,
+      2155
+    ],
+    "CODE_u_stop": [
+      2155,
+      2171
+    ],
+    "CODE_fold_ok": [
+      2171,
+      2198
+    ],
+    "CODE_u_offer": [
+      2198,
+      2231
+    ],
+    "CODE_u_word": [
+      2231,
+      2257
+    ],
+    "CODE_u_hit": [
+      2257,
+      2281
+    ],
+    "CODE_u2_root": [
+      2281,
+      2345
+    ],
+    "CODE_hs_again": [
+      2345,
+      2363
+    ],
+    "CODE_hs_pre0": [
+      2363,
+      2381
+    ],
+    "CODE_save": [
+      2381,
+      2395
+    ],
+    "CODE_SG_mt_boot": [
+      2395,
+      2557
+    ]
+  },
+  "results": [
+    {
+      "set": [
+        "CODE_pack_sig",
+        "CODE_muladd_limbs32",
+        "CODE_store_le_bytes"
+      ],
+      "words": 195,
+      "inbound": 1,
+      "inTargets": [
+        1840
+      ],
+      "outbound": 2,
+      "outTargets": [
+        2385,
+        1616
+      ],
+      "indirect": [
+        [
+          192,
+          "CODE_store_le_bytes",
+          "8067"
+        ],
+        [
+          1338,
+          "CODE_muladd_limbs32",
+          "8067"
+        ]
+      ],
+      "best": {
+        "profile": 0,
+        "dictMin": 6,
+        "entries": 8,
+        "tagBits": 3,
+        "payloadBits": 5028,
+        "tableBytes": 64,
+        "container": 697
+      },
+      "gross": 83,
+      "engineBudgetFor500": -417,
+      "profiles": [
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5028,
+          "tableBytes": 64,
+          "container": 697
+        },
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5028,
+          "tableBytes": 64,
+          "container": 697
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5028,
+          "tableBytes": 64,
+          "container": 697
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5028,
+          "tableBytes": 64,
+          "container": 697
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 4351,
+          "tableBytes": 168,
+          "container": 716
+        },
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 4351,
+          "tableBytes": 168,
+          "container": 716
+        },
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 5135,
+          "tableBytes": 72,
+          "container": 718
+        },
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 5135,
+          "tableBytes": 72,
+          "container": 718
+        },
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 4427,
+          "tableBytes": 160,
+          "container": 718
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 4427,
+          "tableBytes": 160,
+          "container": 718
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 4427,
+          "tableBytes": 160,
+          "container": 718
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 4427,
+          "tableBytes": 160,
+          "container": 718
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 4307,
+          "tableBytes": 184,
+          "container": 727
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 4307,
+          "tableBytes": 184,
+          "container": 727
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 4383,
+          "tableBytes": 176,
+          "container": 728
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 4383,
+          "tableBytes": 176,
+          "container": 728
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 4383,
+          "tableBytes": 176,
+          "container": 728
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 4383,
+          "tableBytes": 176,
+          "container": 728
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 30,
+          "tagBits": 5,
+          "payloadBits": 4035,
+          "tableBytes": 240,
+          "container": 749
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 32,
+          "tagBits": 5,
+          "payloadBits": 3993,
+          "tableBytes": 256,
+          "container": 760
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 4932,
+          "tableBytes": 144,
+          "container": 765
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 67,
+          "tagBits": 7,
+          "payloadBits": 3126,
+          "tableBytes": 536,
+          "container": 931
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 67,
+          "tagBits": 7,
+          "payloadBits": 3126,
+          "tableBytes": 536,
+          "container": 931
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 67,
+          "tagBits": 7,
+          "payloadBits": 3126,
+          "tableBytes": 536,
+          "container": 931
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 67,
+          "tagBits": 7,
+          "payloadBits": 3126,
+          "tableBytes": 536,
+          "container": 931
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 68,
+          "tagBits": 7,
+          "payloadBits": 3078,
+          "tableBytes": 544,
+          "container": 933
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 68,
+          "tagBits": 7,
+          "payloadBits": 3078,
+          "tableBytes": 544,
+          "container": 933
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 76,
+          "tagBits": 7,
+          "payloadBits": 2879,
+          "tableBytes": 608,
+          "container": 972
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 116,
+          "tagBits": 7,
+          "payloadBits": 2251,
+          "tableBytes": 928,
+          "container": 1214
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 116,
+          "tagBits": 7,
+          "payloadBits": 2251,
+          "tableBytes": 928,
+          "container": 1214
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 116,
+          "tagBits": 7,
+          "payloadBits": 2251,
+          "tableBytes": 928,
+          "container": 1214
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 116,
+          "tagBits": 7,
+          "payloadBits": 2251,
+          "tableBytes": 928,
+          "container": 1214
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 117,
+          "tagBits": 7,
+          "payloadBits": 2219,
+          "tableBytes": 936,
+          "container": 1218
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 117,
+          "tagBits": 7,
+          "payloadBits": 2219,
+          "tableBytes": 936,
+          "container": 1218
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 123,
+          "tagBits": 7,
+          "payloadBits": 2143,
+          "tableBytes": 984,
+          "container": 1256
+        }
+      ]
+    },
+    {
+      "set": [
+        "CODE_pack_sig"
+      ],
+      "words": 174,
+      "inbound": 1,
+      "inTargets": [
+        1840
+      ],
+      "outbound": 17,
+      "outTargets": [
+        2385,
+        186,
+        187,
+        1325,
+        1616
+      ],
+      "indirect": [],
+      "best": {
+        "profile": 0,
+        "dictMin": 3,
+        "entries": 8,
+        "tagBits": 3,
+        "payloadBits": 4415,
+        "tableBytes": 64,
+        "container": 620
+      },
+      "gross": 76,
+      "engineBudgetFor500": -424,
+      "profiles": [
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 4415,
+          "tableBytes": 64,
+          "container": 620
+        },
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 4415,
+          "tableBytes": 64,
+          "container": 620
+        },
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 7,
+          "tagBits": 3,
+          "payloadBits": 4503,
+          "tableBytes": 56,
+          "container": 623
+        },
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 7,
+          "tagBits": 3,
+          "payloadBits": 4503,
+          "tableBytes": 56,
+          "container": 623
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 7,
+          "tagBits": 3,
+          "payloadBits": 4503,
+          "tableBytes": 56,
+          "container": 623
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 7,
+          "tagBits": 3,
+          "payloadBits": 4503,
+          "tableBytes": 56,
+          "container": 623
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 19,
+          "tagBits": 5,
+          "payloadBits": 3897,
+          "tableBytes": 152,
+          "container": 644
+        },
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 19,
+          "tagBits": 5,
+          "payloadBits": 3897,
+          "tableBytes": 152,
+          "container": 644
+        },
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 3973,
+          "tableBytes": 144,
+          "container": 645
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 3973,
+          "tableBytes": 144,
+          "container": 645
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 3973,
+          "tableBytes": 144,
+          "container": 645
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 3973,
+          "tableBytes": 144,
+          "container": 645
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 3840,
+          "tableBytes": 168,
+          "container": 652
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 3840,
+          "tableBytes": 168,
+          "container": 652
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 3916,
+          "tableBytes": 160,
+          "container": 654
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 3916,
+          "tableBytes": 160,
+          "container": 654
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 3916,
+          "tableBytes": 160,
+          "container": 654
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 3916,
+          "tableBytes": 160,
+          "container": 654
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 16,
+          "tagBits": 4,
+          "payloadBits": 4228,
+          "tableBytes": 128,
+          "container": 661
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 3627,
+          "tableBytes": 216,
+          "container": 674
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 28,
+          "tagBits": 5,
+          "payloadBits": 3610,
+          "tableBytes": 224,
+          "container": 680
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 61,
+          "tagBits": 6,
+          "payloadBits": 2587,
+          "tableBytes": 488,
+          "container": 816
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 61,
+          "tagBits": 6,
+          "payloadBits": 2587,
+          "tableBytes": 488,
+          "container": 816
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 61,
+          "tagBits": 6,
+          "payloadBits": 2587,
+          "tableBytes": 488,
+          "container": 816
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 61,
+          "tagBits": 6,
+          "payloadBits": 2587,
+          "tableBytes": 488,
+          "container": 816
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 62,
+          "tagBits": 6,
+          "payloadBits": 2539,
+          "tableBytes": 496,
+          "container": 818
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 62,
+          "tagBits": 6,
+          "payloadBits": 2539,
+          "tableBytes": 496,
+          "container": 818
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 68,
+          "tagBits": 7,
+          "payloadBits": 2573,
+          "tableBytes": 544,
+          "container": 870
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 104,
+          "tagBits": 7,
+          "payloadBits": 2006,
+          "tableBytes": 832,
+          "container": 1087
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 104,
+          "tagBits": 7,
+          "payloadBits": 2006,
+          "tableBytes": 832,
+          "container": 1087
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 104,
+          "tagBits": 7,
+          "payloadBits": 2006,
+          "tableBytes": 832,
+          "container": 1087
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 104,
+          "tagBits": 7,
+          "payloadBits": 2006,
+          "tableBytes": 832,
+          "container": 1087
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 105,
+          "tagBits": 7,
+          "payloadBits": 1974,
+          "tableBytes": 840,
+          "container": 1091
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 105,
+          "tagBits": 7,
+          "payloadBits": 1974,
+          "tableBytes": 840,
+          "container": 1091
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 110,
+          "tagBits": 7,
+          "payloadBits": 1908,
+          "tableBytes": 880,
+          "container": 1123
+        }
+      ]
+    },
+    {
+      "set": [
+        "CODE_ht_sign",
+        "CODE_hs_path",
+        "CODE_ht_open3",
+        "CODE_hs_coefs",
+        "CODE_hs_leaf",
+        "CODE_hs_ub",
+        "CODE_hs_again",
+        "CODE_hs_pre0"
+      ],
+      "words": 249,
+      "inbound": 3,
+      "inTargets": [
+        2363,
+        1675,
+        1820
+      ],
+      "outbound": 13,
+      "outTargets": [
+        915,
+        841,
+        2381,
+        179,
+        1052,
+        988,
+        1612,
+        768,
+        1541
+      ],
+      "indirect": [
+        [
+          1674,
+          "CODE_hs_ub",
+          "8067"
+        ],
+        [
+          1819,
+          "CODE_hs_path",
+          "8067"
+        ],
+        [
+          1839,
+          "CODE_hs_path",
+          "e8067"
+        ]
+      ],
+      "best": {
+        "profile": 0,
+        "dictMin": 4,
+        "entries": 8,
+        "tagBits": 3,
+        "payloadBits": 5811,
+        "tableBytes": 64,
+        "container": 795
+      },
+      "gross": 201,
+      "engineBudgetFor500": -299,
+      "profiles": [
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5811,
+          "tableBytes": 64,
+          "container": 795
+        },
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5811,
+          "tableBytes": 64,
+          "container": 795
+        },
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5811,
+          "tableBytes": 64,
+          "container": 795
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5811,
+          "tableBytes": 64,
+          "container": 795
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 5811,
+          "tableBytes": 64,
+          "container": 795
+        },
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 10,
+          "tagBits": 4,
+          "payloadBits": 5910,
+          "tableBytes": 80,
+          "container": 823
+        },
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 17,
+          "tagBits": 5,
+          "payloadBits": 5554,
+          "tableBytes": 136,
+          "container": 835
+        },
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 17,
+          "tagBits": 5,
+          "payloadBits": 5554,
+          "tableBytes": 136,
+          "container": 835
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 17,
+          "tagBits": 5,
+          "payloadBits": 5554,
+          "tableBytes": 136,
+          "container": 835
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 17,
+          "tagBits": 5,
+          "payloadBits": 5554,
+          "tableBytes": 136,
+          "container": 835
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 17,
+          "tagBits": 5,
+          "payloadBits": 5554,
+          "tableBytes": 136,
+          "container": 835
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 19,
+          "tagBits": 5,
+          "payloadBits": 5436,
+          "tableBytes": 152,
+          "container": 836
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 5524,
+          "tableBytes": 144,
+          "container": 839
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 5524,
+          "tableBytes": 144,
+          "container": 839
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 5524,
+          "tableBytes": 144,
+          "container": 839
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 5524,
+          "tableBytes": 144,
+          "container": 839
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 5524,
+          "tableBytes": 144,
+          "container": 839
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 20,
+          "tagBits": 5,
+          "payloadBits": 5406,
+          "tableBytes": 160,
+          "container": 840
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 30,
+          "tagBits": 5,
+          "payloadBits": 5236,
+          "tableBytes": 240,
+          "container": 899
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 37,
+          "tagBits": 6,
+          "payloadBits": 5052,
+          "tableBytes": 296,
+          "container": 932
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 38,
+          "tagBits": 6,
+          "payloadBits": 5028,
+          "tableBytes": 304,
+          "container": 937
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 50,
+          "tagBits": 6,
+          "payloadBits": 4272,
+          "tableBytes": 400,
+          "container": 938
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 50,
+          "tagBits": 6,
+          "payloadBits": 4272,
+          "tableBytes": 400,
+          "container": 938
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 50,
+          "tagBits": 6,
+          "payloadBits": 4272,
+          "tableBytes": 400,
+          "container": 938
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 50,
+          "tagBits": 6,
+          "payloadBits": 4272,
+          "tableBytes": 400,
+          "container": 938
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 50,
+          "tagBits": 6,
+          "payloadBits": 4272,
+          "tableBytes": 400,
+          "container": 938
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 51,
+          "tagBits": 6,
+          "payloadBits": 4221,
+          "tableBytes": 408,
+          "container": 940
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 65,
+          "tagBits": 7,
+          "payloadBits": 4094,
+          "tableBytes": 520,
+          "container": 1036
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 129,
+          "tagBits": 8,
+          "payloadBits": 3424,
+          "tableBytes": 1032,
+          "container": 1464
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 129,
+          "tagBits": 8,
+          "payloadBits": 3424,
+          "tableBytes": 1032,
+          "container": 1464
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 129,
+          "tagBits": 8,
+          "payloadBits": 3424,
+          "tableBytes": 1032,
+          "container": 1464
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 129,
+          "tagBits": 8,
+          "payloadBits": 3424,
+          "tableBytes": 1032,
+          "container": 1464
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 129,
+          "tagBits": 8,
+          "payloadBits": 3424,
+          "tableBytes": 1032,
+          "container": 1464
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 130,
+          "tagBits": 8,
+          "payloadBits": 3364,
+          "tableBytes": 1040,
+          "container": 1465
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 141,
+          "tagBits": 8,
+          "payloadBits": 3197,
+          "tableBytes": 1128,
+          "container": 1532
+        }
+      ]
+    },
+    {
+      "set": [
+        "CODE_bgs_sign",
+        "CODE_bgs_build_owner",
+        "CODE_restore"
+      ],
+      "words": 288,
+      "inbound": 9,
+      "inTargets": [
+        1612,
+        1618,
+        1622,
+        1614,
+        1616,
+        1541
+      ],
+      "outbound": 8,
+      "outTargets": [
+        2381,
+        2066,
+        758,
+        789,
+        2384,
+        1067,
+        193,
+        1820
+      ],
+      "indirect": [
+        [
+          1540,
+          "CODE_bgs_build_owner",
+          "e8067"
+        ],
+        [
+          1626,
+          "CODE_restore",
+          "8067"
+        ]
+      ],
+      "best": {
+        "profile": 1,
+        "dictMin": 4,
+        "entries": 24,
+        "tagBits": 5,
+        "payloadBits": 6447,
+        "tableBytes": 192,
+        "container": 1002
+      },
+      "gross": 150,
+      "engineBudgetFor500": -350,
+      "profiles": [
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 24,
+          "tagBits": 5,
+          "payloadBits": 6447,
+          "tableBytes": 192,
+          "container": 1002
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 25,
+          "tagBits": 5,
+          "payloadBits": 6411,
+          "tableBytes": 200,
+          "container": 1006
+        },
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 6714,
+          "tableBytes": 168,
+          "container": 1012
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 6714,
+          "tableBytes": 168,
+          "container": 1012
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 6714,
+          "tableBytes": 168,
+          "container": 1012
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 6714,
+          "tableBytes": 168,
+          "container": 1012
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 26,
+          "tagBits": 5,
+          "payloadBits": 6394,
+          "tableBytes": 208,
+          "container": 1012
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 6358,
+          "tableBytes": 216,
+          "container": 1015
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 6651,
+          "tableBytes": 184,
+          "container": 1020
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 6651,
+          "tableBytes": 184,
+          "container": 1020
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 6651,
+          "tableBytes": 184,
+          "container": 1020
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 6651,
+          "tableBytes": 184,
+          "container": 1020
+        },
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 13,
+          "tagBits": 4,
+          "payloadBits": 7325,
+          "tableBytes": 104,
+          "container": 1024
+        },
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 12,
+          "tagBits": 4,
+          "payloadBits": 7385,
+          "tableBytes": 96,
+          "container": 1024
+        },
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 7682,
+          "tableBytes": 72,
+          "container": 1037
+        },
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 7682,
+          "tableBytes": 72,
+          "container": 1037
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 7682,
+          "tableBytes": 72,
+          "container": 1037
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 7682,
+          "tableBytes": 72,
+          "container": 1037
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 44,
+          "tagBits": 6,
+          "payloadBits": 5959,
+          "tableBytes": 352,
+          "container": 1101
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 32,
+          "tagBits": 5,
+          "payloadBits": 6751,
+          "tableBytes": 256,
+          "container": 1104
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 46,
+          "tagBits": 6,
+          "payloadBits": 5914,
+          "tableBytes": 368,
+          "container": 1112
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 62,
+          "tagBits": 6,
+          "payloadBits": 5069,
+          "tableBytes": 496,
+          "container": 1134
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 62,
+          "tagBits": 6,
+          "payloadBits": 5069,
+          "tableBytes": 496,
+          "container": 1134
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 62,
+          "tagBits": 6,
+          "payloadBits": 5069,
+          "tableBytes": 496,
+          "container": 1134
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 62,
+          "tagBits": 6,
+          "payloadBits": 5069,
+          "tableBytes": 496,
+          "container": 1134
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 65,
+          "tagBits": 7,
+          "payloadBits": 5125,
+          "tableBytes": 520,
+          "container": 1165
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 66,
+          "tagBits": 7,
+          "payloadBits": 5089,
+          "tableBytes": 528,
+          "container": 1169
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 85,
+          "tagBits": 7,
+          "payloadBits": 4603,
+          "tableBytes": 680,
+          "container": 1260
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 167,
+          "tagBits": 8,
+          "payloadBits": 3738,
+          "tableBytes": 1336,
+          "container": 1808
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 167,
+          "tagBits": 8,
+          "payloadBits": 3738,
+          "tableBytes": 1336,
+          "container": 1808
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 167,
+          "tagBits": 8,
+          "payloadBits": 3738,
+          "tableBytes": 1336,
+          "container": 1808
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 167,
+          "tagBits": 8,
+          "payloadBits": 3738,
+          "tableBytes": 1336,
+          "container": 1808
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 169,
+          "tagBits": 8,
+          "payloadBits": 3621,
+          "tableBytes": 1352,
+          "container": 1809
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 169,
+          "tagBits": 8,
+          "payloadBits": 3621,
+          "tableBytes": 1352,
+          "container": 1809
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 179,
+          "tagBits": 8,
+          "payloadBits": 3471,
+          "tableBytes": 1432,
+          "container": 1870
+        }
+      ]
+    },
+    {
+      "set": [
+        "CODE_divmod_128_64",
+        "CODE_unrank_cw",
+        "CODE_check_hmsg",
+        "CODE_decode_hmsg_fields",
+        "CODE_build_dp0_only",
+        "CODE_unrank_wots",
+        "CODE_unrank_half"
+      ],
+      "words": 273,
+      "inbound": 9,
+      "inTargets": [
+        1235,
+        1092,
+        1135,
+        1052,
+        1067,
+        1272
+      ],
+      "outbound": 0,
+      "outTargets": [],
+      "indirect": [
+        [
+          1066,
+          "CODE_divmod_128_64",
+          "8067"
+        ],
+        [
+          1091,
+          "CODE_unrank_cw",
+          "8067"
+        ],
+        [
+          1134,
+          "CODE_check_hmsg",
+          "8067"
+        ],
+        [
+          1234,
+          "CODE_decode_hmsg_fields",
+          "8067"
+        ],
+        [
+          1271,
+          "CODE_build_dp0_only",
+          "8067"
+        ],
+        [
+          1324,
+          "CODE_unrank_half",
+          "8067"
+        ]
+      ],
+      "best": {
+        "profile": 0,
+        "dictMin": 8,
+        "entries": 8,
+        "tagBits": 3,
+        "payloadBits": 6913,
+        "tableBytes": 64,
+        "container": 933
+      },
+      "gross": 159,
+      "engineBudgetFor500": -341,
+      "profiles": [
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 6913,
+          "tableBytes": 64,
+          "container": 933
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 6913,
+          "tableBytes": 64,
+          "container": 933
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 8,
+          "tagBits": 3,
+          "payloadBits": 6913,
+          "tableBytes": 64,
+          "container": 933
+        },
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 6032,
+          "tableBytes": 184,
+          "container": 942
+        },
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 25,
+          "tagBits": 5,
+          "payloadBits": 5920,
+          "tableBytes": 200,
+          "container": 944
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 6134,
+          "tableBytes": 176,
+          "container": 947
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 6134,
+          "tableBytes": 176,
+          "container": 947
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 22,
+          "tagBits": 5,
+          "payloadBits": 6134,
+          "tableBytes": 176,
+          "container": 947
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 28,
+          "tagBits": 5,
+          "payloadBits": 5792,
+          "tableBytes": 224,
+          "container": 952
+        },
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 14,
+          "tagBits": 4,
+          "payloadBits": 6711,
+          "tableBytes": 112,
+          "container": 955
+        },
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 11,
+          "tagBits": 4,
+          "payloadBits": 6906,
+          "tableBytes": 88,
+          "container": 956
+        },
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 7066,
+          "tableBytes": 72,
+          "container": 960
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 28,
+          "tagBits": 5,
+          "payloadBits": 5877,
+          "tableBytes": 224,
+          "container": 963
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 30,
+          "tagBits": 5,
+          "payloadBits": 5769,
+          "tableBytes": 240,
+          "container": 966
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 5961,
+          "tableBytes": 216,
+          "container": 966
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 5961,
+          "tableBytes": 216,
+          "container": 966
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 5961,
+          "tableBytes": 216,
+          "container": 966
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 33,
+          "tagBits": 6,
+          "payloadBits": 5917,
+          "tableBytes": 264,
+          "container": 1008
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 6582,
+          "tableBytes": 184,
+          "container": 1011
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 37,
+          "tagBits": 6,
+          "payloadBits": 5717,
+          "tableBytes": 296,
+          "container": 1015
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 42,
+          "tagBits": 6,
+          "payloadBits": 5572,
+          "tableBytes": 336,
+          "container": 1037
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 79,
+          "tagBits": 7,
+          "payloadBits": 4538,
+          "tableBytes": 632,
+          "container": 1204
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 81,
+          "tagBits": 7,
+          "payloadBits": 4430,
+          "tableBytes": 648,
+          "container": 1206
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 78,
+          "tagBits": 7,
+          "payloadBits": 4622,
+          "tableBytes": 624,
+          "container": 1206
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 78,
+          "tagBits": 7,
+          "payloadBits": 4622,
+          "tableBytes": 624,
+          "container": 1206
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 78,
+          "tagBits": 7,
+          "payloadBits": 4622,
+          "tableBytes": 624,
+          "container": 1206
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 84,
+          "tagBits": 7,
+          "payloadBits": 4330,
+          "tableBytes": 672,
+          "container": 1218
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 92,
+          "tagBits": 7,
+          "payloadBits": 4077,
+          "tableBytes": 736,
+          "container": 1250
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 156,
+          "tagBits": 8,
+          "payloadBits": 3285,
+          "tableBytes": 1248,
+          "container": 1663
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 156,
+          "tagBits": 8,
+          "payloadBits": 3285,
+          "tableBytes": 1248,
+          "container": 1663
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 156,
+          "tagBits": 8,
+          "payloadBits": 3285,
+          "tableBytes": 1248,
+          "container": 1663
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 157,
+          "tagBits": 8,
+          "payloadBits": 3264,
+          "tableBytes": 1256,
+          "container": 1668
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 158,
+          "tagBits": 8,
+          "payloadBits": 3246,
+          "tableBytes": 1264,
+          "container": 1674
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 160,
+          "tagBits": 8,
+          "payloadBits": 3223,
+          "tableBytes": 1280,
+          "container": 1687
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 166,
+          "tagBits": 8,
+          "payloadBits": 3116,
+          "tableBytes": 1328,
+          "container": 1722
+        }
+      ]
+    },
+    {
+      "set": [
+        "CODE_pack_sig",
+        "CODE_muladd_limbs32",
+        "CODE_store_le_bytes",
+        "CODE_ht_sign",
+        "CODE_hs_path",
+        "CODE_ht_open3",
+        "CODE_hs_coefs",
+        "CODE_hs_leaf",
+        "CODE_hs_ub",
+        "CODE_hs_again",
+        "CODE_hs_pre0",
+        "CODE_bgs_sign",
+        "CODE_bgs_build_owner",
+        "CODE_restore"
+      ],
+      "words": 732,
+      "inbound": 8,
+      "inTargets": [
+        2363,
+        1675,
+        1840,
+        1612,
+        1618,
+        1622,
+        1614
+      ],
+      "outbound": 18,
+      "outTargets": [
+        2381,
+        2066,
+        758,
+        789,
+        2384,
+        1067,
+        193,
+        915,
+        841,
+        179,
+        1052,
+        988,
+        2385,
+        768
+      ],
+      "indirect": [
+        [
+          192,
+          "CODE_store_le_bytes",
+          "8067"
+        ],
+        [
+          1338,
+          "CODE_muladd_limbs32",
+          "8067"
+        ],
+        [
+          1540,
+          "CODE_bgs_build_owner",
+          "e8067"
+        ],
+        [
+          1626,
+          "CODE_restore",
+          "8067"
+        ],
+        [
+          1674,
+          "CODE_hs_ub",
+          "8067"
+        ],
+        [
+          1819,
+          "CODE_hs_path",
+          "8067"
+        ],
+        [
+          1839,
+          "CODE_hs_path",
+          "e8067"
+        ]
+      ],
+      "best": {
+        "profile": 1,
+        "dictMin": 6,
+        "entries": 26,
+        "tagBits": 5,
+        "payloadBits": 17570,
+        "tableBytes": 208,
+        "container": 2409
+      },
+      "gross": 519,
+      "engineBudgetFor500": 19,
+      "profiles": [
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 26,
+          "tagBits": 5,
+          "payloadBits": 17570,
+          "tableBytes": 208,
+          "container": 2409
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 28,
+          "tagBits": 5,
+          "payloadBits": 17494,
+          "tableBytes": 224,
+          "container": 2415
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 25,
+          "tagBits": 5,
+          "payloadBits": 17689,
+          "tableBytes": 200,
+          "container": 2416
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 25,
+          "tagBits": 5,
+          "payloadBits": 17689,
+          "tableBytes": 200,
+          "container": 2416
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 25,
+          "tagBits": 5,
+          "payloadBits": 17689,
+          "tableBytes": 200,
+          "container": 2416
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 17599,
+          "tableBytes": 216,
+          "container": 2420
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 17599,
+          "tableBytes": 216,
+          "container": 2420
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 17599,
+          "tableBytes": 216,
+          "container": 2420
+        },
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 34,
+          "tagBits": 6,
+          "payloadBits": 17715,
+          "tableBytes": 272,
+          "container": 2491
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 39,
+          "tagBits": 6,
+          "payloadBits": 17445,
+          "tableBytes": 312,
+          "container": 2497
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 36,
+          "tagBits": 6,
+          "payloadBits": 17647,
+          "tableBytes": 288,
+          "container": 2498
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 41,
+          "tagBits": 6,
+          "payloadBits": 17377,
+          "tableBytes": 328,
+          "container": 2505
+        },
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 10,
+          "tagBits": 4,
+          "payloadBits": 19719,
+          "tableBytes": 80,
+          "container": 2549
+        },
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 19859,
+          "tableBytes": 72,
+          "container": 2559
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 19859,
+          "tableBytes": 72,
+          "container": 2559
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 19859,
+          "tableBytes": 72,
+          "container": 2559
+        },
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 23,
+          "tagBits": 5,
+          "payloadBits": 19429,
+          "tableBytes": 184,
+          "container": 2617
+        },
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 18,
+          "tagBits": 5,
+          "payloadBits": 19753,
+          "tableBytes": 144,
+          "container": 2618
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 114,
+          "tagBits": 7,
+          "payloadBits": 14174,
+          "tableBytes": 912,
+          "container": 2688
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 113,
+          "tagBits": 7,
+          "payloadBits": 14279,
+          "tableBytes": 904,
+          "container": 2693
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 113,
+          "tagBits": 7,
+          "payloadBits": 14279,
+          "tableBytes": 904,
+          "container": 2693
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 113,
+          "tagBits": 7,
+          "payloadBits": 14279,
+          "tableBytes": 904,
+          "container": 2693
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 122,
+          "tagBits": 7,
+          "payloadBits": 13745,
+          "tableBytes": 976,
+          "container": 2699
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 127,
+          "tagBits": 7,
+          "payloadBits": 13505,
+          "tableBytes": 1016,
+          "container": 2709
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 92,
+          "tagBits": 7,
+          "payloadBits": 16101,
+          "tableBytes": 736,
+          "container": 2753
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 94,
+          "tagBits": 7,
+          "payloadBits": 16037,
+          "tableBytes": 752,
+          "container": 2761
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 77,
+          "tagBits": 7,
+          "payloadBits": 18369,
+          "tableBytes": 616,
+          "container": 2917
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 177,
+          "tagBits": 8,
+          "payloadBits": 12811,
+          "tableBytes": 1416,
+          "container": 3022
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 343,
+          "tagBits": 9,
+          "payloadBits": 11003,
+          "tableBytes": 2744,
+          "container": 4124
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 342,
+          "tagBits": 9,
+          "payloadBits": 11073,
+          "tableBytes": 2736,
+          "container": 4125
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 342,
+          "tagBits": 9,
+          "payloadBits": 11073,
+          "tableBytes": 2736,
+          "container": 4125
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 342,
+          "tagBits": 9,
+          "payloadBits": 11073,
+          "tableBytes": 2736,
+          "container": 4125
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 350,
+          "tagBits": 9,
+          "payloadBits": 10781,
+          "tableBytes": 2800,
+          "container": 4152
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 354,
+          "tagBits": 9,
+          "payloadBits": 10647,
+          "tableBytes": 2832,
+          "container": 4167
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 389,
+          "tagBits": 9,
+          "payloadBits": 10070,
+          "tableBytes": 3112,
+          "container": 4375
+        }
+      ]
+    },
+    {
+      "set": [
+        "CODE_pack_sig",
+        "CODE_muladd_limbs32",
+        "CODE_store_le_bytes",
+        "CODE_ht_sign",
+        "CODE_hs_path",
+        "CODE_ht_open3",
+        "CODE_hs_coefs",
+        "CODE_hs_leaf",
+        "CODE_hs_ub",
+        "CODE_hs_again",
+        "CODE_hs_pre0",
+        "CODE_bgs_sign",
+        "CODE_bgs_build_owner",
+        "CODE_restore",
+        "CODE_divmod_128_64",
+        "CODE_unrank_cw",
+        "CODE_check_hmsg",
+        "CODE_decode_hmsg_fields",
+        "CODE_build_dp0_only",
+        "CODE_unrank_wots",
+        "CODE_unrank_half"
+      ],
+      "words": 1005,
+      "inbound": 14,
+      "inTargets": [
+        1235,
+        1092,
+        1135,
+        2363,
+        1675,
+        1840,
+        1052,
+        1612,
+        1618,
+        1622,
+        1614,
+        1272
+      ],
+      "outbound": 15,
+      "outTargets": [
+        2381,
+        2066,
+        758,
+        789,
+        2384,
+        193,
+        915,
+        841,
+        179,
+        988,
+        2385,
+        768
+      ],
+      "indirect": [
+        [
+          192,
+          "CODE_store_le_bytes",
+          "8067"
+        ],
+        [
+          1066,
+          "CODE_divmod_128_64",
+          "8067"
+        ],
+        [
+          1091,
+          "CODE_unrank_cw",
+          "8067"
+        ],
+        [
+          1134,
+          "CODE_check_hmsg",
+          "8067"
+        ],
+        [
+          1234,
+          "CODE_decode_hmsg_fields",
+          "8067"
+        ],
+        [
+          1271,
+          "CODE_build_dp0_only",
+          "8067"
+        ],
+        [
+          1324,
+          "CODE_unrank_half",
+          "8067"
+        ],
+        [
+          1338,
+          "CODE_muladd_limbs32",
+          "8067"
+        ],
+        [
+          1540,
+          "CODE_bgs_build_owner",
+          "e8067"
+        ],
+        [
+          1626,
+          "CODE_restore",
+          "8067"
+        ],
+        [
+          1674,
+          "CODE_hs_ub",
+          "8067"
+        ],
+        [
+          1819,
+          "CODE_hs_path",
+          "8067"
+        ],
+        [
+          1839,
+          "CODE_hs_path",
+          "e8067"
+        ]
+      ],
+      "best": {
+        "profile": 1,
+        "dictMin": 6,
+        "entries": 30,
+        "tagBits": 5,
+        "payloadBits": 23972,
+        "tableBytes": 240,
+        "container": 3241
+      },
+      "gross": 779,
+      "engineBudgetFor500": 279,
+      "profiles": [
+        {
+          "profile": 1,
+          "dictMin": 6,
+          "entries": 30,
+          "tagBits": 5,
+          "payloadBits": 23972,
+          "tableBytes": 240,
+          "container": 3241
+        },
+        {
+          "profile": 1,
+          "dictMin": 8,
+          "entries": 29,
+          "tagBits": 5,
+          "payloadBits": 24074,
+          "tableBytes": 232,
+          "container": 3246
+        },
+        {
+          "profile": 1,
+          "dictMin": 12,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 24249,
+          "tableBytes": 216,
+          "container": 3252
+        },
+        {
+          "profile": 1,
+          "dictMin": 100000,
+          "entries": 27,
+          "tagBits": 5,
+          "payloadBits": 24249,
+          "tableBytes": 216,
+          "container": 3252
+        },
+        {
+          "profile": 2,
+          "dictMin": 12,
+          "entries": 32,
+          "tagBits": 5,
+          "payloadBits": 23995,
+          "tableBytes": 256,
+          "container": 3260
+        },
+        {
+          "profile": 2,
+          "dictMin": 100000,
+          "entries": 32,
+          "tagBits": 5,
+          "payloadBits": 23995,
+          "tableBytes": 256,
+          "container": 3260
+        },
+        {
+          "profile": 1,
+          "dictMin": 4,
+          "entries": 39,
+          "tagBits": 6,
+          "payloadBits": 24295,
+          "tableBytes": 312,
+          "container": 3353
+        },
+        {
+          "profile": 1,
+          "dictMin": 3,
+          "entries": 48,
+          "tagBits": 6,
+          "payloadBits": 23806,
+          "tableBytes": 384,
+          "container": 3364
+        },
+        {
+          "profile": 2,
+          "dictMin": 4,
+          "entries": 44,
+          "tagBits": 6,
+          "payloadBits": 24081,
+          "tableBytes": 352,
+          "container": 3367
+        },
+        {
+          "profile": 2,
+          "dictMin": 3,
+          "entries": 53,
+          "tagBits": 6,
+          "payloadBits": 23598,
+          "tableBytes": 424,
+          "container": 3378
+        },
+        {
+          "profile": 2,
+          "dictMin": 6,
+          "entries": 35,
+          "tagBits": 6,
+          "payloadBits": 24751,
+          "tableBytes": 280,
+          "container": 3378
+        },
+        {
+          "profile": 2,
+          "dictMin": 8,
+          "entries": 34,
+          "tagBits": 6,
+          "payloadBits": 24841,
+          "tableBytes": 272,
+          "container": 3382
+        },
+        {
+          "profile": 0,
+          "dictMin": 6,
+          "entries": 12,
+          "tagBits": 4,
+          "payloadBits": 26855,
+          "tableBytes": 96,
+          "container": 3457
+        },
+        {
+          "profile": 0,
+          "dictMin": 8,
+          "entries": 11,
+          "tagBits": 4,
+          "payloadBits": 26975,
+          "tableBytes": 88,
+          "container": 3464
+        },
+        {
+          "profile": 0,
+          "dictMin": 12,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 27174,
+          "tableBytes": 72,
+          "container": 3473
+        },
+        {
+          "profile": 0,
+          "dictMin": 100000,
+          "entries": 9,
+          "tagBits": 4,
+          "payloadBits": 27174,
+          "tableBytes": 72,
+          "container": 3473
+        },
+        {
+          "profile": 0,
+          "dictMin": 3,
+          "entries": 30,
+          "tagBits": 5,
+          "payloadBits": 26429,
+          "tableBytes": 240,
+          "container": 3548
+        },
+        {
+          "profile": 0,
+          "dictMin": 4,
+          "entries": 21,
+          "tagBits": 5,
+          "payloadBits": 27023,
+          "tableBytes": 168,
+          "container": 3550
+        },
+        {
+          "profile": 1,
+          "dictMin": 2,
+          "entries": 113,
+          "tagBits": 7,
+          "payloadBits": 22281,
+          "tableBytes": 904,
+          "container": 3694
+        },
+        {
+          "profile": 2,
+          "dictMin": 2,
+          "entries": 118,
+          "tagBits": 7,
+          "payloadBits": 22097,
+          "tableBytes": 944,
+          "container": 3711
+        },
+        {
+          "profile": 3,
+          "dictMin": 6,
+          "entries": 150,
+          "tagBits": 8,
+          "payloadBits": 20489,
+          "tableBytes": 1200,
+          "container": 3766
+        },
+        {
+          "profile": 3,
+          "dictMin": 8,
+          "entries": 149,
+          "tagBits": 8,
+          "payloadBits": 20579,
+          "tableBytes": 1192,
+          "container": 3769
+        },
+        {
+          "profile": 3,
+          "dictMin": 4,
+          "entries": 159,
+          "tagBits": 8,
+          "payloadBits": 19960,
+          "tableBytes": 1272,
+          "container": 3771
+        },
+        {
+          "profile": 3,
+          "dictMin": 12,
+          "entries": 147,
+          "tagBits": 8,
+          "payloadBits": 20738,
+          "tableBytes": 1176,
+          "container": 3773
+        },
+        {
+          "profile": 3,
+          "dictMin": 100000,
+          "entries": 147,
+          "tagBits": 8,
+          "payloadBits": 20738,
+          "tableBytes": 1176,
+          "container": 3773
+        },
+        {
+          "profile": 3,
+          "dictMin": 3,
+          "entries": 168,
+          "tagBits": 8,
+          "payloadBits": 19535,
+          "tableBytes": 1344,
+          "container": 3790
+        },
+        {
+          "profile": 0,
+          "dictMin": 2,
+          "entries": 95,
+          "tagBits": 7,
+          "payloadBits": 25413,
+          "tableBytes": 760,
+          "container": 3941
+        },
+        {
+          "profile": 3,
+          "dictMin": 2,
+          "entries": 228,
+          "tagBits": 8,
+          "payloadBits": 17805,
+          "tableBytes": 1824,
+          "container": 4054
+        },
+        {
+          "profile": 4,
+          "dictMin": 12,
+          "entries": 456,
+          "tagBits": 9,
+          "payloadBits": 15130,
+          "tableBytes": 3648,
+          "container": 5544
+        },
+        {
+          "profile": 4,
+          "dictMin": 100000,
+          "entries": 456,
+          "tagBits": 9,
+          "payloadBits": 15130,
+          "tableBytes": 3648,
+          "container": 5544
+        },
+        {
+          "profile": 4,
+          "dictMin": 8,
+          "entries": 458,
+          "tagBits": 9,
+          "payloadBits": 15011,
+          "tableBytes": 3664,
+          "container": 5545
+        },
+        {
+          "profile": 4,
+          "dictMin": 6,
+          "entries": 459,
+          "tagBits": 9,
+          "payloadBits": 14963,
+          "tableBytes": 3672,
+          "container": 5547
+        },
+        {
+          "profile": 4,
+          "dictMin": 4,
+          "entries": 466,
+          "tagBits": 9,
+          "payloadBits": 14736,
+          "tableBytes": 3728,
+          "container": 5574
+        },
+        {
+          "profile": 4,
+          "dictMin": 3,
+          "entries": 474,
+          "tagBits": 9,
+          "payloadBits": 14535,
+          "tableBytes": 3792,
+          "container": 5613
+        },
+        {
+          "profile": 4,
+          "dictMin": 2,
+          "entries": 517,
+          "tagBits": 10,
+          "payloadBits": 14783,
+          "tableBytes": 4136,
+          "container": 5988
+        }
+      ]
+    }
+  ]
+}

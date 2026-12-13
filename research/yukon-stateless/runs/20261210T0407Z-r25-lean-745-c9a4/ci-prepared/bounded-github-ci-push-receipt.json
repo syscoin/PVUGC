@@ -1,0 +1,15 @@
+{
+  "commit": "cb87105a0bf5b67c313d9c4bedc2d403a5fe8bf0",
+  "parents": [
+    "94459116971c5d26b072e928fcab81a1803f4f23",
+    "2ad0612b84d77f53ca9db61298846c4bc6a87b81"
+  ],
+  "tree": "3d2b552463231ba3f992fea83bba46267e1d565d",
+  "repository": "syscoin/PVUGC",
+  "branch": "ci/yukon-r25-verify-20261210",
+  "remote_head_verified": true,
+  "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "workflow_run_id": 48485951887,
+  "whole_certificate_checked": false,
+  "official_acceptance": false
+}

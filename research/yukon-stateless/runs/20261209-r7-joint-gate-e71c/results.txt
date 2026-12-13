@@ -1,0 +1,13 @@
+binomial lower bound crosschecks 1872 tail identity crosschecks 90
+B 3744996 b 58515 r 1189200 1000000 J 512 K_min 453502325768267864648803832590556 log2 108.48280898597132 p 2.665447110126838e-06
+lb(K-1)-budget scaled 256406340487017017027524104414646350200699897194613
+budget-lb(K) scaled 930578857076231825866072755865711872616231141316419
+previous mean-only threshold 45431606191426968608694723229580 new multiplicative factor 9.982088765636567
+mean single min suffix [(17, 639), (18, 514), (19, 424), (20, 358), (21, 308), (22, 269), (23, 238), (24, 213)]
+mean min suffix with <=86 fields [(3, 419), (4, 1154), (5, 3070), (6, 8340)]
+mean min fields at 2049 [(3, 51), (4, 73), (5, 97), (6, None)]
+mean min fields at 1686 [(3, 53), (4, 77), (5, 103), (6, None)]
+finite_moment single min suffix [(17, 739), (18, 590), (19, 484), (20, 405), (21, 347), (22, 301), (23, 265), (24, 237)]
+finite_moment min suffix with <=86 fields [(3, 459), (4, 1296), (5, 3546), (6, 9930)]
+finite_moment min fields at 2049 [(3, 53), (4, 75), (5, 100), (6, None)]
+finite_moment min fields at 1686 [(3, 55), (4, 80), (5, 107), (6, None)]

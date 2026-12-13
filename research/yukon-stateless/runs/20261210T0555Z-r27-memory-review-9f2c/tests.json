@@ -1,0 +1,38 @@
+{
+  "source_pin": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "source_blobs": {
+    "PairEJ5": "81e19d85f568ff9951a825d9cfce9e58397cdfad",
+    "PairED": "8b4f8b95d4a7f74923a6cdea6c1e7a56e6726cda"
+  },
+  "generated_modules": 46,
+  "cells": 36,
+  "slot_comparisons": 288,
+  "boolean_aggregation_cases": 510,
+  "guard": {
+    "weights": [
+      1024,
+      1024,
+      1024,
+      1024,
+      1434,
+      1024,
+      1024,
+      1024,
+      1434,
+      1024,
+      1024,
+      1024,
+      1434,
+      1024,
+      1024,
+      1024
+    ],
+    "sum": 17614,
+    "required_integer": "8527221209131130654241306389646206154115081496354570645059001634263886041303675795110027383411555539520666407221604101388211324023233564062344516027461664769",
+    "bit_length": 522,
+    "allowed_B560": "3773962424821541352241554580988268890916921220416440428376206300245624162392148852086126725177658767541468375030763844899770584629924792632561434251432696043649395326977",
+    "passes": true
+  },
+  "kernel_checked": false,
+  "scope": "Static source transformation and independent integer guard only; no actual cell truth checks."
+}

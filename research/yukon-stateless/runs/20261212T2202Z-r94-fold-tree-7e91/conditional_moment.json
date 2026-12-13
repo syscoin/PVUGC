@@ -1,0 +1,415 @@
+{
+  "rows": [
+    {
+      "n": 0,
+      "refund": 0,
+      "ppm": 1000000,
+      "profiles": {
+        "reference": {
+          "first": 65375.008763311744,
+          "firstPass": true,
+          "both": 65375.008763311744,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 107029.99684185856,
+          "firstPass": false,
+          "both": 107029.99684185856,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 131435.1780809265,
+          "firstPass": false,
+          "both": 131435.1780809265,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 356445.2609471524,
+          "firstPass": false,
+          "both": 356445.2609471524,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 1,
+      "refund": 11834,
+      "ppm": 966068,
+      "profiles": {
+        "reference": {
+          "first": 63154.8772834505,
+          "firstPass": true,
+          "both": 63154.87698638831,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 103393.3455736298,
+          "firstPass": false,
+          "both": 103393.34426292028,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 126967.90420947863,
+          "firstPass": false,
+          "both": 126967.90177230706,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 344295.0039340809,
+          "firstPass": false,
+          "both": 344294.9531610757,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 2,
+      "refund": 39994,
+      "ppm": 888891,
+      "profiles": {
+        "reference": {
+          "first": 58105.753718759544,
+          "firstPass": true,
+          "both": 58105.752894924466,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 95123.21109410556,
+          "firstPass": false,
+          "both": 95123.20746055938,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 116809.20819964673,
+          "firstPass": false,
+          "both": 116809.20144439046,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 316674.2651301766,
+          "firstPass": false,
+          "both": 316674.1245460407,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 3,
+      "refund": 68154,
+      "ppm": 817327,
+      "profiles": {
+        "reference": {
+          "first": 53424.44098474586,
+          "firstPass": true,
+          "both": 53424.43983906314,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 87456.15034663501,
+          "firstPass": false,
+          "both": 87456.1452955956,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 107391.75407522594,
+          "firstPass": false,
+          "both": 107391.74468614192,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 291080.38970562693,
+          "firstPass": false,
+          "both": 291080.1945036313,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 4,
+      "refund": 96314,
+      "ppm": 752033,
+      "profiles": {
+        "reference": {
+          "first": 49153.77440579762,
+          "firstPass": true,
+          "both": 49153.773088447786,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 80462.16980613767,
+          "firstPass": false,
+          "both": 80462.1640006353,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 98801.42285271779,
+          "firstPass": false,
+          "both": 98801.41206290101,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 267744.0192276274,
+          "firstPass": false,
+          "both": 267743.7951160058,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 5,
+      "refund": 124474,
+      "ppm": 691955,
+      "profiles": {
+        "reference": {
+          "first": 45224.689122775475,
+          "firstPass": true,
+          "both": 45224.6877364271,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 74028.03072180877,
+          "firstPass": false,
+          "both": 74028.02461482082,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 90899.03349948843,
+          "firstPass": false,
+          "both": 90899.02215114256,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 246284.60823197378,
+          "firstPass": false,
+          "both": 246284.37273332756,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 6,
+      "refund": 152634,
+      "ppm": 636677,
+      "profiles": {
+        "reference": {
+          "first": 41609.8779381739,
+          "firstPass": true,
+          "both": 41609.87655289084,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 68108.90963996711,
+          "firstPass": false,
+          "both": 68108.9035403624,
+          "bothPass": false
+        },
+        "moreFuel": {
+          "first": 83629.4572806805,
+          "firstPass": false,
+          "both": 83629.44594787582,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 226550.4953402062,
+          "firstPass": false,
+          "both": 226550.26037027006,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 7,
+      "refund": 180794,
+      "ppm": 585815,
+      "profiles": {
+        "reference": {
+          "first": 38284.14440886987,
+          "firstPass": true,
+          "both": 38284.14307084182,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 62663.45852102121,
+          "firstPass": true,
+          "both": 62663.45263220413,
+          "bothPass": true
+        },
+        "moreFuel": {
+          "first": 76941.84764050617,
+          "firstPass": false,
+          "both": 76941.83670113175,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 208401.99786400257,
+          "firstPass": false,
+          "both": 208401.77124451433,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 8,
+      "refund": 208954,
+      "ppm": 538651,
+      "profiles": {
+        "reference": {
+          "first": 35200.47104058089,
+          "firstPass": true,
+          "both": 35200.469779391526,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 57614.619519312386,
+          "firstPass": true,
+          "both": 57614.61397138291,
+          "bothPass": true
+        },
+        "moreFuel": {
+          "first": 70741.51643149543,
+          "firstPass": false,
+          "both": 70741.5061271248,
+          "bothPass": false
+        },
+        "relaxed": {
+          "first": 191580.814357545,
+          "firstPass": false,
+          "both": 191580.6010719922,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 9,
+      "refund": 237114,
+      "ppm": 495620,
+      "profiles": {
+        "reference": {
+          "first": 32387.237403552983,
+          "firstPass": true,
+          "both": 32387.236235084954,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 53008.793263585394,
+          "firstPass": true,
+          "both": 53008.78812616166,
+          "bothPass": true
+        },
+        "moreFuel": {
+          "first": 65085.40014872461,
+          "firstPass": true,
+          "both": 65085.39060846601,
+          "bothPass": true
+        },
+        "relaxed": {
+          "first": 176240.22092211674,
+          "firstPass": false,
+          "both": 176240.02361443164,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 10,
+      "refund": 265274,
+      "ppm": 456026,
+      "profiles": {
+        "reference": {
+          "first": 29798.88641783342,
+          "firstPass": true,
+          "both": 29798.88534978813,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 48771.33617953539,
+          "firstPass": true,
+          "both": 48771.33148618318,
+          "bothPass": true
+        },
+        "moreFuel": {
+          "first": 59881.79229669663,
+          "firstPass": true,
+          "both": 59881.783582665084,
+          "bothPass": true
+        },
+        "relaxed": {
+          "first": 162130.433059551,
+          "firstPass": false,
+          "both": 162130.2529859257,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 11,
+      "refund": 293434,
+      "ppm": 419596,
+      "profiles": {
+        "reference": {
+          "first": 27417.52765382405,
+          "firstPass": true,
+          "both": 27417.52668789571,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 44872.913379172656,
+          "firstPass": true,
+          "both": 44872.90913699568,
+          "bothPass": true
+        },
+        "moreFuel": {
+          "first": 55094.63632276502,
+          "firstPass": true,
+          "both": 55094.628447911855,
+          "bothPass": true
+        },
+        "relaxed": {
+          "first": 149152.83726954498,
+          "firstPass": false,
+          "both": 149152.67466922727,
+          "bothPass": false
+        }
+      }
+    },
+    {
+      "n": 12,
+      "refund": 321594,
+      "ppm": 386076,
+      "profiles": {
+        "reference": {
+          "first": 25226.520551161615,
+          "firstPass": true,
+          "both": 25226.519685030722,
+          "bothPass": true
+        },
+        "reduced": {
+          "first": 41286.2443640278,
+          "firstPass": true,
+          "both": 41286.24056246953,
+          "bothPass": true
+        },
+        "moreFuel": {
+          "first": 50690.404395342244,
+          "firstPass": true,
+          "both": 50690.397339823314,
+          "bothPass": true
+        },
+        "relaxed": {
+          "first": 137215.82771949226,
+          "firstPass": false,
+          "both": 137215.68215541303,
+          "bothPass": false
+        }
+      }
+    }
+  ],
+  "verify": {
+    "oldCalls": 2260,
+    "oldAllowance": 2261,
+    "afterRemovingSharedMergeExtra": 2254,
+    "nominal2741Allowance": 2248,
+    "remainingCallsToSave": 6
+  },
+  "scope": "Conditional coefficient rescaling of inherited sufficient witness: assumes width-dependent owner circuit work decreases by the counted refund, list search/tail law and other coefficients unchanged. Not an actual machine budget or security proof."
+}

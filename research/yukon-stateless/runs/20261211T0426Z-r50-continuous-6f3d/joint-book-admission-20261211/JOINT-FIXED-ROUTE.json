@@ -1,0 +1,202 @@
+{
+  "kind": "JOINT5_FIXED_ROUTE_MULTI_DISCLOSURE_ADMISSION",
+  "source": "published accepted809 middle word wtM",
+  "seconds": 2.35,
+  "old_one_round": {
+    "caps": [
+      8,
+      8,
+      6
+    ],
+    "E": 9,
+    "distinct_words": 47,
+    "rank_slots": 255,
+    "row": [
+      {
+        "q": 0,
+        "numerator": "0",
+        "denominator": "255",
+        "probability": 0
+      },
+      {
+        "q": 1,
+        "numerator": "1443",
+        "denominator": "65025",
+        "probability": 0.02219146482122261
+      },
+      {
+        "q": 2,
+        "numerator": "3935513",
+        "denominator": "16581375",
+        "probability": 0.23734539505921554
+      },
+      {
+        "q": 3,
+        "numerator": "1753495827",
+        "denominator": "4228250625",
+        "probability": 0.41470952942861566
+      },
+      {
+        "q": 4,
+        "numerator": "581227784537",
+        "denominator": "1078203909375",
+        "probability": 0.5390703738719692
+      }
+    ],
+    "witness": {
+      "target": [
+        0,
+        4,
+        5
+      ],
+      "a": [
+        0,
+        5,
+        4
+      ],
+      "b": [
+        0,
+        3,
+        6
+      ]
+    }
+  },
+  "old_two_rounds": [
+    {
+      "q": 0,
+      "numerator": "0",
+      "denominator": "65025",
+      "probability": 0
+    },
+    {
+      "q": 1,
+      "numerator": "2082249",
+      "denominator": "4228250625",
+      "probability": 0.0004924611109115606
+    },
+    {
+      "q": 2,
+      "numerator": "15488262573169",
+      "denominator": "274941996890625",
+      "probability": 0.05633283655581509
+    },
+    {
+      "q": 3,
+      "numerator": "3074747615306413929",
+      "denominator": "17878103347812890625",
+      "probability": 0.17198399379890383
+    },
+    {
+      "q": 4,
+      "numerator": "337825737517789296304369",
+      "denominator": "1162523670191533212890625",
+      "probability": 0.29059686798646467
+    }
+  ],
+  "candidate": {
+    "caps": [
+      8,
+      8,
+      6,
+      8,
+      8
+    ],
+    "E": 18,
+    "distinct_words": 3156,
+    "rank_slots": 3156,
+    "row": [
+      {
+        "q": 0,
+        "numerator": "0",
+        "denominator": "3156",
+        "probability": 0
+      },
+      {
+        "q": 1,
+        "numerator": "3156",
+        "denominator": "9960336",
+        "probability": 0.0003168567807351077
+      },
+      {
+        "q": 2,
+        "numerator": "2709686424",
+        "denominator": "31434820416",
+        "probability": 0.08620015600982397
+      },
+      {
+        "q": 3,
+        "numerator": "23229628540368",
+        "denominator": "99208293232896",
+        "probability": 0.23415006733192542
+      },
+      {
+        "q": 4,
+        "numerator": "114802732878943656",
+        "denominator": "313101373443019776",
+        "probability": 0.3666631404918963
+      }
+    ],
+    "witness": {
+      "target": [
+        0,
+        0,
+        3,
+        7,
+        8
+      ],
+      "a": [
+        0,
+        0,
+        4,
+        6,
+        8
+      ],
+      "b": [
+        0,
+        0,
+        2,
+        8,
+        8
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "q": 0,
+      "old_probability": 0,
+      "joint_probability": 0,
+      "ratio": null,
+      "bits": null
+    },
+    {
+      "q": 1,
+      "old_probability": 0.0004924611109115606,
+      "joint_probability": 0.0003168567807351077,
+      "ratio": 0.6434148275152045,
+      "bits": -0.6361789115604232
+    },
+    {
+      "q": 2,
+      "old_probability": 0.05633283655581509,
+      "joint_probability": 0.08620015600982397,
+      "ratio": 1.5301937782667143,
+      "bits": 0.6137143622265858
+    },
+    {
+      "q": 3,
+      "old_probability": 0.17198399379890383,
+      "joint_probability": 0.23415006733192542,
+      "ratio": 1.3614642976933695,
+      "bits": 0.4451591504198499
+    },
+    {
+      "q": 4,
+      "old_probability": 0.29059686798646467,
+      "joint_probability": 0.3666631404918963,
+      "ratio": 1.2617587485800936,
+      "bits": 0.3354360897981063
+    }
+  ],
+  "selected_candidate_changed": false,
+  "scope": "Conditional fixed-route coordinatewise coverage, including q2/q3/q4. Not actual whole-graph or adaptive probability. Cost/rank benefits do not remove complementary-disclosure mechanism."
+}

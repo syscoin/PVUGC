@@ -1,0 +1,11 @@
+{
+  "base": "d2f58e6d8cf2fe5efd2f0ddc8c11f44176bd569f",
+  "phase": "complete_unqualified",
+  "candidate": "R95 width368 S2741 model",
+  "contract": "5f23c58ff041b1119895718ca5c57ba9f779e74a",
+  "verified": "863 S2756 A20041",
+  "partition": "R113 joint sibling-subtree coordinate gates; exact mask expansion and reduced cost by grouping",
+  "next": "Extend subset-zeta and positive surplus DP to necessary direct-only boundary word gates at r-1/r+2. Screen sparse joint support, use rigorous minimum of upper bounds if joint transfer is infeasible, then uniform witness union and no-witness/one-hop, q>=20 and boundary cases. Complete adaptive reduction and WOTS/carry resources. No upload until qualification.",
+  "evidence_commit": "1ca6c9c670bc59a48db9fb8ccf852814e0892c44",
+  "qualified": false
+}

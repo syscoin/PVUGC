@@ -1,0 +1,83 @@
+{
+  "kind": "EXACT_SOURCE_PACKAGE_REVIEW_NOT_PROOF_PASS",
+  "commit": "17999ac1eaf5c9da32a099f94ea930b2c4716a57",
+  "archiveBytes": 1024033,
+  "archiveSha256": "e8438f49e98b09d0b0a5c42e55e76ec8714fd8d07d1a7cbc69197a5c097e8840",
+  "rawZstdBlocks": [
+    131072,
+    131072,
+    131072,
+    131072,
+    131072,
+    131072,
+    131072,
+    106496
+  ],
+  "tarBytes": 1024000,
+  "sourceAggregate": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "changedSourceRows": [
+    {
+      "path": "Solution.lean",
+      "bytes": 2260,
+      "sha256": "91400719f9f1d3bb7b35b5c93f10578cd68eeca566916633ae85a704b9e228da",
+      "git_blob": "be9a3417eb5530061b9bb24fedc58fd69056fb1b"
+    }
+  ],
+  "helperChangesExact": {
+    "adapter": true,
+    "freezer": true,
+    "hydrate": true
+  },
+  "memberHashes": [
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/KeygenTop.lean",
+      "bytes": 10651,
+      "sha256": "fa178cf380b98a6d018981030636402fdd9144580f5ed6917ffb853011ed7756"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/KeygenTree.lean",
+      "bytes": 114482,
+      "sha256": "e3373c9c553ec4d59ec3997f10a54ae929d8e7111b4cbf99dc894ea157df0e97"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/KgDec.lean",
+      "bytes": 28758,
+      "sha256": "c07074c40968f2b946909f553e278330a1b695596a1835d7f7746c8cf44ec1b4"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/RodInit.lean",
+      "bytes": 4874,
+      "sha256": "af71a7b0768889dfdb6d72307f05b4412cea7c8f8eecf70969875b2948099d38"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/SrAll.lean",
+      "bytes": 639,
+      "sha256": "66427d7cff8b22578c0c56470a2e099f3f93112ef5df6621c5071515ae890fa4"
+    },
+    {
+      "path": "ShrincsGolfCandidate/R50Vm.lean",
+      "bytes": 850955,
+      "sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28"
+    },
+    {
+      "path": "Solution.lean",
+      "bytes": 2260,
+      "sha256": "91400719f9f1d3bb7b35b5c93f10578cd68eeca566916633ae85a704b9e228da"
+    },
+    {
+      "path": "claim.json",
+      "bytes": 146,
+      "sha256": "f9a27710263fb8c3c772895daf9914dec3f17246d447f1de85fe9cec86133932"
+    }
+  ],
+  "unchangedWorkflows": true,
+  "unchangedFiveProofDrivers": true,
+  "completeLeanBuildPassed": false,
+  "officialVerificationPassed": false,
+  "changedHelperFields": [
+    "selected source SHA",
+    "selected source byte count"
+  ],
+  "verifiedSourceBytes": 17042364,
+  "requestSha256": "31e89979c106bc2ab373a259e427fc5da42f892bf18e69f919bf577cb6cd49cd"
+}

@@ -1,0 +1,21 @@
+{
+  "base_ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+  "status": "Canonical local copies match pinned Git blob hashes; git apply --check and apply passed again; uncompiled; nonproduction",
+  "files": [
+    {
+      "path": "prover/src/merkle_trees/mod.rs",
+      "verified_git_blob_sha": "256a5c72d4c1873c0b23d26f0ff5e2329cb616de",
+      "local_copy_trailing_newline_normalized_in_temporary_subset": false
+    },
+    {
+      "path": "program_prover/src/unified.rs",
+      "verified_git_blob_sha": "143e16bcdbfed0f136f6a11f7f03cd98c9661a7f",
+      "local_copy_trailing_newline_normalized_in_temporary_subset": false
+    },
+    {
+      "path": "program_prover/src/unrolled.rs",
+      "verified_git_blob_sha": "9f6755a483c015726e07d2ef2bdefcb5e7b7f9bb",
+      "local_copy_trailing_newline_normalized_in_temporary_subset": false
+    }
+  ]
+}

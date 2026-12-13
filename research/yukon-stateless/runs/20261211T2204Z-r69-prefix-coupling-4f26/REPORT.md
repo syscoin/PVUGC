@@ -1,0 +1,31 @@
+# R69 — last-leaf coupling floor for the five-coordinate block
+
+## Live competition, 2026-12-11
+#818 is verified/promoted S2758/A18970/C551600, score185086265882: https://github.com/Layr-Labs/shrincs.golf/pull/818#issuecomment-7636291540. Master fc39c908af1abcb191b30e38ada3f092def068c9; official contract 6f4dd8210ce5efc1150bfde750100be271d3d7d0. #817 also verified A18990, #816 verified A19320 but not promoted; #819 cancelled. All open submission entries inspected: #820–825 dispatch-only, #756 no comments, #51 historical verified score387620805676. Lowest pending claimed #825 A18598 (score185086265510), #822 A18630. #820 remains in official benchmark48821545734, job150111459585, setup passed, Benchmark in_progress, no accepting receipt. It is now 330 program bytes behind. README and RULES re-read; all supplied resource and security constraints remain. No new submission or heavy proof job.
+
+## Exact experiment
+Run `node coupling.cjs` to reproduce (actual execution was the identical function in V8, Node wrapper not independently run). No randomness. Precompute 9834757 ordered word-pair dominance masks across the old weighted 2209-word book and R68's 2226-word book; 18 exhaustive small-instance comparisons of inclusion-exclusion against literal enumeration. The independent q1 graph formula agrees on all nine evaluated new profiles; the old q1 and new uniform q1 exactly reproduce R68 fractions. Five coordinate bisections and one deterministic refinement; 112 weight-aware pair swaps reduced the best initial cut 110688244 to 76553852. The cut optimization is heuristic, not a certified global minimum.
+
+Retain the first four route bits uniform and independent of word. Split each existing rank multiplicity w_i into nonnegative integer weights a_i,b_i with a_i+b_i=2w_i, allowing the fifth route bit to be correlated with the word. The weights preserve the word distribution. Conditional target and disclosures are iid under this model, same initial owner, direct disclosed sibling chain material only; no known-child reconstruction or graph merging. Relative to old two-round coverage:
+
+| Profile | q1 | q2 | q3 | q4 | q5 | q6 |
+|---|---:|---:|---:|---:|---:|---:|
+| uniform bias 50% | 10.814572 | 4.773652 | 4.392179 | 4.044028 | 3.756074 | 3.518696 |
+| uniform bias 75% | 8.057980 | 4.108025 | 3.915467 | 3.653869 | 3.418830 | 3.218514 |
+| uniform bias 90% | 4.219349 | 3.179827 | 3.251105 | 3.110084 | 2.948603 | 2.799722 |
+| uniform bias 95% | 2.403641 | 2.741208 | 2.936951 | 2.852849 | 2.726094 | 2.601483 |
+| uniform bias 97% | 1.749399 | 2.583168 | 2.823750 | 2.760148 | 2.645896 | 2.530020 |
+| uniform bias 98% | 1.070654 | 2.419211 | 2.706306 | 2.663967 | 2.562681 | 2.455861 |
+| uniform bias 99% | 1.070654 | 2.419211 | 2.706306 | 2.663967 | 2.562681 | 2.455861 |
+| uniform bias 100% | 0.367406 | 2.249338 | 2.584620 | 2.564306 | 2.476448 | 2.379004 |
+| refined balanced cut | 4.068528 | 4.564391 | 4.340796 | 4.017301 | 3.736314 | 3.502526 |
+
+Uniform 98% and 99% profiles coincide after integer rounding. The deterministic balanced cut retains 2226 nonzero word/last-bit states out of 4452; fixed bit also retains 2226. Both double the maximum joint weight from 30 to60, one bit of maximum-mass inflation, and reduce the number of possible joint states by half. First-four-prefix-dependent choice of the fixed bit can balance the *marginal* last bit, but cannot restore independent route entropy. The complete 256-bit digest mapping, completeness, signing moment, path/firewall charges, adaptive security, wire/image sizes and universal verification costs remain unproved. Conditional S2742 arithmetic bound is not an implemented signature.
+
+## New pointwise lower bound
+For any target and any tuple of q disclosed words and first-four-bit prefixes, compare the direct coverage mask under an arbitrary last-bit assignment to the same sample with the last bit fixed everywhere. If a prefix diverges before the fifth coordinate, both masks are identical: earlier dominating chain values remain available, the first diverging sibling is forced, later coordinates are unavailable. If the prefixes agree, the first four mask bits are identical. For the last coordinate, identical last bits require digit dominance; differing last bits force the sibling coordinate available. Therefore each arbitrary-assignment mask contains the corresponding fixed-bit mask, and their union also contains the fixed-bit union. This pointwise inclusion holds even for correlated last-bit choices and arbitrary target/disclosure tuples, provided the word/prefix tuples themselves are unchanged. Averaging the inherited iid distribution gives a simultaneous lower bound for every last-bit coupling, not just the enumerated profiles. Fixed last bit attains it. Its exact coverage ratios vs old are 0.367406, 2.249338, 2.584620, 2.564306, 2.476448, 2.379004 for q1..6. In particular no last-bit-only coupling can restore the old q2..6 direct coverage at fixed word and prefix distribution. At q3 the unavoidable multiplier is 2.584620 (1.3700 bits). This is a model-specific obstruction, not a full-game impossibility or an attack on the verified construction.
+
+The direct q1 numerator at common prefix has a useful independent form: sum_i (a_i+b_i)^2 + sum_{i≠j, j dominates i on first four coordinates}(a_i b_j+b_i a_j), denominator 16 W^2 where W=sum_i(a_i+b_i). Exactly 126705 off-diagonal directed edges. The diagonal is invariant under splitting. The balanced cut reduces q1 from 10.814572x to 4.068528x, still far above old. The fixed bit brings q1 below old but q2..6 remain above old by the pointwise floor. This eliminates a whole family of repairs without requiring a global graph partition optimizer.
+
+## Next
+Screen coupling of the first four route bits with rank or a different prefix-local antichain; changing only the last bit cannot reduce direct q2..6 below the fixed-bit floor at the inherited word distribution. Account for lost independent digest bits and changed path probability, all cost/completeness bounds and full adaptive game before implementation. If no repair, pursue a different structural primitive or material program-size reduction. Keep PR820 immutable and observe official receipt.

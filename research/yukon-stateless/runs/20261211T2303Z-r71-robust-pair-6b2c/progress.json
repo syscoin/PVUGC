@@ -1,0 +1,40 @@
+{
+  "run_id": "runs/20261211T2303Z-r71-robust-pair-6b2c",
+  "status": "complete_unqualified",
+  "baseline": {
+    "pr": 818,
+    "S": 2758,
+    "A": 18970,
+    "C": 551600,
+    "score": 185086265882,
+    "promoted": "fc39c908af1abcb191b30e38ada3f092def068c9",
+    "contract": "6f4dd8210ce5efc1150bfde750100be271d3d7d0"
+  },
+  "our_verified": {
+    "pr": 820,
+    "S": 2758,
+    "A": 19300,
+    "C": 551600,
+    "score": 185086266212,
+    "promoted": false
+  },
+  "pending": [
+    821,
+    822,
+    823,
+    824,
+    825,
+    826
+  ],
+  "uniform_cap40_q6_floor_ratio": 1.883936581445061,
+  "nonuniform_cap30_q6_floor_ratio": 0.9853839638011516,
+  "leaf_stretch_optimistic_full_budget_bits": 39.705895414685074,
+  "artifact_commits": [
+    "fb2e0b9cab77dea0c9e94a90fb4ec0450500fed4",
+    "a9fca07b3a3da970df15d10fb12804777239a87d",
+    "d4165404fa54d9c1c18493932beb06916a117ed9"
+  ],
+  "next": "Prefix-mass-coupled robust relaxation or explicit biased route/rank code, then full graph/digest and security/resource screen; no stale rebase.",
+  "source_head_before_final": "d4165404fa54d9c1c18493932beb06916a117ed9",
+  "report": "REPORT.md"
+}

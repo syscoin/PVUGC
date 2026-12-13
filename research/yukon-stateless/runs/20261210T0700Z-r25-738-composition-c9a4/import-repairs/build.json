@@ -1,0 +1,36 @@
+{
+  "started_utc": "2026-12-10T07:01:45.006930+00:00",
+  "status": "passed",
+  "selected_sources_modified": false,
+  "plan_sha256": "88f6b52666ea00a825f7c68ededd5829de173a151e0ae119f42e4bbb98e1197d",
+  "runner_sha256": "5f8b06229686faefd9a1bb1680e90b1cf2a2a0ceb30f89b82fd9942881b78b2a",
+  "compiler_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "results": [
+    {
+      "source": "ShrincsGolfCandidate/Match/Machine/SrBatch.lean",
+      "status": "passed",
+      "reused_checked": true,
+      "receipt": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/Machine/SrBatch.check.json",
+      "receipt_sha256": "44790c67b9403aa927f95f637a8dcc65f54a68eb07944429dbdf3861151f1b45"
+    },
+    {
+      "source": "ShrincsGolfCandidate/Match/Machine/SrCall.lean",
+      "status": "passed",
+      "receipt": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/Machine/SrCall.check.json",
+      "receipt_sha256": "1df5cd34be5a6bb296afbbc436c137e99226a19bf3c197bfd841c7150aa58b05"
+    },
+    {
+      "source": "ShrincsGolfCandidate/Match/BudCode.lean",
+      "status": "passed",
+      "receipt": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/BudCode.check.json",
+      "receipt_sha256": "b4e825e52a51b25b1b9d51b5c88536421d044c70e550ba7417e15c79036931b9"
+    },
+    {
+      "source": "ShrincsGolfCandidate/Match/Machine/FoldRun.lean",
+      "status": "passed",
+      "receipt": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/Machine/FoldRun.check.json",
+      "receipt_sha256": "a4375976ed198a41f01567c2828ad18e0d4a62ea2eddb192d8114b1862e78908"
+    }
+  ],
+  "finished_utc": "2026-12-10T07:02:30.212439+00:00"
+}

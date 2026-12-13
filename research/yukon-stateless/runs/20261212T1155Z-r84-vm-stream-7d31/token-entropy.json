@@ -1,0 +1,161 @@
+{
+  "ref": "550533d92a5ade9097938f12045099f048695501",
+  "blobs": [
+    "5da4ed42ed394746c50619284101119143b2c95c",
+    "48c77f5d44d5eb42a44817c875991cda86e25419"
+  ],
+  "results": [
+    {
+      "n": 942,
+      "tokens": 2505,
+      "raw": 2842,
+      "endBit": 15832,
+      "oldBytes": 1979,
+      "header": 195,
+      "huffmanBits": 11430,
+      "tagBytes": 122,
+      "rows": [
+        {
+          "mode": 0,
+          "groups": 3,
+          "entries": 110,
+          "idealPayloadBytes": 1776,
+          "frequencyPairBytes": 220,
+          "illustrativeTotal": 2121
+        },
+        {
+          "mode": 1,
+          "groups": 63,
+          "entries": 588,
+          "idealPayloadBytes": 1563,
+          "frequencyPairBytes": 1176,
+          "illustrativeTotal": 2924
+        },
+        {
+          "mode": 2,
+          "groups": 5,
+          "entries": 166,
+          "idealPayloadBytes": 1755,
+          "frequencyPairBytes": 332,
+          "illustrativeTotal": 2214
+        },
+        {
+          "mode": 3,
+          "groups": 65,
+          "entries": 644,
+          "idealPayloadBytes": 1542,
+          "frequencyPairBytes": 1288,
+          "illustrativeTotal": 3017
+        },
+        {
+          "mode": 4,
+          "groups": 49,
+          "entries": 472,
+          "idealPayloadBytes": 1613,
+          "frequencyPairBytes": 944,
+          "illustrativeTotal": 2728
+        },
+        {
+          "mode": 5,
+          "groups": 109,
+          "entries": 950,
+          "idealPayloadBytes": 1400,
+          "frequencyPairBytes": 1900,
+          "illustrativeTotal": 3531
+        },
+        {
+          "mode": 6,
+          "groups": 87,
+          "entries": 617,
+          "idealPayloadBytes": 1552,
+          "frequencyPairBytes": 1234,
+          "illustrativeTotal": 2995
+        },
+        {
+          "mode": 7,
+          "groups": 147,
+          "entries": 1095,
+          "idealPayloadBytes": 1339,
+          "frequencyPairBytes": 2190,
+          "illustrativeTotal": 3798
+        }
+      ]
+    },
+    {
+      "n": 2567,
+      "tokens": 4535,
+      "raw": 3961,
+      "endBit": 28412,
+      "oldBytes": 3552,
+      "header": 287,
+      "huffmanBits": 22155,
+      "tagBytes": 192,
+      "rows": [
+        {
+          "mode": 0,
+          "groups": 3,
+          "entries": 164,
+          "idealPayloadBytes": 3250,
+          "frequencyPairBytes": 328,
+          "illustrativeTotal": 3773
+        },
+        {
+          "mode": 1,
+          "groups": 98,
+          "entries": 913,
+          "idealPayloadBytes": 2831,
+          "frequencyPairBytes": 1826,
+          "illustrativeTotal": 4947
+        },
+        {
+          "mode": 2,
+          "groups": 5,
+          "entries": 225,
+          "idealPayloadBytes": 3214,
+          "frequencyPairBytes": 450,
+          "illustrativeTotal": 3861
+        },
+        {
+          "mode": 3,
+          "groups": 100,
+          "entries": 974,
+          "idealPayloadBytes": 2795,
+          "frequencyPairBytes": 1948,
+          "illustrativeTotal": 5035
+        },
+        {
+          "mode": 4,
+          "groups": 53,
+          "entries": 714,
+          "idealPayloadBytes": 3044,
+          "frequencyPairBytes": 1428,
+          "illustrativeTotal": 4717
+        },
+        {
+          "mode": 5,
+          "groups": 148,
+          "entries": 1463,
+          "idealPayloadBytes": 2626,
+          "frequencyPairBytes": 2926,
+          "illustrativeTotal": 5892
+        },
+        {
+          "mode": 6,
+          "groups": 95,
+          "entries": 904,
+          "idealPayloadBytes": 2943,
+          "frequencyPairBytes": 1808,
+          "illustrativeTotal": 5038
+        },
+        {
+          "mode": 7,
+          "groups": 190,
+          "entries": 1653,
+          "idealPayloadBytes": 2524,
+          "frequencyPairBytes": 3306,
+          "illustrativeTotal": 6212
+        }
+      ]
+    }
+  ]
+}

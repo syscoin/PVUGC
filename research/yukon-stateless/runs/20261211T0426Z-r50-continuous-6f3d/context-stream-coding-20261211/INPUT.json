@@ -1,0 +1,17 @@
+{
+  "repository": "syscoin/PVUGC",
+  "blob_sha": "48c3a71922c8e8ac805058576ac8b5b5475c73d6",
+  "source_path": "submission/ShrincsGolfCandidate/R50Vm.lean",
+  "source_bytes": 850955,
+  "source_sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+  "source_is_unmodified": true,
+  "guest_upstream_repository": "Layr-Labs/shrincs.golf",
+  "guest_upstream_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+  "vm_code_sha256": "5a1dc320f10a351b19b59770c3b3a8430b69e348c29e1a1f7a000751c5f2ae1a",
+  "vm_data_sha256": "24059d9a508c5fa443ec11e43be61ded005499f74efed395d751fd3e8e337391",
+  "notes": [
+    "Source retrieved through the authorized GitHub blob reader and checked by SHA256.",
+    "The standalone replay requires the exact source file; no selected proof source or executable image is rewritten.",
+    "The existing source blob is a byte input identity, not an official acceptance receipt."
+  ]
+}

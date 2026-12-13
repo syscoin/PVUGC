@@ -1,0 +1,59 @@
+{
+  "recorded_utc": "2026-12-10T06:43:45.501798+00:00",
+  "classification": "resource_guard_stop_not_proof_failure",
+  "status": {
+    "started_utc": "2026-12-10T06:17:31.344156+00:00",
+    "command": [
+      "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lake",
+      "build",
+      "+ShrincsGolfCandidate.Match.SkelSolution",
+      "+ShrincsGolfCandidate.Match.Machine.USearch"
+    ],
+    "lean_num_threads": 1,
+    "visible_cpu_count": 9,
+    "affinity_cpu_count": 9,
+    "completed": true,
+    "memory_floor_mib": 1536,
+    "disk_floor_mib": 512,
+    "mimalloc_purge_delay": "0",
+    "log_offset_bytes": 397008,
+    "inherited_build_lock": {
+      "descriptor": 3,
+      "verified_in_lake_child": true
+    },
+    "minimum_available_memory_mib": 1471,
+    "minimum_available_disk_mib": 817,
+    "stop_reason": "available_memory_below_floor",
+    "stopped_available_memory_mib": 1471,
+    "finished_utc": "2026-12-10T06:43:18.688243+00:00",
+    "exit_code": 130,
+    "elapsed_seconds": 1547.3437661860007,
+    "child_peak_rss_kib": 6766708
+  },
+  "last_process_snapshot": {
+    "updated_utc": "2026-12-10T06:43:15.634502+00:00",
+    "build_pid": 5,
+    "lean_num_threads": 1,
+    "inherited_build_lock": {
+      "descriptor": 3,
+      "verified_in_lake_child": true
+    },
+    "processes": [
+      {
+        "pid": 5,
+        "program": "lake",
+        "module": null,
+        "cpu_seconds": 10.5,
+        "rss_bytes": 136482816
+      },
+      {
+        "pid": 205,
+        "program": "lean",
+        "module": "/workspace/scratch/208b9feaa22d/yukon-proof/checkout/ShrincsGolfCandidate/S2795/PairEJ2.lean",
+        "cpu_seconds": 43.16,
+        "rss_bytes": 4778356736
+      }
+    ]
+  },
+  "log": "toolchain/serial-post-pairej3-memory-stop.log"
+}

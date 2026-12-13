@@ -1,0 +1,193 @@
+{
+  "action": "authorized_inactive_static_linker_retirement",
+  "completed_utc": "2026-12-10T06:48:56.849846+00:00",
+  "authorization": "Parent confirmed exact verified archive durably saved and authorized retirement of only the20 inventory static libraries, local complete archive and explicit incomplete first attempt.",
+  "inventory": "toolchain/static-linker-archive-inventory.json",
+  "inventory_sha256": "9361d0a3c80e52cca2e802f757694c156e4e0cceaa913eef5f54d86d23b499e5",
+  "recovery_manifest": "cache-checkpoints/lean4331-static-linker-inputs-20261210T064448Z.manifest.json",
+  "recovery_manifest_sha256": "5a2fcbb8722dce61e4cf0dc0f126e03880027f91e21d357b4b82943e64b722ad",
+  "files": [
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/clang/22/lib/x86_64-unknown-linux-gnu/libclang_rt.builtins.a",
+      "bytes": 280740,
+      "allocated_bytes": 282624,
+      "sha256": "2174f9aae52fed7ae69fc0588d745e97d3f286d0cf6a7aa892fa98f84f168bc1",
+      "inode": 455594,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/glibc/libc_nonshared.a",
+      "bytes": 23508,
+      "allocated_bytes": 24576,
+      "sha256": "f6a232d070f03e3a6d6adb7d15ffb36fd3aa6d534cf36c23cedf8c303591b363",
+      "inode": 455560,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/glibc/libpthread_nonshared.a",
+      "bytes": 1836,
+      "allocated_bytes": 4096,
+      "sha256": "af44a8974f451cf11d20a1e2acb070dc223d611703354e9c17c58cff33e4c04c",
+      "inode": 455561,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libInit.a",
+      "bytes": 26476892,
+      "allocated_bytes": 26480640,
+      "sha256": "b77dbf30e0fcade67388aea9c7bae141b72361023150c77cb725871a898df4b3",
+      "inode": 457776,
+      "mtime_ns": 1787308267000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libLake.a",
+      "bytes": 21109900,
+      "allocated_bytes": 21110784,
+      "sha256": "f353182388c628849cd68657fe27d830e0501fee32950901d8e42592fc1e6d4b",
+      "inode": 457798,
+      "mtime_ns": 1787308366000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libLean.a",
+      "bytes": 315493554,
+      "allocated_bytes": 315494400,
+      "sha256": "341abb242489224c46197e4ba7b6b7660ec0764a53aaf6fc8234368c8436c625",
+      "inode": 457812,
+      "mtime_ns": 1787308394000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libLeanChecker.a",
+      "bytes": 57574,
+      "allocated_bytes": 61440,
+      "sha256": "357f8674347c2531382ceb99076d0f6b8c55197609949620a0f03a1bdd2071b6",
+      "inode": 457783,
+      "mtime_ns": 1787308289000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libLeanIR.a",
+      "bytes": 291370,
+      "allocated_bytes": 294912,
+      "sha256": "76c65fc340862610d4e9670718cd48e61395fbf4dd9b9e6e6162a90842a499e4",
+      "inode": 455613,
+      "mtime_ns": 1787308347000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libLeanc.a",
+      "bytes": 41348,
+      "allocated_bytes": 45056,
+      "sha256": "7f5541754cd7bccc4d7f8c0888a975741a028c1c498bb7888fe6fdd1db825db4",
+      "inode": 457779,
+      "mtime_ns": 1787308268000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libStd.a",
+      "bytes": 30598016,
+      "allocated_bytes": 30601216,
+      "sha256": "88649724a6f6c321bf28dc1773ec54595f1077948fde4212519ec7889c5967db",
+      "inode": 457793,
+      "mtime_ns": 1787308328000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libleancpp.a",
+      "bytes": 2357608,
+      "allocated_bytes": 2359296,
+      "sha256": "71c73a927e93d1d7884622f44696a3b897867e6da4279448f18b2f0d2d5d6857",
+      "inode": 456981,
+      "mtime_ns": 1787308208000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libleanmanifest.a",
+      "bytes": 872,
+      "allocated_bytes": 4096,
+      "sha256": "5bbf73595f2ed64bb225c8bb2d8d86c3f08e1b9aa600f81b688120068f117540",
+      "inode": 455614,
+      "mtime_ns": 1787308202000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/lean/libleanrt.a",
+      "bytes": 1162480,
+      "allocated_bytes": 1163264,
+      "sha256": "5ba1e096483bd26685eb5c774fa4775ff5d67db522520621b46186c29ddd8f37",
+      "inode": 456982,
+      "mtime_ns": 1787308209000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libc++.a",
+      "bytes": 2452640,
+      "allocated_bytes": 2453504,
+      "sha256": "9c7bd16f350c116c6c2d534eac181d608e478ba6fa8055a8ecb7d13b8af998a2",
+      "inode": 455595,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libc++abi.a",
+      "bytes": 718702,
+      "allocated_bytes": 720896,
+      "sha256": "1f759e5c2f33466ed6e77a6306b7b1811db1e037fff6265ba672857c3ee868fe",
+      "inode": 455600,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libcrypto.a",
+      "bytes": 10990460,
+      "allocated_bytes": 10993664,
+      "sha256": "75c67cf549d96bf791effd4b6f234d1d04ac402b895c064a532da86046c6408e",
+      "inode": 455611,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libgmp.a",
+      "bytes": 1668288,
+      "allocated_bytes": 1671168,
+      "sha256": "e104f4f49980de8dc81f407ea0a28719ddedeb1da62f27fc6404a31c4587cf8b",
+      "inode": 455608,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libssl.a",
+      "bytes": 2031304,
+      "allocated_bytes": 2031616,
+      "sha256": "9214a7eb51574c382cb6a0a7185f8240be35710552b4be8ff6988fd710227ffa",
+      "inode": 455610,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libunwind.a",
+      "bytes": 137702,
+      "allocated_bytes": 139264,
+      "sha256": "4199b30b6fd0dee8a4d30b04b21f86ce451689867cb2a936a19cf4cc0675f54f",
+      "inode": 455604,
+      "mtime_ns": 1787308115000000000
+    },
+    {
+      "path": "toolchain/lean-4.33.1-linux/lib/libuv.a",
+      "bytes": 362414,
+      "allocated_bytes": 364544,
+      "sha256": "f5b243e37f7ef8087e9bc075401bf799f2ae40fa0fbc17d33d8df641e5d91c40",
+      "inode": 455609,
+      "mtime_ns": 1787308115000000000
+    }
+  ],
+  "archives": [
+    {
+      "path": "cache-checkpoints/lean4331-static-linker-inputs-20261210T064448Z.tar.zst",
+      "bytes": 68576151,
+      "allocated_bytes": 68583424,
+      "sha256": "e6041e1c0b7f52c799779a311d83f3a4e37fa3f7442e1fed07e32942aabbea02"
+    },
+    {
+      "path": "cache-checkpoints/lean4331-static-linker-inputs-20261210T064315Z.tar.zst.incomplete",
+      "bytes": 24371200,
+      "allocated_bytes": 24371200,
+      "sha256": "6f4066fc0ec7d2c4b1e64ac1f4b7849d364961c7051c21b306b2d4ccf5bbced6"
+    }
+  ],
+  "allocated_bytes_removed": 509255680,
+  "logical_bytes_removed": 509204559,
+  "free_disk_before_bytes": 973746176,
+  "free_disk_after_bytes": 1483001856,
+  "shared_objects_binaries_IR_sources_proof_artifacts_modified": false,
+  "restore_required_before_native_linking": true,
+  "restore_instructions": "cache-checkpoints/lean4331-static-linker-inputs-20261210T064448Z.RECOVERY.md",
+  "private_storage_identifiers_included": false
+}

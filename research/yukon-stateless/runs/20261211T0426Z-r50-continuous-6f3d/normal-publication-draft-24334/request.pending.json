@@ -1,0 +1,36 @@
+{
+  "kind": "UNLAUNCHABLE_HOSTED_NORMAL_PUBLICATION_REQUEST_PENDING_ACTUAL_QUALIFICATION",
+  "launchable": false,
+  "root_reviewed": false,
+  "source_research_commit": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+  "live_benchmark_source_ref": null,
+  "contract_head": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+  "candidate_source_files": 989,
+  "candidate_source_tree_sha256": "24334fb5b8904e3149fae2529a6d93886fc619e2de97d68620f8f794a0bca06e",
+  "claim": {
+    "S": 2758,
+    "C": 551600,
+    "A": 19300,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "qualification_sha256": null,
+  "qualification_run": {
+    "repository": "syscoin/PVUGC",
+    "run_id": 48811190033,
+    "head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+    "attempt": 1,
+    "job_id": 150074687635
+  },
+  "qualification_artifact": {
+    "id": null,
+    "name": "final-qualification-48811190033-1",
+    "bytes": null,
+    "sha256": null
+  },
+  "official_acceptance_observed": false
+}

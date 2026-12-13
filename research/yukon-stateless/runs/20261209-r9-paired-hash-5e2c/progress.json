@@ -1,0 +1,29 @@
+{
+  "status": "complete_scoped_obstruction",
+  "source_head": "29d06ff4896920d24bab8d027aa5e359eadaa5f7",
+  "contract_head": "9138eaf0734b443771eeae0084e63b0d99b9ea49",
+  "candidate": "2490 repair",
+  "phase": "fixed-width overlapping gate poset bound",
+  "completed": {
+    "schedules": 55987,
+    "cuts": 587857,
+    "order_checks": 6857833,
+    "union_checks": 6857833,
+    "top_min_build_any": 1037,
+    "top_min_build_rank399": 1364,
+    "lower_min_rank": 455
+  },
+  "next": "variable-frontier cross-connected butterfly with width > W, enumerate canonical cuts and coverage under field and rank constraints; do not duplicate joint acceptance partition",
+  "seed": null,
+  "commands": [
+    "node screen.js",
+    "node minwork.js"
+  ],
+  "execution": "V8 equivalent execution, shell reproduction not run",
+  "qualified": false,
+  "proof": "paper only; Lean absent",
+  "milestones": [
+    "6397b9776790c22679baf2b0eca182e635ab3209",
+    "686c1b7bdd4358d10ca85c2bc2af2497c4ad92fa"
+  ]
+}

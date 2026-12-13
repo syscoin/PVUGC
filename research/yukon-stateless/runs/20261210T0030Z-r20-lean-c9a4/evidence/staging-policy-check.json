@@ -1,0 +1,24 @@
+{
+  "submission_directory": "/workspace/scratch/208b9feaa22d/yukon-proof/staging/r19-355e39e302ebfdf7",
+  "manifest": "/workspace/scratch/208b9feaa22d/yukon-proof/staging/r19-355e39e302ebfdf7.manifest.json",
+  "source_tree_sha256": "355e39e302ebfdf74a4126376691c7dcc33ea97d47c1bfffd46db1fc00b6209f",
+  "policy_check": {
+    "bytes": 15717762,
+    "claim": {
+      "A": 27859,
+      "C": 552000,
+      "S": 2760,
+      "layout": {
+        "message": 48,
+        "public_key": 32,
+        "secret_key": 0,
+        "signature": 80
+      }
+    },
+    "errors": [],
+    "files": 999,
+    "ok": true
+  },
+  "lean_certificate_checked": false,
+  "official_verifier_accepted": false
+}

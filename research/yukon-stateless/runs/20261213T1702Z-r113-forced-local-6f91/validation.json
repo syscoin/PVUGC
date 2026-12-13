@@ -1,0 +1,13 @@
+{
+  "anchors": 24,
+  "checks": 12032,
+  "ops": 383140608,
+  "terms": 13939476,
+  "nonTargetCombinedReduction": [
+    473.0419925845041,
+    1062.916787759912
+  ],
+  "tinyORComparisons": 27,
+  "source": "8aeca1c735abf3643a62a9972d27299a6a729348",
+  "results": "a7b9a49936561f707e461336946bf83565d61c58"
+}

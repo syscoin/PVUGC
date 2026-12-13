@@ -1,0 +1,89 @@
+{
+  "schema": "REPRODUCIBLE_NEGATIVE_RESEARCH_HANDOFF_V1",
+  "repository": "syscoin/PVUGC",
+  "suggested_directory": "research/yukon-stateless/runs/20261211T0426Z-r50-continuous-6f3d/static-rans-startup-20261211",
+  "status": "COMPLETED_BOUNDED_NEGATIVE_PROGRAM_EXPERIMENT",
+  "source": {
+    "repository": "syscoin/PVUGC",
+    "blob": "48c3a71922c8e8ac805058576ac8b5b5475c73d6",
+    "bytes": 850955,
+    "sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+    "guestPublicCommit": "54398711633e6cc4ed9c821c6c32f5474100f076"
+  },
+  "selectedSourceUnchanged": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "summary": {
+    "nativeWords": 53,
+    "nativeBytes": 212,
+    "removedStartupBytes": 180,
+    "globalDataBytes": 2518,
+    "accountedKeygenBytes": 3346,
+    "netSavingBytes": 0,
+    "nativeInstructions": 955508,
+    "nativeModelCycles": 966476,
+    "fewContextDataBytes": 2454,
+    "fewContextGrossSavingBytes": 96,
+    "maximumEntireStartupFor200NetBytes": 76,
+    "fullProgramAssembled": false,
+    "leanProof": false,
+    "officialExecution": false,
+    "newCompilerOrJob": false
+  },
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 11180,
+      "sha256": "7ad2be47ab9d7b15466700793aee57d9cc5bbd815effda860d99565545b8bf81",
+      "blob_sha": "fcd889c8cdbb0f828a1736808c623a82006a08ca",
+      "readbackVerified": true
+    },
+    {
+      "path": "screen.cjs",
+      "bytes": 33210,
+      "sha256": "842da30f86b7b08242267f9ee4fa2f31802f6734379a49177fe9955002d5bda0",
+      "blob_sha": "1019502b4fec3b0828ae4381b840435277b72280",
+      "readbackVerified": true
+    },
+    {
+      "path": "startup.s",
+      "bytes": 1011,
+      "sha256": "068a998a3b864bc5423901de204e37ea734f200c3eb74393f2ef0e11ade72a0f",
+      "blob_sha": "32bf328708e7a047273eb78ac9ae79499534cb3f",
+      "readbackVerified": true
+    },
+    {
+      "path": "INPUT.json",
+      "bytes": 683,
+      "sha256": "4a6e52eb0aa3879d7688f91515f5869c7f40d715d334b68f8baea9fac5311d5c",
+      "blob_sha": "d7ab06a8a552f6c422f3864fd871e5cb09058489",
+      "readbackVerified": true
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 267685,
+      "sha256": "50a713a84cc5a6913562d914a4284a04d92fecc520cc12b05f971c0703a5cc40",
+      "blob_sha": "2188a6d799ff27f60ca288501adb6fb23a156d33",
+      "readbackVerified": true
+    },
+    {
+      "path": "REPLAY.json",
+      "bytes": 947,
+      "sha256": "687899390bbedba4105f63cdf5829de1fedb84fe62980b14dcb41a4b682cc412",
+      "blob_sha": "ae1c7b1521fa22643c7b38836ac63eaddcb3e719",
+      "readbackVerified": true
+    },
+    {
+      "path": "SOURCE-ATTRIBUTION.md",
+      "bytes": 979,
+      "sha256": "b5f20bf72a0f7fa00554ec9257658a913bf3d1799b3833fd745b1c9ef82df0a1",
+      "blob_sha": "88cef405e7e051a2264f0f3715bd5c4c1c27d211",
+      "readbackVerified": true
+    },
+    {
+      "path": "LICENSE.upstream",
+      "bytes": 11357,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a",
+      "readbackVerified": true
+    }
+  ]
+}

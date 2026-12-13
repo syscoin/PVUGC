@@ -1,0 +1,39 @@
+{
+  "fieldPolynomial": "100000000000000000000000000000087",
+  "synRank": 4,
+  "cases": 512,
+  "determined": 232,
+  "determinedWithoutBothEndpoints": 104,
+  "byRaw": [
+    {
+      "cases": 32,
+      "determined": 0,
+      "extra": 0
+    },
+    {
+      "cases": 128,
+      "determined": 16,
+      "extra": 16
+    },
+    {
+      "cases": 192,
+      "determined": 88,
+      "extra": 56
+    },
+    {
+      "cases": 128,
+      "determined": 96,
+      "extra": 32
+    },
+    {
+      "cases": 32,
+      "determined": 32,
+      "extra": 0
+    }
+  ],
+  "witness": {
+    "rawMask": 1,
+    "knownSynMask": 7,
+    "target": 3
+  }
+}

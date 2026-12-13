@@ -1,0 +1,16 @@
+{
+  "reviewedResearchCommit": "ed809f1c21033eec2c28b2c30c941886d4d86c28",
+  "reviewedFiles": [
+    "STATUS.md",
+    "checkpoint.json",
+    "R50 followon-screen report",
+    "R50 FOLLOWON-REPRODUCE.md",
+    "R50 MILESTONE-1405.md",
+    "R51 REPORT.md (raw word/byte-plane LZ)",
+    "R52 REPORT.md (peer packed-uop LZ)"
+  ],
+  "foundExactThreeByteStreamLzScreen": false,
+  "earlier78ByteResultPathNotRecovered": true,
+  "scope": "Bounded public record inspection, not a claim about every private historical experiment.",
+  "distinction": "The inspected previous screens target whole machine-word representations or peer uops. This experiment tokenizes the exact three decoded R50 semantic byte streams."
+}

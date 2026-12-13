@@ -1,0 +1,13 @@
+{
+  "source_research_commit": "2ad0612b84d77f53ca9db61298846c4bc6a87b81",
+  "candidate_directory": "research/yukon-stateless/runs/20261210T0407Z-r25-lean-745-c9a4/candidate",
+  "candidate_base_head": "fce6f70653e4b22ac2587a5040e8b982af950bba",
+  "contract_head": "3b7c5ade2989b2a9f1b0bac535b737f0c5760dc2",
+  "candidate_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "claim": {
+    "S": 2760,
+    "A": 23418,
+    "C": 552000
+  },
+  "purpose": "Run the unchanged isolated verifier for the exact R25 candidate with the checked bounded PairEJ3 proof; no upstream submission or acceptance is implied"
+}

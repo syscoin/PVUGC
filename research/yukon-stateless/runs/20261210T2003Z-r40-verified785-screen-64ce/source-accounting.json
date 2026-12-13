@@ -1,0 +1,10 @@
+{
+  "regularFiles": 975,
+  "policyEntries": 986,
+  "sourceBytes": 15390484,
+  "overlayFiles": 14,
+  "trustedRootEntries": 18,
+  "nonSubmissionMatch": true,
+  "sourcePolicy": "not executed; metadata only",
+  "finiteOffsetsChecked": 91
+}

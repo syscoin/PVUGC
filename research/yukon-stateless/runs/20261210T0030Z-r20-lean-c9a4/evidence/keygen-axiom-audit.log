@@ -1,0 +1,11 @@
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.keygen_steps_restored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.keygen_final_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ShrincsGolfCandidate.S2769.Machine.R19.Decoder.state_eq_of_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CheckedAxioms.lean: exit=0, seconds=2.324
+maximum child RSS (KiB): 3461096

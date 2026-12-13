@@ -1,0 +1,24 @@
+{
+  "source": "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.lean",
+  "source_sha256": "9757ee90848e945070cad9670e51b832c62497bad078921f0ff1a3a2eba38e02",
+  "started_at": "2026-12-10T03:15:39.791216+00:00",
+  "status": "finished",
+  "exit_code": 0,
+  "command": [
+    "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/lean-4.33.1-linux/bin/lean",
+    "-j1",
+    "-M",
+    "4000",
+    "-DautoImplicit=false",
+    "--profile",
+    "-R",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow",
+    "-o",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.olean",
+    "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.lean"
+  ],
+  "log": "/workspace/scratch/208b9feaa22d/yukon-proof/transport/narrow/SearchNode.build.log",
+  "pid": 6,
+  "duration_seconds": 15.698,
+  "source_unchanged": true
+}

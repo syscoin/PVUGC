@@ -1,0 +1,31 @@
+{
+  "observed_utc": "2026-12-11T12:22:12.446181+00:00",
+  "scope": "Exact deterministic startup and lossless Huffman size experiment; no new executable image or Lean certificate",
+  "original_sign_bytes": 10912,
+  "source_code_sha256": "ab6c0ec482965899cd0bd42b314450d66223e190973e43c105c5a14b5b711c8d",
+  "source_data_sha256": "0a62bab0e3a6e2c37259f7c40e87875700c86eb0b99c7903b4dd13e4ace1fcd1",
+  "actual_boot_steps": 17184,
+  "actual_boot_cycles": 17328,
+  "actual_boot_queries": 0,
+  "decoded_table_bytes": 6928,
+  "decoded_table_sha256": "88ff25a51edbea0721cbab221e557c9c986c2784d407bb5b91c98d5ed595624a",
+  "direct_huffman_table_bytes_including_book": 3228,
+  "table_exact_roundtrip": true,
+  "native_kernel_bytes": 6080,
+  "cold_without_boot_container_and_metadata_bytes": 2379,
+  "minimum_full_image_with_engine_gateway_setup_map_padding_free": 11687,
+  "minimum_growth_over_original_signer": 775,
+  "full_table_route_rejected_even_with_free_engine": true,
+  "original_688_data_huffman_bytes": 814,
+  "partial_phase_optimistic_additional_savings": {
+    "descriptor_generation": -848,
+    "prefix_tables": -887,
+    "word_dictionary": -176,
+    "tail_lz": -73
+  },
+  "raw_result_sha256": "2dcb6245f25ec4701e697c24c89b4655f2cab07b8fe71bedb20c5ccdc744c161",
+  "experiment_script_sha256": "c78e26583e74af8f8ccf55eac306518a1aac4126ffbf0c20e80db11e8bae3fc7",
+  "selected_images_changed": false,
+  "new_Lean_checked": false,
+  "next_experiment": "Continue isolated assembly of complete hybrid gateways, return maps, added handlers and padding; no net saving is asserted until complete byte accounting."
+}

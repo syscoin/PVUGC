@@ -1,0 +1,497 @@
+[
+  {
+    "path": "docs/research/v33-inner-blake2s10.md",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "7e993dab7cfac67640a282ff7feb5d70ee72ebf3",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/docs/research/v33-inner-blake2s10.md",
+    "bytes": 2898,
+    "endsInNewline": true
+  },
+  {
+    "path": "execution_prover/src/prover/baby_bear/proof_artifacts.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "451fbe74a2fdf1424a854801512082d30f163646",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/execution_prover/src/prover/baby_bear/proof_artifacts.rs",
+    "bytes": 17909,
+    "endsInNewline": true
+  },
+  {
+    "path": "execution_prover/src/prover/baby_bear/proof_artifacts.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "8d38489c93f576a15a03cf0f3df5fea026c4dacb",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/execution_prover/src/prover/baby_bear/proof_artifacts.rs",
+    "bytes": 17819,
+    "endsInNewline": true
+  },
+  {
+    "path": "gpu/hash/native/hash.cuh",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "d989a68ae5319114c9a11c9d73a05c1f030a249d",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/gpu/hash/native/hash.cuh",
+    "bytes": 13215,
+    "endsInNewline": true
+  },
+  {
+    "path": "gpu/hash/src/lib.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "c1b600e40c13e363033f5f63d7f6517c2b3e874b",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/gpu/hash/src/lib.rs",
+    "bytes": 1066,
+    "endsInNewline": true
+  },
+  {
+    "path": "gpu/hash/src/lib.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "e5b30bf4ad30c38aae3daa18ec2956db3f796ec6",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/gpu/hash/src/lib.rs",
+    "bytes": 724,
+    "endsInNewline": true
+  },
+  {
+    "path": "program_prover/src/unified.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "143e16bcdbfed0f136f6a11f7f03cd98c9661a7f",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/program_prover/src/unified.rs",
+    "bytes": 37042,
+    "endsInNewline": true
+  },
+  {
+    "path": "program_prover/src/unified.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "742bcd9b44374c1552ff9d7bb6de9fdecf074d98",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/program_prover/src/unified.rs",
+    "bytes": 36915,
+    "endsInNewline": true
+  },
+  {
+    "path": "program_prover/src/unrolled.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "9f6755a483c015726e07d2ef2bdefcb5e7b7f9bb",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/program_prover/src/unrolled.rs",
+    "bytes": 65273,
+    "endsInNewline": true
+  },
+  {
+    "path": "program_prover/src/unrolled.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "265568e84386bacf9507c304bf4a171a8412c5a6",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/program_prover/src/unrolled.rs",
+    "bytes": 65138,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover/src/definitions/mod.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "492e83c5035a2184b39379cbc275d71808436b6b",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/prover/src/definitions/mod.rs",
+    "bytes": 18015,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover/src/definitions/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "5d619b6700741f115f89c16a04cfde7e9eee7fab",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover/src/definitions/mod.rs",
+    "bytes": 17655,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover/src/gkr/whir/mod.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "d696eb68470723bbb65c56d6663dbb9a27e14fea",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/prover/src/gkr/whir/mod.rs",
+    "bytes": 172321,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover/src/gkr/whir/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "65cd8219d194d7da699b6be71ee3ef54367df0d4",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover/src/gkr/whir/mod.rs",
+    "bytes": 172120,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/artifact.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "8627c866da89159bb6378a46be8462dcc0a72d9b",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/prover_pipeline/src/artifact.rs",
+    "bytes": 8556,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/artifact.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "bcbcb5821a2d9c12a433c69b421f28377afdbe54",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover_pipeline/src/artifact.rs",
+    "bytes": 7228,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/l1_tests.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "f11b37610015c437db332707788d971bf5fda5f7",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/prover_pipeline/src/l1_tests.rs",
+    "bytes": 13378,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/l1_tests.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "5c3f505375cd5b6d3075b4e912c468a54530f68d",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover_pipeline/src/l1_tests.rs",
+    "bytes": 13305,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/lib.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "8c0b21971a21924c99791ca282d53f50196fdcf4",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/prover_pipeline/src/lib.rs",
+    "bytes": 80299,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/lib.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "64291df3509d8f5b08fb4f348d1f10a8271a5a67",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover_pipeline/src/lib.rs",
+    "bytes": 79700,
+    "endsInNewline": true
+  },
+  {
+    "path": "transcript/src/blake2s.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "3e41b2b2fafb731b901111f25ae52beb16e7b867",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/transcript/src/blake2s.rs",
+    "bytes": 43439,
+    "endsInNewline": true
+  },
+  {
+    "path": "transcript/src/blake2s.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "5af7dc1d8d5881c7c245f1bf4c2f52f49732afd4",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/transcript/src/blake2s.rs",
+    "bytes": 43082,
+    "endsInNewline": true
+  },
+  {
+    "path": "transcript/src/pow.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "d19495e7eb8e2490c59bb80c7756d78ff0b4e3a0",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/transcript/src/pow.rs",
+    "bytes": 8515,
+    "endsInNewline": true
+  },
+  {
+    "path": "transcript/src/pow.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "254e10ccd7801319b10fb648a51a7840d4e18879",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/transcript/src/pow.rs",
+    "bytes": 7986,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/gkr/mod.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "b7766d5393f262456e7c63ab7cda8576d00556db",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/verifier_common/src/gkr/mod.rs",
+    "bytes": 16581,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/gkr/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "4f3dfdef7f9c2f2909e6dddf8b18d03729a11b83",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/verifier_common/src/gkr/mod.rs",
+    "bytes": 16651,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/lib.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "0e29d59add64c4fc2f3267240a14d13e904a24a7",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/verifier_common/src/lib.rs",
+    "bytes": 18438,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/lib.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "1d4370a7e2733adf81ef4c4032ca60c723ecc704",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/verifier_common/src/lib.rs",
+    "bytes": 18446,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/structs.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "95524a33812041db23b48fad8b50605fd6d8adcc",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/verifier_common/src/structs.rs",
+    "bytes": 6396,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/structs.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "b6c513989feb0aeb1e5ab0ddc7309d2e45b3eebe",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/verifier_common/src/structs.rs",
+    "bytes": 5970,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/whir/mod.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "d7950ae7a4933472bd370a67e762e14cca2fdab7",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/verifier_common/src/whir/mod.rs",
+    "bytes": 9626,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/whir/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "326473f94e879689cf560a11ef4fff8f6afe6820",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/verifier_common/src/whir/mod.rs",
+    "bytes": 7335,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/whir/multiproof.rs",
+    "role": "candidate",
+    "ref": "ab8fe058803bbfff0ca60b26555a343258cc4bd6",
+    "sha": "9984829cd83de0c5d300df00e4a93b0a727f7ca9",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/ab8fe058803bbfff0ca60b26555a343258cc4bd6/verifier_common/src/whir/multiproof.rs",
+    "bytes": 23026,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_common/src/whir/multiproof.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "9e49f882f040ab4beccd125d4ec3c48ee2d32fec",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/verifier_common/src/whir/multiproof.rs",
+    "bytes": 22925,
+    "endsInNewline": true
+  },
+  {
+    "path": "blake2s_u32/src/lib.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "7230e471897b6f7958d0e00a5a3c7f4d3cf88753",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/blake2s_u32/src/lib.rs",
+    "bytes": 8026,
+    "endsInNewline": true
+  },
+  {
+    "path": "blake2s_u32/src/baseline.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "be832b2b4869ca05ba0c8eba748f637064810b4d",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/blake2s_u32/src/baseline.rs",
+    "bytes": 7557,
+    "endsInNewline": true
+  },
+  {
+    "path": "blake2s_u32/src/state.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "a108c11e3351d7e83efe68112887632d129d2fb1",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/blake2s_u32/src/state.rs",
+    "bytes": 4210,
+    "endsInNewline": true
+  },
+  {
+    "path": "blake2s_u32/src/state_with_extended_control/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "2663a3341581c399c93423c573313d3a02245b35",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/blake2s_u32/src/state_with_extended_control/mod.rs",
+    "bytes": 3402,
+    "endsInNewline": true
+  },
+  {
+    "path": "blake2s_u32/src/state_with_extended_control/baseline_impl.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "d6bfe57f1ca55d146237947e7bc8fa963d4c4419",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/blake2s_u32/src/state_with_extended_control/baseline_impl.rs",
+    "bytes": 7978,
+    "endsInNewline": true
+  },
+  {
+    "path": "blake2s_u32/src/state_with_extended_control/round_function_delegation_impl.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "3cf0743880ea2d69d52c6dd47da06af275bcc594",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/blake2s_u32/src/state_with_extended_control/round_function_delegation_impl.rs",
+    "bytes": 7962,
+    "endsInNewline": true
+  },
+  {
+    "path": "common_constants/src/delegation_types/blake2s_with_control.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "2d9d8008991f18faf95e6cd18791ba0601fd6538",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/common_constants/src/delegation_types/blake2s_with_control.rs",
+    "bytes": 3851,
+    "endsInNewline": true
+  },
+  {
+    "path": "cs/src/gkr_circuits/delegation/blake2_round_with_extended_control/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "94f0e8f79ea3f593ff7c9be520bcb669bcd2f249",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/cs/src/gkr_circuits/delegation/blake2_round_with_extended_control/mod.rs",
+    "bytes": 13429,
+    "endsInNewline": true
+  },
+  {
+    "path": "circuit_defs/blake2_with_compression/src/lib.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "d5d7694f1c96ee536d88bf489edcd2f01fa4426f",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/circuit_defs/blake2_with_compression/src/lib.rs",
+    "bytes": 2556,
+    "endsInNewline": true
+  },
+  {
+    "path": "docs/philosophy_and_logic.md",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "6c1594e75f5ba9be2a4303970a0a5dc74852d2bf",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/docs/philosophy_and_logic.md",
+    "bytes": 10547,
+    "endsInNewline": true
+  },
+  {
+    "path": "docs/subarguments_used.md",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "fcbd6b1d3ae372e97cd8454f92ed2a472fda4f34",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/docs/subarguments_used.md",
+    "bytes": 8741,
+    "endsInNewline": true
+  },
+  {
+    "path": "full_statement_verifier/src/recursion_chain.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "c559d21a4ab929461852afceab39b79a99f4baa5",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/full_statement_verifier/src/recursion_chain.rs",
+    "bytes": 3468,
+    "endsInNewline": true
+  },
+  {
+    "path": "full_statement_verifier/src/host_utils/cost_model/mod.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "b2a46899fa76d73a1fc9850a6d5e910cdd48aca4",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/full_statement_verifier/src/host_utils/cost_model/mod.rs",
+    "bytes": 8275,
+    "endsInNewline": true
+  },
+  {
+    "path": "full_statement_verifier/src/host_utils/cost_model/census.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "4a0e3b7e909f4a0ade86f553b95b8163a600c6a8",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/full_statement_verifier/src/host_utils/cost_model/census.rs",
+    "bytes": 10755,
+    "endsInNewline": true
+  },
+  {
+    "path": "full_statement_verifier/src/soundness_modes.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "377705c680f99890e7f8bdcc71c94519250a6dfe",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/full_statement_verifier/src/soundness_modes.rs",
+    "bytes": 8431,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover/src/definitions/leaf_inclusion_verifier/blake2s_for_everything.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "d40f725503d17d956dae2d0f7ebdbdbaf56b8544",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover/src/definitions/leaf_inclusion_verifier/blake2s_for_everything.rs",
+    "bytes": 10156,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover/src/definitions/leaf_inclusion_verifier/blake2s_for_everything_with_alternative_compression.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "26f10f97605c1054444df128cf83f17ebfb92677",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover/src/definitions/leaf_inclusion_verifier/blake2s_for_everything_with_alternative_compression.rs",
+    "bytes": 4592,
+    "endsInNewline": true
+  },
+  {
+    "path": "prover_pipeline/src/l1_wrap.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "06bf49ce1b0808b31c3c5c9fe17aa326d42ebda4",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/prover_pipeline/src/l1_wrap.rs",
+    "bytes": 5866,
+    "endsInNewline": true
+  },
+  {
+    "path": "transcript/src/lib.rs",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "c3bed7d6851ae74c23a21a6210746bff511865e3",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/transcript/src/lib.rs",
+    "bytes": 3681,
+    "endsInNewline": true
+  },
+  {
+    "path": "verifier_evm/gkr_transcript_reference.md",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "661ed9e947ba5636c5966448dfa665595f8525b7",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/verifier_evm/gkr_transcript_reference.md",
+    "bytes": 4248,
+    "endsInNewline": true
+  },
+  {
+    "path": "gpu/hash/native/hash.cuh",
+    "role": "registered",
+    "ref": "9b9a63d83013eff102d9f4a3fb264c9cf9633067",
+    "sha": "ac4c1b6eee470822b62fee63eedf583bf379e39c",
+    "url": "https://github.com/syscoin/zksync-airbender/blob/9b9a63d83013eff102d9f4a3fb264c9cf9633067/gpu/hash/native/hash.cuh",
+    "bytes": 13303,
+    "endsInNewline": true
+  }
+]

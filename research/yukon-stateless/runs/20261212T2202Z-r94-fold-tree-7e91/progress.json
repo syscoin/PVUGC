@@ -1,0 +1,69 @@
+{
+  "run_id": "20261212T2202Z-r94-fold-tree-7e91",
+  "phase": "research_complete_unqualified",
+  "source_base_commit": "fab2876f7cbfae9ebd54088d04541b28488097b9",
+  "evidence_commit": "02f784bbe71602f6af2256755bad09d6b38e782e",
+  "report": "runs/20261212T2202Z-r94-fold-tree-7e91/REPORT.md",
+  "material_model": {
+    "signature_savings_bytes": 0,
+    "nominal_separate_wots_target": 2741,
+    "seven_rounds": {
+      "mask": 4064,
+      "conditional_compression_refund": 180794,
+      "q2_max_ratio": 1.341011915642,
+      "conditional_moment": 62663.45852102121
+    },
+    "nine_rounds": {
+      "mask": 4088,
+      "conditional_compression_refund": 237114,
+      "q2_max_ratio": 1.49524505979,
+      "conditional_moment_more_fuel": 65085.40014872461
+    },
+    "verifier_calls_remaining_to_save": 6
+  },
+  "experiments": {
+    "width_profiles": 208,
+    "exact_width_profiles": 4096,
+    "projection_profiles": 2010,
+    "remote_replay": {
+      "width_screen": {
+        "source": "d9a4b53caab080a1c1e0c739049bf41c3805e681",
+        "result": "8c0ba6f75f2d18414f9ea7be9be3dbf11ae39dea",
+        "exactReplay": true
+      },
+      "projection_screen": {
+        "source": "756816688991a7f24f6b26ed18870f1f44bf8d8e",
+        "result": "9bd859a05b0cf8f0a67d60a0a583e3224df67a3e",
+        "exactReplay": true
+      },
+      "conditional_moment": {
+        "source": "95ca28f198265b2d86225206cb56586ac17eec0c",
+        "result": "f51756f9da3a2ac72e72741f09faa700c2e4b934",
+        "exactReplay": true
+      }
+    }
+  },
+  "next": "Rebuild q>=3 direct/true coverage and path/pair/firewall tables for late seven-round width profile; compare actual full security bill, then co-design WOTS and exact resource witnesses. No candidate machine or qualification.",
+  "live": {
+    "verified": {
+      "pr": 832,
+      "S": 2757,
+      "A": 17130,
+      "C": 551400,
+      "score": 185019155178,
+      "contract_commit": "6eb4255a38bab259047509c28617fb2dd47a4789",
+      "promoted": "3940bca9b7d318d95ea402e08603fc882b7b75f0",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/832#issuecomment-7654252335"
+    },
+    "pending": [
+      845,
+      849,
+      850,
+      851
+    ],
+    "failed": [
+      846
+    ],
+    "scan": "bounded, open PR search empty, direct comments checked"
+  }
+}

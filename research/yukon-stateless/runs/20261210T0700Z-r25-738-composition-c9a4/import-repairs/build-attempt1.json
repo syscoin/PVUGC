@@ -1,0 +1,18 @@
+{
+  "started_utc": "2026-12-10T07:00:38.377531+00:00",
+  "status": "runner_error_after_partial_checks",
+  "selected_sources_modified": false,
+  "plan_sha256": "88f6b52666ea00a825f7c68ededd5829de173a151e0ae119f42e4bbb98e1197d",
+  "runner_sha256": "40ff263392ebfdc97bb24479dadff348531f7ff16bf51eeef853169387c73365",
+  "compiler_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "results": [
+    {
+      "source": "ShrincsGolfCandidate/Match/Machine/SrBatch.lean",
+      "status": "passed",
+      "receipt": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/usearch-import-proposals/ShrincsGolfCandidate/Match/Machine/SrBatch.check.json",
+      "receipt_sha256": "44790c67b9403aa927f95f637a8dcc65f54a68eb07944429dbdf3861151f1b45"
+    }
+  ],
+  "finished_utc": "2026-12-10T07:01:44.749986+00:00",
+  "error": "Optional VmHWM telemetry race: child status omitted VmHWM after exit; no Lean proof failure established."
+}

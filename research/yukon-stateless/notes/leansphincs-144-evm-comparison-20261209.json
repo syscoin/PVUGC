@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-09",
+  "lean_vm_pr": 1076,
+  "lean_vm_commit": "2ab72b99e961f42509d3990ac0a1ffc14f746e1d",
+  "new_profile": {
+    "hash_bytes": 18,
+    "signature_bytes": 9930,
+    "public_key_bytes": 36,
+    "message_bytes": 36,
+    "lifetime": 1073741824,
+    "classical_bound_exponent": 143,
+    "quantum_target_bits": 72,
+    "quantum_bound_proved": false,
+    "verify_keccak_permutations": 596,
+    "mean_sign_keccak_permutations_approx": 473000,
+    "keygen_keccak_permutations": 242688,
+    "formal_port_complete": false
+  },
+  "old_eip_profile": {
+    "signature_bytes": 7740,
+    "verify_keccak_permutations": 515,
+    "proposed_native_verifier_gas": 13200
+  },
+  "arithmetic": {
+    "data_components": [
+      {
+        "bytes": 2229,
+        "at_16_gas": 35664,
+        "at_40_gas": 89160,
+        "at_64_gas": 142656,
+        "reduction_vs_9930": 0.7755287009063444
+      },
+      {
+        "bytes": 2261,
+        "at_16_gas": 36176,
+        "at_40_gas": 90440,
+        "at_64_gas": 144704,
+        "reduction_vs_9930": 0.7723061430010071
+      },
+      {
+        "bytes": 2425,
+        "at_16_gas": 38800,
+        "at_40_gas": 97000,
+        "at_64_gas": 155200,
+        "reduction_vs_9930": 0.755790533736153
+      },
+      {
+        "bytes": 2485,
+        "at_16_gas": 39760,
+        "at_40_gas": 99400,
+        "at_64_gas": 159040,
+        "reduction_vs_9930": 0.7497482376636455
+      },
+      {
+        "bytes": 2489,
+        "at_16_gas": 39824,
+        "at_40_gas": 99560,
+        "at_64_gas": 159296,
+        "reduction_vs_9930": 0.7493454179254784
+      },
+      {
+        "bytes": 7740,
+        "at_16_gas": 123840,
+        "at_40_gas": 309600,
+        "at_64_gas": 495360,
+        "reduction_vs_9930": 0.22054380664652573
+      },
+      {
+        "bytes": 9930,
+        "at_16_gas": 158880,
+        "at_40_gas": 397200,
+        "at_64_gas": 635520,
+        "reduction_vs_9930": 0
+      }
+    ],
+    "new_lean_native_same_rate": 15198,
+    "lean_rotation_permutations_approx": 715688,
+    "lean_byte_ledger": 9930,
+    "lean_verify_ledger": 596
+  },
+  "interpretation": "Different hashes, security targets, proof maturity and lifetimes; do not compare work counts as gas or runtime. New144bEVMgasnotestablished;15,198israteextrapolation. Datafloorandexecutionaremaxbranches,notadditive.",
+  "next": "Matched143-bit/18-byte EVM/prover comparison and implementation qualification; originalYukoncontractunchanged."
+}

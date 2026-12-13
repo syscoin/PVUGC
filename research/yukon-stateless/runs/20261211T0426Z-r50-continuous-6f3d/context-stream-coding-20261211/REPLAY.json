@@ -1,0 +1,26 @@
+{
+  "status": "ACTUAL_CLOUD_JAVASCRIPT_REPLAY_PASSED",
+  "execution_environment": "functions.exec V8 isolate; local executor offline",
+  "elapsed_ms": 7984,
+  "source_sha256": "313c22b417af6e6f92d53abdccda28f97ca48dbf24444ab5faf254f24d31be28",
+  "core_sha256": "57eb407603ffbcfceb431605c08fb3b9528b35e52a2e8d3b26145c67794f2079",
+  "script_sha256": "25b851ee9c83393a0f6f8247164c6c658f14f589b7c57be62e276bf8c13bb75b",
+  "result_sha256": "46879241dfb91c3e7cac7786a1147cfa834cf3e0b65bfd0b3e1644004bf3ff83",
+  "two_complete_replays_byte_identical": true,
+  "checks": {
+    "exact_3346_image_accounting": true,
+    "all_three_actual_huffman_books_decode": true,
+    "all_914_original_rv64_words_reencode": true,
+    "all_three_semantic_streams_regenerate": true,
+    "packed_context_huffman_register_roundtrip": true,
+    "uniform_arithmetic_both_streams_roundtrip": true,
+    "hierarchical_arithmetic_both_streams_roundtrip": true,
+    "arithmetic_readers_stay_within_explicit_padded_containers": true
+  },
+  "limitations": [
+    "No Node host execution was available; the same pure-JavaScript core was executed twice in the cloud V8 isolate.",
+    "No native decoder was assembled; executable increment is an explicit screening allowance.",
+    "No Lean proof, full Solution build, official isolated verification, or upstream submission is claimed for any experimental format."
+  ],
+  "execution_note": "Elapsed time covers both final-version pure-core replays."
+}

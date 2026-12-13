@@ -1,0 +1,238 @@
+{
+  "observedAtUTC": "2026-12-11T02:16:59Z",
+  "scope": "Read-only public API and frozen source comparison; latest PRs #793-804 notes screened, #799 and #804 investigated. No comments or posts.",
+  "conclusion": "A later entry #799 has exactly the same 375-byte payload and both token offset arrays as #792, plus the same prefix-dictionary technique. No reference to #792 was found in its note, discussion, all twelve changed-file patches, Solution.lean, or SkelSolution.lean. This establishes matching implementation, not the origin of the idea or proof of copying. Its proof differs materially; shared ancestry and deterministic optimal parsing can produce overlap. #804 also uses the same three prefix reads, but a different stream and decoder.",
+  "official": {
+    "benchmark": {
+      "url": "https://api.yukon.org/api/benchmarks/91db5f85-9498-4e65-8900-287c0975a1b4",
+      "leaderPR": 790,
+      "status": "accepted",
+      "promotionStatus": "promoted",
+      "verified": true,
+      "S": 2758,
+      "A": 37944,
+      "C": 551600,
+      "score": 185086284856,
+      "sourceRef": "77365c73668d2ae7288bb1b7112b69157738baad",
+      "contractCommit": "20c2611a5c78229ccbf7a1cdde6f4dad55c9f9d0"
+    },
+    "ours": {
+      "pr": 792,
+      "submissionId": "eb5fccf2-21fe-45a1-893b-cc5859bfbfd0",
+      "status": "failed",
+      "officialScore": null,
+      "officialMetrics": null,
+      "createdAt": "2026-12-10T18:43:41.094Z",
+      "prCreatedAt": "2026-12-10T18:44:14Z",
+      "closedAt": "2026-12-11T00:46:57Z",
+      "claimed": {
+        "S": 2759,
+        "A": 22756,
+        "C": 551800
+      },
+      "failureReceipt": "https://github.com/Layr-Labs/shrincs.golf/pull/792#issuecomment-7605698947",
+      "failureRun": "https://github.com/Layr-Labs/shrincs.golf/actions/runs/48619733416",
+      "failureDescription": "Official API: workflow concluded failure at Benchmark. OOM cause was independently retrieved by root, not re-audited in this artifact."
+    },
+    "matchingLater": {
+      "pr": 799,
+      "submissionId": "98c26ff9-f9a9-428c-9f76-be53200f9004",
+      "status": "validating",
+      "officialScore": null,
+      "officialMetrics": null,
+      "createdAt": "2026-12-10T21:09:43.176Z",
+      "prCreatedAt": "2026-12-10T21:10:14Z",
+      "claimed": {
+        "S": 2759,
+        "A": 22532,
+        "C": 551800
+      },
+      "sourceRef": "f8b30f5cf961587e604811237ceed6895254c794",
+      "attributionURL": "https://api.yukon.org/api/submissions/98c26ff9-f9a9-428c-9f76-be53200f9004/attribution",
+      "attributionRead": "HTTP404; not sufficient to infer an empty private or absent declaration."
+    },
+    "compactLater": {
+      "pr": 804,
+      "submissionId": "ec8429a8-29c5-455a-87a2-64f3cc626a20",
+      "status": "validating",
+      "officialScore": null,
+      "officialMetrics": null,
+      "createdAt": "2026-12-11T02:06:30.867Z",
+      "prCreatedAt": "2026-12-11T02:07:02Z",
+      "claimed": {
+        "S": 2758,
+        "A": 20140,
+        "C": 551600,
+        "score": 185086267052
+      },
+      "sourceRef": "93f4b4519bf3466926d39ceea04ca5993f0bcc9e"
+    }
+  },
+  "matching799": {
+    "commonAncestor": {
+      "pr": 775,
+      "sourceRef": "7a9af5365f950889022925a5482258f7a521ea47",
+      "tailLZBlob": "88ccdf4cb9e7cb94322c078dc8c1e154de0713e1",
+      "restriction": "The original TailLZ limits backreferences to the already produced tail, with 121 bytes and 93 tokens."
+    },
+    "laterDirectParent": {
+      "pr": 785,
+      "sourceRef": "69a27e9978b06affdb1f857c0321a3c78dba5f3b",
+      "claimedA": 22534
+    },
+    "identity": {
+      "vfDataQLength": 375,
+      "vfDataQByteEquality": true,
+      "vfDataQSha256": "727bdf5900a1eecd67df358ec3a48354df243ab938d7266057a2fcaea100d877",
+      "tokDstsLength": 92,
+      "tokDstsValueEquality": true,
+      "tokDstsSha256": "fb8ee0a9dbd0bf550ae0b5d450b02792a732f0e6118cabf09f7e278db82c3759",
+      "tokSrcsLength": 92,
+      "tokSrcsValueEquality": true,
+      "tokSrcsSha256": "51fb52a36a7d351f44a6b51a5b2d2b0e85e60ce2a1827b622a5a670012ac1c5d",
+      "hashEncoding": "vfDataQ hashes the actual 375 bytes. Offset-table hashes use UTF-8 compact JSON decimal arrays, comma separators, no spaces or trailing newline."
+    },
+    "fingerprint": {
+      "prefixBytes": 824,
+      "tailBytesBefore": 121,
+      "tailBytesAfter": 120,
+      "tokensBefore": 93,
+      "tokensAfter": 91,
+      "prefixToken": 27,
+      "tailOffset": 47,
+      "distance": 137,
+      "prefixReads": [
+        734,
+        735,
+        736
+      ],
+      "destinations": [
+        871,
+        872,
+        873
+      ],
+      "unsplitSteps": 3866,
+      "splitSteps": 3833
+    },
+    "proofDifferences": {
+      "oursBlob": "187c4d76472c7a23228dd5c5d6852d3fb2d0a316",
+      "laterBlob": "abe136c5ef14ec0e7058bc35d3b36f6ec4c13808",
+      "wholeFileEqual": false,
+      "ours": [
+        "run/run_gen take hprefix describing103 dwords",
+        "prefix conversion occurs inside run_gen",
+        "tokDst_min proves 824 <= tokDst k with decide +kernel",
+        "91 separately named tokOk_00..90 proofs assembled with interval_cases"
+      ],
+      "later": [
+        "run/run_gen take byte-level hpre",
+        "separate pre_of_words theorem and roWords_head_bytes",
+        "tokDst_ge proves 824 <= tokDst k",
+        "retains compact aggregate token proof"
+      ]
+    },
+    "creditChecked": {
+      "terms": [
+        "#792",
+        "eb5fccf2",
+        "sidhujag",
+        "PVUGC",
+        "R38"
+      ],
+      "locations": [
+        "full public PR note",
+        "all public PR discussion comments",
+        "all twelve changed-file patches (patch present for each)",
+        "full TailLZ.lean",
+        "full Img.lean",
+        "full Solution.lean",
+        "full SkelSolution.lean"
+      ],
+      "matches": [],
+      "noteExplicitlyNames": [
+        "#785 / 785fa04e",
+        "#784 / fb6a0126",
+        "#775 / cc023e19"
+      ]
+    },
+    "sources": {
+      "oursTail": "https://github.com/Layr-Labs/shrincs.golf/blob/83b4a88ab617e9b335045ef9d03275a8d8b028b7/submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "laterTail": "https://github.com/Layr-Labs/shrincs.golf/blob/f8b30f5cf961587e604811237ceed6895254c794/submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "oursImage": "https://github.com/Layr-Labs/shrincs.golf/blob/83b4a88ab617e9b335045ef9d03275a8d8b028b7/submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "laterImage": "https://github.com/Layr-Labs/shrincs.golf/blob/f8b30f5cf961587e604811237ceed6895254c794/submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "laterSolution": "https://github.com/Layr-Labs/shrincs.golf/blob/f8b30f5cf961587e604811237ceed6895254c794/submission/Solution.lean",
+      "changesAPI": "https://api.github.com/repos/Layr-Labs/shrincs.golf/pulls/799/files?per_page=100"
+    }
+  },
+  "compact804": {
+    "file": "NibbleTail.lean",
+    "fileBlob": "423d6db38aa9caf5e9c481c16231dd61ce7652cb",
+    "implementation": "Despite filename, current file contains a byte LZ77 suffix decoder, not merely the inherited low/high-nibble expansion helper. TailLZ.lean is absent from this snapshot.",
+    "fingerprint": {
+      "prefixBytes": 824,
+      "prefixReads": [
+        734,
+        735,
+        736
+      ],
+      "prefixToken": 27,
+      "distance": 137,
+      "tailBytes": 124,
+      "tokens": 94,
+      "firstTailByteDifferenceVs792": 85,
+      "decoderWords": 16,
+      "vfSteps": 3874,
+      "sgSteps": 3840,
+      "tailByteSha256": "d0fdf89d8655b7bb612ccb596ae3b4c2a106d42dc29566e47fe7e38318996e4b",
+      "srcOffsetsSha256": "addaf8cde997f00b28cb0ac39bc11b4c6bd533411032571064182ce9b475c97a",
+      "dstOffsetsSha256": "e8a18c9c9e2d8101e6d5a5c35d14ebeb598359e64b72302be44452d00364a6b0"
+    },
+    "proofDifferences": "Uses lzData/lzSrcOffs/lzDstOffs, LzTokOk and roPreBytes_of_words, a separately expressed six-word copy loop, and run_vf with byte prefix premise. Its stream is124 bytes in vfData at offset288, unlike375-byte vfDataQ with120-byte tail at offset255.",
+    "provenance": "Public note credits dc167b73 (#790), c63a8275, and722b1b0a. No #792/UUID/sidhujag/PVUGC/R38 reference in public note or checked NibbleTail, Img, Solution, SkelSolution. The inherited NibbleTail helper in earlier #789/#791 and parent #785 has blob9665280ac2f1b581132e4b95d3d2d364cc53f2b5 and contains only low/high-nibble expansion, without824-byte prefix decoder. This limited check does not establish the earliest global origin of the #804 implementation.",
+    "source": "https://github.com/Layr-Labs/shrincs.golf/blob/93f4b4519bf3466926d39ceea04ca5993f0bcc9e/submission/ShrincsGolfCandidate/Match/Machine/NibbleTail.lean"
+  },
+  "chronology": [
+    {
+      "pr": 790,
+      "event": "submitted",
+      "utc": "2026-12-10T16:59:39.487Z",
+      "implication": "Its signature-byte breakthrough was submitted before our #792."
+    },
+    {
+      "pr": 792,
+      "event": "submitted",
+      "utc": "2026-12-10T18:43:41.094Z"
+    },
+    {
+      "pr": 799,
+      "event": "submitted",
+      "utc": "2026-12-10T21:09:43.176Z",
+      "implication": "2h26m02s after our submission; same exact payload and tables."
+    },
+    {
+      "pr": 792,
+      "event": "official failure comment",
+      "utc": "2026-12-11T00:46:55Z"
+    },
+    {
+      "pr": 790,
+      "event": "accepted score comment",
+      "utc": "2026-12-11T00:58:57Z"
+    },
+    {
+      "pr": 790,
+      "event": "promoted",
+      "utc": "2026-12-11T00:59:16.765Z"
+    },
+    {
+      "pr": 804,
+      "event": "submitted",
+      "utc": "2026-12-11T02:06:30.867Z"
+    }
+  ],
+  "majorImprovementLead": {
+    "source": "https://github.com/Layr-Labs/shrincs.golf/pull/790",
+    "status": "Submitter research suggestion, not an official verified result",
+    "direction": "1-scalar min(S,S') light-DP on D1_same_l1, then H0-LN or a one-swap FTS layout; #790/#804 notes claim a path toward S2757, with two-swap towardS2756. Sent to submission_sanity for independent analysis."
+  }
+}

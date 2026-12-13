@@ -1,0 +1,4754 @@
+{
+  "kind": "EXACT_DIGEST_RADIX_AND_FIXED_COST_ENVELOPE_SCREEN_NOT_CANDIDATE_PROOF",
+  "source_files": {
+    "Match/NumParam.lean": "fdb6ed9b0efb3e7174c69982466d8fb1791aa60fe4d3c4cdc622201c2fab562e",
+    "Match/NumSheet.lean": "7d8e07bc37f26d864e4b9d1d22acb73c87879f5b8e754b95ec428e0e7aef2f62",
+    "Match/Next60Num.lean": "fcdb2a4136106d042ec595954e0f19824e6d864e6695cbb17c6d8f56c2417ac0",
+    "S2795/Sheet.lean": "68fa666ab056811014323c108a5f7496a86879e364328be803911af5aae16b8f",
+    "Match/Machine/IfaceSign.lean": "ee3b5134bae9340e494cd1bdb4bdd115ea77a2f803f2874088588293b6eaba27"
+  },
+  "original_acceptance": {
+    "fraction": "221271063453774039298586194365053067169189453125/23945242826029513411849172299223580994042798784118784",
+    "decimal": "0.0000092407107775596593315427918034987815"
+  },
+  "expected_message_trials": {
+    "fraction": "23945242826029513411849172299223580994042798784118784/221271063453774039298586194365053067169189453125",
+    "decimal": "108216.78375958064758500581374773271"
+  },
+  "original_fuel_lhs": {
+    "fraction": "2876523824899062510881620526745689873199462890625/5708990770823839524233143877797980545530986496",
+    "decimal": "503.85855230310066184805435182356799"
+  },
+  "existing_level_inequalities_reproduced": 26,
+  "original_moment_ratio": {
+    "fraction": "13072921730047397413642555983810341/13107200000000000000000000000000000",
+    "decimal": "0.99738477554682902630939910765154579"
+  },
+  "regenerated_original_moment_ratio": {
+    "fraction": "13072921730047397413642555983810341/13107200000000000000000000000000000",
+    "decimal": "0.99738477554682902630939910765154579"
+  },
+  "min_K_under_existing_cost_rows": 3976,
+  "existing_cost_acceptance_ratio": {
+    "fraction": "1988/1999",
+    "decimal": "0.99449724862431215607803901950975488"
+  },
+  "boundary_passing_moment_ratio": {
+    "fraction": "6553575163176046495966891828486071/6553600000000000000000000000000000",
+    "decimal": "0.99999621020142311034651059394623886"
+  },
+  "boundary_passing_potential_integer_grid": [
+    20374886754,
+    20461270929,
+    20548390666,
+    20636255401,
+    20724874735,
+    20814258429,
+    20904416419,
+    20995358810,
+    21087095884,
+    21179638106,
+    21272996123,
+    21367180772,
+    21462203082,
+    21558074280,
+    21654805793,
+    21752409256,
+    21850896514,
+    21950279627,
+    22050570876,
+    22151782767,
+    22253928038,
+    22357019661,
+    22461070847,
+    22566093625,
+    22671728636,
+    22684440737,
+    1000000
+  ],
+  "adjacent_failing_moment_ratio": {
+    "fraction": "262174389188485276389227905884737/262144000000000000000000000000000",
+    "decimal": "1.0001159255542193465775600657834511"
+  },
+  "min_K_under_both_existing_fuel_inequalities": 2698,
+  "completeness_acceptance_ratio": {
+    "fraction": "1349/1999",
+    "decimal": "0.67483741870935467733866933466733367"
+  },
+  "max_T_under_existing_cost_rows": 108805,
+  "max_T_under_existing_fuel": 160344,
+  "radix_rows": [
+    {
+      "A": 129,
+      "H1": 131,
+      "CT": [
+        43607,
+        50797,
+        43607,
+        51726
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        578418,
+        820944,
+        852406,
+        1235921
+      ],
+      "max_CR_ratio": {
+        "fraction": "1235921/1293403",
+        "decimal": "0.95555754857534735886649404709900936"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 157,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -139.21944823982355,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423617/580964351930793984",
+        "decimal": "0.99224806201550409801359717309332359"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 129,
+      "H1": 131,
+      "CT": [
+        43607,
+        50797,
+        43607,
+        51726
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        578418,
+        820944,
+        852406,
+        1235921
+      ],
+      "max_CR_ratio": {
+        "fraction": "1235921/1293403",
+        "decimal": "0.95555754857534735886649404709900936"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 156,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -139.22866676985294,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423617/580964351930793984",
+        "decimal": "0.99224806201550409801359717309332359"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 129,
+      "H1": 131,
+      "CT": [
+        43607,
+        50797,
+        43607,
+        51726
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        578418,
+        820944,
+        852406,
+        1235921
+      ],
+      "max_CR_ratio": {
+        "fraction": "1235921/1293403",
+        "decimal": "0.95555754857534735886649404709900936"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 106,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -139.78614853415198,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423617/580964351930793984",
+        "decimal": "0.99224806201550409801359717309332359"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 130,
+      "H1": 133,
+      "CT": [
+        43945,
+        51190,
+        43945,
+        52127
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        582900,
+        827305,
+        859011,
+        1245497
+      ],
+      "max_CR_ratio": {
+        "fraction": "859011/892051",
+        "decimal": "0.96296175891288726765622144922207363"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 158,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -137.32795568650587,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711809/292733975779082240",
+        "decimal": "0.98461538461538483742922030964669270"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 130,
+      "H1": 133,
+      "CT": [
+        43945,
+        51190,
+        43945,
+        52127
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        582900,
+        827305,
+        859011,
+        1245497
+      ],
+      "max_CR_ratio": {
+        "fraction": "859011/892051",
+        "decimal": "0.96296175891288726765622144922207363"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 157,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -137.33711568579133,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711809/292733975779082240",
+        "decimal": "0.98461538461538483742922030964669270"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 130,
+      "H1": 133,
+      "CT": [
+        43945,
+        51190,
+        43945,
+        52127
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        582900,
+        827305,
+        859011,
+        1245497
+      ],
+      "max_CR_ratio": {
+        "fraction": "859011/892051",
+        "decimal": "0.96296175891288726765622144922207363"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 107,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -137.89026944828183,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711809/292733975779082240",
+        "decimal": "0.98461538461538483742922030964669270"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 131,
+      "H1": 135,
+      "CT": [
+        44283,
+        51584,
+        44283,
+        52528
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        587384,
+        833668,
+        865618,
+        1255077
+      ],
+      "max_CR_ratio": {
+        "fraction": "865618/892051",
+        "decimal": "0.97036828611817037366697643968786538"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 159,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -135.45110383684667,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423619/589971551185534976",
+        "decimal": "0.97709923664122159609040645174886534"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 131,
+      "H1": 135,
+      "CT": [
+        44283,
+        51584,
+        44283,
+        52528
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        587384,
+        833668,
+        865618,
+        1255077
+      ],
+      "max_CR_ratio": {
+        "fraction": "865618/892051",
+        "decimal": "0.97036828611817037366697643968786538"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 158,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -135.46020604395395,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423619/589971551185534976",
+        "decimal": "0.97709923664122159609040645174886534"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 131,
+      "H1": 135,
+      "CT": [
+        44283,
+        51584,
+        44283,
+        52528
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        587384,
+        833668,
+        865618,
+        1255077
+      ],
+      "max_CR_ratio": {
+        "fraction": "865618/892051",
+        "decimal": "0.97036828611817037366697643968786538"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 108,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2741,
+      "wire_bits_delta_vs2758": -136.00909928996757,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423619/589971551185534976",
+        "decimal": "0.97709923664122159609040645174886534"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 132,
+      "H1": 137,
+      "CT": [
+        44621,
+        51978,
+        44621,
+        52929
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        591866,
+        840030,
+        872224,
+        1264655
+      ],
+      "max_CR_ratio": {
+        "fraction": "872224/892051",
+        "decimal": "0.97777369231131403921973071046386361"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 160,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -133.58866553522645,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855905/148618787703226368",
+        "decimal": "0.96969696969696991901430189472827778"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 132,
+      "H1": 137,
+      "CT": [
+        44621,
+        51978,
+        44621,
+        52929
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        591866,
+        840030,
+        872224,
+        1264655
+      ],
+      "max_CR_ratio": {
+        "fraction": "872224/892051",
+        "decimal": "0.97777369231131403921973071046386361"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 160,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -133.58866553522645,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855905/148618787703226368",
+        "decimal": "0.96969696969696991901430189472827778"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 132,
+      "H1": 137,
+      "CT": [
+        44621,
+        51978,
+        44621,
+        52929
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        591866,
+        840030,
+        872224,
+        1264655
+      ],
+      "max_CR_ratio": {
+        "fraction": "872224/892051",
+        "decimal": "0.97777369231131403921973071046386361"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 108,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -134.15570612795034,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855905/148618787703226368",
+        "decimal": "0.96969696969696991901430189472827778"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 133,
+      "H1": 139,
+      "CT": [
+        44959,
+        52372,
+        44959,
+        53330
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        596352,
+        846396,
+        878834,
+        1274240
+      ],
+      "max_CR_ratio": {
+        "fraction": "1274240/1293403",
+        "decimal": "0.98518404549858010225737840410142856"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 162,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -131.73148584162928,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423621/598978750440275968",
+        "decimal": "0.96240601503759420700701094006890207"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 133,
+      "H1": 139,
+      "CT": [
+        44959,
+        52372,
+        44959,
+        53330
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        596352,
+        846396,
+        878834,
+        1274240
+      ],
+      "max_CR_ratio": {
+        "fraction": "1274240/1293403",
+        "decimal": "0.98518404549858010225737840410142856"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 161,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -131.74041896639926,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423621/598978750440275968",
+        "decimal": "0.96240601503759420700701094006890207"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 133,
+      "H1": 139,
+      "CT": [
+        44959,
+        52372,
+        44959,
+        53330
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        596352,
+        846396,
+        878834,
+        1274240
+      ],
+      "max_CR_ratio": {
+        "fraction": "1274240/1293403",
+        "decimal": "0.98518404549858010225737840410142856"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 109,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -132.30315151973696,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423621/598978750440275968",
+        "decimal": "0.96240601503759420700701094006890207"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 134,
+      "H1": 141,
+      "CT": [
+        45297,
+        52765,
+        45297,
+        53731
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        600834,
+        852758,
+        885440,
+        1283817
+      ],
+      "max_CR_ratio": {
+        "fraction": "885440/892051",
+        "decimal": "0.99258898874615913215724213077503416"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 163,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -129.8972693328582,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711811/301741175033823232",
+        "decimal": "0.95522388059701514741773925338951704"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 134,
+      "H1": 141,
+      "CT": [
+        45297,
+        52765,
+        45297,
+        53731
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        600834,
+        852758,
+        885440,
+        1283817
+      ],
+      "max_CR_ratio": {
+        "fraction": "885440/892051",
+        "decimal": "0.99258898874615913215724213077503416"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 162,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -129.90614748420464,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711811/301741175033823232",
+        "decimal": "0.95522388059701514741773925338951704"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 134,
+      "H1": 141,
+      "CT": [
+        45297,
+        52765,
+        45297,
+        53731
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        600834,
+        852758,
+        885440,
+        1283817
+      ],
+      "max_CR_ratio": {
+        "fraction": "885440/892051",
+        "decimal": "0.99258898874615913215724213077503416"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 110,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -130.46463777356462,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711811/301741175033823232",
+        "decimal": "0.95522388059701514741773925338951704"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 135,
+      "H1": 143,
+      "CT": [
+        45635,
+        53159,
+        45635,
+        54132
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        605321,
+        859126,
+        892051,
+        1293403
+      ],
+      "max_CR_ratio": {
+        "fraction": "1",
+        "decimal": "1"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 164,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -128.07681559705082,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423623/607985949695016960",
+        "decimal": "0.94814814814814837019275307317945623"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 135,
+      "H1": 143,
+      "CT": [
+        45635,
+        53159,
+        45635,
+        54132
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        605321,
+        859126,
+        892051,
+        1293403
+      ],
+      "max_CR_ratio": {
+        "fraction": "1",
+        "decimal": "1"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 163,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -128.08563944743784,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423623/607985949695016960",
+        "decimal": "0.94814814814814837019275307317945623"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 135,
+      "H1": 143,
+      "CT": [
+        45635,
+        53159,
+        45635,
+        54132
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        605321,
+        859126,
+        892051,
+        1293403
+      ],
+      "max_CR_ratio": {
+        "fraction": "1",
+        "decimal": "1"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 111,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2742,
+      "wire_bits_delta_vs2758": -128.63995173531882,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423623/607985949695016960",
+        "decimal": "0.94814814814814837019275307317945623"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 136,
+      "H1": 146,
+      "CT": [
+        45973,
+        53553,
+        45973,
+        54533
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        609806,
+        865491,
+        898661,
+        1302987
+      ],
+      "max_CR_ratio": {
+        "fraction": "1302987/1293403",
+        "decimal": "1.0074099101362838960478675246616870"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 165,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -126.26000238400354,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927953/76561193665298432",
+        "decimal": "0.94117647058823551616225198385483750"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 136,
+      "H1": 146,
+      "CT": [
+        45973,
+        53553,
+        45973,
+        54533
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        609806,
+        865491,
+        898661,
+        1302987
+      ],
+      "max_CR_ratio": {
+        "fraction": "1302987/1293403",
+        "decimal": "1.0074099101362838960478675246616870"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 164,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -126.26877259363128,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927953/76561193665298432",
+        "decimal": "0.94117647058823551616225198385483750"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 136,
+      "H1": 146,
+      "CT": [
+        45973,
+        53553,
+        45973,
+        54533
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        609806,
+        865491,
+        898661,
+        1302987
+      ],
+      "max_CR_ratio": {
+        "fraction": "1302987/1293403",
+        "decimal": "1.0074099101362838960478675246616870"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 112,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -126.81896967619176,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927953/76561193665298432",
+        "decimal": "0.94117647058823551616225198385483750"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 137,
+      "H1": 148,
+      "CT": [
+        46311,
+        53947,
+        46311,
+        54934
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        614287,
+        871852,
+        905265,
+        1312563
+      ],
+      "max_CR_ratio": {
+        "fraction": "1312563/1293403",
+        "decimal": "1.0148136350387311611307535238436899"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 166,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -124.46659299455223,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423625/616993148949757952",
+        "decimal": "0.93430656934306591547526185933787743"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 137,
+      "H1": 148,
+      "CT": [
+        46311,
+        53947,
+        46311,
+        54934
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        614287,
+        871852,
+        905265,
+        1312563
+      ],
+      "max_CR_ratio": {
+        "fraction": "1312563/1293403",
+        "decimal": "1.0148136350387311611307535238436899"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 166,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -124.46659299455223,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423625/616993148949757952",
+        "decimal": "0.93430656934306591547526185933787743"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 137,
+      "H1": 148,
+      "CT": [
+        46311,
+        53947,
+        46311,
+        54934
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        614287,
+        871852,
+        905265,
+        1312563
+      ],
+      "max_CR_ratio": {
+        "fraction": "1312563/1293403",
+        "decimal": "1.0148136350387311611307535238436899"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 112,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -125.03427750384155,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423625/616993148949757952",
+        "decimal": "0.93430656934306591547526185933787743"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 138,
+      "H1": 150,
+      "CT": [
+        46649,
+        54341,
+        46649,
+        55335
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        618769,
+        878213,
+        911870,
+        1322139
+      ],
+      "max_CR_ratio": {
+        "fraction": "1322139/1293403",
+        "decimal": "1.0222173599411784262136395230256927"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 168,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -122.67772325070719,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711813/310748374288564224",
+        "decimal": "0.92753623188405819305909767865449649"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 138,
+      "H1": 150,
+      "CT": [
+        46649,
+        54341,
+        46649,
+        55335
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        618769,
+        878213,
+        911870,
+        1322139
+      ],
+      "max_CR_ratio": {
+        "fraction": "1322139/1293403",
+        "decimal": "1.0222173599411784262136395230256927"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 167,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -122.6863363810119,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711813/310748374288564224",
+        "decimal": "0.92753623188405819305909767865449649"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 138,
+      "H1": 150,
+      "CT": [
+        46649,
+        54341,
+        46649,
+        55335
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        618769,
+        878213,
+        911870,
+        1322139
+      ],
+      "max_CR_ratio": {
+        "fraction": "1322139/1293403",
+        "decimal": "1.0222173599411784262136395230256927"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 113,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -123.24986171107076,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711813/310748374288564224",
+        "decimal": "0.92753623188405819305909767865449649"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 139,
+      "H1": 153,
+      "CT": [
+        46987,
+        54734,
+        46987,
+        55736
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        623255,
+        884580,
+        918481,
+        1331724
+      ],
+      "max_CR_ratio": {
+        "fraction": "918481/892051",
+        "decimal": "1.0296283508454113049590214012427541"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 169,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -120.90101722213548,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423627/626000348204498944",
+        "decimal": "0.92086330935251820765611571639821456"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 139,
+      "H1": 153,
+      "CT": [
+        46987,
+        54734,
+        46987,
+        55736
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        623255,
+        884580,
+        918481,
+        1331724
+      ],
+      "max_CR_ratio": {
+        "fraction": "918481/892051",
+        "decimal": "1.0296283508454113049590214012427541"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 168,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -120.90957923563892,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423627/626000348204498944",
+        "decimal": "0.92086330935251820765611571639821456"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 139,
+      "H1": 153,
+      "CT": [
+        46987,
+        54734,
+        46987,
+        55736
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        623255,
+        884580,
+        918481,
+        1331724
+      ],
+      "max_CR_ratio": {
+        "fraction": "918481/892051",
+        "decimal": "1.0296283508454113049590214012427541"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 114,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2743,
+      "wire_bits_delta_vs2758": -121.46900664425293,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423627/626000348204498944",
+        "decimal": "0.92086330935251820765611571639821456"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 140,
+      "H1": 155,
+      "CT": [
+        47325,
+        55128,
+        47325,
+        56137
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        627738,
+        890943,
+        925088,
+        1341303
+      ],
+      "max_CR_ratio": {
+        "fraction": "925088/892051",
+        "decimal": "1.0370348780506944109697763917085458"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 170,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -119.14666447471473,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855907/157625986957967360",
+        "decimal": "0.91428571428571450775889063931702237"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 140,
+      "H1": 155,
+      "CT": [
+        47325,
+        55128,
+        47325,
+        56137
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        627738,
+        890943,
+        925088,
+        1341303
+      ],
+      "max_CR_ratio": {
+        "fraction": "925088/892051",
+        "decimal": "1.0370348780506944109697763917085458"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 169,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -119.15517597457024,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855907/157625986957967360",
+        "decimal": "0.91428571428571450775889063931702237"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 140,
+      "H1": 155,
+      "CT": [
+        47325,
+        55128,
+        47325,
+        56137
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        627738,
+        890943,
+        925088,
+        1341303
+      ],
+      "max_CR_ratio": {
+        "fraction": "925088/892051",
+        "decimal": "1.0370348780506944109697763917085458"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 115,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -119.71056535990805,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855907/157625986957967360",
+        "decimal": "0.91428571428571450775889063931702237"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 141,
+      "H1": 157,
+      "CT": [
+        47663,
+        55522,
+        47663,
+        56538
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        632223,
+        897307,
+        931696,
+        1350885
+      ],
+      "max_CR_ratio": {
+        "fraction": "632223/605321",
+        "decimal": "1.0444425354481341304861387594350766"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 171,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -117.40489453156002,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423629/635007547459239936",
+        "decimal": "0.90780141843971653410134251368379035"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 141,
+      "H1": 157,
+      "CT": [
+        47663,
+        55522,
+        47663,
+        56538
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        632223,
+        897307,
+        931696,
+        1350885
+      ],
+      "max_CR_ratio": {
+        "fraction": "632223/605321",
+        "decimal": "1.0444425354481341304861387594350766"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 170,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -117.41335611030821,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423629/635007547459239936",
+        "decimal": "0.90780141843971653410134251368379035"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 141,
+      "H1": 157,
+      "CT": [
+        47663,
+        55522,
+        47663,
+        56538
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        632223,
+        897307,
+        931696,
+        1350885
+      ],
+      "max_CR_ratio": {
+        "fraction": "632223/605321",
+        "decimal": "1.0444425354481341304861387594350766"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 116,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -117.96476605131834,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423629/635007547459239936",
+        "decimal": "0.90780141843971653410134251368379035"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 142,
+      "H1": 160,
+      "CT": [
+        48001,
+        55916,
+        48001,
+        56939
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        636707,
+        903672,
+        938305,
+        1360467
+      ],
+      "max_CR_ratio": {
+        "fraction": "938305/892051",
+        "decimal": "1.0518512954976789443652885317095099"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 173,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -115.65811836613007,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711815/319755573543305216",
+        "decimal": "0.90140845070422557415728098136933625"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 142,
+      "H1": 160,
+      "CT": [
+        48001,
+        55916,
+        48001,
+        56939
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        636707,
+        903672,
+        938305,
+        1360467
+      ],
+      "max_CR_ratio": {
+        "fraction": "938305/892051",
+        "decimal": "1.0518512954976789443652885317095099"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 172,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -115.6664818390647,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711815/319755573543305216",
+        "decimal": "0.90140845070422557415728098136933625"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 142,
+      "H1": 160,
+      "CT": [
+        48001,
+        55916,
+        48001,
+        56939
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        636707,
+        903672,
+        938305,
+        1360467
+      ],
+      "max_CR_ratio": {
+        "fraction": "938305/892051",
+        "decimal": "1.0518512954976789443652885317095099"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 117,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -116.2223818741834,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711815/319755573543305216",
+        "decimal": "0.90140845070422557415728098136933625"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 143,
+      "H1": 162,
+      "CT": [
+        48340,
+        56309,
+        48340,
+        57340
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        641190,
+        910034,
+        944911,
+        1370045
+      ],
+      "max_CR_ratio": {
+        "fraction": "944911/892051",
+        "decimal": "1.0592567016908226099180428024855081"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 174,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -113.94113690521168,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423631/644014746713980928",
+        "decimal": "0.89510489510489532693970982013620319"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 143,
+      "H1": 162,
+      "CT": [
+        48340,
+        56309,
+        48340,
+        57340
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        641190,
+        910034,
+        944911,
+        1370045
+      ],
+      "max_CR_ratio": {
+        "fraction": "944911/892051",
+        "decimal": "1.0592567016908226099180428024855081"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 173,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -113.94945217342368,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423631/644014746713980928",
+        "decimal": "0.89510489510489532693970982013620319"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 143,
+      "H1": 162,
+      "CT": [
+        48340,
+        56309,
+        48340,
+        57340
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        641190,
+        910034,
+        944911,
+        1370045
+      ],
+      "max_CR_ratio": {
+        "fraction": "944911/892051",
+        "decimal": "1.0592567016908226099180428024855081"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 117,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -114.513715681477,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423631/644014746713980928",
+        "decimal": "0.89510489510489532693970982013620319"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 144,
+      "H1": 165,
+      "CT": [
+        48678,
+        56703,
+        48678,
+        57741
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        645675,
+        916400,
+        951521,
+        1379629
+      ],
+      "max_CR_ratio": {
+        "fraction": "951521/892051",
+        "decimal": "1.0666665919325240373027999520206804"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 175,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -112.22743507899176,
+      "hash_charge_scaled": {
+        "fraction": "36028797018963977/40532396646334464",
+        "decimal": "0.88888888888888911093349381392019697"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 144,
+      "H1": 165,
+      "CT": [
+        48678,
+        56703,
+        48678,
+        57741
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        645675,
+        916400,
+        951521,
+        1379629
+      ],
+      "max_CR_ratio": {
+        "fraction": "951521/892051",
+        "decimal": "1.0666665919325240373027999520206804"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 174,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -112.23570269497536,
+      "hash_charge_scaled": {
+        "fraction": "36028797018963977/40532396646334464",
+        "decimal": "0.88888888888888911093349381392019697"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 144,
+      "H1": 165,
+      "CT": [
+        48678,
+        56703,
+        48678,
+        57741
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        645675,
+        916400,
+        951521,
+        1379629
+      ],
+      "max_CR_ratio": {
+        "fraction": "951521/892051",
+        "decimal": "1.0666665919325240373027999520206804"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 118,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2744,
+      "wire_bits_delta_vs2758": -112.79600314146224,
+      "hash_charge_scaled": {
+        "fraction": "36028797018963977/40532396646334464",
+        "decimal": "0.88888888888888911093349381392019697"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 145,
+      "H1": 168,
+      "CT": [
+        49016,
+        57097,
+        49016,
+        58142
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        650162,
+        922768,
+        958133,
+        1389216
+      ],
+      "max_CR_ratio": {
+        "fraction": "958133/892051",
+        "decimal": "1.0740787241985043456035585409354398"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 176,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -110.52587657202595,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423633/653021945968721920",
+        "decimal": "0.88275862068965539445839802847958395"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 145,
+      "H1": 168,
+      "CT": [
+        49016,
+        57097,
+        49016,
+        58142
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        650162,
+        922768,
+        958133,
+        1389216
+      ],
+      "max_CR_ratio": {
+        "fraction": "958133/892051",
+        "decimal": "1.0740787241985043456035585409354398"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 175,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -110.53409707883091,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423633/653021945968721920",
+        "decimal": "0.88275862068965539445839802847958395"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 145,
+      "H1": 168,
+      "CT": [
+        49016,
+        57097,
+        49016,
+        58142
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        650162,
+        922768,
+        958133,
+        1389216
+      ],
+      "max_CR_ratio": {
+        "fraction": "958133/892051",
+        "decimal": "1.0740787241985043456035585409354398"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 119,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -111.0904904273553,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423633/653021945968721920",
+        "decimal": "0.88275862068965539445839802847958395"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 146,
+      "H1": 170,
+      "CT": [
+        49354,
+        57491,
+        49354,
+        58543
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        654643,
+        929128,
+        964736,
+        1398791
+      ],
+      "max_CR_ratio": {
+        "fraction": "1398791/1293403",
+        "decimal": "1.0814811779468580171841259066199785"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 177,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -108.84474582675249,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711817/328762772798046208",
+        "decimal": "0.87671232876712350971583780174363685"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 146,
+      "H1": 170,
+      "CT": [
+        49354,
+        57491,
+        49354,
+        58543
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        654643,
+        929128,
+        964736,
+        1398791
+      ],
+      "max_CR_ratio": {
+        "fraction": "1398791/1293403",
+        "decimal": "1.0814811779468580171841259066199785"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 176,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -108.85291975819818,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711817/328762772798046208",
+        "decimal": "0.87671232876712350971583780174363685"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 146,
+      "H1": 170,
+      "CT": [
+        49354,
+        57491,
+        49354,
+        58543
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        654643,
+        929128,
+        964736,
+        1398791
+      ],
+      "max_CR_ratio": {
+        "fraction": "1398791/1293403",
+        "decimal": "1.0814811779468580171841259066199785"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 120,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -109.40546078122696,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711817/328762772798046208",
+        "decimal": "0.87671232876712350971583780174363685"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 147,
+      "H1": 173,
+      "CT": [
+        49692,
+        57885,
+        49692,
+        58944
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        659128,
+        935494,
+        971347,
+        1408375
+      ],
+      "max_CR_ratio": {
+        "fraction": "971347/892051",
+        "decimal": "1.0888917786090705576250685218670233"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 179,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -107.15871805336222,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423635/662029145223462912",
+        "decimal": "0.87074829931972811320106751006532169"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 147,
+      "H1": 173,
+      "CT": [
+        49692,
+        57885,
+        49692,
+        58944
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        659128,
+        935494,
+        971347,
+        1408375
+      ],
+      "max_CR_ratio": {
+        "fraction": "971347/892051",
+        "decimal": "1.0888917786090705576250685218670233"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 178,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -107.16680039966009,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423635/662029145223462912",
+        "decimal": "0.87074829931972811320106751006532169"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 147,
+      "H1": 173,
+      "CT": [
+        49692,
+        57885,
+        49692,
+        58944
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        659128,
+        935494,
+        971347,
+        1408375
+      ],
+      "max_CR_ratio": {
+        "fraction": "971347/892051",
+        "decimal": "1.0888917786090705576250685218670233"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 121,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -107.72367059335188,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423635/662029145223462912",
+        "decimal": "0.87074829931972811320106751006532169"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 148,
+      "H1": 176,
+      "CT": [
+        50030,
+        58278,
+        50030,
+        59345
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        663611,
+        941857,
+        977953,
+        1417954
+      ],
+      "max_CR_ratio": {
+        "fraction": "977953/892051",
+        "decimal": "1.0962971848022142231778227926430215"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 180,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -105.49244687093447,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855909/166633186212708352",
+        "decimal": "0.86486486486486508690946978989617295"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 148,
+      "H1": 176,
+      "CT": [
+        50030,
+        58278,
+        50030,
+        59345
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        663611,
+        941857,
+        977953,
+        1417954
+      ],
+      "max_CR_ratio": {
+        "fraction": "977953/892051",
+        "decimal": "1.0962971848022142231778227926430215"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 179,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -105.5004841899999,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855909/166633186212708352",
+        "decimal": "0.86486486486486508690946978989617295"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 148,
+      "H1": 176,
+      "CT": [
+        50030,
+        58278,
+        50030,
+        59345
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        663611,
+        941857,
+        977953,
+        1417954
+      ],
+      "max_CR_ratio": {
+        "fraction": "977953/892051",
+        "decimal": "1.0962971848022142231778227926430215"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 121,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -106.06543672998956,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855909/166633186212708352",
+        "decimal": "0.86486486486486508690946978989617295"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 149,
+      "H1": 179,
+      "CT": [
+        50368,
+        58672,
+        50368,
+        59746
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        668096,
+        948222,
+        984563,
+        1427537
+      ],
+      "max_CR_ratio": {
+        "fraction": "984563/892051",
+        "decimal": "1.1037070750439156505625799421781938"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 181,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -103.83763906440763,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423637/671036344478203904",
+        "decimal": "0.85906040268456398043386666999775104"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 149,
+      "H1": 179,
+      "CT": [
+        50368,
+        58672,
+        50368,
+        59746
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        668096,
+        948222,
+        984563,
+        1427537
+      ],
+      "max_CR_ratio": {
+        "fraction": "984563/892051",
+        "decimal": "1.1037070750439156505625799421781938"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 180,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -103.84563185516114,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423637/671036344478203904",
+        "decimal": "0.85906040268456398043386666999775104"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 149,
+      "H1": 179,
+      "CT": [
+        50368,
+        58672,
+        50368,
+        59746
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        668096,
+        948222,
+        984563,
+        1427537
+      ],
+      "max_CR_ratio": {
+        "fraction": "984563/892051",
+        "decimal": "1.1037070750439156505625799421781938"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 122,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2745,
+      "wire_bits_delta_vs2758": -104.40674761392793,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423637/671036344478203904",
+        "decimal": "0.85906040268456398043386666999775104"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 150,
+      "H1": 182,
+      "CT": [
+        50706,
+        59066,
+        50706,
+        60147
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        672576,
+        954581,
+        991165,
+        1437110
+      ],
+      "max_CR_ratio": {
+        "fraction": "991165/892051",
+        "decimal": "1.1111079971885015542833313341950180"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 182,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -102.19413305272657,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711819/337769972052787200",
+        "decimal": "0.85333333333333355537793825836464142"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 150,
+      "H1": 182,
+      "CT": [
+        50706,
+        59066,
+        50706,
+        60147
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        672576,
+        954581,
+        991165,
+        1437110
+      ],
+      "max_CR_ratio": {
+        "fraction": "991165/892051",
+        "decimal": "1.1111079971885015542833313341950180"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 181,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -102.20208180584206,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711819/337769972052787200",
+        "decimal": "0.85333333333333355537793825836464142"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 150,
+      "H1": 182,
+      "CT": [
+        50706,
+        59066,
+        50706,
+        60147
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        672576,
+        954581,
+        991165,
+        1437110
+      ],
+      "max_CR_ratio": {
+        "fraction": "991165/892051",
+        "decimal": "1.1111079971885015542833313341950180"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 123,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -102.75941318758602,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711819/337769972052787200",
+        "decimal": "0.85333333333333355537793825836464142"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 151,
+      "H1": 185,
+      "CT": [
+        51044,
+        59460,
+        51044,
+        60548
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        677062,
+        960947,
+        997775,
+        1446694
+      ],
+      "max_CR_ratio": {
+        "fraction": "997775/892051",
+        "decimal": "1.1185178874302029816680884837301903"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 183,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -100.56177087984753,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423639/680043543732944896",
+        "decimal": "0.84768211920529823528963803761408954"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 151,
+      "H1": 185,
+      "CT": [
+        51044,
+        59460,
+        51044,
+        60548
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        677062,
+        960947,
+        997775,
+        1446694
+      ],
+      "max_CR_ratio": {
+        "fraction": "997775/892051",
+        "decimal": "1.1185178874302029816680884837301903"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 182,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -100.56967607793288,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423639/680043543732944896",
+        "decimal": "0.84768211920529823528963803761408954"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 151,
+      "H1": 185,
+      "CT": [
+        51044,
+        59460,
+        51044,
+        60548
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        677062,
+        960947,
+        997775,
+        1446694
+      ],
+      "max_CR_ratio": {
+        "fraction": "997775/892051",
+        "decimal": "1.1185178874302029816680884837301903"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 124,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -101.1232744077447,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423639/680043543732944896",
+        "decimal": "0.84768211920529823528963803761408954"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 152,
+      "H1": 188,
+      "CT": [
+        51382,
+        59853,
+        51382,
+        60949
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        681546,
+        967311,
+        1004383,
+        1456276
+      ],
+      "max_CR_ratio": {
+        "fraction": "1456276/1293403",
+        "decimal": "1.1259259488341993949294999315758507"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 185,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -98.93257858866333,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927955/85568392920039424",
+        "decimal": "0.84210526315789495888671018818920282"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 152,
+      "H1": 188,
+      "CT": [
+        51382,
+        59853,
+        51382,
+        60949
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        681546,
+        967311,
+        1004383,
+        1456276
+      ],
+      "max_CR_ratio": {
+        "fraction": "1456276/1293403",
+        "decimal": "1.1259259488341993949294999315758507"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 184,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -98.94039809312264,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927955/85568392920039424",
+        "decimal": "0.84210526315789495888671018818920282"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 152,
+      "H1": 188,
+      "CT": [
+        51382,
+        59853,
+        51382,
+        60949
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        681546,
+        967311,
+        1004383,
+        1456276
+      ],
+      "max_CR_ratio": {
+        "fraction": "1456276/1293403",
+        "decimal": "1.1259259488341993949294999315758507"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 125,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -99.49817576451755,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927955/85568392920039424",
+        "decimal": "0.84210526315789495888671018818920282"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 153,
+      "H1": 191,
+      "CT": [
+        51720,
+        60247,
+        51720,
+        61350
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        686027,
+        973672,
+        1010987,
+        1465851
+      ],
+      "max_CR_ratio": {
+        "fraction": "1465851/1293403",
+        "decimal": "1.1333289005824170811417632400728930"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 186,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -97.32208627711944,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423641/689050742987685888",
+        "decimal": "0.83660130718954270570473564398555645"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 153,
+      "H1": 191,
+      "CT": [
+        51720,
+        60247,
+        51720,
+        61350
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        686027,
+        973672,
+        1010987,
+        1465851
+      ],
+      "max_CR_ratio": {
+        "fraction": "1465851/1293403",
+        "decimal": "1.1333289005824170811417632400728930"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 185,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -97.32986362771116,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423641/689050742987685888",
+        "decimal": "0.83660130718954270570473564398555645"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 153,
+      "H1": 191,
+      "CT": [
+        51720,
+        60247,
+        51720,
+        61350
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        686027,
+        973672,
+        1010987,
+        1465851
+      ],
+      "max_CR_ratio": {
+        "fraction": "1465851/1293403",
+        "decimal": "1.1333289005824170811417632400728930"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 126,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -97.88396516472756,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423641/689050742987685888",
+        "decimal": "0.83660130718954270570473564398555645"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 154,
+      "H1": 194,
+      "CT": [
+        52058,
+        60641,
+        52058,
+        61751
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        690517,
+        980044,
+        1017604,
+        1475445
+      ],
+      "max_CR_ratio": {
+        "fraction": "1475445/1293403",
+        "decimal": "1.1407465422609967658958576715841853"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 187,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -95.72228404781278,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711821/346777171307528192",
+        "decimal": "0.83116883116883139087577375620013925"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 154,
+      "H1": 194,
+      "CT": [
+        52058,
+        60641,
+        52058,
+        61751
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        690517,
+        980044,
+        1017604,
+        1475445
+      ],
+      "max_CR_ratio": {
+        "fraction": "1475445/1293403",
+        "decimal": "1.1407465422609967658958576715841853"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 186,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -95.73001969659238,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711821/346777171307528192",
+        "decimal": "0.83116883116883139087577375620013925"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 154,
+      "H1": 194,
+      "CT": [
+        52058,
+        60641,
+        52058,
+        61751
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        690517,
+        980044,
+        1017604,
+        1475445
+      ],
+      "max_CR_ratio": {
+        "fraction": "1475445/1293403",
+        "decimal": "1.1407465422609967658958576715841853"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 126,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2746,
+      "wire_bits_delta_vs2758": -96.2918985842005,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711821/346777171307528192",
+        "decimal": "0.83116883116883139087577375620013925"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 155,
+      "H1": 197,
+      "CT": [
+        52396,
+        61035,
+        52396,
+        62152
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        694996,
+        986400,
+        1024204,
+        1485014
+      ],
+      "max_CR_ratio": {
+        "fraction": "1024204/892051",
+        "decimal": "1.1481451172634748461691091652831509"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 188,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -94.13302729400438,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423643/698057942242426880",
+        "decimal": "0.82580645161290344785105653793453389"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 155,
+      "H1": 197,
+      "CT": [
+        52396,
+        61035,
+        52396,
+        62152
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        694996,
+        986400,
+        1024204,
+        1485014
+      ],
+      "max_CR_ratio": {
+        "fraction": "1024204/892051",
+        "decimal": "1.1481451172634748461691091652831509"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 187,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -94.14072168579438,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423643/698057942242426880",
+        "decimal": "0.82580645161290344785105653793453389"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 155,
+      "H1": 197,
+      "CT": [
+        52396,
+        61035,
+        52396,
+        62152
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        694996,
+        986400,
+        1024204,
+        1485014
+      ],
+      "max_CR_ratio": {
+        "fraction": "1024204/892051",
+        "decimal": "1.1481451172634748461691091652831509"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 127,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -94.69893145890985,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423643/698057942242426880",
+        "decimal": "0.82580645161290344785105653793453389"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 156,
+      "H1": 200,
+      "CT": [
+        52734,
+        61429,
+        52734,
+        62553
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        699481,
+        992766,
+        1030813,
+        1494597
+      ],
+      "max_CR_ratio": {
+        "fraction": "1494597/1293403",
+        "decimal": "1.1555539920658912960616296699481909"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 189,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -92.5541744819448,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855911/175640385467449344",
+        "decimal": "0.82051282051282073486511774554412860"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 156,
+      "H1": 200,
+      "CT": [
+        52734,
+        61429,
+        52734,
+        62553
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        699481,
+        992766,
+        1030813,
+        1494597
+      ],
+      "max_CR_ratio": {
+        "fraction": "1494597/1293403",
+        "decimal": "1.1555539920658912960616296699481909"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 188,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -92.56182805448823,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855911/175640385467449344",
+        "decimal": "0.82051282051282073486511774554412860"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 156,
+      "H1": 200,
+      "CT": [
+        52734,
+        61429,
+        52734,
+        62553
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        699481,
+        992766,
+        1030813,
+        1494597
+      ],
+      "max_CR_ratio": {
+        "fraction": "1494597/1293403",
+        "decimal": "1.1555539920658912960616296699481909"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 128,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -93.11641690616587,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855911/175640385467449344",
+        "decimal": "0.82051282051282073486511774554412860"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 157,
+      "H1": 203,
+      "CT": [
+        53072,
+        61822,
+        53072,
+        62954
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        703964,
+        999130,
+        1037421,
+        1504177
+      ],
+      "max_CR_ratio": {
+        "fraction": "1037421/892051",
+        "decimal": "1.1629615347104593795646213052841149"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 191,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -90.97801383581343,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423645/707065141497167872",
+        "decimal": "0.81528662420382187809556033904404694"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 157,
+      "H1": 203,
+      "CT": [
+        53072,
+        61822,
+        53072,
+        62954
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        703964,
+        999130,
+        1037421,
+        1504177
+      ],
+      "max_CR_ratio": {
+        "fraction": "1037421/892051",
+        "decimal": "1.1629615347104593795646213052841149"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 190,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -90.98558705551822,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423645/707065141497167872",
+        "decimal": "0.81528662420382187809556033904404694"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 157,
+      "H1": 203,
+      "CT": [
+        53072,
+        61822,
+        53072,
+        62954
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        703964,
+        999130,
+        1037421,
+        1504177
+      ],
+      "max_CR_ratio": {
+        "fraction": "1037421/892051",
+        "decimal": "1.1629615347104593795646213052841149"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 129,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -91.54421540842593,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423645/707065141497167872",
+        "decimal": "0.81528662420382187809556033904404694"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 158,
+      "H1": 207,
+      "CT": [
+        53410,
+        62216,
+        53410,
+        63355
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        708453,
+        1005500,
+        1044035,
+        1513768
+      ],
+      "max_CR_ratio": {
+        "fraction": "1513768/1293403",
+        "decimal": "1.1703761318011478247692327913264466"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 192,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -89.4126092421394,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711823/355784370562269184",
+        "decimal": "0.81012658227848123470283277313257391"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 158,
+      "H1": 207,
+      "CT": [
+        53410,
+        62216,
+        53410,
+        63355
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        708453,
+        1005500,
+        1044035,
+        1513768
+      ],
+      "max_CR_ratio": {
+        "fraction": "1513768/1293403",
+        "decimal": "1.1703761318011478247692327913264466"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 191,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -89.4201429148248,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711823/355784370562269184",
+        "decimal": "0.81012658227848123470283277313257391"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 158,
+      "H1": 207,
+      "CT": [
+        53410,
+        62216,
+        53410,
+        63355
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        708453,
+        1005500,
+        1044035,
+        1513768
+      ],
+      "max_CR_ratio": {
+        "fraction": "1513768/1293403",
+        "decimal": "1.1703761318011478247692327913264466"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 130,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -89.97520392983209,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711823/355784370562269184",
+        "decimal": "0.81012658227848123470283277313257391"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 159,
+      "H1": 210,
+      "CT": [
+        53748,
+        62610,
+        53748,
+        63756
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        712931,
+        1011856,
+        1050635,
+        1523337
+      ],
+      "max_CR_ratio": {
+        "fraction": "1050635/892051",
+        "decimal": "1.1777745891210255915861312862156984"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 193,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -87.86428755851452,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423647/716072340751908864",
+        "decimal": "0.80503144654088072518925901308162255"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 159,
+      "H1": 210,
+      "CT": [
+        53748,
+        62610,
+        53748,
+        63756
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        712931,
+        1011856,
+        1050635,
+        1523337
+      ],
+      "max_CR_ratio": {
+        "fraction": "1050635/892051",
+        "decimal": "1.1777745891210255915861312862156984"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 192,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -87.87178209506143,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423647/716072340751908864",
+        "decimal": "0.80503144654088072518925901308162255"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 159,
+      "H1": 210,
+      "CT": [
+        53748,
+        62610,
+        53748,
+        63756
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        712931,
+        1011856,
+        1050635,
+        1523337
+      ],
+      "max_CR_ratio": {
+        "fraction": "1050635/892051",
+        "decimal": "1.1777745891210255915861312862156984"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 130,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2747,
+      "wire_bits_delta_vs2758": -88.43437678275414,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423647/716072340751908864",
+        "decimal": "0.80503144654088072518925901308162255"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 160,
+      "H1": 214,
+      "CT": [
+        54086,
+        63004,
+        54086,
+        64157
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        717419,
+        1018225,
+        1057248,
+        1532925
+      ],
+      "max_CR_ratio": {
+        "fraction": "1057248/892051",
+        "decimal": "1.1851878423991453403448905948202513"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 194,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -86.31907197115828,
+      "hash_charge_scaled": {
+        "fraction": "18014398509481989/22517998136852480",
+        "decimal": "0.80000000000000022204460492503130808"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 160,
+      "H1": 214,
+      "CT": [
+        54086,
+        63004,
+        54086,
+        64157
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        717419,
+        1018225,
+        1057248,
+        1532925
+      ],
+      "max_CR_ratio": {
+        "fraction": "1057248/892051",
+        "decimal": "1.1851878423991453403448905948202513"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 193,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -86.32652777607733,
+      "hash_charge_scaled": {
+        "fraction": "18014398509481989/22517998136852480",
+        "decimal": "0.80000000000000022204460492503130808"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 160,
+      "H1": 214,
+      "CT": [
+        54086,
+        63004,
+        54086,
+        64157
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        717419,
+        1018225,
+        1057248,
+        1532925
+      ],
+      "max_CR_ratio": {
+        "fraction": "1057248/892051",
+        "decimal": "1.1851878423991453403448905948202513"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 131,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -86.88556181180796,
+      "hash_charge_scaled": {
+        "fraction": "18014398509481989/22517998136852480",
+        "decimal": "0.80000000000000022204460492503130808"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 161,
+      "H1": 217,
+      "CT": [
+        54424,
+        63397,
+        54424,
+        64557
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        721901,
+        1024586,
+        1063853,
+        1542502
+      ],
+      "max_CR_ratio": {
+        "fraction": "1063853/892051",
+        "decimal": "1.1925921275801495654396441459064560"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 196,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -84.78306392423534,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423649/725079540006649856",
+        "decimal": "0.79503105590062134005702728527975529"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 161,
+      "H1": 217,
+      "CT": [
+        54424,
+        63397,
+        54424,
+        64557
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        721901,
+        1024586,
+        1063853,
+        1542502
+      ],
+      "max_CR_ratio": {
+        "fraction": "1063853/892051",
+        "decimal": "1.1925921275801495654396441459064560"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 194,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -84.79786092616342,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423649/725079540006649856",
+        "decimal": "0.79503105590062134005702728527975529"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 161,
+      "H1": 217,
+      "CT": [
+        54424,
+        63397,
+        54424,
+        64557
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        721901,
+        1024586,
+        1063853,
+        1542502
+      ],
+      "max_CR_ratio": {
+        "fraction": "1063853/892051",
+        "decimal": "1.1925921275801495654396441459064560"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 132,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -85.35337964899209,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423649/725079540006649856",
+        "decimal": "0.79503105590062134005702728527975529"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 162,
+      "H1": 221,
+      "CT": [
+        54762,
+        63791,
+        54762,
+        64958
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        726383,
+        1030947,
+        1070458,
+        1552079
+      ],
+      "max_CR_ratio": {
+        "fraction": "1552079/1293403",
+        "decimal": "1.1999964434905439371951356228491816"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 197,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -83.25753878535592,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711825/364791569817010176",
+        "decimal": "0.79012345679012367883472838182143154"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 162,
+      "H1": 221,
+      "CT": [
+        54762,
+        63791,
+        54762,
+        64958
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        726383,
+        1030947,
+        1070458,
+        1552079
+      ],
+      "max_CR_ratio": {
+        "fraction": "1552079/1293403",
+        "decimal": "1.1999964434905439371951356228491816"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 196,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -83.2648807606971,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711825/364791569817010176",
+        "decimal": "0.79012345679012367883472838182143154"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 162,
+      "H1": 221,
+      "CT": [
+        54762,
+        63791,
+        54762,
+        64958
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        726383,
+        1030947,
+        1070458,
+        1552079
+      ],
+      "max_CR_ratio": {
+        "fraction": "1552079/1293403",
+        "decimal": "1.1999964434905439371951356228491816"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 133,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -83.82430816931111,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711825/364791569817010176",
+        "decimal": "0.79012345679012367883472838182143154"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 163,
+      "H1": 225,
+      "CT": [
+        55100,
+        64185,
+        55100,
+        65359
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        730871,
+        1037318,
+        1077073,
+        1561669
+      ],
+      "max_CR_ratio": {
+        "fraction": "1077073/892051",
+        "decimal": "1.2074119080635524202091584449768007"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 198,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -81.74170407804947,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423651/734086739261390848",
+        "decimal": "0.78527607361963212388509572257732035"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 163,
+      "H1": 225,
+      "CT": [
+        55100,
+        64185,
+        55100,
+        65359
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        730871,
+        1037318,
+        1077073,
+        1561669
+      ],
+      "max_CR_ratio": {
+        "fraction": "1077073/892051",
+        "decimal": "1.2074119080635524202091584449768007"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 197,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -81.7490088786727,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423651/734086739261390848",
+        "decimal": "0.78527607361963212388509572257732035"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 163,
+      "H1": 225,
+      "CT": [
+        55100,
+        64185,
+        55100,
+        65359
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        730871,
+        1037318,
+        1077073,
+        1561669
+      ],
+      "max_CR_ratio": {
+        "fraction": "1077073/892051",
+        "decimal": "1.2074119080635524202091584449768007"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 134,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -82.3049715076713,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423651/734086739261390848",
+        "decimal": "0.78527607361963212388509572257732035"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 164,
+      "H1": 229,
+      "CT": [
+        55438,
+        64579,
+        55438,
+        65760
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        735351,
+        1043676,
+        1083674,
+        1571241
+      ],
+      "max_CR_ratio": {
+        "fraction": "1083674/892051",
+        "decimal": "1.2148117091959988834719091173038313"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 199,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -80.2354304660755,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855913/184647584722190336",
+        "decimal": "0.78048780487804900253240980308008857"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 164,
+      "H1": 229,
+      "CT": [
+        55438,
+        64579,
+        55438,
+        65760
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        735351,
+        1043676,
+        1083674,
+        1571241
+      ],
+      "max_CR_ratio": {
+        "fraction": "1083674/892051",
+        "decimal": "1.2148117091959988834719091173038313"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 198,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -80.24269846653954,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855913/184647584722190336",
+        "decimal": "0.78048780487804900253240980308008857"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 164,
+      "H1": 229,
+      "CT": [
+        55438,
+        64579,
+        55438,
+        65760
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        735351,
+        1043676,
+        1083674,
+        1571241
+      ],
+      "max_CR_ratio": {
+        "fraction": "1083674/892051",
+        "decimal": "1.2148117091959988834719091173038313"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 135,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2748,
+      "wire_bits_delta_vs2758": -80.79523948956832,
+      "hash_charge_scaled": {
+        "fraction": "144115188075855913/184647584722190336",
+        "decimal": "0.78048780487804900253240980308008857"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 165,
+      "H1": 233,
+      "CT": [
+        55776,
+        64973,
+        55776,
+        66161
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        739835,
+        1050040,
+        1090282,
+        1580822
+      ],
+      "max_CR_ratio": {
+        "fraction": "1090282/892051",
+        "decimal": "1.2222193574134214299406648274594166"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 200,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -78.73859153245583,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423653/743093938516131840",
+        "decimal": "0.77575757575757597962036250078888384"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 165,
+      "H1": 233,
+      "CT": [
+        55776,
+        64973,
+        55776,
+        66161
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        739835,
+        1050040,
+        1090282,
+        1580822
+      ],
+      "max_CR_ratio": {
+        "fraction": "1090282/892051",
+        "decimal": "1.2222193574134214299406648274594166"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 199,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -78.7458231016869,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423653/743093938516131840",
+        "decimal": "0.77575757575757597962036250078888384"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 165,
+      "H1": 233,
+      "CT": [
+        55776,
+        64973,
+        55776,
+        66161
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        739835,
+        1050040,
+        1090282,
+        1580822
+      ],
+      "max_CR_ratio": {
+        "fraction": "1090282/892051",
+        "decimal": "1.2222193574134214299406648274594166"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 135,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -79.30563212517971,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423653/743093938516131840",
+        "decimal": "0.77575757575757597962036250078888384"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 166,
+      "H1": 237,
+      "CT": [
+        56114,
+        65366,
+        56114,
+        66562
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        744322,
+        1056408,
+        1096895,
+        1590410
+      ],
+      "max_CR_ratio": {
+        "fraction": "1096895/892051",
+        "decimal": "1.2296326106915411786994241360639694"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 202,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -77.24390387934957,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711827/373798769071751168",
+        "decimal": "0.77108433734939781240605070816383821"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 166,
+      "H1": 237,
+      "CT": [
+        56114,
+        65366,
+        56114,
+        66562
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        744322,
+        1056408,
+        1096895,
+        1590410
+      ],
+      "max_CR_ratio": {
+        "fraction": "1096895/892051",
+        "decimal": "1.2296326106915411786994241360639694"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 200,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -77.25825917232665,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711827/373798769071751168",
+        "decimal": "0.77108433734939781240605070816383821"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 166,
+      "H1": 237,
+      "CT": [
+        56114,
+        65366,
+        56114,
+        66562
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        744322,
+        1056408,
+        1096895,
+        1590410
+      ],
+      "max_CR_ratio": {
+        "fraction": "1096895/892051",
+        "decimal": "1.2296326106915411786994241360639694"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 136,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -77.81465252085103,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711827/373798769071751168",
+        "decimal": "0.77108433734939781240605070816383821"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 167,
+      "H1": 241,
+      "CT": [
+        56453,
+        65760,
+        56453,
+        66963
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        748804,
+        1062770,
+        1103501,
+        1599988
+      ],
+      "max_CR_ratio": {
+        "fraction": "1103501/892051",
+        "decimal": "1.2370380168846848442521784068399677"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 203,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -75.7656015493542,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423655/752101137770872832",
+        "decimal": "0.76646706586826369509849714060017036"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 167,
+      "H1": 241,
+      "CT": [
+        56453,
+        65760,
+        56453,
+        66963
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        748804,
+        1062770,
+        1103501,
+        1599988
+      ],
+      "max_CR_ratio": {
+        "fraction": "1103501/892051",
+        "decimal": "1.2370380168846848442521784068399677"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 202,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -75.77272598378758,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423655/752101137770872832",
+        "decimal": "0.76646706586826369509849714060017036"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 167,
+      "H1": 241,
+      "CT": [
+        56453,
+        65760,
+        56453,
+        66963
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        748804,
+        1062770,
+        1103501,
+        1599988
+      ],
+      "max_CR_ratio": {
+        "fraction": "1103501/892051",
+        "decimal": "1.2370380168846848442521784068399677"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 137,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -76.33290538357885,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423655/752101137770872832",
+        "decimal": "0.76646706586826369509849714060017036"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 168,
+      "H1": 245,
+      "CT": [
+        56791,
+        66154,
+        56791,
+        67364
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        753288,
+        1069134,
+        1110109,
+        1609569
+      ],
+      "max_CR_ratio": {
+        "fraction": "1110109/892051",
+        "decimal": "1.2444456651021073907209341169955529"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 204,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -74.29637076090903,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927957/94575592174780416",
+        "decimal": "0.76190476190476212680650968693606999"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 168,
+      "H1": 245,
+      "CT": [
+        56791,
+        66154,
+        56791,
+        67364
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        753288,
+        1069134,
+        1110109,
+        1609569
+      ],
+      "max_CR_ratio": {
+        "fraction": "1110109/892051",
+        "decimal": "1.2444456651021073907209341169955529"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 203,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -74.30346018569534,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927957/94575592174780416",
+        "decimal": "0.76190476190476212680650968693606999"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 168,
+      "H1": 245,
+      "CT": [
+        56791,
+        66154,
+        56791,
+        67364
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        753288,
+        1069134,
+        1110109,
+        1609569
+      ],
+      "max_CR_ratio": {
+        "fraction": "1110109/892051",
+        "decimal": "1.2444456651021073907209341169955529"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 138,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -74.86027164610236,
+      "hash_charge_scaled": {
+        "fraction": "72057594037927957/94575592174780416",
+        "decimal": "0.76190476190476212680650968693606999"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 169,
+      "H1": 249,
+      "CT": [
+        57129,
+        66548,
+        57129,
+        67765
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        757773,
+        1075499,
+        1116718,
+        1619151
+      ],
+      "max_CR_ratio": {
+        "fraction": "1116718/892051",
+        "decimal": "1.2518544343316693776476905468409317"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 205,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -72.83609575523775,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423657/761108337025613824",
+        "decimal": "0.75739644970414223387892445165852702"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 169,
+      "H1": 249,
+      "CT": [
+        57129,
+        66548,
+        57129,
+        67765
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        757773,
+        1075499,
+        1116718,
+        1619151
+      ],
+      "max_CR_ratio": {
+        "fraction": "1116718/892051",
+        "decimal": "1.2518544343316693776476905468409317"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 204,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -72.8431505127717,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423657/761108337025613824",
+        "decimal": "0.75739644970414223387892445165852702"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 169,
+      "H1": 249,
+      "CT": [
+        57129,
+        66548,
+        57129,
+        67765
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        757773,
+        1075499,
+        1116718,
+        1619151
+      ],
+      "max_CR_ratio": {
+        "fraction": "1116718/892051",
+        "decimal": "1.2518544343316693776476905468409317"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 139,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -73.39663478201969,
+      "hash_charge_scaled": {
+        "fraction": "576460752303423657/761108337025613824",
+        "decimal": "0.75739644970414223387892445165852702"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 170,
+      "H1": 254,
+      "CT": [
+        57467,
+        66941,
+        57467,
+        68166
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        762257,
+        1081864,
+        1123326,
+        1628733
+      ],
+      "max_CR_ratio": {
+        "fraction": "1123326/892051",
+        "decimal": "1.2592620825490919241164462569965170"
+      },
+      "K_MSG": 3998,
+      "T_MSG": 108206,
+      "THI": 206,
+      "acceptance_label": "old_acceptance",
+      "wire_bytes_if_one_complete_chain_field_removed": 2750,
+      "wire_bits_delta_vs2758": -71.37897209698448,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711829/382805968326492160",
+        "decimal": "0.75294117647058845733872257209013161"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 170,
+      "H1": 254,
+      "CT": [
+        57467,
+        66941,
+        57467,
+        68166
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        762257,
+        1081864,
+        1123326,
+        1628733
+      ],
+      "max_CR_ratio": {
+        "fraction": "1123326/892051",
+        "decimal": "1.2592620825490919241164462569965170"
+      },
+      "K_MSG": 3976,
+      "T_MSG": 108805,
+      "THI": 205,
+      "acceptance_label": "existing_moment_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2750,
+      "wire_bits_delta_vs2758": -71.38599252466226,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711829/382805968326492160",
+        "decimal": "0.75294117647058845733872257209013161"
+      },
+      "prime_field_and_search_rows_checked": false
+    },
+    {
+      "A": 170,
+      "H1": 254,
+      "CT": [
+        57467,
+        66941,
+        57467,
+        68166
+      ],
+      "CHI": [
+        194,
+        167,
+        194,
+        164
+      ],
+      "minimum_CR": [
+        762257,
+        1081864,
+        1123326,
+        1628733
+      ],
+      "max_CR_ratio": {
+        "fraction": "1123326/892051",
+        "decimal": "1.2592620825490919241164462569965170"
+      },
+      "K_MSG": 2698,
+      "T_MSG": 160344,
+      "THI": 139,
+      "acceptance_label": "completeness_floor",
+      "wire_bytes_if_one_complete_chain_field_removed": 2749,
+      "wire_bits_delta_vs2758": -71.9465315514442,
+      "hash_charge_scaled": {
+        "fraction": "288230376151711829/382805968326492160",
+        "decimal": "0.75294117647058845733872257209013161"
+      },
+      "prime_field_and_search_rows_checked": false
+    }
+  ],
+  "radix_rows_count": 126,
+  "limits": [
+    "Wire figures condition on deleting exactly one121-bit-plus-A-radix field, with all other layout retained. They are not complete scheme sizes.",
+    "The moment envelope is sufficient and conservative. Failure is failure of this existing proof envelope, not an attack or an impossibility theorem.",
+    "A changed FTS graph needs new cost rows, coverage/path/pair/firewall and adaptive-load bounds. Radix rows need new prime-field and search proofs.",
+    "No new executable images, complete Lean certificate or official verification were produced by this screen."
+  ],
+  "candidate_source_changed": false,
+  "Lean_executed": false,
+  "seconds": 0.10463820400036639
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "ACTUAL_PUBLISHED_CONTROLLED_PROJECTION_WITH_VALIDATED_PREFIX_PENDING",
+  "repository": "syscoin/PVUGC",
+  "branch": "ci/yukon-r42-verify-20261210",
+  "previous_head": "ca88db6dd98ed78f1f04bdc696c3db903e59f95b",
+  "head": "7b2517a5645c3d0b67925ae373e4dc82283ef2fc",
+  "tree": "6674c892971c68db0289e691d7e033dbfdf04a5f",
+  "force": false,
+  "actual_exact_paths": [
+    ".github/workflows/yukon-final-qualification.yml",
+    "research/yukon-stateless/ci/r50-final/COMPONENT-INPUTS.json",
+    "research/yukon-stateless/ci/r50-final/FINAL-MODULE-PARTITION.json",
+    "research/yukon-stateless/ci/r50-final/FINAL-REQUEST.json",
+    "research/yukon-stateless/ci/r50-final/FINAL-SOURCE-MANIFEST.json",
+    "research/yukon-stateless/ci/r50-final/FINAL-SOURCE-OVERLAY.json",
+    "research/yukon-stateless/ci/r50-final/HOSTED-FINAL-PLAN.md",
+    "research/yukon-stateless/ci/r50-final/fetch_final_prefix.py",
+    "research/yukon-stateless/ci/r50-final/final-source-overlay.tar.zst",
+    "research/yukon-stateless/ci/r50-final/final_driver_adapter.py",
+    "research/yukon-stateless/ci/r50-final/freeze_final_request.py",
+    "research/yukon-stateless/ci/r50-final/hydrate_final_inputs.py",
+    "research/yukon-stateless/ci/r50-final/reuse_final_prefix.py",
+    "research/yukon-stateless/ci/r50-final/yukon-final-qualification.yml"
+  ],
+  "all_other_blobs_unchanged": true,
+  "remote_ref_verified": true,
+  "request_sha256": "18666b51f06dfc41a1984d5be407e2ed30250c53cb6b75309879decce133f96f",
+  "source_candidate": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+  "root_review_blob": "8fb81bf4111a1efa86d1df0ebbf8c4418c69a93a",
+  "source_review_blob": "9f907e859705bb237a5108280de5867cf70675ed",
+  "run_id": 48818565412,
+  "run_attempt": 1,
+  "workflow_id": 449904267,
+  "job_ids": [
+    150100851839
+  ],
+  "trigger": "push",
+  "duplicate_dispatch": false,
+  "live_score_comparison": {
+    "official_lowest": {
+      "pr": 813,
+      "score": 185086266244,
+      "receipt": 7619525679
+    },
+    "all_scored_open": [
+      {
+        "pr": 51,
+        "score": 387620805676,
+        "receipt": 7391587747
+      }
+    ],
+    "candidate_score": 185086266212,
+    "delta": 32
+  },
+  "full_certificate": false,
+  "official_acceptance": false
+}

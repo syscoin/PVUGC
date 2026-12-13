@@ -1,0 +1,18 @@
+{
+  "status": "complete_scoped_obstruction",
+  "source_head": "c97c58d66cfbba14cc328c8cb2c266c7df72ee9c",
+  "plan_commit": "74e452f6e090c26076b12d2314a24cac10b584e7",
+  "source_output_commit": "0be73aa7cb1ce6983c8ab473a65ada7f8e12b4cd",
+  "contract_head": "4d4e1d005bb823f9916a8b0e4ff76532a072825a",
+  "candidate": "2490 fixed top tree and finite nonce repair",
+  "qualified": false,
+  "seed": null,
+  "completed": [
+    "Adaptive pathwise hazard-product bound",
+    "Exact fixed-tree dual for 3 budgets",
+    "Uniform nonce cap tiers 1..127, exact envelope exclusion with original eager leaf work",
+    "Live accepted 2761 folded-leaf source sensitivity"
+  ],
+  "next": "Couple parent demand to distinct child-pair throughput under finite caps for folded-three-leaf sensitivity; recompute judge, wire and complete resource/security ledger. Preserve joint-gate and correlated-depth work.",
+  "restartable": true
+}

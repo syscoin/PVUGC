@@ -1,0 +1,8 @@
+{
+  "phase": "completed_scoped_negative",
+  "profiles": 42,
+  "local_checks": 16,
+  "verified_pr": 804,
+  "source": "3dc6b80aaa36d7f705ade67877332897bd537c56",
+  "next": "joint width/depth topology and disclosure primitive; use exact q2 transfer as one filter only"
+}

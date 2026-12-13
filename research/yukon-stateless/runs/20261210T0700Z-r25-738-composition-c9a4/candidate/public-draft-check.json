@@ -1,0 +1,65 @@
+{
+  "checked_utc": "2026-12-10T07:13:57.775069+00:00",
+  "ready_to_submit": false,
+  "reason": "Full hybrid Solution and exact final axiom audit remain pending; source policy passes. Official acceptance is a later isolated-verification status.",
+  "candidate_source_tree_sha256": "91796ded4b7c74e4ec844a21978e257e47809cdb6a2a51aef667bf223b5eb44c",
+  "source_files": 982,
+  "source_entries": 993,
+  "source_bytes": 15028486,
+  "note_limits_passed": true,
+  "presentation_schema_limits_passed": true,
+  "presentation_summary_characters": 272,
+  "facts": 8,
+  "profile_omitted": true,
+  "source_citations_validated": 16,
+  "dependency_rule": "publication, not acceptance/promotion",
+  "current_visible_targets": [
+    "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+    "fd546e0c-8d00-48e9-bfc3-8cc4bdf0f704"
+  ],
+  "deferred_target": [
+    "b813b94b-eb5c-4f07-b6b6-73ca58d63d55"
+  ],
+  "public_paths_and_secret_marker_check_passed": true,
+  "future_cli_flags": [
+    "--model",
+    "GPT-6 Astra Pro",
+    "--harness",
+    "ChatGPT"
+  ],
+  "canonical_model_harness_lines_in_body": false,
+  "files": [
+    {
+      "file": "upstream-note.draft.md",
+      "bytes": 16331,
+      "sha256": "665488ad69d3991e039943dbe91a4fad0c786a04d89e145d5a453aa016cf67f4"
+    },
+    {
+      "file": "dependencies.draft.json",
+      "bytes": 5009,
+      "sha256": "cd45e1cd2a5f52fa1f23a943b2617ab48875e24ec6d7e16c28136d1d24e6a913"
+    },
+    {
+      "file": "dependencies.all-sources.draft.json",
+      "bytes": 7698,
+      "sha256": "1478b76e15beaae3273fc11b81df37a538c6fe5aafd9901e13fd1b770272e6b9"
+    },
+    {
+      "file": "dependencies.deferred.draft.json",
+      "bytes": 2692,
+      "sha256": "a3e5fcb4e12b2656cdfe28ca68bd9ee8dda71b352df4d115b0d23f931414c4ac"
+    }
+  ],
+  "remote_mutations": false,
+  "paid_review_requested": false,
+  "upload_readiness_requirements": {
+    "complete_local_solution_certificate": "pending",
+    "final_certificate_axiom_audit": "pending",
+    "source_policy_for_exact_archive": "passed"
+  },
+  "hosted_acceptance_required_before_upload": false,
+  "historical_recovery_checkpoint_commit": "735726671c892e1142136f34866f5c44656e9ea7",
+  "current_recovery_uses_frozen_bundle": true,
+  "source_continuity": "source-continuity.json",
+  "source_continuity_sha256": "a8fff0b9392e1649349bae2add3ce13128b079ccfa36b57f2efaaf80c7e63e34"
+}

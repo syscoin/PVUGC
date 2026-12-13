@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "scope": "Yukon CLI account authentication only",
+  "verified_at": "2026-12-10T17:47:00Z",
+  "account": "sidhujag",
+  "api_url": "https://api.yukon.org",
+  "auth_method": "env",
+  "token_env_var": "YUKON_API_TOKEN",
+  "credential_location": "syscoin/PVUGC repository Actions secret",
+  "credential_material_exported": false,
+  "workflow_branch": "ci/yukon-auth-20261210",
+  "workflow_path": ".github/workflows/yukon-auth-check.yml",
+  "workflow_commit": "56fc8cca1e5c95cb8250b280a6213d098640e2f0",
+  "workflow_sha256": "255fd9ff7da4ca3ec2709f4c89ecefe27ff7a25fc0f070a7b235dc6212bb0355",
+  "run_id": 48608296433,
+  "job_id": 149373271297,
+  "run_url": "https://github.com/syscoin/PVUGC/actions/runs/48608296433",
+  "run_conclusion": "success",
+  "all_job_steps": "success",
+  "bun_version": "1.4.5",
+  "bun_sha256": "f05d28a3862f4b84395c7fa32480b835dd47482e80b7e7a49a115227f0c06083",
+  "yukon_cli_sha256": "2c4ba4af3ddcbd00d20b90a2ae0c04d8f8f21a262ee9d47eca8c4f1e6e9d40f2",
+  "telemetry": false,
+  "trace_capture": false,
+  "temporary_files_cleanup": "passed",
+  "candidate_built": false,
+  "candidate_submitted": false,
+  "candidate_verified": false,
+  "previous_run": {
+    "id": 48607927186,
+    "conclusion": "failure",
+    "stage": "workflow configuration validation before runner",
+    "cause": "runner.temp referenced at job env instead of step env",
+    "fixed_in": "56fc8cca1e5c95cb8250b280a6213d098640e2f0"
+  },
+  "evidence_lines": [
+    "Verified Yukon account: sidhujag",
+    "Credential source: YUKON_API_TOKEN environment variable",
+    "API: https://api.yukon.org"
+  ]
+}

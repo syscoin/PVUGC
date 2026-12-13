@@ -1,0 +1,45 @@
+{
+  "run": "runs/20261209-r10-butterfly-a831",
+  "contract": "d977b3075b7cfb47711e1afb7175c8bd8d54de95",
+  "status": "completed_scoped_obstruction",
+  "source_checkpoint": "aa2040e3d8444ee9a3c6792e0d1b3f9141362c65",
+  "coarse": 27541,
+  "refinement_visits": 1455,
+  "asymmetric_exclusions": {
+    "top": [
+      55,
+      110
+    ],
+    "lower": [
+      53,
+      100
+    ]
+  },
+  "best_bits": {
+    "top": 107.66489120823479,
+    "lower": 107.41260504434656
+  },
+  "closure_pairs": 95246,
+  "overwidth": 2744,
+  "scope": "disjoint butterfly fixed topology, reference alphabet, optimistic gate work, exact upper bound for excluded pairs only",
+  "qualified": false,
+  "next": "inspect joint-gate status and derive reduced carry-alphabet bound with jointly charged digest; unresolved asymmetric m>=2 pairs recorded separately",
+  "phase": "complete",
+  "seed": null,
+  "commands": [
+    "python butterfly.py",
+    "python bound.py",
+    "python closure.py"
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "restartable": true,
+  "remaining": [
+    "asymmetric m>=2 pairs not excluded",
+    "full security and resource proof",
+    "actual RV64IM images and Lean"
+  ]
+}

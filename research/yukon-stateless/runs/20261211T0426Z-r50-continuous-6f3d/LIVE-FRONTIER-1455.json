@@ -1,0 +1,97 @@
+{
+  "observed_utc": "2026-12-11T14:54:40Z",
+  "master": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+  "verified": {
+    "pr": 813,
+    "S": 2758,
+    "A": 19332,
+    "C": 551600,
+    "score": 185086266244,
+    "source_commit": "693bd8fcec97539f2fa7c46b76c32d0545cff41e",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/813#issuecomment-7619525679"
+  },
+  "rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
+  "agents_sha256": "03e8a9ee12fe3cb2cd435795706c89836d99f8dd85348e4384589240732f5f14",
+  "README_sha256": "02df77e2a839d19bdc5ad410a69f4163102f4b78d2ef4b5c15ef9cf46c508e58",
+  "open_entry_numbers": [
+    818,
+    817,
+    816,
+    815,
+    814,
+    756,
+    51
+  ],
+  "open_non_entry_numbers": [
+    26,
+    25
+  ],
+  "other_scored_open": [
+    {
+      "pr": 51,
+      "S": 5776,
+      "A": 7212,
+      "C": 1155200,
+      "score": 387620805676,
+      "accepting_comment": 7391587747
+    }
+  ],
+  "manual756_scored_receipt_visible": false,
+  "pending_forecasts": [
+    {
+      "pr": 814,
+      "S": 2758,
+      "A": 19034,
+      "C": 551600,
+      "source": "0a9864b32493ce82bd78d3eec5886964abd279f7",
+      "dispatch_comment": 7617389451,
+      "verified": false,
+      "observation": "dispatch_only_no_accepting_receipt",
+      "observed_at": "2026-12-11T14:54:40Z"
+    },
+    {
+      "pr": 815,
+      "S": 2758,
+      "A": 19030,
+      "C": 551600,
+      "source": "9b239789fd90ddce6308da8ccabe72149211d764",
+      "dispatch_comment": 7619592935,
+      "verified": false,
+      "observation": "dispatch_only_no_accepting_receipt",
+      "observed_at": "2026-12-11T14:54:40Z"
+    },
+    {
+      "pr": 816,
+      "S": 2758,
+      "A": 19320,
+      "C": 551600,
+      "source": "93a245c290272944bb769ef3ffe410e65cc1f6e2",
+      "dispatch_comment": 7620917904,
+      "verified": false,
+      "observation": "dispatch_only_no_accepting_receipt",
+      "observed_at": "2026-12-11T14:54:40Z"
+    },
+    {
+      "pr": 817,
+      "S": 2758,
+      "A": 18990,
+      "C": 551600,
+      "source": "907350b89c02419ee95ec0091808353a2ff3f8fb",
+      "dispatch_comment": 7623111372,
+      "verified": false,
+      "observation": "dispatch_only_no_accepting_receipt",
+      "observed_at": "2026-12-11T14:54:40Z"
+    },
+    {
+      "pr": 818,
+      "S": 2758,
+      "A": 18970,
+      "C": 551600,
+      "source": "6f4dd8210ce5efc1150bfde750100be271d3d7d0",
+      "dispatch_comment": 7623459818,
+      "verified": false,
+      "observation": "dispatch_only_no_accepting_receipt",
+      "observed_at": "2026-12-11T14:54:40Z"
+    }
+  ]
+}

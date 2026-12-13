@@ -1,0 +1,107 @@
+{
+  "basePR": 800,
+  "baseHead": "26273f9897b5d91d2666749a83a4d6a90273eb1e",
+  "baseSubmissionTree": "07b3e821674a017cdc6c6b7e279ac3913e465fe8",
+  "upstreamStatus": "pending official acceptance",
+  "claim": {
+    "S": 2758,
+    "A": 25112,
+    "C": 551600,
+    "score": 185086272024
+  },
+  "imageSizes": [
+    5320,
+    13116,
+    6676
+  ],
+  "sourceEdits": [
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "f693ab1310e4373267d61c2dda5ebb1199ca94ab"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/ImgSign.lean",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "c3fc4875403cf6bfa653c456e8b8e9c362bd95a6"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/MtExpand.lean",
+      "method": "exact R42 overlay, base identical",
+      "base": "06cb4f16deb28efc0b92c3675ef6f20209309a42",
+      "overlay": "4994244d631beb9a78ba63591ca25968250e8991"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "method": "exact R42 overlay, base identical",
+      "base": "d94e650dc8508d1aa6f193578121479f350229d2",
+      "overlay": "d73cdd381d40da59ff9362896e451d29efa8517e"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/RodecQ.lean",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "d3ca2a33617c1799cef259d1cc89e31a8f1f64a4"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/SgGen.lean",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "90f6c8faf4757b3f636eae591f08ef5a0d582618"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/SignBoot.lean",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "711279293e1eac611a3f317b6c4533fdee068001"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/SignTop.lean",
+      "method": "exact R42 overlay, base identical",
+      "base": "b62d1c7c572a27122731be9f6ab4da9112c12a4b",
+      "overlay": "2ea20adb237d39300665865104a5222f2e4a04e9"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "method": "exact R42 overlay, base identical",
+      "base": "9d9a91c585a02614385a2d26c3dda853bedcfe8d",
+      "overlay": "a3d1b893fabfc49be1cf43a0d2005e5d0492b495"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/VerifyTop.lean",
+      "method": "exact R42 overlay, base identical",
+      "base": "c1c935055a44596fd3bd378ede619e12dc3d14db",
+      "overlay": "de66a4369b868da479d6e310844170a6aee75420"
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/VerifyTopStart.lean",
+      "method": "exact R42 overlay, base identical",
+      "base": "4f96bd356f43eb3b10626b75e6fd72dbc18d28f5",
+      "overlay": "c93ec25c84f56781dccd7cd5290f33668469888c"
+    },
+    {
+      "path": "Solution.lean",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "1b573e6fb9af5f017086b1e8af5d89ab459a568d"
+    },
+    {
+      "path": "claim.json",
+      "method": "exact context substitution preserving #800 relocated source",
+      "base": "91e84e820b3b6ad972edca4b098be2fb20a9d2b5"
+    }
+  ],
+  "replay": {
+    "tokens": 94,
+    "bytes": 1424,
+    "literals": 64,
+    "copies": 30,
+    "copied": 536,
+    "prefixReads": [
+      734,
+      735,
+      736
+    ],
+    "minGap": 15,
+    "unsplit": 3875,
+    "split": 3841
+  },
+  "qualification": "finite byte replay and exact context source composition only, no Lean or official policy pass",
+  "attribution": "port R42 two-byte prefix-stream change onto portlandhodl #800 relocation; inherit GumbiiDigital #798, altantosun #790, jerryfane and prasincs lineage"
+}

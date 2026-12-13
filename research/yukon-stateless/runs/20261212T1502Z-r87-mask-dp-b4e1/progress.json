@@ -1,0 +1,46 @@
+{
+  "run": "R87",
+  "phase": "complete_unqualified",
+  "base": "2bdd4da863f917a0f2966234ad361dcacb2b743e",
+  "verified": {
+    "pr": 829,
+    "S": 2757,
+    "A": 18594,
+    "score": 185019156642
+  },
+  "pending": 841,
+  "plan": "Exact backward max-plus optimization of binary lane-class state-dependent shared group masks on 12 layers, width 512, fixed three synthesized lanes. Derive transition reduction, validate against full eight-ary graph and tiny exhaustive masks. No submission without full qualification.",
+  "report": "runs/20261212T1502Z-r87-mask-dp-b4e1/REPORT.md",
+  "results": {
+    "fixedLaneOptimum6": 16326,
+    "arbitraryLaneOneEdgeAdditions": 0,
+    "fourLaneOptimum6": 19968,
+    "rawDisclosureCases": 512,
+    "determinedWithoutBothEndpoints": 104
+  },
+  "remoteReplay": {
+    "mask-dp": {
+      "source": "5c6e0f8bf845b0ba3b9ec85b32b55c3149f97f0f",
+      "output": "89d6740e95ddc94afcd93dcb56054042cd0092ab",
+      "replay": true
+    },
+    "mask-augment": {
+      "source": "b17f0b07cf3e252a6b94c78db0dcd8130db00b61",
+      "output": "e37bccaad6291e1ca078745cba7c07ef215c807a",
+      "replay": true
+    },
+    "four-lane-dp": {
+      "source": "29bf67ff9c6ec86ba97935563b89e04a5705c2fb",
+      "output": "780bbc132b318b4af77c8f8ec005e697097c5a83",
+      "replay": true
+    },
+    "four-raw-rank": {
+      "source": "100f0c677f2c7a93987b0c1fe2afc7e4026e0c65",
+      "output": "864a47aa94236ae3526596026280348a32cdd30e",
+      "replay": true
+    }
+  },
+  "qualified": false,
+  "submitted": false,
+  "next": "No more fixed-role masks. Investigate closure-aware four-raw graph/radix security or another structural layer."
+}

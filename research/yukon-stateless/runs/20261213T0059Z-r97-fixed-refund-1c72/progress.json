@@ -1,0 +1,55 @@
+{
+  "run_id": "20261213T0059Z-r97-fixed-refund-1c72",
+  "evidence_commit": "de7fe30d24e65511ae9932c7fde4562d7aacd562",
+  "phase": "research_complete_unqualified",
+  "report": "runs/20261213T0059Z-r97-fixed-refund-1c72/REPORT.md",
+  "fixed_refund": 173754,
+  "conditional_moment": 63950.074782198375,
+  "screen_profiles": 24,
+  "dpTerms": 60906240,
+  "fire4_bound_comparisons": 120,
+  "fire4_direct_source_fraction": {
+    "old": 0.10435014254217403,
+    "R95": 2510.699925770576,
+    "R97_256": 1209.4169747165163,
+    "R97_320": 1932.6255834071085
+  },
+  "exact_layer_profiles": 36,
+  "tinyChecks": 72,
+  "exact_direct_fraction_R97_256": 0.00012502330105388488,
+  "readback": [
+    {
+      "name": "fixed-refund",
+      "sourceBlob": "0f898d294bcc9e00b6ca5447319894ca7a6af60a",
+      "resultBlob": "91fad9607faca458557e49836f8d390b4afeb646",
+      "replay": null
+    },
+    {
+      "name": "fire4",
+      "sourceBlob": "e427f2206baf9052376f0d36f6b960156bc932df",
+      "resultBlob": "c4d96e8574b0cb84d55930dad79e981f0d893678",
+      "replay": null
+    },
+    {
+      "name": "fire4-weighted",
+      "sourceBlob": "1f5a7aa69e8b05430cf54c15d6788a19c3fa18d4",
+      "resultBlob": "3773da4cbc8bc5d94f52f39a075acbed7e0efd63",
+      "replay": true
+    },
+    {
+      "name": "fire4-bill",
+      "sourceBlob": "e1e6679ba1283fe15cf012ec68f55181e1cc1434",
+      "resultBlob": "fa843a71d691b29b5fbc1740fdc414dd2df4c3c1",
+      "replay": null
+    },
+    {
+      "name": "fire4-exact-layer",
+      "sourceBlob": "18f1f2ef2dca1e83ded38a31465a6c0f71617102",
+      "resultBlob": "613fb0bde4d7dc3905166a6793fc11a87a36c80c",
+      "replay": true
+    }
+  ],
+  "next": "Joint adjacent-layer occupancy and target-conditioned closure bound; inherited XOR and local shift proof fails for nonpower widths. Consider alternative topology, not marginal tuning.",
+  "qualified": false,
+  "submitted": false
+}

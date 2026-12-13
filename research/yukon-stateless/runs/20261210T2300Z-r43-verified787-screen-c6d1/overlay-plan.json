@@ -1,0 +1,90 @@
+{
+  "base": "e52ffb7ccabd8a2d799391c0f462b67a7f39549c",
+  "claim": {
+    "S": 2759,
+    "C": 551800,
+    "A": 22107,
+    "layout": {
+      "message": 3096,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "files": [
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/Img.lean",
+      "baselineBlob": "bf9de19a9ca8f82b2b9a77846332ec2fa25e89e0",
+      "characters": 60047
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/ImgSign.lean",
+      "baselineBlob": "9916c1fcb5d8d8910ee4deb2e3caf97a31cdb267",
+      "characters": 127968
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/MtExpand.lean",
+      "baselineBlob": "3afb2512f0c0cbd6af60792d6548a4d9c9060f38",
+      "characters": 40222
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/RestoreSign.lean",
+      "baselineBlob": "92efebbd0e2e6ca074cad0727fa4f137f0b0415e",
+      "characters": 2404
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/Rod.lean",
+      "baselineBlob": "3694d19753aa760a0c4ae00e7212a7381d13ed6d",
+      "characters": 13258
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/SgGen.lean",
+      "baselineBlob": "c48e5b8ca147cbc3f1e02067b9238f004e80d2ff",
+      "characters": 62601
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/SignBoot.lean",
+      "baselineBlob": "b26c92fcd7196d854f9a8fb2d51187eb2b7d7772",
+      "characters": 8089
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/SignTop.lean",
+      "baselineBlob": "eec5341958b115b996b73c08f4c41d708e5f70ad",
+      "characters": 18170
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+      "baselineBlob": "7d7357b854bb585e5cf3c8bd95066230411d294a",
+      "characters": 57794
+    },
+    {
+      "path": "submission/ShrincsGolfCandidate/Match/Machine/VfBoot.lean",
+      "baselineBlob": "44e01912312ceb011a09fc208b12b7e102b75135",
+      "characters": 6455
+    },
+    {
+      "path": "submission/Solution.lean",
+      "baselineBlob": "4dcb7743410e39687f141d0c0759e175208a0ac0",
+      "characters": 805
+    },
+    {
+      "path": "submission/claim.json",
+      "baselineBlob": "ac8862ae1b0fe00ba76bf810963fe42eb7fe32e6",
+      "characters": 148
+    }
+  ],
+  "sourceStatus": "Draft, not kernel or source-policy checked",
+  "inheritedProof": "R40 draft; exact raw tables and both decoder instruction lists identical",
+  "verifyStartup": "14369 -> 14373; existing 16569 bound retained, requires Lean check",
+  "signStartup": "4 more steps; existing 21500 bound retained, requires Lean check",
+  "alignment": {
+    "verifier": [
+      528,
+      527
+    ],
+    "signer": [
+      672,
+      671
+    ]
+  }
+}

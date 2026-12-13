@@ -1,0 +1,18 @@
+{
+  "status": "genuine_normal_Lake_guest_core_pass",
+  "exit_code": 0,
+  "seconds": 2830.409,
+  "minimum_available_memory_mib": 6512,
+  "log_sha256": "4cd22fcc06fdfe6deb0720987796d4a349ce78aea696f446a3ca4c252662c8bd",
+  "source_manifest_before": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+  "source_manifest_after": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+  "request_sha256": "4b34c28ae38598ad22e0c93032a895452b908a70c9b3f66650315acde5d0bcfa",
+  "targets": [
+    "ShrincsGolfCandidate.Match.Machine.KeygenTree",
+    "ShrincsGolfCandidate.Match.Machine.RodInit"
+  ],
+  "candidate_dependency_modules": 128,
+  "full_original_KeygenTop_checked": false,
+  "full_Solution_checked": false,
+  "official_acceptance": false
+}

@@ -1,0 +1,8 @@
+parity mask exact 2 25/1152 loss bits 0.27753397552890835
+parity mask exact 3 7/864 loss bits 0.5361801276348768
+parity mask exact 4 151/36864 loss bits 0.7606464728811897
+parity mask exact 5 439/180000 loss bits 0.9566220104328984
+full toy triples False 64 21952 343/4096
+full toy triples True 32 3168 99/1024
+max lane alphabet 20572826174869209088 <2^65; total alphabet <2^117 (integer DP); exact frameproof support <2^92; repeat exponent <110
+random subcode exact expected rate formula checked for p_distinct <= 2/3

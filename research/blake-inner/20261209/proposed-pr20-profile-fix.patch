@@ -1,0 +1,67 @@
+Subject: [PROPOSED, UNCOMPILED, NONPRODUCTION] Bind CPU proof hashes to the inner profile
+
+Base: syscoin/zksync-airbender ab8fe058803bbfff0ca60b26555a343258cc4bd6
+Scope: DefaultTreeConstructor and five program_prover transcript type arguments.
+Generic Merkle/transcript library defaults are unchanged.
+Validation: Git blob hashes verified against pinned source manifests; git apply --check
+and apply passed in a temporary exact-source subset. No compilation or runtime test.
+
+--- a/prover/src/merkle_trees/mod.rs
++++ b/prover/src/merkle_trees/mod.rs
+@@ -15,6 +15,7 @@
+ pub type DefaultTreeConstructor =
+     crate::merkle_trees::blake2s_for_everything_tree::Blake2sU32MerkleTreeWithCap<
+         std::alloc::Global,
++        { crate::definitions::USE_REDUCED_BLAKE2_ROUNDS },
+     >;
+ 
+ #[derive(Clone, Debug, PartialEq, Eq, Hash, Default, serde::Serialize, serde::Deserialize)]
+--- a/program_prover/src/unified.rs
++++ b/program_prover/src/unified.rs
+@@ -758,7 +758,7 @@
+                 BabyBearField,
+                 BabyBearExt4,
+                 DefaultTreeConstructor,
+-                Blake2sTranscript,
++                Blake2sTranscript<USE_REDUCED_BLAKE2_ROUNDS>,
+                 _,
+                 _,
+             >(
+--- a/program_prover/src/unrolled.rs
++++ b/program_prover/src/unrolled.rs
+@@ -1243,7 +1243,7 @@
+                 BabyBearField,
+                 BabyBearExt4,
+                 DefaultTreeConstructor,
+-                Blake2sTranscript,
++                Blake2sTranscript<USE_REDUCED_BLAKE2_ROUNDS>,
+                 _,
+                 _,
+             >(
+@@ -1392,7 +1392,7 @@
+                 BabyBearField,
+                 BabyBearExt4,
+                 DefaultTreeConstructor,
+-                Blake2sTranscript,
++                Blake2sTranscript<USE_REDUCED_BLAKE2_ROUNDS>,
+                 _,
+                 _,
+             >(
+@@ -1474,7 +1474,7 @@
+                 BabyBearField,
+                 BabyBearExt4,
+                 DefaultTreeConstructor,
+-                Blake2sTranscript,
++                Blake2sTranscript<USE_REDUCED_BLAKE2_ROUNDS>,
+                 _,
+                 _,
+             >(
+@@ -1823,7 +1823,7 @@
+             BabyBearField,
+             BabyBearExt4,
+             DefaultTreeConstructor,
+-            Blake2sTranscript,
++            Blake2sTranscript<USE_REDUCED_BLAKE2_ROUNDS>,
+             _,
+             _,
+         >(

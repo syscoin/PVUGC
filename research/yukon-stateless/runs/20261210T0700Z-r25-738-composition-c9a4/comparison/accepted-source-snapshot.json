@@ -1,0 +1,114 @@
+{
+  "checked_utc": "2026-12-10T06:52:46.938683+00:00",
+  "source_commit": "8ff2aff450a5394148651e617c124ec061a68ff8",
+  "submission_git_tree": "518957422a1fc27202535781d399a3efbaf1746b",
+  "source_files": 974,
+  "source_bytes": 14965426,
+  "source_tree_sha256": "01b631247d3f31e280ea54ea07819c87c28edcf500948ec9775df30fec2f555b",
+  "source_policy_entries": 985,
+  "claim": {
+    "S": 2760,
+    "C": 552000,
+    "A": 23394,
+    "layout": {
+      "message": 48,
+      "secret_key": 0,
+      "public_key": 32,
+      "signature": 80
+    }
+  },
+  "common_security_closure_count": 754,
+  "common_security_differences_from_exact745": [],
+  "critical_sources": [
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEJ1.lean",
+      "accepted_sha256": "fb5a33bb3646ec1685e63b2ebfb9ae487e00f599dc7bebd70def1f031e77ba01",
+      "base745_sha256": "fb5a33bb3646ec1685e63b2ebfb9ae487e00f599dc7bebd70def1f031e77ba01",
+      "current_frozen_sha256": "fb5a33bb3646ec1685e63b2ebfb9ae487e00f599dc7bebd70def1f031e77ba01",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEJ2.lean",
+      "accepted_sha256": "c1711cd69fe5bbc0d9dd69d504cde87377a75792b882ba35b861f6ee37ab6c8b",
+      "base745_sha256": "c1711cd69fe5bbc0d9dd69d504cde87377a75792b882ba35b861f6ee37ab6c8b",
+      "current_frozen_sha256": "c1711cd69fe5bbc0d9dd69d504cde87377a75792b882ba35b861f6ee37ab6c8b",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEF.lean",
+      "accepted_sha256": "122113173d417497215807b5883cc9a9ecc272de5ede43f8e0da7d0fe7964c3e",
+      "base745_sha256": "122113173d417497215807b5883cc9a9ecc272de5ede43f8e0da7d0fe7964c3e",
+      "current_frozen_sha256": "122113173d417497215807b5883cc9a9ecc272de5ede43f8e0da7d0fe7964c3e",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairED.lean",
+      "accepted_sha256": "4cba05987f270a0e964a9e65c16e92cba43f59ede8147f4067b01e4a15b0020c",
+      "base745_sha256": "4cba05987f270a0e964a9e65c16e92cba43f59ede8147f4067b01e4a15b0020c",
+      "current_frozen_sha256": "4cba05987f270a0e964a9e65c16e92cba43f59ede8147f4067b01e4a15b0020c",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEC.lean",
+      "accepted_sha256": "8ae7a6069bd6e59655a3aebdb1d55c9aa22177224ac4a1c5edea8cfa3973526c",
+      "base745_sha256": "8ae7a6069bd6e59655a3aebdb1d55c9aa22177224ac4a1c5edea8cfa3973526c",
+      "current_frozen_sha256": "8ae7a6069bd6e59655a3aebdb1d55c9aa22177224ac4a1c5edea8cfa3973526c",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEB.lean",
+      "accepted_sha256": "11bf9e6caed44b1c4a0cea96c6da8f0d1f1c9c5005e7ed74133f102e96db07e7",
+      "base745_sha256": "11bf9e6caed44b1c4a0cea96c6da8f0d1f1c9c5005e7ed74133f102e96db07e7",
+      "current_frozen_sha256": "11bf9e6caed44b1c4a0cea96c6da8f0d1f1c9c5005e7ed74133f102e96db07e7",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/S2795/PairEA.lean",
+      "accepted_sha256": "38a4b5cad6a8a4a30389f4ed0f7b52e61f0429a1f94878ab25ade83483e45ca9",
+      "base745_sha256": "38a4b5cad6a8a4a30389f4ed0f7b52e61f0429a1f94878ab25ade83483e45ca9",
+      "current_frozen_sha256": "38a4b5cad6a8a4a30389f4ed0f7b52e61f0429a1f94878ab25ade83483e45ca9",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/SrBatch.lean",
+      "accepted_sha256": "73992de2531faf0e46487191aeef1904e16ca03deeb96e69d53bc4e8f1873962",
+      "base745_sha256": "73992de2531faf0e46487191aeef1904e16ca03deeb96e69d53bc4e8f1873962",
+      "current_frozen_sha256": "73992de2531faf0e46487191aeef1904e16ca03deeb96e69d53bc4e8f1873962",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/SrCall.lean",
+      "accepted_sha256": "826305fe4c646faa9551b62416244df8b203a790d49637b5d5622399fe47789c",
+      "base745_sha256": "826305fe4c646faa9551b62416244df8b203a790d49637b5d5622399fe47789c",
+      "current_frozen_sha256": "826305fe4c646faa9551b62416244df8b203a790d49637b5d5622399fe47789c",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/BudCode.lean",
+      "accepted_sha256": "bf46d2b180831c678e416a31e2488d3d03185b2519dfa83ac27704b92e801a43",
+      "base745_sha256": "bf46d2b180831c678e416a31e2488d3d03185b2519dfa83ac27704b92e801a43",
+      "current_frozen_sha256": "bf46d2b180831c678e416a31e2488d3d03185b2519dfa83ac27704b92e801a43",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    },
+    {
+      "path": "ShrincsGolfCandidate/Match/Machine/FoldRun.lean",
+      "accepted_sha256": "863fa80dfd407a1de92ab4708d3c623f00df8b3c000e05ac27c61ded1b6304e6",
+      "base745_sha256": "863fa80dfd407a1de92ab4708d3c623f00df8b3c000e05ac27c61ded1b6304e6",
+      "current_frozen_sha256": "863fa80dfd407a1de92ab4708d3c623f00df8b3c000e05ac27c61ded1b6304e6",
+      "matches_base745": true,
+      "matches_current_frozen": true
+    }
+  ],
+  "selected_sources_modified": false,
+  "compiler_started": false
+}

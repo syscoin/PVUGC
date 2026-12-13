@@ -1,0 +1,54 @@
+{
+  "recorded_utc": "2026-12-10T06:08:40.764501+00:00",
+  "candidate_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+  "source_only": true,
+  "compiler_started": false,
+  "audit_executed": false,
+  "full_certificate_checked": false,
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "toolchain/build_final_solution.py",
+        "--preflight"
+      ],
+      "exit_code": 0,
+      "result": {
+        "status": "prepared_only",
+        "compiler_started": false,
+        "candidate_source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+        "candidate_source_files": 982,
+        "trusted_files_checked": 37,
+        "source_sha256": "7c6fd75ea6b6abfc9097f063c3d12d654583674618d85e2578952eb706739e1c",
+        "solution_target_or_trace_required": false
+      }
+    },
+    {
+      "command": [
+        "python3",
+        "decoder/run_final_axiom_audit.py",
+        "--preflight"
+      ],
+      "exit_code": 0,
+      "result": {
+        "status": "prepared_only",
+        "audit_executed": false,
+        "source_tree_sha256": "43c6f73ba75e9da4cb66f6fc46ddaf7bc28e670c900cdb3e83e7ea3ea2cfe4e8",
+        "solution_olean_present": false,
+        "lake_trace_required": false,
+        "shared_build_lock": "/workspace/scratch/208b9feaa22d/yukon-proof/toolchain/shared-build.lock",
+        "memory_floor_mib": 1536,
+        "required_exports": [
+          "ShrincsGolf.Challenge.submission",
+          "ShrincsGolf.Challenge.signature_bytes",
+          "ShrincsGolf.Challenge.layout_offsets",
+          "ShrincsGolf.Challenge.algorithm_bytes",
+          "ShrincsGolf.Challenge.certificate"
+        ]
+      }
+    }
+  ],
+  "prepared_axiom_manifest_sha256": "08b5dd5d7b2247528a8593e6ac31beb8d6b21f8874127ced3aa73678252fe40f",
+  "solution_runner_sha256": "1c051ca0b8b10cec17898e4946044196956bde916a27669135c605c95810499d",
+  "audit_runner_sha256": "e1c89ec609c62dd580be4027daa47c2d8f7a7c8e175227c6c5b4cda933741fa3"
+}

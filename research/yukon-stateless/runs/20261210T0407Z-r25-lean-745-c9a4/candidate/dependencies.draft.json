@@ -1,0 +1,51 @@
+[
+  {
+    "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+    "rationale": "Uses the original TailLZ execution proof and Q startup-table representation from ercw's PR #729 at 0c97626d3503db7632b342a234f85d229a2f7b13. The prefix-dictionary extension was developed directly from this exact proof, which credits stepsii's original 17-word decoder. The adaptation retains its instruction blocks and copy-loop induction while changing the initial dictionary, finite token witness, and final table assertion.",
+    "evidence": "Original TailLZ.lean SHA-256 b6f40731da74f57a6b2c642b435b146afc5a5b017b1208eccee034f6a084d906 proves a 120-byte stream to the final 75 table words in 3861 steps. Candidate SHA-256 3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185 adds the existing 103-word prefix as a premise, proves all 178 table words, and runs the unchanged decoder in 3865 steps on a 119-byte stream. Both the original proof and the candidate proof are cited; this is material proof reuse, not a comparator-only claim. PR #745 also carries the original module unchanged, but the extension was independently developed from the exact #729 source before porting it to #745.",
+    "citations": [
+      {
+        "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+        "fileSha256": "b6f40731da74f57a6b2c642b435b146afc5a5b017b1208eccee034f6a084d906",
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "startLine": 1,
+        "endLine": 96
+      },
+      {
+        "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+        "fileSha256": "b6f40731da74f57a6b2c642b435b146afc5a5b017b1208eccee034f6a084d906",
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "startLine": 313,
+        "endLine": 375
+      },
+      {
+        "submissionId": "f48b4e98-b46e-4022-9998-ba8d9ef0284b",
+        "fileSha256": "b6f40731da74f57a6b2c642b435b146afc5a5b017b1208eccee034f6a084d906",
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "startLine": 624,
+        "endLine": 708
+      },
+      {
+        "submissionId": null,
+        "fileSha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "startLine": 1,
+        "endLine": 103
+      },
+      {
+        "submissionId": null,
+        "fileSha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "startLine": 512,
+        "endLine": 574
+      },
+      {
+        "submissionId": null,
+        "fileSha256": "3c7d36b18dce4fcdd83473ee612be32e00f25e3bf63489cae4f2b9ea04315185",
+        "path": "submission/ShrincsGolfCandidate/Match/Machine/TailLZ.lean",
+        "startLine": 823,
+        "endLine": 923
+      }
+    ]
+  }
+]

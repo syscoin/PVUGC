@@ -1,0 +1,20 @@
+tiny max-count crosscheck passed all 7 sums
+b 0 passes 0 best None
+b 1 passes 0 best None
+b 2 passes 0 best None
+b 3 passes 0 best None
+b 4 passes 0 best None
+b 5 passes 0 best None
+b 6 passes 0 best None
+b 7 passes 0 best None
+b 8 passes 0 best None
+b 9 passes 828 best (114.03207412883845, 68, 16, 84, 127.01263256492774, 149.1126418607504)
+b 10 passes 1300 best (115.72860893034829, 78, 19, 97, 127.5941836788673, 150.80917666226023)
+b 11 passes 1480 best (116.72860893034829, 78, 19, 97, 129.5941836788673, 151.80917666226023)
+
+Middle substitution:
+b 8 passes 0 best None
+b 9 passes 0 best None
+b 10 passes 408 best (115.72860893034829, 78, 19, 97, 127.5941836788673, 127.48181716468144)
+split 68 16 base middle exponent 117.87682324312718
+split 78 19 base middle exponent 117.48181716468144

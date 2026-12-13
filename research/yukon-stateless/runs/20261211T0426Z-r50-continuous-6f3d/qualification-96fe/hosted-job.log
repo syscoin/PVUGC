@@ -1,0 +1,1470 @@
+﻿2026-12-11T15:52:54.0555021Z Current runner version: '2.338.2'
+2026-12-11T15:52:54.0579622Z ##[group]Runner Image Provisioner
+2026-12-11T15:52:54.0580479Z Hosted Compute Agent
+2026-12-11T15:52:54.0581115Z Version: 20261111.635
+2026-12-11T15:52:54.0581818Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-11T15:52:54.0582557Z Build Date: 2026-11-11T01:49:01Z
+2026-12-11T15:52:54.0583300Z Worker ID: {66e73127-decd-4fbc-8ed9-d2664f5999d0}
+2026-12-11T15:52:54.0583994Z Region: westus
+2026-12-11T15:52:54.0584584Z Cloud: Azure
+2026-12-11T15:52:54.0585157Z ##[endgroup]
+2026-12-11T15:52:54.0586762Z ##[group]Operating System
+2026-12-11T15:52:54.0587471Z Ubuntu
+2026-12-11T15:52:54.0587987Z 26.04.1
+2026-12-11T15:52:54.0588469Z LTS
+2026-12-11T15:52:54.0589067Z ##[endgroup]
+2026-12-11T15:52:54.0589639Z ##[group]Runner Image
+2026-12-11T15:52:54.0590260Z Image: ubuntu-26.04
+2026-12-11T15:52:54.0590807Z Version: 20261129.15.1
+2026-12-11T15:52:54.0592195Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-11T15:52:54.0593711Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-11T15:52:54.0594694Z ##[endgroup]
+2026-12-11T15:52:54.0596239Z ##[group]GITHUB_TOKEN Permissions
+2026-12-11T15:52:54.0598460Z Actions: read
+2026-12-11T15:52:54.0599066Z Contents: read
+2026-12-11T15:52:54.0599605Z Metadata: read
+2026-12-11T15:52:54.0600201Z ##[endgroup]
+2026-12-11T15:52:54.0602217Z Secret source: Actions
+2026-12-11T15:52:54.0603275Z Cache mode: write
+2026-12-11T15:52:54.0604322Z Prepare workflow directory
+2026-12-11T15:52:54.1159762Z Prepare all required actions
+2026-12-11T15:52:54.1234731Z Getting action download info
+2026-12-11T15:52:54.6338233Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-11T15:52:54.7333158Z Download action repository 'actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
+2026-12-11T15:52:54.8030079Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-11T15:52:54.9989397Z Complete job name: final
+2026-12-11T15:52:55.0879539Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-11T15:52:55.0880779Z with:
+2026-12-11T15:52:55.0881320Z   ref: 7b2517a5645c3d0b67925ae373e4dc82283ef2fc
+2026-12-11T15:52:55.0881997Z   path: research-checkout
+2026-12-11T15:52:55.0882571Z   persist-credentials: false
+2026-12-11T15:52:55.0883166Z   repository: syscoin/PVUGC
+2026-12-11T15:52:55.0887181Z   token: ***
+2026-12-11T15:52:55.0887682Z   ssh-strict: true
+2026-12-11T15:52:55.0888189Z   ssh-user: git
+2026-12-11T15:52:55.0888663Z   clean: true
+2026-12-11T15:52:55.0889179Z   sparse-checkout-cone-mode: true
+2026-12-11T15:52:55.0889780Z   fetch-depth: 1
+2026-12-11T15:52:55.0890278Z   fetch-tags: false
+2026-12-11T15:52:55.0890787Z   show-progress: true
+2026-12-11T15:52:55.0891300Z   lfs: false
+2026-12-11T15:52:55.0891812Z   submodules: false
+2026-12-11T15:52:55.0892330Z   set-safe-directory: true
+2026-12-11T15:52:55.0892910Z   allow-unsafe-pr-checkout: false
+2026-12-11T15:52:55.0893750Z env:
+2026-12-11T15:52:55.0894683Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:52:55.0896219Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:52:55.0897606Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:52:55.0898636Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:52:55.0899273Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:52:55.0900072Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:52:55.0900911Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:52:55.0901745Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:52:55.0902829Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:52:55.0903529Z ##[endgroup]
+2026-12-11T15:52:55.4000021Z Syncing repository: syscoin/PVUGC
+2026-12-11T15:52:55.4003015Z ##[group]Getting Git version info
+2026-12-11T15:52:55.4005129Z Working directory is '/home/runner/work/PVUGC/PVUGC/research-checkout'
+2026-12-11T15:52:55.4086151Z [command]/usr/bin/git version
+2026-12-11T15:52:55.4088500Z git version 2.56.1
+2026-12-11T15:52:55.4093710Z ##[endgroup]
+2026-12-11T15:52:55.4102743Z Temporarily overriding HOME='/home/runner/work/_temp/768d4bcd-9130-4d8b-84d5-35eda7c5da00' before making global git config changes
+2026-12-11T15:52:55.4107949Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T15:52:55.4112217Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PVUGC/PVUGC/research-checkout
+2026-12-11T15:52:55.4129473Z ##[group]Initializing the repository
+2026-12-11T15:52:55.4133279Z [command]/usr/bin/git init /home/runner/work/PVUGC/PVUGC/research-checkout
+2026-12-11T15:52:55.4259472Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T15:52:55.4262340Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T15:52:55.4265008Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T15:52:55.4267334Z hint: call:
+2026-12-11T15:52:55.4268303Z hint:
+2026-12-11T15:52:55.4269690Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T15:52:55.4271982Z hint:
+2026-12-11T15:52:55.4273811Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T15:52:55.4276533Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T15:52:55.4278378Z hint:
+2026-12-11T15:52:55.4279274Z hint: 	git branch -m <name>
+2026-12-11T15:52:55.4280326Z hint:
+2026-12-11T15:52:55.4282231Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T15:52:55.4284985Z Initialized empty Git repository in /home/runner/work/PVUGC/PVUGC/research-checkout/.git/
+2026-12-11T15:52:55.4289494Z [command]/usr/bin/git remote add origin https://github.com/syscoin/PVUGC
+2026-12-11T15:52:55.4339453Z ##[endgroup]
+2026-12-11T15:52:55.4341379Z ##[group]Disabling automatic garbage collection
+2026-12-11T15:52:55.4343265Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T15:52:55.4372767Z ##[endgroup]
+2026-12-11T15:52:55.4374290Z ##[group]Setting up auth
+2026-12-11T15:52:55.4378659Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T15:52:55.4411980Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T15:52:55.4852569Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T15:52:55.4888019Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T15:52:55.5157075Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T15:52:55.5192806Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T15:52:55.5461434Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T15:52:55.5500825Z ##[endgroup]
+2026-12-11T15:52:55.5502443Z ##[group]Fetching the repository
+2026-12-11T15:52:55.5514294Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 7b2517a5645c3d0b67925ae373e4dc82283ef2fc
+2026-12-11T15:53:16.3742530Z From https://github.com/syscoin/PVUGC
+2026-12-11T15:53:16.3743222Z  * branch            7b2517a5645c3d0b67925ae373e4dc82283ef2fc -> FETCH_HEAD
+2026-12-11T15:53:16.3746527Z ##[endgroup]
+2026-12-11T15:53:16.3747198Z ##[group]Determining the checkout info
+2026-12-11T15:53:16.3749225Z ##[endgroup]
+2026-12-11T15:53:16.3755020Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T15:53:16.3809284Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T15:53:16.3839213Z ##[group]Checking out the ref
+2026-12-11T15:53:16.3843124Z [command]/usr/bin/git checkout --progress --force 7b2517a5645c3d0b67925ae373e4dc82283ef2fc
+2026-12-11T15:53:16.8596191Z Note: switching to '7b2517a5645c3d0b67925ae373e4dc82283ef2fc'.
+2026-12-11T15:53:16.8596650Z 
+2026-12-11T15:53:16.8596889Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-11T15:53:16.8597562Z changes and commit them, and you can discard any commits you make in this
+2026-12-11T15:53:16.8598405Z state without impacting any branches by switching back to a branch.
+2026-12-11T15:53:16.8598909Z 
+2026-12-11T15:53:16.8599325Z If you want to create a new branch to retain commits you create, you may
+2026-12-11T15:53:16.8600183Z do so (now or later) by using -c with the switch command. Example:
+2026-12-11T15:53:16.8600642Z 
+2026-12-11T15:53:16.8600844Z   git switch -c <new-branch-name>
+2026-12-11T15:53:16.8601176Z 
+2026-12-11T15:53:16.8601358Z Or undo this operation with:
+2026-12-11T15:53:16.8601636Z 
+2026-12-11T15:53:16.8601794Z   git switch -
+2026-12-11T15:53:16.8602029Z 
+2026-12-11T15:53:16.8602415Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-11T15:53:16.8602820Z 
+2026-12-11T15:53:16.8603164Z HEAD is now at 7b2517a ci: qualify controlled image-size proof using genuine final-prefix artifacts
+2026-12-11T15:53:16.8649251Z ##[endgroup]
+2026-12-11T15:53:16.8741073Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T15:53:16.8769813Z 7b2517a5645c3d0b67925ae373e4dc82283ef2fc
+2026-12-11T15:53:16.8781798Z ##[group]Removing auth
+2026-12-11T15:53:16.8787276Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T15:53:16.8823781Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T15:53:16.9113959Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T15:53:16.9138604Z http.https://github.com/.extraheader
+2026-12-11T15:53:16.9147574Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T15:53:16.9183175Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T15:53:16.9460192Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T15:53:16.9516635Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T15:53:16.9762236Z ##[endgroup]
+2026-12-11T15:53:17.0004091Z ##[group]Run set -euo pipefail
+2026-12-11T15:53:17.0004480Z [36;1mset -euo pipefail[0m
+2026-12-11T15:53:17.0004844Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:53:17.0005511Z [36;1m  python3 "$FINAL_PACKAGE/check_final_request.py" \[0m
+2026-12-11T15:53:17.0006011Z [36;1m  --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE"[0m
+2026-12-11T15:53:17.0043900Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:53:17.0044261Z env:
+2026-12-11T15:53:17.0044698Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:53:17.0045715Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:53:17.0046461Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:53:17.0047215Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:53:17.0047568Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:53:17.0047947Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:53:17.0048340Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:53:17.0048740Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:53:17.0049125Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:53:17.0049444Z ##[endgroup]
+2026-12-11T15:53:17.0684687Z {"status": "EXACT_FINAL_REQUEST_READY_FOR_INPUT_VALIDATION", "request_sha256": "18666b51f06dfc41a1984d5be407e2ed30250c53cb6b75309879decce133f96f", "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef", "required_common_modules": 774, "required_native_modules": 107, "compiler_started": false, "full_certificate": false}
+2026-12-11T15:53:17.0849671Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-11T15:53:17.0850097Z with:
+2026-12-11T15:53:17.0850319Z   repository: Layr-Labs/shrincs.golf
+2026-12-11T15:53:17.0850626Z   ref: 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+2026-12-11T15:53:17.0850917Z   path: contract
+2026-12-11T15:53:17.0851159Z   persist-credentials: false
+2026-12-11T15:53:17.0853456Z   token: ***
+2026-12-11T15:53:17.0853669Z   ssh-strict: true
+2026-12-11T15:53:17.0853882Z   ssh-user: git
+2026-12-11T15:53:17.0854085Z   clean: true
+2026-12-11T15:53:17.0854308Z   sparse-checkout-cone-mode: true
+2026-12-11T15:53:17.0854572Z   fetch-depth: 1
+2026-12-11T15:53:17.0854779Z   fetch-tags: false
+2026-12-11T15:53:17.0855003Z   show-progress: true
+2026-12-11T15:53:17.0855220Z   lfs: false
+2026-12-11T15:53:17.0855557Z   submodules: false
+2026-12-11T15:53:17.0855780Z   set-safe-directory: true
+2026-12-11T15:53:17.0856034Z   allow-unsafe-pr-checkout: false
+2026-12-11T15:53:17.0856285Z env:
+2026-12-11T15:53:17.0856750Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:53:17.0857494Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:53:17.0858197Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:53:17.0858691Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:53:17.0858970Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:53:17.0859339Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:53:17.0859743Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:53:17.0860121Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:53:17.0860498Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:53:17.0860814Z ##[endgroup]
+2026-12-11T15:53:17.1717310Z Syncing repository: Layr-Labs/shrincs.golf
+2026-12-11T15:53:17.1723492Z ##[group]Getting Git version info
+2026-12-11T15:53:17.1724212Z Working directory is '/home/runner/work/PVUGC/PVUGC/contract'
+2026-12-11T15:53:17.1758504Z [command]/usr/bin/git version
+2026-12-11T15:53:17.1797289Z git version 2.56.1
+2026-12-11T15:53:17.1850055Z ##[endgroup]
+2026-12-11T15:53:17.1863709Z Temporarily overriding HOME='/home/runner/work/_temp/c7d35760-5d6a-4d58-898d-5574a01c8e7b' before making global git config changes
+2026-12-11T15:53:17.1865128Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T15:53:17.1870002Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:53:17.1907944Z ##[group]Initializing the repository
+2026-12-11T15:53:17.1912711Z [command]/usr/bin/git init /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:53:17.1953193Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T15:53:17.1954200Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T15:53:17.1955083Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T15:53:17.1956277Z hint: call:
+2026-12-11T15:53:17.1956624Z hint:
+2026-12-11T15:53:17.1956937Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T15:53:17.1957256Z hint:
+2026-12-11T15:53:17.1957570Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T15:53:17.1958074Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T15:53:17.1958463Z hint:
+2026-12-11T15:53:17.1958670Z hint: 	git branch -m <name>
+2026-12-11T15:53:17.1958904Z hint:
+2026-12-11T15:53:17.1959230Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T15:53:17.1960051Z Initialized empty Git repository in /home/runner/work/PVUGC/PVUGC/contract/.git/
+2026-12-11T15:53:17.1966241Z [command]/usr/bin/git remote add origin https://github.com/Layr-Labs/shrincs.golf
+2026-12-11T15:53:17.1998961Z ##[endgroup]
+2026-12-11T15:53:17.1999401Z ##[group]Disabling automatic garbage collection
+2026-12-11T15:53:17.2004094Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T15:53:17.2064499Z ##[endgroup]
+2026-12-11T15:53:17.2065152Z ##[group]Setting up auth
+2026-12-11T15:53:17.2071753Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T15:53:17.2101881Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T15:53:17.2371965Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T15:53:17.2404896Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T15:53:17.2670388Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T15:53:17.2703501Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T15:53:17.2988291Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T15:53:17.3032190Z ##[endgroup]
+2026-12-11T15:53:17.3032880Z ##[group]Fetching the repository
+2026-12-11T15:53:17.3046338Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+2026-12-11T15:53:18.4703585Z From https://github.com/Layr-Labs/shrincs.golf
+2026-12-11T15:53:18.4704078Z  * branch            4ec66126dec5d108f3a2cd3862802d3bc6b7131d -> FETCH_HEAD
+2026-12-11T15:53:18.4709804Z ##[endgroup]
+2026-12-11T15:53:18.4710262Z ##[group]Determining the checkout info
+2026-12-11T15:53:18.4712018Z ##[endgroup]
+2026-12-11T15:53:18.4717722Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T15:53:18.4758549Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T15:53:18.4788378Z ##[group]Checking out the ref
+2026-12-11T15:53:18.4792725Z [command]/usr/bin/git checkout --progress --force 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+2026-12-11T15:53:18.5820795Z Note: switching to '4ec66126dec5d108f3a2cd3862802d3bc6b7131d'.
+2026-12-11T15:53:18.5821426Z 
+2026-12-11T15:53:18.5821858Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-11T15:53:18.5822752Z changes and commit them, and you can discard any commits you make in this
+2026-12-11T15:53:18.5823563Z state without impacting any branches by switching back to a branch.
+2026-12-11T15:53:18.5824047Z 
+2026-12-11T15:53:18.5824279Z If you want to create a new branch to retain commits you create, you may
+2026-12-11T15:53:18.5824741Z do so (now or later) by using -c with the switch command. Example:
+2026-12-11T15:53:18.5825025Z 
+2026-12-11T15:53:18.5825171Z   git switch -c <new-branch-name>
+2026-12-11T15:53:18.5825937Z 
+2026-12-11T15:53:18.5826132Z Or undo this operation with:
+2026-12-11T15:53:18.5826756Z 
+2026-12-11T15:53:18.5826921Z   git switch -
+2026-12-11T15:53:18.5827142Z 
+2026-12-11T15:53:18.5827532Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-11T15:53:18.5828084Z 
+2026-12-11T15:53:18.5828421Z HEAD is now at 4ec6612 Accept submission d7a622ff-fafd-4d17-8830-a6ada0b80876
+2026-12-11T15:53:18.5830360Z ##[endgroup]
+2026-12-11T15:53:18.5872104Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T15:53:18.5896583Z 4ec66126dec5d108f3a2cd3862802d3bc6b7131d
+2026-12-11T15:53:18.5906066Z ##[group]Removing auth
+2026-12-11T15:53:18.5910077Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T15:53:18.5940434Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T15:53:18.6208266Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T15:53:18.6230972Z http.https://github.com/.extraheader
+2026-12-11T15:53:18.6238894Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T15:53:18.6272949Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T15:53:18.6539664Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T15:53:18.6570538Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T15:53:18.6828411Z ##[endgroup]
+2026-12-11T15:53:18.7016547Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-11T15:53:18.7016956Z with:
+2026-12-11T15:53:18.7017176Z   repository: Layr-Labs/shrincs.golf
+2026-12-11T15:53:18.7017479Z   ref: 54398711633e6cc4ed9c821c6c32f5474100f076
+2026-12-11T15:53:18.7017802Z   path: public-source
+2026-12-11T15:53:18.7018046Z   persist-credentials: false
+2026-12-11T15:53:18.7020302Z   token: ***
+2026-12-11T15:53:18.7020515Z   ssh-strict: true
+2026-12-11T15:53:18.7020727Z   ssh-user: git
+2026-12-11T15:53:18.7020927Z   clean: true
+2026-12-11T15:53:18.7021144Z   sparse-checkout-cone-mode: true
+2026-12-11T15:53:18.7021407Z   fetch-depth: 1
+2026-12-11T15:53:18.7021611Z   fetch-tags: false
+2026-12-11T15:53:18.7021826Z   show-progress: true
+2026-12-11T15:53:18.7022038Z   lfs: false
+2026-12-11T15:53:18.7022235Z   submodules: false
+2026-12-11T15:53:18.7022449Z   set-safe-directory: true
+2026-12-11T15:53:18.7022708Z   allow-unsafe-pr-checkout: false
+2026-12-11T15:53:18.7022955Z env:
+2026-12-11T15:53:18.7023396Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:53:18.7044855Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:53:18.7046241Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:53:18.7047069Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:53:18.7047515Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:53:18.7048110Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:53:18.7048759Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:53:18.7049386Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:53:18.7050082Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:53:18.7050661Z ##[endgroup]
+2026-12-11T15:53:18.7890452Z Syncing repository: Layr-Labs/shrincs.golf
+2026-12-11T15:53:18.7893803Z ##[group]Getting Git version info
+2026-12-11T15:53:18.7894693Z Working directory is '/home/runner/work/PVUGC/PVUGC/public-source'
+2026-12-11T15:53:18.7927676Z [command]/usr/bin/git version
+2026-12-11T15:53:18.7967561Z git version 2.56.1
+2026-12-11T15:53:18.7987385Z ##[endgroup]
+2026-12-11T15:53:18.8000163Z Temporarily overriding HOME='/home/runner/work/_temp/4056d917-a8d6-4bea-b6f9-71ada0edbf1d' before making global git config changes
+2026-12-11T15:53:18.8001066Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T15:53:18.8005509Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:53:18.8037865Z ##[group]Initializing the repository
+2026-12-11T15:53:18.8041940Z [command]/usr/bin/git init /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:53:18.8082913Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-11T15:53:18.8084248Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-11T15:53:18.8085580Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-11T15:53:18.8086330Z hint: call:
+2026-12-11T15:53:18.8086683Z hint:
+2026-12-11T15:53:18.8087167Z hint: 	git config --global init.defaultBranch <name>
+2026-12-11T15:53:18.8087763Z hint:
+2026-12-11T15:53:18.8088322Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-11T15:53:18.8089275Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-11T15:53:18.8090011Z hint:
+2026-12-11T15:53:18.8090397Z hint: 	git branch -m <name>
+2026-12-11T15:53:18.8090842Z hint:
+2026-12-11T15:53:18.8091453Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-11T15:53:18.8092489Z Initialized empty Git repository in /home/runner/work/PVUGC/PVUGC/public-source/.git/
+2026-12-11T15:53:18.8097289Z [command]/usr/bin/git remote add origin https://github.com/Layr-Labs/shrincs.golf
+2026-12-11T15:53:18.8130827Z ##[endgroup]
+2026-12-11T15:53:18.8131540Z ##[group]Disabling automatic garbage collection
+2026-12-11T15:53:18.8135936Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-11T15:53:18.8166434Z ##[endgroup]
+2026-12-11T15:53:18.8166833Z ##[group]Setting up auth
+2026-12-11T15:53:18.8174003Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T15:53:18.8205117Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T15:53:18.8476523Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T15:53:18.8508522Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T15:53:18.8773757Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T15:53:18.8806197Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T15:53:18.9072472Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-11T15:53:18.9142351Z ##[endgroup]
+2026-12-11T15:53:18.9142976Z ##[group]Fetching the repository
+2026-12-11T15:53:18.9151174Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 54398711633e6cc4ed9c821c6c32f5474100f076
+2026-12-11T15:53:19.9461645Z From https://github.com/Layr-Labs/shrincs.golf
+2026-12-11T15:53:19.9462401Z  * branch            54398711633e6cc4ed9c821c6c32f5474100f076 -> FETCH_HEAD
+2026-12-11T15:53:19.9468028Z ##[endgroup]
+2026-12-11T15:53:19.9468700Z ##[group]Determining the checkout info
+2026-12-11T15:53:19.9471503Z ##[endgroup]
+2026-12-11T15:53:19.9477626Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T15:53:19.9518190Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T15:53:19.9546875Z ##[group]Checking out the ref
+2026-12-11T15:53:19.9550615Z [command]/usr/bin/git checkout --progress --force 54398711633e6cc4ed9c821c6c32f5474100f076
+2026-12-11T15:53:20.0597083Z Note: switching to '54398711633e6cc4ed9c821c6c32f5474100f076'.
+2026-12-11T15:53:20.0597576Z 
+2026-12-11T15:53:20.0597910Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-11T15:53:20.0598690Z changes and commit them, and you can discard any commits you make in this
+2026-12-11T15:53:20.0599477Z state without impacting any branches by switching back to a branch.
+2026-12-11T15:53:20.0599959Z 
+2026-12-11T15:53:20.0600273Z If you want to create a new branch to retain commits you create, you may
+2026-12-11T15:53:20.0601039Z do so (now or later) by using -c with the switch command. Example:
+2026-12-11T15:53:20.0601482Z 
+2026-12-11T15:53:20.0601690Z   git switch -c <new-branch-name>
+2026-12-11T15:53:20.0601958Z 
+2026-12-11T15:53:20.0602175Z Or undo this operation with:
+2026-12-11T15:53:20.0602455Z 
+2026-12-11T15:53:20.0602608Z   git switch -
+2026-12-11T15:53:20.0602831Z 
+2026-12-11T15:53:20.0603194Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-11T15:53:20.0603711Z 
+2026-12-11T15:53:20.0604044Z HEAD is now at 5439871 Validate submission 588a0097-648c-4711-a58a-9317e9d35703
+2026-12-11T15:53:20.0608638Z ##[endgroup]
+2026-12-11T15:53:20.0649357Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T15:53:20.0674633Z 54398711633e6cc4ed9c821c6c32f5474100f076
+2026-12-11T15:53:20.0683867Z ##[group]Removing auth
+2026-12-11T15:53:20.0687731Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T15:53:20.0718924Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T15:53:20.0987096Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T15:53:20.1009697Z http.https://github.com/.extraheader
+2026-12-11T15:53:20.1017178Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T15:53:20.1049090Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T15:53:20.1311393Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T15:53:20.1341912Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T15:53:20.1615930Z ##[endgroup]
+2026-12-11T15:53:20.1753704Z ##[group]Run actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+2026-12-11T15:53:20.1754128Z with:
+2026-12-11T15:53:20.1754348Z   path: .cache/trusted.tar.zst
+2026-12-11T15:53:20.1754673Z   key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+2026-12-11T15:53:20.1755013Z   fail-on-cache-miss: true
+2026-12-11T15:53:20.1755268Z   enableCrossOsArchive: false
+2026-12-11T15:53:20.1755970Z   lookup-only: false
+2026-12-11T15:53:20.1756282Z env:
+2026-12-11T15:53:20.1756709Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:53:20.1757441Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:53:20.1758139Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:53:20.1758625Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:53:20.1758911Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:53:20.1759322Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:53:20.1759723Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:53:20.1760099Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:53:20.1760477Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:53:20.1760792Z ##[endgroup]
+2026-12-11T15:53:20.2818844Z (node:2914) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T15:53:20.2819827Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T15:53:20.5577312Z Cache hit for: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+2026-12-11T15:53:20.5676707Z (node:2914) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-11T15:53:21.8549203Z Received 4194304 of 3568972053 (0.1%), 4.0 MBs/sec
+2026-12-11T15:53:22.8560684Z Received 134217728 of 3568972053 (3.8%), 63.9 MBs/sec
+2026-12-11T15:53:23.8921901Z Received 268435456 of 3568972053 (7.5%), 84.2 MBs/sec
+2026-12-11T15:53:24.9116195Z Received 402653184 of 3568972053 (11.3%), 94.7 MBs/sec
+2026-12-11T15:53:25.9108189Z Received 532676608 of 3568972053 (14.9%), 100.5 MBs/sec
+2026-12-11T15:53:26.9120880Z Received 662700032 of 3568972053 (18.6%), 104.3 MBs/sec
+2026-12-11T15:53:27.9128191Z Received 767557632 of 3568972053 (21.5%), 103.7 MBs/sec
+2026-12-11T15:53:28.9132597Z Received 880803840 of 3568972053 (24.7%), 104.2 MBs/sec
+2026-12-11T15:53:29.9146386Z Received 998244352 of 3568972053 (28.0%), 105.1 MBs/sec
+2026-12-11T15:53:30.9133334Z Received 1107296256 of 3568972053 (31.0%), 105.0 MBs/sec
+2026-12-11T15:53:31.9132561Z Received 1207959552 of 3568972053 (33.8%), 104.2 MBs/sec
+2026-12-11T15:53:32.9526417Z Received 1342177280 of 3568972053 (37.6%), 105.8 MBs/sec
+2026-12-11T15:53:33.9540739Z Received 1442840576 of 3568972053 (40.4%), 105.0 MBs/sec
+2026-12-11T15:53:34.9546653Z Received 1543503872 of 3568972053 (43.2%), 104.4 MBs/sec
+2026-12-11T15:53:35.9552603Z Received 1673527296 of 3568972053 (46.9%), 105.7 MBs/sec
+2026-12-11T15:53:36.9558214Z Received 1774190592 of 3568972053 (49.7%), 105.1 MBs/sec
+2026-12-11T15:53:37.9570480Z Received 1879048192 of 3568972053 (52.6%), 104.8 MBs/sec
+2026-12-11T15:53:38.9590782Z Received 1983905792 of 3568972053 (55.6%), 104.5 MBs/sec
+2026-12-11T15:53:39.9581030Z Received 2051014656 of 3568972053 (57.5%), 102.4 MBs/sec
+2026-12-11T15:53:40.9601785Z Received 2147483648 of 3568972053 (60.2%), 101.9 MBs/sec
+2026-12-11T15:53:41.9626547Z Received 2264924160 of 3568972053 (63.5%), 102.3 MBs/sec
+2026-12-11T15:53:42.9608220Z Received 2369781760 of 3568972053 (66.4%), 102.2 MBs/sec
+2026-12-11T15:53:43.9637321Z Received 2462056448 of 3568972053 (69.0%), 101.6 MBs/sec
+2026-12-11T15:53:44.9628349Z Received 2566914048 of 3568972053 (71.9%), 101.5 MBs/sec
+2026-12-11T15:53:45.9631330Z Received 2684354560 of 3568972053 (75.2%), 102.0 MBs/sec
+2026-12-11T15:53:46.9634584Z Received 2805989376 of 3568972053 (78.6%), 102.5 MBs/sec
+2026-12-11T15:53:47.9656350Z Received 2894069760 of 3568972053 (81.1%), 101.8 MBs/sec
+2026-12-11T15:53:48.9641496Z Received 2961178624 of 3568972053 (83.0%), 100.5 MBs/sec
+2026-12-11T15:53:49.9644635Z Received 3074424832 of 3568972053 (86.1%), 100.7 MBs/sec
+2026-12-11T15:53:50.9640696Z Received 3158310912 of 3568972053 (88.5%), 100.0 MBs/sec
+2026-12-11T15:53:51.9643427Z Received 3225419776 of 3568972053 (90.4%), 98.9 MBs/sec
+2026-12-11T15:53:52.9646398Z Received 3347054592 of 3568972053 (93.8%), 99.4 MBs/sec
+2026-12-11T15:53:53.9650633Z Received 3443523584 of 3568972053 (96.5%), 99.2 MBs/sec
+2026-12-11T15:53:54.9660156Z Received 3519021056 of 3568972053 (98.6%), 98.4 MBs/sec
+2026-12-11T15:53:55.5266040Z Received 3568972053 of 3568972053 (100.0%), 98.2 MBs/sec
+2026-12-11T15:53:55.5268749Z Cache Size: ~3404 MB (3568972053 B)
+2026-12-11T15:53:55.5389302Z [command]/usr/bin/tar -xf /home/runner/work/_temp/9664bef4-516b-422a-ae5d-a6c39aba25e9/cache.tzst -P -C /home/runner/work/PVUGC/PVUGC --use-compress-program unzstd
+2026-12-11T15:54:02.0005891Z Cache restored successfully
+2026-12-11T15:54:02.6752656Z Cache restored from key: yukon-trusted-ubuntu26-x64-3b7c5ade-lean4331-v1
+2026-12-11T15:54:02.9649026Z ##[group]Run set -euo pipefail
+2026-12-11T15:54:02.9649648Z [36;1mset -euo pipefail[0m
+2026-12-11T15:54:02.9650444Z [36;1mmkdir -p "$EVIDENCE"[0m
+2026-12-11T15:54:02.9650920Z [36;1muname -a > "$EVIDENCE/host.txt"[0m
+2026-12-11T15:54:02.9651442Z [36;1mfree -m >> "$EVIDENCE/host.txt"[0m
+2026-12-11T15:54:02.9651934Z [36;1mdf -h / >> "$EVIDENCE/host.txt"[0m
+2026-12-11T15:54:02.9652448Z [36;1mtest -f .cache/trusted.tar.zst[0m
+2026-12-11T15:54:02.9652972Z [36;1msudo apt-get update -qq[0m
+2026-12-11T15:54:02.9653712Z [36;1msudo apt-get install -y --no-install-recommends zstd python3-zstandard[0m
+2026-12-11T15:54:02.9654717Z [36;1mgit -C "$TRUSTED" fetch --no-tags --depth=1 origin "$CONTRACT_HEAD"[0m
+2026-12-11T15:54:02.9655974Z [36;1mtest "$(git -C "$TRUSTED" rev-parse HEAD)" = 4ec66126dec5d108f3a2cd3862802d3bc6b7131d[0m
+2026-12-11T15:54:02.9656806Z [36;1msudo cp -a "$TRUSTED" "$PROJECT"[0m
+2026-12-11T15:54:02.9657257Z [36;1msudo tar --zstd -xf .cache/trusted.tar.zst -C /srv[0m
+2026-12-11T15:54:02.9657684Z [36;1msudo chown -R "$(id -u):$(id -g)" /srv/sig "$PROJECT"[0m
+2026-12-11T15:54:02.9658380Z [36;1mcp "$GITHUB_WORKSPACE/research-checkout/.github/workflows/yukon-public-common.yml" "$COMMON_PACKAGE/yukon-public-common.yml"[0m
+2026-12-11T15:54:02.9659442Z [36;1mprintf '%s  %s\n' '8d9dd3717b85faf0f13bdf83eab92cc45160a7c6aab78dae8435f20ea899da75' "$COMMON_PACKAGE/yukon-public-common.yml" | sha256sum --check --status[0m
+2026-12-11T15:54:02.9660196Z [36;1mgit -C "$PROJECT" diff --exit-code HEAD[0m
+2026-12-11T15:54:02.9692154Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:54:02.9692518Z env:
+2026-12-11T15:54:02.9692964Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:54:02.9693716Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:54:02.9694439Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:54:02.9694951Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:54:02.9695261Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:54:02.9695754Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:54:02.9696155Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:54:02.9696555Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:54:02.9696945Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:54:02.9697273Z ##[endgroup]
+2026-12-11T15:54:13.5997642Z Reading package lists...
+2026-12-11T15:54:13.7837293Z Building dependency tree...
+2026-12-11T15:54:13.7844425Z Reading state information...
+2026-12-11T15:54:13.8177416Z python3-zstandard is already the newest version (0.25.0-1build1).
+2026-12-11T15:54:13.8177918Z python3-zstandard set to manually installed.
+2026-12-11T15:54:13.8793173Z Solving dependencies...
+2026-12-11T15:54:13.9632681Z The following additional packages will be installed:
+2026-12-11T15:54:13.9633802Z   libzstd-dev libzstd1
+2026-12-11T15:54:13.9872082Z The following packages will be upgraded:
+2026-12-11T15:54:13.9873132Z   libzstd-dev libzstd1 zstd
+2026-12-11T15:54:14.0070761Z 3 upgraded, 0 newly installed, 0 to remove and 162 not upgraded.
+2026-12-11T15:54:14.0071447Z Need to get 1293 kB of archives.
+2026-12-11T15:54:14.0071978Z After this operation, 5120 B disk space will be freed.
+2026-12-11T15:54:14.0072620Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-11T15:54:14.0239607Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libzstd-dev amd64 1.5.7+dfsg-3ubuntu0.1 [364 kB]
+2026-12-11T15:54:14.0306023Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libzstd1 amd64 1.5.7+dfsg-3ubuntu0.1 [290 kB]
+2026-12-11T15:54:14.0372773Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 zstd amd64 1.5.7+dfsg-3ubuntu0.1 [639 kB]
+2026-12-11T15:54:14.9055551Z Fetched 1293 kB in 0s (28.1 MB/s)
+2026-12-11T15:54:14.9889764Z (Reading database ... 
+2026-12-11T15:54:14.9890257Z (Reading database ... 5%
+2026-12-11T15:54:14.9890829Z (Reading database ... 10%
+2026-12-11T15:54:14.9891108Z (Reading database ... 15%
+2026-12-11T15:54:14.9891380Z (Reading database ... 20%
+2026-12-11T15:54:14.9891645Z (Reading database ... 25%
+2026-12-11T15:54:14.9892189Z (Reading database ... 30%
+2026-12-11T15:54:14.9892732Z (Reading database ... 35%
+2026-12-11T15:54:14.9893248Z (Reading database ... 40%
+2026-12-11T15:54:14.9893764Z (Reading database ... 45%
+2026-12-11T15:54:14.9894261Z (Reading database ... 50%
+2026-12-11T15:54:15.1423519Z (Reading database ... 55%
+2026-12-11T15:54:15.3816959Z (Reading database ... 60%
+2026-12-11T15:54:15.4706003Z (Reading database ... 65%
+2026-12-11T15:54:15.5582094Z (Reading database ... 70%
+2026-12-11T15:54:15.7687182Z (Reading database ... 75%
+2026-12-11T15:54:16.4124302Z (Reading database ... 80%
+2026-12-11T15:54:17.1763740Z (Reading database ... 85%
+2026-12-11T15:54:17.8795580Z (Reading database ... 90%
+2026-12-11T15:54:18.6566123Z (Reading database ... 95%
+2026-12-11T15:54:18.6566609Z (Reading database ... 100%
+2026-12-11T15:54:18.6567222Z (Reading database ... 214387 files and directories currently installed.)
+2026-12-11T15:54:18.6609299Z Preparing to unpack .../libzstd-dev_1.5.7+dfsg-3ubuntu0.1_amd64v3.deb ...
+2026-12-11T15:54:18.6647782Z Unpacking libzstd-dev:amd64 (1.5.7+dfsg-3ubuntu0.1) over (1.5.7+dfsg-3) ...
+2026-12-11T15:54:18.7298021Z Preparing to unpack .../libzstd1_1.5.7+dfsg-3ubuntu0.1_amd64v3.deb ...
+2026-12-11T15:54:18.7453457Z Unpacking libzstd1:amd64 (1.5.7+dfsg-3ubuntu0.1) over (1.5.7+dfsg-3) ...
+2026-12-11T15:54:18.7919084Z Setting up libzstd1:amd64 (1.5.7+dfsg-3ubuntu0.1) ...
+2026-12-11T15:54:18.8246401Z (Reading database ... 
+2026-12-11T15:54:18.8246870Z (Reading database ... 5%
+2026-12-11T15:54:18.8247237Z (Reading database ... 10%
+2026-12-11T15:54:18.8247495Z (Reading database ... 15%
+2026-12-11T15:54:18.8247743Z (Reading database ... 20%
+2026-12-11T15:54:18.8248004Z (Reading database ... 25%
+2026-12-11T15:54:18.8248237Z (Reading database ... 30%
+2026-12-11T15:54:18.8248489Z (Reading database ... 35%
+2026-12-11T15:54:18.8248732Z (Reading database ... 40%
+2026-12-11T15:54:18.8248969Z (Reading database ... 45%
+2026-12-11T15:54:18.8249196Z (Reading database ... 50%
+2026-12-11T15:54:18.8291554Z (Reading database ... 55%
+2026-12-11T15:54:18.8337212Z (Reading database ... 60%
+2026-12-11T15:54:18.8355271Z (Reading database ... 65%
+2026-12-11T15:54:18.8373552Z (Reading database ... 70%
+2026-12-11T15:54:18.8483852Z (Reading database ... 75%
+2026-12-11T15:54:18.8507886Z (Reading database ... 80%
+2026-12-11T15:54:18.8670757Z (Reading database ... 85%
+2026-12-11T15:54:18.8696511Z (Reading database ... 90%
+2026-12-11T15:54:18.8942985Z (Reading database ... 95%
+2026-12-11T15:54:18.8943356Z (Reading database ... 100%
+2026-12-11T15:54:18.8943816Z (Reading database ... 214387 files and directories currently installed.)
+2026-12-11T15:54:18.8983495Z Preparing to unpack .../zstd_1.5.7+dfsg-3ubuntu0.1_amd64v3.deb ...
+2026-12-11T15:54:18.9013956Z Unpacking zstd (1.5.7+dfsg-3ubuntu0.1) over (1.5.7+dfsg-3) ...
+2026-12-11T15:54:18.9636027Z Setting up libzstd-dev:amd64 (1.5.7+dfsg-3ubuntu0.1) ...
+2026-12-11T15:54:18.9659225Z Setting up zstd (1.5.7+dfsg-3ubuntu0.1) ...
+2026-12-11T15:54:18.9684678Z Processing triggers for man-db (2.13.1-1build1) ...
+2026-12-11T15:54:18.9764065Z Not building database; man-db/auto-update is not 'true'.
+2026-12-11T15:54:18.9775732Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+2026-12-11T15:54:19.5767554Z 
+2026-12-11T15:54:19.5768114Z Running kernel seems to be up-to-date.
+2026-12-11T15:54:19.5768379Z 
+2026-12-11T15:54:19.5768484Z Restarting services...
+2026-12-11T15:54:19.6455039Z  /etc/needrestart/restart.d/systemd-manager
+2026-12-11T15:54:20.4631949Z  /etc/needrestart/restart.d/systemd-user
+2026-12-11T15:54:20.4962744Z  systemctl restart packagekit.service php8.5-fpm.service ssh.service systemd-journald.service systemd-networkd.service systemd-resolved.service systemd-udevd.service udisks2.service
+2026-12-11T15:54:20.7636111Z 
+2026-12-11T15:54:20.7636724Z Service restarts being deferred:
+2026-12-11T15:54:20.7637790Z  systemctl restart hosted-compute-agent.service
+2026-12-11T15:54:20.7638529Z  systemctl restart networkd-dispatcher.service
+2026-12-11T15:54:20.7639201Z  systemctl restart systemd-logind.service
+2026-12-11T15:54:20.7639783Z  systemctl restart walinuxagent.service
+2026-12-11T15:54:20.7640176Z 
+2026-12-11T15:54:20.7640528Z No containers need to be restarted.
+2026-12-11T15:54:20.7640897Z 
+2026-12-11T15:54:20.7641235Z User sessions running outdated binaries:
+2026-12-11T15:54:20.7641786Z  runner @ user manager: (sd-pam)[1394]
+2026-12-11T15:54:20.7775823Z 
+2026-12-11T15:54:20.7796339Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-11T15:54:22.9208684Z From https://github.com/Layr-Labs/shrincs.golf
+2026-12-11T15:54:22.9209471Z  * branch            41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84 -> FETCH_HEAD
+2026-12-11T15:54:52.1113813Z ##[group]Run set -euo pipefail
+2026-12-11T15:54:52.1114169Z [36;1mset -euo pipefail[0m
+2026-12-11T15:54:52.1114519Z [36;1mpython3 "$FINAL_PACKAGE/fetch_final_inputs.py" \[0m
+2026-12-11T15:54:52.1114980Z [36;1m  --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \[0m
+2026-12-11T15:54:52.1115733Z [36;1m  --evidence "$EVIDENCE" --timeout-seconds 3600[0m
+2026-12-11T15:54:52.1116373Z [36;1mpython3 "$FINAL_PACKAGE/fetch_final_prefix.py" \[0m
+2026-12-11T15:54:52.1117023Z [36;1m  --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \[0m
+2026-12-11T15:54:52.1117748Z [36;1m  --evidence "$EVIDENCE"[0m
+2026-12-11T15:54:52.1738672Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:54:52.1739036Z env:
+2026-12-11T15:54:52.1739480Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:54:52.1740251Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:54:52.1740954Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:54:52.1741458Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:54:52.1741746Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:54:52.1742127Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:54:52.1742519Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:54:52.1742895Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:54:52.1743284Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:54:52.1745999Z   GH_READ_TOKEN: ***
+2026-12-11T15:54:52.1746248Z ##[endgroup]
+2026-12-11T15:56:10.9311180Z {"status": "ORIGINAL_INPUT_ZIPS_DOWNLOADED_PENDING_STRICT_VALIDATION", "artifacts": 32}
+2026-12-11T15:56:16.2546625Z {"status": "ORIGINAL_PARTIAL_FINAL_DOWNLOADED_NOT_PROOF_VALIDATION", "artifact_id": 16538915638, "bytes": 90661590}
+2026-12-11T15:56:16.2698835Z ##[group]Run set -euo pipefail
+2026-12-11T15:56:16.2699179Z [36;1mset -euo pipefail[0m
+2026-12-11T15:56:16.2699524Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:56:16.2699998Z [36;1m  GITHUB_RUN_ID="$GITHUB_RUN_ID" GITHUB_SHA="$GITHUB_SHA" \[0m
+2026-12-11T15:56:16.2700410Z [36;1m  GITHUB_RUN_ATTEMPT="$GITHUB_RUN_ATTEMPT" \[0m
+2026-12-11T15:56:16.2700803Z [36;1m  python3 "$FINAL_PACKAGE/hydrate_final_inputs.py" \[0m
+2026-12-11T15:56:16.2701249Z [36;1m  --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \[0m
+2026-12-11T15:56:16.2701732Z [36;1m  --common-package "$COMMON_PACKAGE" --project "$PROJECT" \[0m
+2026-12-11T15:56:16.2702178Z [36;1m  --evidence "$EVIDENCE" --public-source "$PUBLIC_SOURCE"[0m
+2026-12-11T15:56:16.2733348Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:56:16.2733696Z env:
+2026-12-11T15:56:16.2734171Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:56:16.2734929Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:56:16.2736048Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:56:16.2736566Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:56:16.2736864Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:56:16.2737247Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:56:16.2737670Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:56:16.2738068Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:56:16.2738453Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:56:16.2738781Z ##[endgroup]
+2026-12-11T15:56:21.5114499Z {"event": "prebuild_progress", "elapsed": 0.01203608512878418, "mem_available_mib": 14967, "Lean_workers": 0}
+2026-12-11T15:56:32.3858436Z {"event": "prebuild_progress", "elapsed": 0.008840322494506836, "mem_available_mib": 14995, "Lean_workers": 0}
+2026-12-11T15:56:52.7632434Z {"event": "prebuild_progress", "elapsed": 20.386178731918335, "mem_available_mib": 14719, "Lean_workers": 0}
+2026-12-11T15:57:32.3758430Z {"event": "prebuild_progress", "elapsed": 0.005966663360595703, "mem_available_mib": 14979, "Lean_workers": 0}
+2026-12-11T15:57:52.5838179Z {"event": "prebuild_progress", "elapsed": 20.21394181251526, "mem_available_mib": 14799, "Lean_workers": 0}
+2026-12-11T15:58:12.7987182Z {"event": "prebuild_progress", "elapsed": 40.42882037162781, "mem_available_mib": 14741, "Lean_workers": 0}
+2026-12-11T15:58:27.6369367Z {"event": "prebuild_progress", "elapsed": 0.0055844783782958984, "mem_available_mib": 14954, "Lean_workers": 0}
+2026-12-11T15:58:47.8445975Z {"event": "prebuild_progress", "elapsed": 20.213287353515625, "mem_available_mib": 14803, "Lean_workers": 0}
+2026-12-11T15:59:07.1936252Z {"status": "EXACT982_COMPONENTS_REUSED_FINAL_SOLUTION_PENDING", "full_certificate": false, "official_acceptance": false}
+2026-12-11T15:59:07.2114829Z ##[group]Run set -euo pipefail
+2026-12-11T15:59:07.2115178Z [36;1mset -euo pipefail[0m
+2026-12-11T15:59:07.2115761Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:59:07.2116231Z [36;1m  python3 "$FINAL_PACKAGE/final_driver_adapter.py" reconstruct \[0m
+2026-12-11T15:59:07.2116739Z [36;1m  --package "$FINAL_PACKAGE" --native-package "$NATIVE_PACKAGE" \[0m
+2026-12-11T15:59:07.2117163Z [36;1m  --public-source "$PUBLIC_SOURCE" \[0m
+2026-12-11T15:59:07.2117517Z [36;1m  --output "$EVIDENCE/final-source/submission" \[0m
+2026-12-11T15:59:07.2117930Z [36;1m  --receipt "$EVIDENCE/final-source-reconstruction.json"[0m
+2026-12-11T15:59:07.2606173Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:59:07.2606555Z env:
+2026-12-11T15:59:07.2607011Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:59:07.2607854Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:59:07.2608627Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:59:07.2609175Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:59:07.2609488Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:59:07.2609881Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:59:07.2610299Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:59:07.2610700Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:59:07.2611109Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:59:07.2611448Z ##[endgroup]
+2026-12-11T15:59:07.7727700Z {
+2026-12-11T15:59:07.7728095Z   "kind": "ACTUAL_EXACT_AE01_SOURCE_RECONSTRUCTION",
+2026-12-11T15:59:07.7728515Z   "exit_code": 0,
+2026-12-11T15:59:07.7729067Z   "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+2026-12-11T15:59:07.7729931Z   "candidate": "/home/runner/work/PVUGC/PVUGC/final-evidence/final-source/submission",
+2026-12-11T15:59:07.7730765Z   "regular_files": 989,
+2026-12-11T15:59:07.7731051Z   "source_bytes": 17042364,
+2026-12-11T15:59:07.7731429Z   "public_commit": "54398711633e6cc4ed9c821c6c32f5474100f076",
+2026-12-11T15:59:07.7731996Z   "public_source_mode": "actual Git tree archive; working copy ignored",
+2026-12-11T15:59:07.7732765Z   "native_source_manifest_sha256": "63f716d838451a6bcd289b55f20bc4eac1c39ebccc4f3a966c26b06befb25b32",
+2026-12-11T15:59:07.7733405Z   "native_overlap_exact": 978,
+2026-12-11T15:59:07.7733972Z   "final_source_manifest_sha256": "02d628f47330436086f82ee35ca64e7c4771f74b6f1fd82ad29c31da85923548",
+2026-12-11T15:59:07.7734825Z   "final_overlay_sha256": "e8438f49e98b09d0b0a5c42e55e76ec8714fd8d07d1a7cbc69197a5c097e8840",
+2026-12-11T15:59:07.7735924Z   "native_overlay_sha256": "c9d76fbe59786dd16ad447f3eefa53b00da96f169e2fca68acbabca3bf918b79",
+2026-12-11T15:59:07.7736517Z   "compiler_executed": false,
+2026-12-11T15:59:07.7736835Z   "full_certificate": false,
+2026-12-11T15:59:07.7737146Z   "official_acceptance": false
+2026-12-11T15:59:07.7737449Z }
+2026-12-11T15:59:07.7873083Z ##[group]Run set -euo pipefail
+2026-12-11T15:59:07.7873729Z [36;1mset -euo pipefail[0m
+2026-12-11T15:59:07.7874366Z [36;1mtoolchain=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["toolchain_root"])' "$EVIDENCE/HYDRATED-FINAL-COMPONENTS.json")[0m
+2026-12-11T15:59:07.7875180Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:59:07.7875867Z [36;1m  python3 - "$FINAL_PACKAGE" "$DRIVER_ROOT" "$toolchain" <<'PY'[0m
+2026-12-11T15:59:07.7876264Z [36;1mfrom pathlib import Path[0m
+2026-12-11T15:59:07.7876548Z [36;1mimport hashlib,json,sys[0m
+2026-12-11T15:59:07.7876880Z [36;1mpackage,root,toolchain=map(Path,sys.argv[1:])[0m
+2026-12-11T15:59:07.7877223Z [36;1mdef sha(path):[0m
+2026-12-11T15:59:07.7877641Z [36;1m    with path.open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()[0m
+2026-12-11T15:59:07.7878105Z [36;1massert not root.exists()[0m
+2026-12-11T15:59:07.7878651Z [36;1massert sha(toolchain/'bin/lean')=='e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550'[0m
+2026-12-11T15:59:07.7879386Z [36;1massert sha(toolchain/'bin/lake')=='60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3'[0m
+2026-12-11T15:59:07.7879988Z [36;1mrows=json.loads((package/'FINAL-DRIVERS.json').read_text())[0m
+2026-12-11T15:59:07.7880487Z [36;1massert len(rows)==5 and len({Path(row['path']).name for row in rows})==5[0m
+2026-12-11T15:59:07.7880887Z [36;1mroot.mkdir()[0m
+2026-12-11T15:59:07.7881122Z [36;1mfor row in rows:[0m
+2026-12-11T15:59:07.7881585Z [36;1m    source=package/row['path'];assert source.stat().st_size==row['bytes'] and sha(source)==row['sha256'][0m
+2026-12-11T15:59:07.7882260Z [36;1m    target=root/Path(row['path']).name;target.write_bytes(source.read_bytes())[0m
+2026-12-11T15:59:07.7882698Z [36;1m    assert sha(target)==row['sha256'][0m
+2026-12-11T15:59:07.7883122Z [36;1m(root/'lean-4.33.1-linux').symlink_to(toolchain,target_is_directory=True)[0m
+2026-12-11T15:59:07.7883533Z [36;1mPY[0m
+2026-12-11T15:59:07.7883818Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:59:07.7884271Z [36;1m  python3 "$FINAL_PACKAGE/final_driver_adapter.py" configure \[0m
+2026-12-11T15:59:07.7884791Z [36;1m  --package "$FINAL_PACKAGE" --candidate "$EVIDENCE/final-source/submission" \[0m
+2026-12-11T15:59:07.7885538Z [36;1m  --project "$PROJECT" --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \[0m
+2026-12-11T15:59:07.7886154Z [36;1m  --toolchain "$toolchain" --contract-head "$CONTRACT_HEAD" --evidence "$EVIDENCE"[0m
+2026-12-11T15:59:07.7886660Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:59:07.7887063Z [36;1m  python3 "$FINAL_PACKAGE/reuse_final_prefix.py" \[0m
+2026-12-11T15:59:07.7887505Z [36;1m  --zip "$EVIDENCE/original-final-prefix/artifact16538915638.zip" \[0m
+2026-12-11T15:59:07.7888054Z [36;1m  --metadata "$EVIDENCE/original-final-prefix/artifact16538915638.metadata.json" \[0m
+2026-12-11T15:59:07.7888824Z [36;1m  --candidate "$EVIDENCE/final-source/submission" --project "$PROJECT" \[0m
+2026-12-11T15:59:07.7889298Z [36;1m  --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \[0m
+2026-12-11T15:59:07.7889776Z [36;1m  --native-package "$NATIVE_PACKAGE" --evidence "$EVIDENCE/final-prefix-reuse"[0m
+2026-12-11T15:59:07.7921096Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:59:07.7921444Z env:
+2026-12-11T15:59:07.7921882Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:59:07.7922608Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:59:07.7923321Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:59:07.7923824Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:59:07.7924124Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:59:07.7924691Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:59:07.7925107Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:59:07.7925767Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:59:07.7926172Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:59:07.7926506Z ##[endgroup]
+2026-12-11T15:59:11.1445863Z {"status": "configured_source_policy_preflight_passed", "candidate_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef", "installed_sources": 6, "compiler_executed": false}
+2026-12-11T15:59:12.1146730Z {"status": "ORIGINAL_FINAL_PREFIX_STAGED_NO_CERTIFICATE", "modules": 5, "artifacts": 35, "Lean_executed": false, "full_build_still_required": true}
+2026-12-11T15:59:12.1298616Z ##[group]Run set -euo pipefail
+2026-12-11T15:59:12.1299217Z [36;1mset -euo pipefail[0m
+2026-12-11T15:59:12.1300376Z [36;1mtoolchain=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["toolchain_root"])' "$EVIDENCE/HYDRATED-FINAL-COMPONENTS.json")[0m
+2026-12-11T15:59:12.1301757Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T15:59:12.1302769Z [36;1m  python3 "$FINAL_PACKAGE/final_driver_adapter.py" qualify \[0m
+2026-12-11T15:59:12.1303733Z [36;1m  --package "$FINAL_PACKAGE" --candidate "$EVIDENCE/final-source/submission" \[0m
+2026-12-11T15:59:12.1304764Z [36;1m  --project "$PROJECT" --trusted "$TRUSTED" --driver-root "$DRIVER_ROOT" \[0m
+2026-12-11T15:59:12.1305910Z [36;1m  --toolchain "$toolchain" --contract-head "$CONTRACT_HEAD" \[0m
+2026-12-11T15:59:12.1306681Z [36;1m  --evidence "$EVIDENCE" --label final-ae01[0m
+2026-12-11T15:59:12.1339301Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T15:59:12.1339745Z env:
+2026-12-11T15:59:12.1340280Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T15:59:12.1353615Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T15:59:12.1354634Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T15:59:12.1355182Z   PROJECT: /srv/sig-benchmark
+2026-12-11T15:59:12.1355731Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T15:59:12.1356124Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T15:59:12.1356524Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T15:59:12.1356913Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T15:59:12.1357296Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T15:59:12.1357616Z ##[endgroup]
+2026-12-11T15:59:12.8468111Z {"label": "final-ae01-solution-build", "pid": 4545, "elapsed_seconds": 0.0, "mem_available_mib": 14912, "disk_free_mib": 66566, "log_bytes": 0, "active_lean_sources": [], "active_lean_processes": []}
+2026-12-11T15:59:32.8660971Z {"label": "final-ae01-solution-build", "pid": 4545, "elapsed_seconds": 20.0, "mem_available_mib": 14404, "disk_free_mib": 66565, "log_bytes": 149682, "active_lean_sources": ["/srv/sig-benchmark/.lake/packages/riscv-zkvm/RiscvZkvm/Rv64/Logic/SepLogic.lean"], "active_lean_processes": [{"pid": 4648, "sources": ["/srv/sig-benchmark/.lake/packages/riscv-zkvm/RiscvZkvm/Rv64/Logic/SepLogic.lean"], "start_ticks": 53373, "process_state": "S", "cpu_seconds": 6.42, "rss_bytes": 464605184}]}
+2026-12-11T15:59:52.8935250Z {"label": "final-ae01-solution-build", "pid": 4545, "elapsed_seconds": 40.1, "mem_available_mib": 14547, "disk_free_mib": 66549, "log_bytes": 150119, "active_lean_sources": ["/srv/sig-benchmark/.lake/packages/riscv-zkvm/RiscvZkvm/Rv64/Logic/MemRegion.lean"], "active_lean_processes": [{"pid": 4718, "sources": ["/srv/sig-benchmark/.lake/packages/riscv-zkvm/RiscvZkvm/Rv64/Logic/MemRegion.lean"], "start_ticks": 55931, "process_state": "S", "cpu_seconds": 0.87, "rss_bytes": 690561024}]}
+2026-12-11T16:00:07.4067377Z t, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4068476Z info: ShrincsGolfCandidate/R50Vm.lean:14475:0: 'ShrincsGolfCandidate.R50.SemanticVm.record_immediate_unused' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4070687Z info: ShrincsGolfCandidate/R50Vm.lean:14482:0: 'ShrincsGolfCandidate.R50.SemanticVm.record_register_unused' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4072631Z info: ShrincsGolfCandidate/R50Vm.lean:14490:0: 'ShrincsGolfCandidate.R50.SemanticVm.combined_immediate' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4074463Z info: ShrincsGolfCandidate/R50Vm.lean:14500:0: 'ShrincsGolfCandidate.R50.SemanticVm.combined_register' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4076336Z warning: ShrincsGolfCandidate/R50Vm.lean:14593:18: This simp argument is unused:
+2026-12-11T16:00:07.4076807Z   BitVec.add_zero
+2026-12-11T16:00:07.4076942Z 
+2026-12-11T16:00:07.4077062Z Hint: Omit it from the simp argument list.
+2026-12-11T16:00:07.4077543Z   [apply] simp only [recordStep, recordMicro, Option.bind_some, Micro.exec, Src.eval, BinOp.eval,
+2026-12-11T16:00:07.4078037Z     Option.some.injEq] at step
+2026-12-11T16:00:07.4078213Z 
+2026-12-11T16:00:07.4078446Z Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+2026-12-11T16:00:07.4079285Z info: ShrincsGolfCandidate/R50Vm.lean:14839:0: 'ShrincsGolfCandidate.R50.SemanticVm.record_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4080435Z info: ShrincsGolfCandidate/R50Vm.lean:14853:0: 'ShrincsGolfCandidate.R50.SemanticVm.record_full_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4081552Z warning: ShrincsGolfCandidate/R50Vm.lean:14882:4: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.refl`.
+2026-12-11T16:00:07.4082121Z 
+2026-12-11T16:00:07.4082340Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4083128Z warning: ShrincsGolfCandidate/R50Vm.lean:14883:4: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.ordinary`.
+2026-12-11T16:00:07.4083709Z 
+2026-12-11T16:00:07.4083917Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4084680Z warning: ShrincsGolfCandidate/R50Vm.lean:14889:4: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.hash`.
+2026-12-11T16:00:07.4085244Z 
+2026-12-11T16:00:07.4085763Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4086517Z warning: ShrincsGolfCandidate/R50Vm.lean:14880:10: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment`.
+2026-12-11T16:00:07.4087068Z 
+2026-12-11T16:00:07.4087282Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4088055Z warning: ShrincsGolfCandidate/R50Vm.lean:14899:8: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.erase`.
+2026-12-11T16:00:07.4088811Z 
+2026-12-11T16:00:07.4089016Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4089789Z warning: ShrincsGolfCandidate/R50Vm.lean:14907:8: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.trans`.
+2026-12-11T16:00:07.4090343Z 
+2026-12-11T16:00:07.4090549Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4091335Z warning: ShrincsGolfCandidate/R50Vm.lean:14922:8: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.of_safeSteps`.
+2026-12-11T16:00:07.4091959Z 
+2026-12-11T16:00:07.4092167Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4092946Z warning: ShrincsGolfCandidate/R50Vm.lean:14944:8: The namespace `SafeSegment` is duplicated in the declaration `YukonR50.SafeSegment.SafeSegment.transport`.
+2026-12-11T16:00:07.4093538Z 
+2026-12-11T16:00:07.4093759Z Note: This linter can be disabled with `set_option linter.dupNamespace false`
+2026-12-11T16:00:07.4094523Z info: ShrincsGolfCandidate/R50Vm.lean:14972:0: 'YukonR50.SafeSegment.SafeSegment.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4096112Z info: ShrincsGolfCandidate/R50Vm.lean:14973:0: 'YukonR50.SafeSegment.SafeSegment.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4097217Z info: ShrincsGolfCandidate/R50Vm.lean:14974:0: 'YukonR50.SafeSegment.SafeSegment.of_safeSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4098473Z info: ShrincsGolfCandidate/R50Vm.lean:14975:0: 'YukonR50.SafeSegment.SafeSegment.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4099465Z info: ShrincsGolfCandidate/R50Vm.lean:14999:0: 'ShrincsGolfCandidate.R50.SemanticVm.hash_valid_facts' depends on axioms: [propext]
+2026-12-11T16:00:07.4100478Z info: ShrincsGolfCandidate/R50Vm.lean:15021:0: 'ShrincsGolfCandidate.R50.SemanticVm.related_hash_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4101687Z info: ShrincsGolfCandidate/R50Vm.lean:15041:0: 'ShrincsGolfCandidate.R50.SemanticVm.hash_output_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4102790Z info: ShrincsGolfCandidate/R50Vm.lean:15075:0: 'ShrincsGolfCandidate.R50.SemanticVm.frame_hash_write' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4103806Z info: ShrincsGolfCandidate/R50Vm.lean:15098:0: 'ShrincsGolfCandidate.R50.SemanticVm.ecall_at' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4104750Z info: ShrincsGolfCandidate/R50Vm.lean:15102:0: 'ShrincsGolfCandidate.R50.SemanticVm.ecall_fetch' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4106010Z info: ShrincsGolfCandidate/R50Vm.lean:15111:0: 'ShrincsGolfCandidate.R50.SemanticVm.ecallTail_at' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4107079Z info: ShrincsGolfCandidate/R50Vm.lean:15121:0: 'ShrincsGolfCandidate.R50.SemanticVm.ecallTail_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4108190Z info: ShrincsGolfCandidate/R50Vm.lean:15139:0: 'ShrincsGolfCandidate.R50.SemanticVm.native_ecall_args' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4109290Z info: ShrincsGolfCandidate/R50Vm.lean:15149:0: 'ShrincsGolfCandidate.R50.SemanticVm.native_ecall_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4110368Z info: ShrincsGolfCandidate/R50Vm.lean:15188:0: 'ShrincsGolfCandidate.R50.SemanticVm.native_hash' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4111413Z info: ShrincsGolfCandidate/R50Vm.lean:15222:0: 'ShrincsGolfCandidate.R50.SemanticVm.original_ordinary_simulation' depends on axioms: [propext,
+2026-12-11T16:00:07.4112049Z  Classical.choice,
+2026-12-11T16:00:07.4112266Z  Quot.sound]
+2026-12-11T16:00:07.4112954Z info: ShrincsGolfCandidate/R50Vm.lean:15243:0: 'ShrincsGolfCandidate.R50.SemanticVm.original_hash_simulation' depends on axioms: [propext,
+2026-12-11T16:00:07.4113575Z  Classical.choice,
+2026-12-11T16:00:07.4113783Z  Quot.sound]
+2026-12-11T16:00:07.4114423Z info: ShrincsGolfCandidate/R50Vm.lean:15259:0: 'ShrincsGolfCandidate.R50.SemanticVm.native_safe_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4115796Z info: ShrincsGolfCandidate/R50Vm.lean:15278:0: 'ShrincsGolfCandidate.R50.SemanticVm.original_halt_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4116802Z info: ShrincsGolfCandidate/R50Vm.lean:15462:0: 'YukonR50.TraceSimRun.queries_bind' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4117688Z info: ShrincsGolfCandidate/R50Vm.lean:15463:0: 'YukonR50.TraceSimRun.Run.conseq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4118622Z info: ShrincsGolfCandidate/R50Vm.lean:15464:0: 'YukonR50.TraceSimRun.Run.of_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4119586Z info: ShrincsGolfCandidate/R50Vm.lean:15465:0: 'YukonR50.TraceSimRun.Run.of_steps_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4120539Z info: ShrincsGolfCandidate/R50Vm.lean:15466:0: 'YukonR50.TraceSimRun.Run.of_hash' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4121466Z info: ShrincsGolfCandidate/R50Vm.lean:15467:0: 'YukonR50.TraceSimRun.Run.bind' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4122549Z info: ShrincsGolfCandidate/R50Vm.lean:15468:0: 'YukonR50.TraceSimRun.Run.bind_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4123507Z info: ShrincsGolfCandidate/R50Vm.lean:15469:0: 'YukonR50.TraceSimRun.Run.steps_then' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4124480Z info: ShrincsGolfCandidate/R50Vm.lean:15470:0: 'YukonR50.TraceSimRun.Run.then_steps_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4125625Z info: ShrincsGolfCandidate/R50Vm.lean:15471:0: 'YukonR50.TraceSimRun.Run.then_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4126567Z info: ShrincsGolfCandidate/R50Vm.lean:15472:0: 'YukonR50.TraceSimRun.Run.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4127428Z info: ShrincsGolfCandidate/R50Vm.lean:15500:0: 'YukonR50.VmKeygenTransport.query_blocks' depends on axioms: [propext]
+2026-12-11T16:00:07.4128224Z info: ShrincsGolfCandidate/R50Vm.lean:15509:0: 'YukonR50.VmKeygenTransport.query_calls' does not depend on any axioms
+2026-12-11T16:00:07.4129147Z info: ShrincsGolfCandidate/R50Vm.lean:15559:0: 'YukonR50.VmKeygenTransport.finish_safe_keygen' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4130120Z info: ShrincsGolfCandidate/R50Vm.lean:15646:0: 'YukonR50.PeerSafetyBridge.aligned_interval' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4130992Z info: ShrincsGolfCandidate/R50Vm.lean:15647:0: 'YukonR50.PeerSafetyBridge.access_width' depends on axioms: [propext]
+2026-12-11T16:00:07.4131824Z info: ShrincsGolfCandidate/R50Vm.lean:15648:0: 'YukonR50.PeerSafetyBridge.ordinary_valid' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4132797Z info: ShrincsGolfCandidate/R50Vm.lean:15649:0: 'YukonR50.PeerSafetyBridge.instruction_avoids' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4133728Z info: ShrincsGolfCandidate/R50Vm.lean:15650:0: 'YukonR50.PeerSafetyBridge.ordinary_trace' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4134625Z info: ShrincsGolfCandidate/R50Vm.lean:15651:0: 'YukonR50.PeerSafetyBridge.hash_avoids' depends on axioms: [propext, Quot.sound]
+2026-12-11T16:00:07.4135559Z info: ShrincsGolfCandidate/R50Vm.lean:15729:0: 'YukonR50.PeerTraceBridge.pathInv_eval' does not depend on any axioms
+2026-12-11T16:00:07.4136483Z info: ShrincsGolfCandidate/R50Vm.lean:15730:0: 'YukonR50.PeerTraceBridge.out_eval' does not depend on any axioms
+2026-12-11T16:00:07.4137362Z info: ShrincsGolfCandidate/R50Vm.lean:15731:0: 'YukonR50.PeerTraceBridge.safeRun0_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4138369Z info: ShrincsGolfCandidate/R50Vm.lean:15732:0: 'YukonR50.PeerTraceBridge.safeRun_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4139368Z info: ShrincsGolfCandidate/R50Vm.lean:15766:0: 'YukonR50.GuestKeygenTrace.all_keygen_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4140261Z info: ShrincsGolfCandidate/R50Vm.lean:15796:0: 'YukonR50.VmKeygen.keygen_cycle_limit' depends on axioms: [propext]
+2026-12-11T16:00:07.4141119Z info: ShrincsGolfCandidate/R50Vm.lean:15818:0: 'YukonR50.VmKeygen.keygen_finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4142040Z info: ShrincsGolfCandidate/R50Vm.lean:15860:0: 'YukonR50.VmKeygen.keygen_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:07.4142883Z ✔ [9816/9817] Built Solution (12s)
+2026-12-11T16:00:07.4143172Z Build completed successfully (9817 jobs).
+2026-12-11T16:00:07.4143375Z 
+2026-12-11T16:00:07.4143490Z --- original stderr stream ---
+2026-12-11T16:00:07.4143954Z 
+2026-12-11T16:00:07.4144113Z {
+2026-12-11T16:00:07.4144464Z   "label": "final-ae01-solution-build",
+2026-12-11T16:00:07.4144867Z   "cwd": "/srv/sig-benchmark",
+2026-12-11T16:00:07.4145114Z   "command": [
+2026-12-11T16:00:07.4145497Z     "taskset",
+2026-12-11T16:00:07.4145743Z     "-c",
+2026-12-11T16:00:07.4145928Z     "0",
+2026-12-11T16:00:07.4146110Z     "lake",
+2026-12-11T16:00:07.4146474Z     "build",
+2026-12-11T16:00:07.4146672Z     "Solution"
+2026-12-11T16:00:07.4146860Z   ],
+2026-12-11T16:00:07.4147054Z   "start_unix": 1797004752.8400304,
+2026-12-11T16:00:07.4147724Z   "manifest_sha256_before": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:00:07.4148498Z   "memory_floor_mib": 1536,
+2026-12-11T16:00:07.4148927Z   "disk_floor_mib": 512,
+2026-12-11T16:00:07.4149321Z   "cpu": 0,
+2026-12-11T16:00:07.4149701Z   "kind": "development_only_not_official_acceptance",
+2026-12-11T16:00:07.4150175Z   "pid": 4545,
+2026-12-11T16:00:07.4150514Z   "last_progress": {
+2026-12-11T16:00:07.4150929Z     "label": "final-ae01-solution-build",
+2026-12-11T16:00:07.4151397Z     "pid": 4545,
+2026-12-11T16:00:07.4151779Z     "elapsed_seconds": 40.1,
+2026-12-11T16:00:07.4152221Z     "mem_available_mib": 14547,
+2026-12-11T16:00:07.4152667Z     "disk_free_mib": 66549,
+2026-12-11T16:00:07.4153091Z     "log_bytes": 150119,
+2026-12-11T16:00:07.4153496Z     "active_lean_sources": [
+2026-12-11T16:00:07.4154199Z       "/srv/sig-benchmark/.lake/packages/riscv-zkvm/RiscvZkvm/Rv64/Logic/MemRegion.lean"
+2026-12-11T16:00:07.4154942Z     ],
+2026-12-11T16:00:07.4155467Z     "active_lean_processes": [
+2026-12-11T16:00:07.4155875Z       {
+2026-12-11T16:00:07.4156201Z         "pid": 4718,
+2026-12-11T16:00:07.4156558Z         "sources": [
+2026-12-11T16:00:07.4157207Z           "/srv/sig-benchmark/.lake/packages/riscv-zkvm/RiscvZkvm/Rv64/Logic/MemRegion.lean"
+2026-12-11T16:00:07.4157965Z         ],
+2026-12-11T16:00:07.4158319Z         "start_ticks": 55931,
+2026-12-11T16:00:07.4158758Z         "process_state": "S",
+2026-12-11T16:00:07.4159196Z         "cpu_seconds": 0.87,
+2026-12-11T16:00:07.4159612Z         "rss_bytes": 690561024
+2026-12-11T16:00:07.4160018Z       }
+2026-12-11T16:00:07.4160320Z     ]
+2026-12-11T16:00:07.4160626Z   },
+2026-12-11T16:00:07.4161333Z   "stdout_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution-build.stdout.log",
+2026-12-11T16:00:07.4162521Z   "stdout_sha256": "5dde9fa0e77f09a9120209ed7afd4a74b45d437b5bbe2fc0b9d0e8112c34d30c",
+2026-12-11T16:00:07.4163658Z   "stderr_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution-build.stderr.log",
+2026-12-11T16:00:07.4164770Z   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+2026-12-11T16:00:07.4166344Z   "combined_log_order": "stdout followed by a labeled stderr section; original streams are retained separately",
+2026-12-11T16:00:07.4167294Z   "exit_code": 0,
+2026-12-11T16:00:07.4167676Z   "stopped_by": null,
+2026-12-11T16:00:07.4168089Z   "elapsed_seconds": 54.565,
+2026-12-11T16:00:07.4168552Z   "minimum_available_memory_mib": 13626,
+2026-12-11T16:00:07.4169432Z   "manifest_sha256_after": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:00:07.4170490Z   "log": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution-build.log",
+2026-12-11T16:00:07.4171486Z   "log_sha256": "65f4424f3991e43f7432dc64641b11ca547855ce086083bca6c3a14f4d892413",
+2026-12-11T16:00:07.4172217Z   "complete": true
+2026-12-11T16:00:07.4172569Z }
+2026-12-11T16:00:20.2195775Z {
+2026-12-11T16:00:20.2196319Z   "status": "exact_full_solution_build_passed",
+2026-12-11T16:00:20.2196824Z   "exit_code": 0,
+2026-12-11T16:00:20.2197556Z   "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+2026-12-11T16:00:20.2198343Z   "claim": {
+2026-12-11T16:00:20.2198649Z     "S": 2758,
+2026-12-11T16:00:20.2198952Z     "C": 551600,
+2026-12-11T16:00:20.2199270Z     "A": 19300,
+2026-12-11T16:00:20.2199588Z     "layout": {
+2026-12-11T16:00:20.2199898Z       "message": 48,
+2026-12-11T16:00:20.2200235Z       "secret_key": 0,
+2026-12-11T16:00:20.2200570Z       "public_key": 32,
+2026-12-11T16:00:20.2200923Z       "signature": 80
+2026-12-11T16:00:20.2201251Z     }
+2026-12-11T16:00:20.2201528Z   },
+2026-12-11T16:00:20.2201941Z   "contract_head": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+2026-12-11T16:00:20.2203139Z   "request_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution/request.json",
+2026-12-11T16:00:20.2204133Z   "request_sha256": "733380b61b7dd81c727e2201ddc4018ea67d1232721b2506cd4b0f9c774d2e49",
+2026-12-11T16:00:20.2204910Z   "not_official_acceptance": true,
+2026-12-11T16:00:20.2205561Z   "optional_setup_artifacts_absent": [],
+2026-12-11T16:00:20.2206211Z   "actual_setup_file": "/srv/sig-benchmark/.lake/build/ir/Solution.setup.json",
+2026-12-11T16:00:20.2207124Z   "actual_setup_sha256": "c035746d89f7a0d64eebf3603585f7d90546203601c489e07d5a7655d36f4dd3",
+2026-12-11T16:00:20.2207856Z   "contract_binding": {
+2026-12-11T16:00:20.2208420Z     "actual_trusted_checkout_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+2026-12-11T16:00:20.2209305Z     "requested_contract_commit": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+2026-12-11T16:00:20.2209944Z     "verified_trusted_root_entries": {
+2026-12-11T16:00:20.2210509Z       ".github": "040000 tree 6d87a631f94ed6bf2e1a3acc17e2e05d0495c710",
+2026-12-11T16:00:20.2211261Z       ".gitignore": "100644 blob ef2b223a2c79d99c03ea96af57de6390d19d0a8d",
+2026-12-11T16:00:20.2211996Z       "AGENTS.md": "100644 blob a9274af9234c6088c31b860431a60a275c1ae83a",
+2026-12-11T16:00:20.2212732Z       "LICENSE": "100644 blob 8dada3edaf50dbc082c9a125058f25def75e625a",
+2026-12-11T16:00:20.2213487Z       "README.md": "100644 blob dc08187c8ffe5bb626e4e7bbc8d4f9c60c78839f",
+2026-12-11T16:00:20.2214200Z       "RULES.md": "100644 blob dc14f5afe52ab217bdb7ac55d1cea8505059ea28",
+2026-12-11T16:00:20.2214963Z       "ShrincsGolf.lean": "100644 blob 0800df8f0b28fd468770309ce890f49071f30d22",
+2026-12-11T16:00:20.2215941Z       "ShrincsGolf": "040000 tree 0bd52bb5ae5543fd1cd730e80aefd8796478ba70",
+2026-12-11T16:00:20.2216743Z       "ShrincsGolfTests.lean": "100644 blob c5e893627308414788706aa7c51580dd1b2135f6",
+2026-12-11T16:00:20.2217594Z       "ShrincsGolfTests": "040000 tree be8d172e1712e69b68c6c4f8559ace370f6b67e4",
+2026-12-11T16:00:20.2218469Z       "THIRD_PARTY_NOTICES.md": "100644 blob 5e353409e4c2a07cc5267348ed1f57adeb3af188",
+2026-12-11T16:00:20.2219260Z       "benchmark.json": "100644 blob b7ca3e37f0b84714f7f493faa6085ba60a82e551",
+2026-12-11T16:00:20.2220029Z       "lake-manifest.json": "100644 blob d2e9a684769236af556b0e9d5a531da5c7f26786",
+2026-12-11T16:00:20.2221090Z       "lakefile.lean": "100644 blob 15b34f9299e01d76d57c16f8671cfa0bb4cf90b4",
+2026-12-11T16:00:20.2221878Z       "lean-toolchain": "100644 blob a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+2026-12-11T16:00:20.2222616Z       "licenses": "040000 tree 336b701b0fd293c6963a2425705c03caee413710",
+2026-12-11T16:00:20.2223310Z       "scripts": "040000 tree 874fcc43dd28e16e3546cd0afce2d82f820547c1",
+2026-12-11T16:00:20.2224050Z       "verifier": "040000 tree 715b6b49caf239161a30139bea6cfadaa316bd13"
+2026-12-11T16:00:20.2224670Z     },
+2026-12-11T16:00:20.2225036Z     "excluded_path": "submission",
+2026-12-11T16:00:20.2225902Z     "trusted_tree_identity_verified": true
+2026-12-11T16:00:20.2226416Z   },
+2026-12-11T16:00:20.2226756Z   "toolchain_dependency_pins": {
+2026-12-11T16:00:20.2227395Z     "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+2026-12-11T16:00:20.2228393Z     "lake_sha256": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+2026-12-11T16:00:20.2229468Z     "lean_toolchain_sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+2026-12-11T16:00:20.2230555Z     "lake_manifest_sha256": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:00:20.2231521Z     "lakefile_sha256": "6e5662291a7974cbcb2a00163d84699b5af249b08f87adc8f9219f00fdf08a48",
+2026-12-11T16:00:20.2232205Z     "actual_dependency_revisions": [
+2026-12-11T16:00:20.2232628Z       {
+2026-12-11T16:00:20.2232930Z         "name": "mathlib",
+2026-12-11T16:00:20.2233413Z         "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+2026-12-11T16:00:20.2233982Z         "manifest_name": "mathlib",
+2026-12-11T16:00:20.2234473Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2235177Z       },
+2026-12-11T16:00:20.2235688Z       {
+2026-12-11T16:00:20.2236022Z         "name": "PolyFun",
+2026-12-11T16:00:20.2236521Z         "revision": "2348446013d72990237232444e656955f85f97c9",
+2026-12-11T16:00:20.2237118Z         "manifest_name": "PolyFun",
+2026-12-11T16:00:20.2237634Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2238108Z       },
+2026-12-11T16:00:20.2238436Z       {
+2026-12-11T16:00:20.2238782Z         "name": "loom2",
+2026-12-11T16:00:20.2239359Z         "revision": "2f65f311fae959c302586b07aa45390999b935d4",
+2026-12-11T16:00:20.2239953Z         "manifest_name": "loom2",
+2026-12-11T16:00:20.2240402Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2240843Z       },
+2026-12-11T16:00:20.2241142Z       {
+2026-12-11T16:00:20.2241478Z         "name": "plausible",
+2026-12-11T16:00:20.2242040Z         "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+2026-12-11T16:00:20.2242650Z         "manifest_name": "plausible",
+2026-12-11T16:00:20.2243180Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2243607Z       },
+2026-12-11T16:00:20.2243897Z       {
+2026-12-11T16:00:20.2244206Z         "name": "LeanSearchClient",
+2026-12-11T16:00:20.2244744Z         "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+2026-12-11T16:00:20.2245530Z         "manifest_name": "LeanSearchClient",
+2026-12-11T16:00:20.2246071Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2246460Z       },
+2026-12-11T16:00:20.2246733Z       {
+2026-12-11T16:00:20.2247040Z         "name": "importGraph",
+2026-12-11T16:00:20.2247582Z         "revision": "16f02aa7642864af59f1ff0e384a015994db9118",
+2026-12-11T16:00:20.2248206Z         "manifest_name": "importGraph",
+2026-12-11T16:00:20.2248729Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2249198Z       },
+2026-12-11T16:00:20.2249522Z       {
+2026-12-11T16:00:20.2249839Z         "name": "proofwidgets",
+2026-12-11T16:00:20.2250328Z         "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+2026-12-11T16:00:20.2250845Z         "manifest_name": "proofwidgets",
+2026-12-11T16:00:20.2251334Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2251733Z       },
+2026-12-11T16:00:20.2251999Z       {
+2026-12-11T16:00:20.2252305Z         "name": "aesop",
+2026-12-11T16:00:20.2252786Z         "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+2026-12-11T16:00:20.2253647Z         "manifest_name": "aesop",
+2026-12-11T16:00:20.2254107Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2254540Z       },
+2026-12-11T16:00:20.2254839Z       {
+2026-12-11T16:00:20.2255153Z         "name": "Qq",
+2026-12-11T16:00:20.2255802Z         "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+2026-12-11T16:00:20.2256379Z         "manifest_name": "Qq",
+2026-12-11T16:00:20.2256809Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2257240Z       },
+2026-12-11T16:00:20.2257550Z       {
+2026-12-11T16:00:20.2257873Z         "name": "batteries",
+2026-12-11T16:00:20.2258378Z         "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+2026-12-11T16:00:20.2258970Z         "manifest_name": "batteries",
+2026-12-11T16:00:20.2259451Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2259899Z       },
+2026-12-11T16:00:20.2260207Z       {
+2026-12-11T16:00:20.2260522Z         "name": "cslib",
+2026-12-11T16:00:20.2261014Z         "revision": "268b2bb36c7ac161f3a95f97d5946097befcfdd1",
+2026-12-11T16:00:20.2261588Z         "manifest_name": "cslib",
+2026-12-11T16:00:20.2262048Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2262477Z       },
+2026-12-11T16:00:20.2262782Z       {
+2026-12-11T16:00:20.2263097Z         "name": "Cli",
+2026-12-11T16:00:20.2263564Z         "revision": "6130a47896ce867c6a4a55373441e59e565bad0f",
+2026-12-11T16:00:20.2264134Z         "manifest_name": "Cli",
+2026-12-11T16:00:20.2264576Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2264998Z       },
+2026-12-11T16:00:20.2265451Z       {
+2026-12-11T16:00:20.2265767Z         "name": "Sail",
+2026-12-11T16:00:20.2266453Z         "revision": "8d57a8b537f1a4e7cdf558c3d87a79f453bf3817",
+2026-12-11T16:00:20.2267049Z         "manifest_name": "Sail",
+2026-12-11T16:00:20.2267515Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2267921Z       },
+2026-12-11T16:00:20.2268191Z       {
+2026-12-11T16:00:20.2268505Z         "name": "riscv-zkvm",
+2026-12-11T16:00:20.2269036Z         "revision": "4634e41b229da4256e4a1f1688b94133fffa4af0",
+2026-12-11T16:00:20.2269742Z         "manifest_name": "\u00abriscv-zkvm\u00bb",
+2026-12-11T16:00:20.2270317Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2270784Z       },
+2026-12-11T16:00:20.2271103Z       {
+2026-12-11T16:00:20.2271479Z         "name": "VCVio",
+2026-12-11T16:00:20.2271982Z         "revision": "25f26bfee60d6700644eb1a69f091091948f15da",
+2026-12-11T16:00:20.2272545Z         "manifest_name": "VCVio",
+2026-12-11T16:00:20.2272986Z         "tracked_sources_clean": true
+2026-12-11T16:00:20.2273444Z       }
+2026-12-11T16:00:20.2273750Z     ]
+2026-12-11T16:00:20.2274051Z   },
+2026-12-11T16:00:20.2274689Z   "log_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution-build.log",
+2026-12-11T16:00:20.2275884Z   "log_sha256": "65f4424f3991e43f7432dc64641b11ca547855ce086083bca6c3a14f4d892413",
+2026-12-11T16:00:20.2276939Z   "stdout_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution-build.stdout.log",
+2026-12-11T16:00:20.2278141Z   "stdout_sha256": "5dde9fa0e77f09a9120209ed7afd4a74b45d437b5bbe2fc0b9d0e8112c34d30c",
+2026-12-11T16:00:20.2279271Z   "stderr_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-solution-build.stderr.log",
+2026-12-11T16:00:20.2280404Z   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-11T16:00:20.2281140Z }
+2026-12-11T16:00:31.3115980Z {"label": "final-ae01-audit-build", "pid": 4863, "elapsed_seconds": 0.0, "mem_available_mib": 14969, "disk_free_mib": 66527, "log_bytes": 0, "active_lean_sources": [], "active_lean_processes": []}
+2026-12-11T16:00:38.3177863Z R50_EXACT_TYPE ShrincsGolf.Challenge.submission
+2026-12-11T16:00:38.3178479Z ShrincsGolf.Challenge.submission : ShrincsGolf.Submission
+2026-12-11T16:00:38.3179057Z 'ShrincsGolf.Challenge.submission' does not depend on any axioms
+2026-12-11T16:00:38.3179589Z R50_EXACT_TYPE ShrincsGolf.Challenge.signature_bytes
+2026-12-11T16:00:38.3180541Z ShrincsGolf.Challenge.signature_bytes : ShrincsGolf.Challenge.submission.sizes.signature = 2758
+2026-12-11T16:00:38.3181299Z 'ShrincsGolf.Challenge.signature_bytes' does not depend on any axioms
+2026-12-11T16:00:38.3181840Z R50_EXACT_TYPE ShrincsGolf.Challenge.layout_offsets
+2026-12-11T16:00:38.3182438Z ShrincsGolf.Challenge.layout_offsets : ShrincsGolf.Challenge.submission.layout =
+2026-12-11T16:00:38.3183098Z   { message := 48, secretKey := 0, publicKey := 32, signature := 80 }
+2026-12-11T16:00:38.3183679Z 'ShrincsGolf.Challenge.layout_offsets' does not depend on any axioms
+2026-12-11T16:00:38.3184115Z R50_EXACT_TYPE ShrincsGolf.Challenge.algorithm_bytes
+2026-12-11T16:00:38.3184745Z ShrincsGolf.Challenge.algorithm_bytes : (ShrincsGolf.Challenge.submission.image ShrincsGolf.Program.keygen).byteSize +
+2026-12-11T16:00:38.3185785Z       (ShrincsGolf.Challenge.submission.image ShrincsGolf.Program.sign).byteSize +
+2026-12-11T16:00:38.3186365Z     (ShrincsGolf.Challenge.submission.image ShrincsGolf.Program.verify).byteSize =
+2026-12-11T16:00:38.3186796Z   19300
+2026-12-11T16:00:38.3187103Z 'ShrincsGolf.Challenge.algorithm_bytes' does not depend on any axioms
+2026-12-11T16:00:38.3187530Z R50_EXACT_TYPE ShrincsGolf.Challenge.certificate
+2026-12-11T16:00:38.3188064Z ShrincsGolf.Challenge.certificate : ShrincsGolf.Certificate ShrincsGolf.Challenge.submission 551600
+2026-12-11T16:00:38.3188769Z 'ShrincsGolf.Challenge.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-11T16:00:38.3189157Z 
+2026-12-11T16:00:38.3189269Z --- original stderr stream ---
+2026-12-11T16:00:38.3189441Z 
+2026-12-11T16:00:38.3189520Z {
+2026-12-11T16:00:38.3189725Z   "label": "final-ae01-audit-build",
+2026-12-11T16:00:38.3190183Z   "cwd": "/srv/sig-benchmark",
+2026-12-11T16:00:38.3190433Z   "command": [
+2026-12-11T16:00:38.3190627Z     "taskset",
+2026-12-11T16:00:38.3190817Z     "-c",
+2026-12-11T16:00:38.3191006Z     "0",
+2026-12-11T16:00:38.3191183Z     "lake",
+2026-12-11T16:00:38.3191375Z     "env",
+2026-12-11T16:00:38.3191555Z     "lean",
+2026-12-11T16:00:38.3191751Z     "-DautoImplicit=false",
+2026-12-11T16:00:38.3192192Z     "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit/FinalCertificateAudit.lean"
+2026-12-11T16:00:38.3192638Z   ],
+2026-12-11T16:00:38.3192830Z   "start_unix": 1797004831.3016965,
+2026-12-11T16:00:38.3193258Z   "manifest_sha256_before": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:00:38.3193729Z   "memory_floor_mib": 1536,
+2026-12-11T16:00:38.3193968Z   "disk_floor_mib": 512,
+2026-12-11T16:00:38.3194192Z   "cpu": 0,
+2026-12-11T16:00:38.3194435Z   "kind": "development_only_not_official_acceptance",
+2026-12-11T16:00:38.3194747Z   "pid": 4863,
+2026-12-11T16:00:38.3194957Z   "last_progress": {
+2026-12-11T16:00:38.3195211Z     "label": "final-ae01-audit-build",
+2026-12-11T16:00:38.3195727Z     "pid": 4863,
+2026-12-11T16:00:38.3195957Z     "elapsed_seconds": 0.0,
+2026-12-11T16:00:38.3196201Z     "mem_available_mib": 14969,
+2026-12-11T16:00:38.3196451Z     "disk_free_mib": 66527,
+2026-12-11T16:00:38.3196676Z     "log_bytes": 0,
+2026-12-11T16:00:38.3196900Z     "active_lean_sources": [],
+2026-12-11T16:00:38.3197150Z     "active_lean_processes": []
+2026-12-11T16:00:38.3197382Z   },
+2026-12-11T16:00:38.3197770Z   "stdout_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit-build.stdout.log",
+2026-12-11T16:00:38.3198395Z   "stdout_sha256": "d2ffd9a32a950a3ae6c8cb7421c6a048b45531bd3b319e3948a6530e011a3fa7",
+2026-12-11T16:00:38.3198999Z   "stderr_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit-build.stderr.log",
+2026-12-11T16:00:38.3199597Z   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+2026-12-11T16:00:38.3200262Z   "combined_log_order": "stdout followed by a labeled stderr section; original streams are retained separately",
+2026-12-11T16:00:38.3200787Z   "exit_code": 0,
+2026-12-11T16:00:38.3201007Z   "stopped_by": null,
+2026-12-11T16:00:38.3201234Z   "elapsed_seconds": 7.015,
+2026-12-11T16:00:38.3201638Z   "minimum_available_memory_mib": 14078,
+2026-12-11T16:00:38.3202096Z   "manifest_sha256_after": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:00:38.3202710Z   "log": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit-build.log",
+2026-12-11T16:00:38.3203262Z   "log_sha256": "9e854e21c75636c20459407d8992f509f9ed1feebf07b1b52db122079dce4c29",
+2026-12-11T16:00:38.3203682Z   "complete": true
+2026-12-11T16:00:38.3203894Z }
+2026-12-11T16:00:48.6235146Z {
+2026-12-11T16:00:48.6235947Z   "status": "exact_final_type_and_allowed_axiom_audit_passed",
+2026-12-11T16:00:48.6236404Z   "exit_code": 0,
+2026-12-11T16:00:48.6236973Z   "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+2026-12-11T16:00:48.6237573Z   "contract_head": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+2026-12-11T16:00:48.6237909Z   "claim": {
+2026-12-11T16:00:48.6238109Z     "S": 2758,
+2026-12-11T16:00:48.6238305Z     "C": 551600,
+2026-12-11T16:00:48.6238519Z     "A": 19300,
+2026-12-11T16:00:48.6238720Z     "layout": {
+2026-12-11T16:00:48.6238918Z       "message": 48,
+2026-12-11T16:00:48.6239136Z       "secret_key": 0,
+2026-12-11T16:00:48.6239360Z       "public_key": 32,
+2026-12-11T16:00:48.6239590Z       "signature": 80
+2026-12-11T16:00:48.6239797Z     }
+2026-12-11T16:00:48.6239977Z   },
+2026-12-11T16:00:48.6240347Z   "audit_source_sha256": "aa05005d95ec96ff160fd3442c2549474413c6bb581a63fb98b26e12df5a8de9",
+2026-12-11T16:00:48.6240831Z   "not_official_acceptance": true,
+2026-12-11T16:00:48.6241126Z   "all_required_declarations_checked": true,
+2026-12-11T16:00:48.6241415Z   "declarations": [
+2026-12-11T16:00:48.6241619Z     {
+2026-12-11T16:00:48.6242095Z       "name": "ShrincsGolf.Challenge.submission",
+2026-12-11T16:00:48.6242451Z       "expected_type": "ShrincsGolf.Submission",
+2026-12-11T16:00:48.6242759Z       "exact_type_checked": true,
+2026-12-11T16:00:48.6243020Z       "axioms_checked": true,
+2026-12-11T16:00:48.6243276Z       "dependencies": []
+2026-12-11T16:00:48.6243502Z     },
+2026-12-11T16:00:48.6243683Z     {
+2026-12-11T16:00:48.6243926Z       "name": "ShrincsGolf.Challenge.signature_bytes",
+2026-12-11T16:00:48.6244384Z       "expected_type": "ShrincsGolf.Challenge.submission.sizes.signature = 2758",
+2026-12-11T16:00:48.6244823Z       "exact_type_checked": true,
+2026-12-11T16:00:48.6245090Z       "axioms_checked": true,
+2026-12-11T16:00:48.6245581Z       "dependencies": []
+2026-12-11T16:00:48.6245818Z     },
+2026-12-11T16:00:48.6246004Z     {
+2026-12-11T16:00:48.6246247Z       "name": "ShrincsGolf.Challenge.layout_offsets",
+2026-12-11T16:00:48.6246900Z       "expected_type": "ShrincsGolf.Challenge.submission.layout = { message := 48, secretKey := 0, publicKey := 32, signature := 80 }",
+2026-12-11T16:00:48.6247507Z       "exact_type_checked": true,
+2026-12-11T16:00:48.6247763Z       "axioms_checked": true,
+2026-12-11T16:00:48.6248013Z       "dependencies": []
+2026-12-11T16:00:48.6248238Z     },
+2026-12-11T16:00:48.6248428Z     {
+2026-12-11T16:00:48.6248667Z       "name": "ShrincsGolf.Challenge.algorithm_bytes",
+2026-12-11T16:00:48.6249590Z       "expected_type": "(ShrincsGolf.Challenge.submission.image .keygen).byteSize + (ShrincsGolf.Challenge.submission.image .sign).byteSize + (ShrincsGolf.Challenge.submission.image .verify).byteSize = 19300",
+2026-12-11T16:00:48.6250455Z       "exact_type_checked": true,
+2026-12-11T16:00:48.6250716Z       "axioms_checked": true,
+2026-12-11T16:00:48.6250963Z       "dependencies": []
+2026-12-11T16:00:48.6251191Z     },
+2026-12-11T16:00:48.6251368Z     {
+2026-12-11T16:00:48.6251604Z       "name": "ShrincsGolf.Challenge.certificate",
+2026-12-11T16:00:48.6252075Z       "expected_type": "ShrincsGolf.Certificate ShrincsGolf.Challenge.submission 551600",
+2026-12-11T16:00:48.6252523Z       "exact_type_checked": true,
+2026-12-11T16:00:48.6252773Z       "axioms_checked": true,
+2026-12-11T16:00:48.6253011Z       "dependencies": [
+2026-12-11T16:00:48.6253230Z         "propext",
+2026-12-11T16:00:48.6253649Z         "Classical.choice",
+2026-12-11T16:00:48.6253881Z         "Quot.sound"
+2026-12-11T16:00:48.6254083Z       ]
+2026-12-11T16:00:48.6254290Z     }
+2026-12-11T16:00:48.6254472Z   ],
+2026-12-11T16:00:48.6254666Z   "dependencies": [
+2026-12-11T16:00:48.6254880Z     "Classical.choice",
+2026-12-11T16:00:48.6255097Z     "Quot.sound",
+2026-12-11T16:00:48.6255408Z     "propext"
+2026-12-11T16:00:48.6255607Z   ],
+2026-12-11T16:00:48.6255809Z   "toolchain_dependency_pins": {
+2026-12-11T16:00:48.6256202Z     "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+2026-12-11T16:00:48.6256769Z     "lake_sha256": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+2026-12-11T16:00:48.6257381Z     "lean_toolchain_sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+2026-12-11T16:00:48.6258002Z     "lake_manifest_sha256": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:00:48.6258594Z     "lakefile_sha256": "6e5662291a7974cbcb2a00163d84699b5af249b08f87adc8f9219f00fdf08a48",
+2026-12-11T16:00:48.6259042Z     "actual_dependency_revisions": [
+2026-12-11T16:00:48.6259308Z       {
+2026-12-11T16:00:48.6259498Z         "name": "mathlib",
+2026-12-11T16:00:48.6259789Z         "revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+2026-12-11T16:00:48.6260120Z         "manifest_name": "mathlib",
+2026-12-11T16:00:48.6260398Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6260651Z       },
+2026-12-11T16:00:48.6260833Z       {
+2026-12-11T16:00:48.6261034Z         "name": "PolyFun",
+2026-12-11T16:00:48.6261324Z         "revision": "2348446013d72990237232444e656955f85f97c9",
+2026-12-11T16:00:48.6261661Z         "manifest_name": "PolyFun",
+2026-12-11T16:00:48.6262123Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6262383Z       },
+2026-12-11T16:00:48.6262564Z       {
+2026-12-11T16:00:48.6262760Z         "name": "loom2",
+2026-12-11T16:00:48.6263042Z         "revision": "2f65f311fae959c302586b07aa45390999b935d4",
+2026-12-11T16:00:48.6263377Z         "manifest_name": "loom2",
+2026-12-11T16:00:48.6263637Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6263891Z       },
+2026-12-11T16:00:48.6264067Z       {
+2026-12-11T16:00:48.6264261Z         "name": "plausible",
+2026-12-11T16:00:48.6264559Z         "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+2026-12-11T16:00:48.6264887Z         "manifest_name": "plausible",
+2026-12-11T16:00:48.6265157Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6265512Z       },
+2026-12-11T16:00:48.6265691Z       {
+2026-12-11T16:00:48.6265886Z         "name": "LeanSearchClient",
+2026-12-11T16:00:48.6266197Z         "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+2026-12-11T16:00:48.6266537Z         "manifest_name": "LeanSearchClient",
+2026-12-11T16:00:48.6266824Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6267069Z       },
+2026-12-11T16:00:48.6267260Z       {
+2026-12-11T16:00:48.6267452Z         "name": "importGraph",
+2026-12-11T16:00:48.6267750Z         "revision": "16f02aa7642864af59f1ff0e384a015994db9118",
+2026-12-11T16:00:48.6268074Z         "manifest_name": "importGraph",
+2026-12-11T16:00:48.6268347Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6268597Z       },
+2026-12-11T16:00:48.6268778Z       {
+2026-12-11T16:00:48.6268970Z         "name": "proofwidgets",
+2026-12-11T16:00:48.6269263Z         "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+2026-12-11T16:00:48.6269600Z         "manifest_name": "proofwidgets",
+2026-12-11T16:00:48.6269879Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6270126Z       },
+2026-12-11T16:00:48.6270303Z       {
+2026-12-11T16:00:48.6270495Z         "name": "aesop",
+2026-12-11T16:00:48.6270778Z         "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+2026-12-11T16:00:48.6271101Z         "manifest_name": "aesop",
+2026-12-11T16:00:48.6271359Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6271608Z       },
+2026-12-11T16:00:48.6271793Z       {
+2026-12-11T16:00:48.6272109Z         "name": "Qq",
+2026-12-11T16:00:48.6272381Z         "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+2026-12-11T16:00:48.6272709Z         "manifest_name": "Qq",
+2026-12-11T16:00:48.6272972Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6273219Z       },
+2026-12-11T16:00:48.6273396Z       {
+2026-12-11T16:00:48.6273587Z         "name": "batteries",
+2026-12-11T16:00:48.6273878Z         "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+2026-12-11T16:00:48.6274196Z         "manifest_name": "batteries",
+2026-12-11T16:00:48.6274458Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6274738Z       },
+2026-12-11T16:00:48.6274913Z       {
+2026-12-11T16:00:48.6275097Z         "name": "cslib",
+2026-12-11T16:00:48.6275466Z         "revision": "268b2bb36c7ac161f3a95f97d5946097befcfdd1",
+2026-12-11T16:00:48.6275979Z         "manifest_name": "cslib",
+2026-12-11T16:00:48.6276242Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6276493Z       },
+2026-12-11T16:00:48.6276700Z       {
+2026-12-11T16:00:48.6276889Z         "name": "Cli",
+2026-12-11T16:00:48.6277152Z         "revision": "6130a47896ce867c6a4a55373441e59e565bad0f",
+2026-12-11T16:00:48.6277469Z         "manifest_name": "Cli",
+2026-12-11T16:00:48.6277716Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6277965Z       },
+2026-12-11T16:00:48.6278141Z       {
+2026-12-11T16:00:48.6278333Z         "name": "Sail",
+2026-12-11T16:00:48.6278619Z         "revision": "8d57a8b537f1a4e7cdf558c3d87a79f453bf3817",
+2026-12-11T16:00:48.6278945Z         "manifest_name": "Sail",
+2026-12-11T16:00:48.6279203Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6279457Z       },
+2026-12-11T16:00:48.6279641Z       {
+2026-12-11T16:00:48.6279834Z         "name": "riscv-zkvm",
+2026-12-11T16:00:48.6280269Z         "revision": "4634e41b229da4256e4a1f1688b94133fffa4af0",
+2026-12-11T16:00:48.6280624Z         "manifest_name": "\u00abriscv-zkvm\u00bb",
+2026-12-11T16:00:48.6280934Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6281187Z       },
+2026-12-11T16:00:48.6281364Z       {
+2026-12-11T16:00:48.6281551Z         "name": "VCVio",
+2026-12-11T16:00:48.6281836Z         "revision": "25f26bfee60d6700644eb1a69f091091948f15da",
+2026-12-11T16:00:48.6282170Z         "manifest_name": "VCVio",
+2026-12-11T16:00:48.6282427Z         "tracked_sources_clean": true
+2026-12-11T16:00:48.6282679Z       }
+2026-12-11T16:00:48.6282853Z     ]
+2026-12-11T16:00:48.6283039Z   },
+2026-12-11T16:00:48.6283231Z   "contract_binding": {
+2026-12-11T16:00:48.6283585Z     "actual_trusted_checkout_commit": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
+2026-12-11T16:00:48.6284097Z     "requested_contract_commit": "41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84",
+2026-12-11T16:00:48.6284508Z     "verified_trusted_root_entries": {
+2026-12-11T16:00:48.6284857Z       ".github": "040000 tree 6d87a631f94ed6bf2e1a3acc17e2e05d0495c710",
+2026-12-11T16:00:48.6285528Z       ".gitignore": "100644 blob ef2b223a2c79d99c03ea96af57de6390d19d0a8d",
+2026-12-11T16:00:48.6286072Z       "AGENTS.md": "100644 blob a9274af9234c6088c31b860431a60a275c1ae83a",
+2026-12-11T16:00:48.6286525Z       "LICENSE": "100644 blob 8dada3edaf50dbc082c9a125058f25def75e625a",
+2026-12-11T16:00:48.6287056Z       "README.md": "100644 blob dc08187c8ffe5bb626e4e7bbc8d4f9c60c78839f",
+2026-12-11T16:00:48.6287716Z       "RULES.md": "100644 blob dc14f5afe52ab217bdb7ac55d1cea8505059ea28",
+2026-12-11T16:00:48.6288272Z       "ShrincsGolf.lean": "100644 blob 0800df8f0b28fd468770309ce890f49071f30d22",
+2026-12-11T16:00:48.6288916Z       "ShrincsGolf": "040000 tree 0bd52bb5ae5543fd1cd730e80aefd8796478ba70",
+2026-12-11T16:00:48.6289556Z       "ShrincsGolfTests.lean": "100644 blob c5e893627308414788706aa7c51580dd1b2135f6",
+2026-12-11T16:00:48.6290212Z       "ShrincsGolfTests": "040000 tree be8d172e1712e69b68c6c4f8559ace370f6b67e4",
+2026-12-11T16:00:48.6301695Z       "THIRD_PARTY_NOTICES.md": "100644 blob 5e353409e4c2a07cc5267348ed1f57adeb3af188",
+2026-12-11T16:00:48.6302598Z       "benchmark.json": "100644 blob b7ca3e37f0b84714f7f493faa6085ba60a82e551",
+2026-12-11T16:00:48.6303386Z       "lake-manifest.json": "100644 blob d2e9a684769236af556b0e9d5a531da5c7f26786",
+2026-12-11T16:00:48.6303898Z       "lakefile.lean": "100644 blob 15b34f9299e01d76d57c16f8671cfa0bb4cf90b4",
+2026-12-11T16:00:48.6304394Z       "lean-toolchain": "100644 blob a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+2026-12-11T16:00:48.6304869Z       "licenses": "040000 tree 336b701b0fd293c6963a2425705c03caee413710",
+2026-12-11T16:00:48.6305566Z       "scripts": "040000 tree 874fcc43dd28e16e3546cd0afce2d82f820547c1",
+2026-12-11T16:00:48.6306029Z       "verifier": "040000 tree 715b6b49caf239161a30139bea6cfadaa316bd13"
+2026-12-11T16:00:48.6306411Z     },
+2026-12-11T16:00:48.6306628Z     "excluded_path": "submission",
+2026-12-11T16:00:48.6306922Z     "trusted_tree_identity_verified": true
+2026-12-11T16:00:48.6307219Z   },
+2026-12-11T16:00:48.6307590Z   "build_receipt_sha256": "64e3ac99aa47639119d63bf50b712f2f56bca72717f0bbeafb75fb628d9dfbf0",
+2026-12-11T16:00:48.6308225Z   "log_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit-build.log",
+2026-12-11T16:00:48.6308812Z   "log_sha256": "9e854e21c75636c20459407d8992f509f9ed1feebf07b1b52db122079dce4c29",
+2026-12-11T16:00:48.6309416Z   "stdout_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit-build.stdout.log",
+2026-12-11T16:00:48.6310049Z   "stdout_sha256": "d2ffd9a32a950a3ae6c8cb7421c6a048b45531bd3b319e3948a6530e011a3fa7",
+2026-12-11T16:00:48.6310682Z   "stderr_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-audit-build.stderr.log",
+2026-12-11T16:00:48.6311279Z   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+2026-12-11T16:00:48.6311695Z }
+2026-12-11T16:01:02.3761960Z {"label": "final-ae01-assemble-policy", "pid": 5058, "elapsed_seconds": 0.0, "mem_available_mib": 14971, "disk_free_mib": 66527, "log_bytes": 0, "active_lean_sources": [], "active_lean_processes": []}
+2026-12-11T16:01:04.8781785Z {"bytes": 17042364, "claim": {"A": 19300, "C": 551600, "S": 2758, "layout": {"message": 48, "public_key": 32, "secret_key": 0, "signature": 80}}, "errors": [], "files": 1000, "ok": true}
+2026-12-11T16:01:04.8782919Z 
+2026-12-11T16:01:04.8783102Z --- original stderr stream ---
+2026-12-11T16:01:04.8783400Z 
+2026-12-11T16:01:04.8783532Z {
+2026-12-11T16:01:04.8783890Z   "label": "final-ae01-assemble-policy",
+2026-12-11T16:01:04.8784438Z   "cwd": "/home/runner/work/PVUGC/PVUGC/contract",
+2026-12-11T16:01:04.8784953Z   "command": [
+2026-12-11T16:01:04.8785443Z     "taskset",
+2026-12-11T16:01:04.8785770Z     "-c",
+2026-12-11T16:01:04.8785959Z     "0",
+2026-12-11T16:01:04.8786143Z     "python3",
+2026-12-11T16:01:04.8786478Z     "/home/runner/work/PVUGC/PVUGC/contract/verifier/check_submission.py",
+2026-12-11T16:01:04.8787018Z     "/home/runner/work/PVUGC/PVUGC/final-evidence/final-source/submission"
+2026-12-11T16:01:04.8787696Z   ],
+2026-12-11T16:01:04.8788026Z   "start_unix": 1797004862.365725,
+2026-12-11T16:01:04.8788775Z   "manifest_sha256_before": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:01:04.8789593Z   "memory_floor_mib": 1536,
+2026-12-11T16:01:04.8790004Z   "disk_floor_mib": 512,
+2026-12-11T16:01:04.8790382Z   "cpu": 0,
+2026-12-11T16:01:04.8790793Z   "kind": "development_only_not_official_acceptance",
+2026-12-11T16:01:04.8791317Z   "pid": 5058,
+2026-12-11T16:01:04.8791662Z   "last_progress": {
+2026-12-11T16:01:04.8792076Z     "label": "final-ae01-assemble-policy",
+2026-12-11T16:01:04.8792551Z     "pid": 5058,
+2026-12-11T16:01:04.8792909Z     "elapsed_seconds": 0.0,
+2026-12-11T16:01:04.8793326Z     "mem_available_mib": 14971,
+2026-12-11T16:01:04.8793743Z     "disk_free_mib": 66527,
+2026-12-11T16:01:04.8794130Z     "log_bytes": 0,
+2026-12-11T16:01:04.8794506Z     "active_lean_sources": [],
+2026-12-11T16:01:04.8794937Z     "active_lean_processes": []
+2026-12-11T16:01:04.8795526Z   },
+2026-12-11T16:01:04.8796228Z   "stdout_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-assemble-policy.stdout.log",
+2026-12-11T16:01:04.8797868Z   "stdout_sha256": "039da9319d7dbef945733780ac79ec486b726f9566d32194eafd6d8cdd9f6eac",
+2026-12-11T16:01:04.8798981Z   "stderr_file": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-assemble-policy.stderr.log",
+2026-12-11T16:01:04.8800099Z   "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+2026-12-11T16:01:04.8801257Z   "combined_log_order": "stdout followed by a labeled stderr section; original streams are retained separately",
+2026-12-11T16:01:04.8802151Z   "exit_code": 0,
+2026-12-11T16:01:04.8802528Z   "stopped_by": null,
+2026-12-11T16:01:04.8802777Z   "elapsed_seconds": 2.512,
+2026-12-11T16:01:04.8803041Z   "minimum_available_memory_mib": 14929,
+2026-12-11T16:01:04.8803501Z   "manifest_sha256_after": "3bbb50606968c610615139c0f11a8f4609737ab74429ce52b05c571179d4b996",
+2026-12-11T16:01:04.8804521Z   "log": "/home/runner/work/PVUGC/PVUGC/final-runtime/final-ae01-assemble-policy.log",
+2026-12-11T16:01:04.8805920Z   "log_sha256": "7f62a98964e2a093f3c4fecbb5163dec7407eb9c26cc1ce2990221978a6c8f5e",
+2026-12-11T16:01:04.8806683Z   "complete": true
+2026-12-11T16:01:04.8807029Z }
+2026-12-11T16:01:05.1222484Z {
+2026-12-11T16:01:05.1222817Z   "status": "exact_local_qualification_passed",
+2026-12-11T16:01:05.1223397Z   "candidate_source_tree_sha256": "96fe2b8ae20cdf50b1bf21b8b97bfd25236bd94bd990cdf15d75a8c82eaab4ef",
+2026-12-11T16:01:05.1224103Z   "qualification_sha256": "0f3034f5ac8e99f5c3d732a68cafac3f217903596e2fa22b0a05c1aa20da4ce7",
+2026-12-11T16:01:05.1224594Z   "official_acceptance_observed": false
+2026-12-11T16:01:05.1224865Z }
+2026-12-11T16:01:05.4757647Z {"status": "ACTUAL_HOSTED_SOURCE_QUALIFICATION_PASSED", "qualification": "/home/runner/work/PVUGC/PVUGC/final-evidence/final-ae01/qualification/qualification.json", "official_acceptance": false}
+2026-12-11T16:01:05.4897973Z ##[group]Run set -euo pipefail
+2026-12-11T16:01:05.4898339Z [36;1mset -euo pipefail[0m
+2026-12-11T16:01:05.4898781Z [36;1menv -i PATH=/usr/bin:/bin LANG=C.UTF-8 LC_ALL=C.UTF-8 \[0m
+2026-12-11T16:01:05.4899308Z [36;1m  python3 "$FINAL_PACKAGE/stage_final_returns.py" \[0m
+2026-12-11T16:01:05.4899728Z [36;1m  --package "$FINAL_PACKAGE" --project "$PROJECT" \[0m
+2026-12-11T16:01:05.4900159Z [36;1m  --driver-root "$DRIVER_ROOT" --evidence "$EVIDENCE"[0m
+2026-12-11T16:01:05.5144436Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T16:01:05.5144803Z env:
+2026-12-11T16:01:05.5145238Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T16:01:05.5146260Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T16:01:05.5146981Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T16:01:05.5147544Z   PROJECT: /srv/sig-benchmark
+2026-12-11T16:01:05.5147839Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T16:01:05.5148241Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T16:01:05.5148666Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T16:01:05.5149060Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T16:01:05.5149448Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T16:01:05.5149775Z ##[endgroup]
+2026-12-11T16:01:05.8638012Z {"status": "ORIGINAL_EVIDENCE_PRESERVED", "targets": 6, "driver_files": 18, "original_cache_mutated": false, "proof_result_inferred": false}
+2026-12-11T16:01:05.8764102Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-11T16:01:05.8764546Z with:
+2026-12-11T16:01:05.8764778Z   name: final-qualification-48818565412-1
+2026-12-11T16:01:05.8766432Z   path: final-evidence/*.json
+final-evidence/*.log
+final-evidence/host.txt
+final-evidence/component-preparation/*.json
+final-evidence/component-preparation/*.log
+final-evidence/configuration/**
+final-evidence/final-prefix-reuse/**
+final-evidence/final-ae01/**
+final-evidence/final-source/submission/**
+final-evidence/returned-originals/**
+
+2026-12-11T16:01:05.8768055Z   compression-level: 0
+2026-12-11T16:01:05.8768293Z   retention-days: 14
+2026-12-11T16:01:05.8768529Z   include-hidden-files: true
+2026-12-11T16:01:05.8768792Z   if-no-files-found: error
+2026-12-11T16:01:05.8769031Z   overwrite: false
+2026-12-11T16:01:05.8769238Z env:
+2026-12-11T16:01:05.8769664Z   FINAL_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-final
+2026-12-11T16:01:05.8770429Z   NATIVE_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-native
+2026-12-11T16:01:05.8771156Z   COMMON_PACKAGE: /home/runner/work/PVUGC/PVUGC/research-checkout/research/yukon-stateless/ci/r50-common
+2026-12-11T16:01:05.8771663Z   PROJECT: /srv/sig-benchmark
+2026-12-11T16:01:05.8771965Z   TRUSTED: /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T16:01:05.8772344Z   PUBLIC_SOURCE: /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T16:01:05.8772749Z   EVIDENCE: /home/runner/work/PVUGC/PVUGC/final-evidence
+2026-12-11T16:01:05.8773151Z   DRIVER_ROOT: /home/runner/work/PVUGC/PVUGC/final-runtime
+2026-12-11T16:01:05.8773542Z   CONTRACT_HEAD: 41ca6b6c3d415ea5b0849ecc56e4e9dce9b48b84
+2026-12-11T16:01:05.8773870Z ##[endgroup]
+2026-12-11T16:01:06.0524764Z (node:5177) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T16:01:06.0525766Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T16:01:06.2230398Z With the provided path, there will be 1116 files uploaded
+2026-12-11T16:01:06.2236020Z Artifact name is valid!
+2026-12-11T16:01:06.2236667Z Root directory input is valid!
+2026-12-11T16:01:06.6054152Z Beginning upload of artifact content to blob storage
+2026-12-11T16:01:06.7110731Z (node:5177) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-11T16:01:07.6050288Z Uploaded bytes 8388608
+2026-12-11T16:01:07.6186155Z Uploaded bytes 16777216
+2026-12-11T16:01:07.8289634Z Uploaded bytes 25165824
+2026-12-11T16:01:07.8624156Z Uploaded bytes 33554432
+2026-12-11T16:01:07.8799729Z Uploaded bytes 41943040
+2026-12-11T16:01:08.0127424Z Uploaded bytes 50331648
+2026-12-11T16:01:08.1082400Z Uploaded bytes 58720256
+2026-12-11T16:01:08.1528118Z Uploaded bytes 67108864
+2026-12-11T16:01:08.1769047Z Uploaded bytes 75497472
+2026-12-11T16:01:08.3044619Z Uploaded bytes 83886080
+2026-12-11T16:01:08.3791897Z Uploaded bytes 92274688
+2026-12-11T16:01:08.4111105Z Uploaded bytes 100663296
+2026-12-11T16:01:08.4344322Z Uploaded bytes 109051904
+2026-12-11T16:01:08.5341015Z Uploaded bytes 117440512
+2026-12-11T16:01:08.6352768Z Uploaded bytes 121003409
+2026-12-11T16:01:08.7093367Z Finished uploading artifact content to blob storage!
+2026-12-11T16:01:08.7094476Z SHA256 digest of uploaded artifact zip is 0439c06cda10e90864d73189c2d8d0d61c8c536a5abe88e88d2145947dbd900d
+2026-12-11T16:01:08.7097627Z Finalizing artifact upload
+2026-12-11T16:01:09.0920929Z Artifact final-qualification-48818565412-1.zip successfully finalized. Artifact ID 16542700033
+2026-12-11T16:01:09.0922515Z Artifact final-qualification-48818565412-1 has been successfully uploaded! Final size is 121003409 bytes. Artifact ID is 16542700033
+2026-12-11T16:01:09.0927960Z Artifact download URL: https://github.com/syscoin/PVUGC/actions/runs/48818565412/artifacts/16542700033
+2026-12-11T16:01:09.1281725Z Post job cleanup.
+2026-12-11T16:01:09.2165546Z [command]/usr/bin/git version
+2026-12-11T16:01:09.2203316Z git version 2.56.1
+2026-12-11T16:01:09.2243701Z Temporarily overriding HOME='/home/runner/work/_temp/37a668b7-37a6-401e-8015-437136c1e58f' before making global git config changes
+2026-12-11T16:01:09.2245144Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T16:01:09.2250264Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PVUGC/PVUGC/public-source
+2026-12-11T16:01:09.2287476Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T16:01:09.2322209Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T16:01:09.2634339Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T16:01:09.2667121Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T16:01:09.2932817Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T16:01:09.2963790Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T16:01:09.3398374Z Post job cleanup.
+2026-12-11T16:01:09.4246784Z [command]/usr/bin/git version
+2026-12-11T16:01:09.4286529Z git version 2.56.1
+2026-12-11T16:01:09.4323207Z Temporarily overriding HOME='/home/runner/work/_temp/c5d0881b-2128-40a9-8c98-e592b260570e' before making global git config changes
+2026-12-11T16:01:09.4324261Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T16:01:09.4329591Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PVUGC/PVUGC/contract
+2026-12-11T16:01:09.4366259Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T16:01:09.4399932Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T16:01:09.4710404Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T16:01:09.4742503Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T16:01:09.5010879Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T16:01:09.5041445Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T16:01:09.5472334Z Post job cleanup.
+2026-12-11T16:01:09.6338281Z [command]/usr/bin/git version
+2026-12-11T16:01:09.6377993Z git version 2.56.1
+2026-12-11T16:01:09.6416478Z Temporarily overriding HOME='/home/runner/work/_temp/cdd14960-50cf-451c-89fa-5264566c5321' before making global git config changes
+2026-12-11T16:01:09.6417914Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T16:01:09.6422947Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PVUGC/PVUGC/research-checkout
+2026-12-11T16:01:09.6463564Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T16:01:09.6497241Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T16:01:09.6784813Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T16:01:09.6817825Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T16:01:09.7088171Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T16:01:09.7119716Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T16:01:09.7532353Z Cleaning up orphan processes
+2026-12-11T16:01:09.8080671Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830, actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

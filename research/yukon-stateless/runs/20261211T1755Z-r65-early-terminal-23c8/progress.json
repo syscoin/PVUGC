@@ -1,0 +1,19 @@
+{
+  "phase": "active",
+  "base": "716bf7739f186e84645e87d9f085d774c66cc6c7",
+  "promoted": "1dc7bf2fd9c87297e02c7d90d61e6559fbbe7e47",
+  "verified": {
+    "pr": 814,
+    "S": 2758,
+    "A": 19034,
+    "C": 551600,
+    "score": 185086265946
+  },
+  "existingSubmission": {
+    "pr": 820,
+    "A": 19300,
+    "status": "official benchmark in progress; no longer beats current verified record"
+  },
+  "plan": "Extend direct iid coverage-conditioned transfer through early rounds and terminal guard using exact weighted codebooks. Cross-check q2 with R54 and local brute enumerations; no candidate or proof build until a new meaningful improvement passes screening.",
+  "scope": "isolated structural experiment, no changes to immutable PR820"
+}

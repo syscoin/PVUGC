@@ -1,0 +1,721 @@
+{
+  "scope": "Local fixed deterministic seed tree, canonical mixed cuts, seed reveals all descendant secrets. Width exact by Dilworth; coverage for largest weight stratum, not optimized adaptive security. Optimistic hash model ignores encoding and leaf-path factors.",
+  "checks": 131884,
+  "coverageChecks": 28,
+  "profiles": 40,
+  "old": {
+    "n": 255,
+    "q2Numerator": 3935513,
+    "q2Denominator": 16581375,
+    "q3Numerator": 1753495827,
+    "q3Denominator": 4228250625,
+    "q2": 0.23734539505921554,
+    "q3": 0.41470952942861566
+  },
+  "rows": [
+    {
+      "arity": 2,
+      "depth": 1,
+      "fields": 2,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 2,
+      "depth": 1,
+      "fields": 3,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 2,
+      "depth": 1,
+      "fields": 4,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 2,
+      "depth": 1,
+      "fields": 5,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 2,
+      "depth": 2,
+      "fields": 2,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 5
+    },
+    {
+      "arity": 2,
+      "depth": 2,
+      "fields": 3,
+      "patterns": 10,
+      "antichain": 4,
+      "rankBits": 2,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "optimisticWorstHash": 3
+    },
+    {
+      "arity": 2,
+      "depth": 2,
+      "fields": 4,
+      "patterns": 14,
+      "antichain": 6,
+      "rankBits": 2.584962500721156,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "optimisticWorstHash": 5
+    },
+    {
+      "arity": 2,
+      "depth": 2,
+      "fields": 5,
+      "patterns": 14,
+      "antichain": 6,
+      "rankBits": 2.584962500721156,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "optimisticWorstHash": 5
+    },
+    {
+      "arity": 2,
+      "depth": 3,
+      "fields": 2,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 4,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 11
+    },
+    {
+      "arity": 2,
+      "depth": 3,
+      "fields": 3,
+      "patterns": 10,
+      "antichain": 4,
+      "rankBits": 2,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "optimisticWorstHash": 6
+    },
+    {
+      "arity": 2,
+      "depth": 3,
+      "fields": 4,
+      "patterns": 46,
+      "antichain": 12,
+      "rankBits": 3.584962500721156,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      },
+      "optimisticWorstHash": 4
+    },
+    {
+      "arity": 2,
+      "depth": 3,
+      "fields": 5,
+      "patterns": 94,
+      "antichain": 24,
+      "rankBits": 4.584962500721156,
+      "largestWeight": 3,
+      "coverage": {
+        "n": 24,
+        "q2Numerator": 3288,
+        "q2Denominator": 13824,
+        "q3Numerator": 149640,
+        "q3Denominator": 331776,
+        "q2": 0.2378472222222222,
+        "q3": 0.45102719907407407
+      },
+      "optimisticWorstHash": 9
+    },
+    {
+      "arity": 2,
+      "depth": 4,
+      "fields": 2,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 8,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 23
+    },
+    {
+      "arity": 2,
+      "depth": 4,
+      "fields": 3,
+      "patterns": 10,
+      "antichain": 4,
+      "rankBits": 2,
+      "largestWeight": 4,
+      "coverage": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "optimisticWorstHash": 12
+    },
+    {
+      "arity": 2,
+      "depth": 4,
+      "fields": 4,
+      "patterns": 46,
+      "antichain": 12,
+      "rankBits": 3.584962500721156,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      },
+      "optimisticWorstHash": 7
+    },
+    {
+      "arity": 2,
+      "depth": 4,
+      "fields": 5,
+      "patterns": 222,
+      "antichain": 40,
+      "rankBits": 5.321928094887363,
+      "largestWeight": 6,
+      "coverage": {
+        "n": 24,
+        "q2Numerator": 3288,
+        "q2Denominator": 13824,
+        "q3Numerator": 149640,
+        "q3Denominator": 331776,
+        "q2": 0.2378472222222222,
+        "q3": 0.45102719907407407
+      },
+      "optimisticWorstHash": 18
+    },
+    {
+      "arity": 2,
+      "depth": 5,
+      "fields": 2,
+      "patterns": 2,
+      "antichain": 2,
+      "rankBits": 1,
+      "largestWeight": 16,
+      "coverage": {
+        "n": 2,
+        "q2Numerator": 6,
+        "q2Denominator": 8,
+        "q3Numerator": 14,
+        "q3Denominator": 16,
+        "q2": 0.75,
+        "q3": 0.875
+      },
+      "optimisticWorstHash": 47
+    },
+    {
+      "arity": 2,
+      "depth": 5,
+      "fields": 3,
+      "patterns": 10,
+      "antichain": 4,
+      "rankBits": 2,
+      "largestWeight": 8,
+      "coverage": {
+        "n": 4,
+        "q2Numerator": 28,
+        "q2Denominator": 64,
+        "q3Numerator": 148,
+        "q3Denominator": 256,
+        "q2": 0.4375,
+        "q3": 0.578125
+      },
+      "optimisticWorstHash": 24
+    },
+    {
+      "arity": 2,
+      "depth": 5,
+      "fields": 4,
+      "patterns": 46,
+      "antichain": 12,
+      "rankBits": 3.584962500721156,
+      "largestWeight": 4,
+      "coverage": {
+        "n": 8,
+        "q2Numerator": 120,
+        "q2Denominator": 512,
+        "q3Numerator": 1352,
+        "q3Denominator": 4096,
+        "q2": 0.234375,
+        "q3": 0.330078125
+      },
+      "optimisticWorstHash": 13
+    },
+    {
+      "arity": 2,
+      "depth": 5,
+      "fields": 5,
+      "patterns": 222,
+      "antichain": 40,
+      "rankBits": 5.321928094887363,
+      "largestWeight": 12,
+      "coverage": {
+        "n": 24,
+        "q2Numerator": 3288,
+        "q2Denominator": 13824,
+        "q3Numerator": 149640,
+        "q3Denominator": 331776,
+        "q2": 0.2378472222222222,
+        "q3": 0.45102719907407407
+      },
+      "optimisticWorstHash": 36
+    },
+    {
+      "arity": 3,
+      "depth": 1,
+      "fields": 2,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 3,
+      "depth": 1,
+      "fields": 3,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 3,
+      "depth": 1,
+      "fields": 4,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 3,
+      "depth": 1,
+      "fields": 5,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 1,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 2
+    },
+    {
+      "arity": 3,
+      "depth": 2,
+      "fields": 2,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 3,
+      "depth": 2,
+      "fields": 3,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 3,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 6
+    },
+    {
+      "arity": 3,
+      "depth": 2,
+      "fields": 4,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 3,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 6
+    },
+    {
+      "arity": 3,
+      "depth": 2,
+      "fields": 5,
+      "patterns": 78,
+      "antichain": 18,
+      "rankBits": 4.169925001442312,
+      "largestWeight": 4,
+      "coverage": {
+        "n": 18,
+        "q2Numerator": 1890,
+        "q2Denominator": 5832,
+        "q3Numerator": 58878,
+        "q3Denominator": 104976,
+        "q2": 0.32407407407407407,
+        "q3": 0.5608710562414266
+      },
+      "optimisticWorstHash": 8
+    },
+    {
+      "arity": 3,
+      "depth": 3,
+      "fields": 2,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 3,
+      "depth": 3,
+      "fields": 3,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 9,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 18
+    },
+    {
+      "arity": 3,
+      "depth": 3,
+      "fields": 4,
+      "patterns": 6,
+      "antichain": 3,
+      "rankBits": 1.584962500721156,
+      "largestWeight": 9,
+      "coverage": {
+        "n": 3,
+        "q2Numerator": 15,
+        "q2Denominator": 27,
+        "q3Numerator": 57,
+        "q3Denominator": 81,
+        "q2": 0.5555555555555556,
+        "q3": 0.7037037037037037
+      },
+      "optimisticWorstHash": 18
+    },
+    {
+      "arity": 3,
+      "depth": 3,
+      "fields": 5,
+      "patterns": 78,
+      "antichain": 18,
+      "rankBits": 4.169925001442312,
+      "largestWeight": 12,
+      "coverage": {
+        "n": 18,
+        "q2Numerator": 1890,
+        "q2Denominator": 5832,
+        "q3Numerator": 58878,
+        "q3Denominator": 104976,
+        "q2": 0.32407407407407407,
+        "q3": 0.5608710562414266
+      },
+      "optimisticWorstHash": 24
+    },
+    {
+      "arity": 4,
+      "depth": 1,
+      "fields": 2,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 4,
+      "depth": 1,
+      "fields": 3,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 4,
+      "depth": 1,
+      "fields": 4,
+      "patterns": 14,
+      "antichain": 6,
+      "rankBits": 2.584962500721156,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "optimisticWorstHash": 3
+    },
+    {
+      "arity": 4,
+      "depth": 1,
+      "fields": 5,
+      "patterns": 14,
+      "antichain": 6,
+      "rankBits": 2.584962500721156,
+      "largestWeight": 2,
+      "coverage": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "optimisticWorstHash": 3
+    },
+    {
+      "arity": 4,
+      "depth": 2,
+      "fields": 2,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 4,
+      "depth": 2,
+      "fields": 3,
+      "patterns": 0,
+      "antichain": 0,
+      "rankBits": null,
+      "largestWeight": null,
+      "coverage": null,
+      "optimisticWorstHash": null
+    },
+    {
+      "arity": 4,
+      "depth": 2,
+      "fields": 4,
+      "patterns": 14,
+      "antichain": 6,
+      "rankBits": 2.584962500721156,
+      "largestWeight": 8,
+      "coverage": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "optimisticWorstHash": 13
+    },
+    {
+      "arity": 4,
+      "depth": 2,
+      "fields": 5,
+      "patterns": 14,
+      "antichain": 6,
+      "rankBits": 2.584962500721156,
+      "largestWeight": 8,
+      "coverage": {
+        "n": 6,
+        "q2Numerator": 114,
+        "q2Denominator": 216,
+        "q3Numerator": 978,
+        "q3Denominator": 1296,
+        "q2": 0.5277777777777778,
+        "q3": 0.7546296296296297
+      },
+      "optimisticWorstHash": 13
+    }
+  ]
+}

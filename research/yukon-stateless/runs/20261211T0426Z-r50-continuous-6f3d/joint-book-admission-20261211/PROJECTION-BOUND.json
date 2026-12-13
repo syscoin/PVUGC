@@ -1,0 +1,83 @@
+{
+  "kind": "UNIVERSAL_TWO_COVER_FREE_PRIVATE_PROJECTION_BOUND",
+  "seconds": 0.102,
+  "budget": {
+    "B": 200,
+    "profiles": 23426,
+    "best": {
+      "caps3": [
+        16,
+        16,
+        13
+      ],
+      "caps2": [
+        0,
+        0
+      ],
+      "used_cost": 200,
+      "bound": 239,
+      "w3": 238,
+      "w2": 1,
+      "unused": 0
+    }
+  },
+  "tests": [
+    {
+      "caps": [
+        1,
+        1,
+        1
+      ],
+      "split": 1,
+      "families": 256,
+      "admitted": 19,
+      "max": 3,
+      "bound": 3
+    },
+    {
+      "caps": [
+        2,
+        1,
+        1
+      ],
+      "split": 1,
+      "families": 4096,
+      "admitted": 42,
+      "max": 3,
+      "bound": 3
+    },
+    {
+      "caps": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "split": 2,
+      "families": 65536,
+      "admitted": 99,
+      "max": 4,
+      "bound": 4
+    }
+  ],
+  "old_six_fields": {
+    "caps3": [
+      8,
+      8,
+      6
+    ],
+    "per_owner_construction": 220,
+    "distinct_pairs": 2209
+  },
+  "new_five_fixedcaps": {
+    "caps": [
+      8,
+      8,
+      6,
+      8,
+      8
+    ],
+    "bound": 72
+  },
+  "scope": "Universal2-cover-free is stronger than full-game security. Exact finite budget count plus elementary antichain-projection proof; no Lean certificate."
+}

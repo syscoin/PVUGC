@@ -1,0 +1,23 @@
+{
+  "run_id": "20261213T0704Z-r103-onehop-9f2c",
+  "source_head": "a64f75e2aff88c91c0f03eae7c1a34787f50c7be",
+  "contract": "4d7204e642e52ab207ec1601e44939835233e217",
+  "phase": "research_complete_unqualified",
+  "objective": "Derive target-conditioned direct and one-hop joint witness probabilities using occupancy subset transforms; exact toy cross-checks, full geometry local bounds; no claim until complete security and qualification.",
+  "baseline": {
+    "pr": 850,
+    "S": 2756,
+    "A": 40912,
+    "C": 551200
+  },
+  "next": "Lift the subset/coupon transfer to fixed incoming labelled owner tuples with outgoing-owner/path constraints; calculate the full-path correction relative to the tiny full-path direct probability, not a local unconditional ratio. Account for adaptive selection, q>=15, all remaining path/pair/firewall charges and the separate 85-chain WOTS/carry and verifier-cost gates.",
+  "completed": [
+    "joint-onehop.js/json",
+    "uniform-envelope.js/json",
+    "both remote-source replays",
+    "live final master/open-list refresh"
+  ],
+  "images": false,
+  "lean": false,
+  "submitted": false
+}
