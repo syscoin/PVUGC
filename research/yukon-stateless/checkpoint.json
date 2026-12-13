@@ -8180,18 +8180,18 @@
     "next": "derive weighted coverage-conditioned transfer, identify cylinder cases in actual proof"
   },
   "latest_research": {
-    "run_id": "20261213T1357Z-r110-endpoint-bridge-4e71",
+    "run_id": "20261213T1500Z-r111-quotient-9d2e",
     "phase": "research_complete_unqualified",
-    "source_base_commit": "084ae88144dbdd07820b00ac4b6495c2a7afff99",
-    "evidence_commit": "22d3474d073005d0644555e38b1a9dbb7d39939b",
-    "report": "runs/20261213T1357Z-r110-endpoint-bridge-4e71/REPORT.md",
+    "source_base_commit": "54875272d2e5cf772fdc6be983c438690834a589",
+    "evidence_commit": "319bac7abedddb60980c2edfd35acd604c37a15c",
+    "report": "runs/20261213T1500Z-r111-quotient-9d2e/REPORT.md",
     "baseline": {
       "pr": 855,
       "S": 2756,
       "A": 21793,
       "C": 551200,
       "score": 184952050977,
-      "master": "4992f79965d3971acf50849d86e855a100b1c84d"
+      "contract": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5"
     },
     "pending": {
       "pr": 868,
@@ -8199,19 +8199,17 @@
       "A": 20017,
       "verified": false
     },
-    "bridgeChecks": 2243584,
-    "invalidChecks": 31824,
-    "tiny": 18688,
-    "forced_witnesses": 4,
-    "histogram_profiles": 48,
-    "histogram_allocations": 6560,
-    "histogram_states": 1904,
-    "literal_paths": 305536,
+    "geometry_profiles": 288,
+    "geometry_checks": 1654272,
+    "tiny_profiles": 36,
+    "actual_profiles": 8,
+    "actual_states": 10874,
+    "actual_transitions": 5189824,
     "remote_replay": true,
     "signature_bytes_saved": 0,
     "complete_certificate": false,
     "submitted": false,
-    "next": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations."
+    "next": "Sparse specified inferred-block witness cones with explicit union/canonical selection. Full first/terminal, adaptive, WOTS/carry."
   },
   "r102": {
     "run_id": "20261213T0608Z-r102-fixed-target-7a6e",
@@ -8438,5 +8436,37 @@
     "complete_certificate": false,
     "submitted": false,
     "next": "Target-relative occupancy quotient of suffix-state transfer; validate exact lumpability or upper dominance on tiny oracle, actual terminal and adaptive/WOTS/carry obligations."
+  },
+  "latest_r111": {
+    "run_id": "20261213T1500Z-r111-quotient-9d2e",
+    "phase": "research_complete_unqualified",
+    "source_base_commit": "54875272d2e5cf772fdc6be983c438690834a589",
+    "evidence_commit": "319bac7abedddb60980c2edfd35acd604c37a15c",
+    "report": "runs/20261213T1500Z-r111-quotient-9d2e/REPORT.md",
+    "baseline": {
+      "pr": 855,
+      "S": 2756,
+      "A": 21793,
+      "C": 551200,
+      "score": 184952050977,
+      "contract": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5"
+    },
+    "pending": {
+      "pr": 868,
+      "S": 2756,
+      "A": 20017,
+      "verified": false
+    },
+    "geometry_profiles": 288,
+    "geometry_checks": 1654272,
+    "tiny_profiles": 36,
+    "actual_profiles": 8,
+    "actual_states": 10874,
+    "actual_transitions": 5189824,
+    "remote_replay": true,
+    "signature_bytes_saved": 0,
+    "complete_certificate": false,
+    "submitted": false,
+    "next": "Sparse specified inferred-block witness cones with explicit union/canonical selection. Full first/terminal, adaptive, WOTS/carry."
   }
 }
