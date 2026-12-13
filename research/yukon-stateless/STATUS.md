@@ -1,5 +1,9 @@
 # Current research status
 
+## R99 — exact-reset suffix quotient (completed, unqualified)
+
+#850 remains verified/promoted S2756/A40912 score184952070096; #855 S2756/A21793 dispatch-only, new #857 S2756/A22002 claimed. New suffix quotient restores exact 3-step forgetting (5652480 checks), but best far-pair q2=1.452837 vs R95 1.325807 at U64; q8 union 7.11424x R95. Exact 35819520 DP terms, 48 local checks. Weighted adjacent incidence (68 brute checks,60007 unique geometry tuples) consumes379.3766x inherited firewall allowance vs modulo0.06218x. Reject scoped quotient; no full-game proof, images or upload. Next balanced four-digit reset or original modulo target-conditioned recurrence. [Report](runs/20261213T0259Z-r99-conditioned-path-7bc2/REPORT.md).
+
 ## R98 — incidence-exact adjacent-layer firewall bound (completed, unqualified)
 
 #850 now verified/promoted S2756/A40912/C551200 score184952070096; #855 S2756/A21793 dispatch-only, #849 failed. Exact actual cross-layer slot incidence (k=32-t+5n) and inclusion-exclusion: 204 tiny checks, 216920 full geometry tuples, 864 source terms. R95 direct F4 source bill drops from 2510.7x allowance to 0.0621814x; R97-256 0.170375x. Conditional arithmetic only, inherited recurrence not valid yet. Exact owner-kernel fresh-digit mixing (128 tiny checks,306214912 transition slots): R95 max ratios at 3/4/5/6 rounds 1.91667/1.15/1.01074/1.00176; not coverage-conditioned. Both experiments remotely reexecuted identically. No new images/Lean/upload. Next local target-conditioned firewall transition and full mean/pair recurrence. [Report](runs/20261213T0159Z-r98-joint-fire-6c21/REPORT.md).

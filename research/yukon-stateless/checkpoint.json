@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T02:00:00Z",
-  "run_id": "20261213T0159Z-r98-joint-fire-6c21",
+  "updated_at": "2026-12-13T03:00:00Z",
+  "run_id": "20261213T0259Z-r99-conditioned-path-7bc2",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "ae5f7c7eecb4c3f15e7a66cacf57289818b669d1",
+  "source_base_commit": "ccedeb9075d2de48860ca02c749e3a5aacf27810",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -940,6 +940,24 @@
         }
       ],
       "scope": "initial all open PRs/comments plus final master claim"
+    },
+    "latest_open_entry_scan_r99": {
+      "master": "4d7204e642e52ab207ec1601e44939835233e217",
+      "open": [
+        857,
+        856,
+        855,
+        853,
+        852,
+        851,
+        756,
+        51,
+        26,
+        25
+      ],
+      "lowest_pending": 855,
+      "verified_pr": 850,
+      "scope": "all open solver discussions checked; #51 worse, #756 no score"
     }
   },
   "artifacts": {
@@ -8144,5 +8162,14 @@
     "qualified": false,
     "submitted": false,
     "next": "Rebuild one local firewall transition with actual target-conditioned path law; verify recurrence and 85-chain carry/verification cost."
+  },
+  "r99": {
+    "q2_far": 1.452837224417,
+    "q8_vs_mod": 7.114242747312,
+    "fire_fraction": 379.37662125673467,
+    "reset_checks": 5652480,
+    "proof": false,
+    "report": "research/yukon-stateless/runs/20261213T0259Z-r99-conditioned-path-7bc2/REPORT.md",
+    "next": "balanced four-digit reset or target-conditioned recurrence on R95 modulo"
   }
 }
