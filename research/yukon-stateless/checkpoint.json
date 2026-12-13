@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:28:38Z",
-  "run_id": "20261213T0028Z-r96-balanced-fold-6ea2",
+  "updated_at": "2026-12-13T01:00:00Z",
+  "run_id": "20261213T0059Z-r97-fixed-refund-1c72",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "90ff0ef3e06260fcc3b37c157c2be5fd86b08062",
+  "source_base_commit": "461f555ec17b8d3c6f01ea85b06b6e22a11d9552",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -36,6 +36,14 @@
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
+      {
+        "pr": 853,
+        "S": 2756,
+        "A": 21797,
+        "C": 551200,
+        "source": "8f29810eef999fcec7cf40d0af9b32cdd6d3d12f",
+        "verified": false
+      },
       {
         "pr": 851,
         "S": 2756,
@@ -1060,7 +1068,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Prioritize 12 late/all middle widths 368: extend absolute-group transfer to q>=4 via sparse tensor contractions or a rigorously bounded class relaxation; rebuild high-q coverage-gap, path and pair/firewall charges with nonuniform owner laws. Compare actual KeyW wide-window security bill, then co-design the separate 85-chain WOTS/carry geometry and exact signing/verification/resource witnesses. 9 widths328 is secondary (near-zero moment slack). Stop simple binary halving and retry tuning. No upload until full unchanged qualification.",
+  "next_step": "Joint adjacent-layer occupancy and target-conditioned closure bound; inherited XOR and local shift proof fails for nonpower widths. Consider alternative topology, not marginal tuning.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -8004,5 +8012,60 @@
       }
     ],
     "next": "Hold refund at173754, first width 256..400 aligned16, later widths aligned8, evaluate q2/q3 U16/32/64 and actual KeyW firewall/path/pair bill. No submission until qualified."
+  },
+  "latest_r97": {
+    "run_id": "20261213T0059Z-r97-fixed-refund-1c72",
+    "evidence_commit": "de7fe30d24e65511ae9932c7fde4562d7aacd562",
+    "phase": "research_complete_unqualified",
+    "report": "runs/20261213T0059Z-r97-fixed-refund-1c72/REPORT.md",
+    "fixed_refund": 173754,
+    "conditional_moment": 63950.074782198375,
+    "screen_profiles": 24,
+    "dpTerms": 60906240,
+    "fire4_bound_comparisons": 120,
+    "fire4_direct_source_fraction": {
+      "old": 0.10435014254217403,
+      "R95": 2510.699925770576,
+      "R97_256": 1209.4169747165163,
+      "R97_320": 1932.6255834071085
+    },
+    "exact_layer_profiles": 36,
+    "tinyChecks": 72,
+    "exact_direct_fraction_R97_256": 0.00012502330105388488,
+    "readback": [
+      {
+        "name": "fixed-refund",
+        "sourceBlob": "0f898d294bcc9e00b6ca5447319894ca7a6af60a",
+        "resultBlob": "91fad9607faca458557e49836f8d390b4afeb646",
+        "replay": null
+      },
+      {
+        "name": "fire4",
+        "sourceBlob": "e427f2206baf9052376f0d36f6b960156bc932df",
+        "resultBlob": "c4d96e8574b0cb84d55930dad79e981f0d893678",
+        "replay": null
+      },
+      {
+        "name": "fire4-weighted",
+        "sourceBlob": "1f5a7aa69e8b05430cf54c15d6788a19c3fa18d4",
+        "resultBlob": "3773da4cbc8bc5d94f52f39a075acbed7e0efd63",
+        "replay": true
+      },
+      {
+        "name": "fire4-bill",
+        "sourceBlob": "e1e6679ba1283fe15cf012ec68f55181e1cc1434",
+        "resultBlob": "fa843a71d691b29b5fbc1740fdc414dd2df4c3c1",
+        "replay": null
+      },
+      {
+        "name": "fire4-exact-layer",
+        "sourceBlob": "18f1f2ef2dca1e83ded38a31465a6c0f71617102",
+        "resultBlob": "613fb0bde4d7dc3905166a6793fc11a87a36c80c",
+        "replay": true
+      }
+    ],
+    "next": "Joint adjacent-layer occupancy and target-conditioned closure bound; inherited XOR and local shift proof fails for nonpower widths. Consider alternative topology, not marginal tuning.",
+    "qualified": false,
+    "submitted": false
   }
 }

@@ -1,5 +1,9 @@
 # Current research status
 
+## R97 — exact fixed-refund and weighted F4 firewall screen (completed, unqualified)
+
+#845 still verified/promoted S2757/A17094; #853 S2756/A21797 dispatch-only. 24 exact q2/q8 profiles at fixed refund173754, 60906240 terms; no simultaneous q2/q8 gain vs uniform368 at U64. Explicit XOR and three-step reset failures invalidate old shift proof. Weighted F4 last-full-round witness: 120 tighter exact comparisons; inherited direct source charge at best tested first256 is1209x fire allowance (R95 2511x), not actual forgery or impossibility. Exact one-layer occupancy 36 profiles/72 tiny checks shows direct event contribution much smaller (0.000125 of allowance), so indirect witness overlap is key. No q3, candidate, Lean or upload. Next joint adjacent-layer/target-conditioned closure, not marginal tuning. [Report](runs/20261213T0059Z-r97-fixed-refund-1c72/REPORT.md).
+
 ## R96 — nonuniform owner grouping and width redistribution (completed, unqualified)
 
 #845 remains verified/promoted S2757/A17094 score185019155142; open #851 S2756/A21997 remains dispatch-only. Exact q8..15 nonuniform first-closure 36 profiles,24 tiny checks; greedy marginal balancing no material gain, q2 worse. 10 width redistributions at U64, exact q3 on three plus two references. First320+4x384+7x376 gives refund165834, q2=1.321400,q3=1.631218,q8=7.780160 vs R95 1.325807/1.654558/9.345250; conditional moment65484.48 near limit. First352 q2=1.312818,q3=1.618829,q8=8.137616. No signature savings or proof; next retain R95 refund173754 and calculate actual conditional path/pair/firewall. [Report](runs/20261213T0028Z-r96-balanced-fold-6ea2/REPORT.md).
