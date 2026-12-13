@@ -1,5 +1,9 @@
 # Current research status
 
+## R98 — incidence-exact adjacent-layer firewall bound (completed, unqualified)
+
+#850 now verified/promoted S2756/A40912/C551200 score184952070096; #855 S2756/A21793 dispatch-only, #849 failed. Exact actual cross-layer slot incidence (k=32-t+5n) and inclusion-exclusion: 204 tiny checks, 216920 full geometry tuples, 864 source terms. R95 direct F4 source bill drops from 2510.7x allowance to 0.0621814x; R97-256 0.170375x. Conditional arithmetic only, inherited recurrence not valid yet. Exact owner-kernel fresh-digit mixing (128 tiny checks,306214912 transition slots): R95 max ratios at 3/4/5/6 rounds 1.91667/1.15/1.01074/1.00176; not coverage-conditioned. Both experiments remotely reexecuted identically. No new images/Lean/upload. Next local target-conditioned firewall transition and full mean/pair recurrence. [Report](runs/20261213T0159Z-r98-joint-fire-6c21/REPORT.md).
+
 ## R97 — exact fixed-refund and weighted F4 firewall screen (completed, unqualified)
 
 #845 still verified/promoted S2757/A17094; #853 S2756/A21797 dispatch-only. 24 exact q2/q8 profiles at fixed refund173754, 60906240 terms; no simultaneous q2/q8 gain vs uniform368 at U64. Explicit XOR and three-step reset failures invalidate old shift proof. Weighted F4 last-full-round witness: 120 tighter exact comparisons; inherited direct source charge at best tested first256 is1209x fire allowance (R95 2511x), not actual forgery or impossibility. Exact one-layer occupancy 36 profiles/72 tiny checks shows direct event contribution much smaller (0.000125 of allowance), so indirect witness overlap is key. No q3, candidate, Lean or upload. Next joint adjacent-layer/target-conditioned closure, not marginal tuning. [Report](runs/20261213T0059Z-r97-fixed-refund-1c72/REPORT.md).

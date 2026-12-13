@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T01:00:00Z",
-  "run_id": "20261213T0059Z-r97-fixed-refund-1c72",
+  "updated_at": "2026-12-13T02:00:00Z",
+  "run_id": "20261213T0159Z-r98-joint-fire-6c21",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "461f555ec17b8d3c6f01ea85b06b6e22a11d9552",
+  "source_base_commit": "ae5f7c7eecb4c3f15e7a66cacf57289818b669d1",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -22,25 +22,31 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
-    "promoted_source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+    "contract_commit": "4d7204e642e52ab207ec1601e44939835233e217",
+    "promoted_source": "4d7204e642e52ab207ec1601e44939835233e217",
     "verified": {
-      "pr": 845,
-      "S": 2757,
-      "A": 17094,
-      "C": 551400,
-      "score": 185019155142,
-      "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
-      "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
+      "pr": 850,
+      "S": 2756,
+      "A": 40912,
+      "C": 551200,
+      "score": 184952070096,
+      "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+      "source": "4d7204e642e52ab207ec1601e44939835233e217",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
       {
+        "pr": 855,
+        "S": 2756,
+        "A": 21793,
+        "source": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5",
+        "verified": false
+      },
+      {
         "pr": 853,
         "S": 2756,
         "A": 21797,
-        "C": 551200,
         "source": "8f29810eef999fcec7cf40d0af9b32cdd6d3d12f",
         "verified": false
       },
@@ -48,36 +54,25 @@
         "pr": 851,
         "S": 2756,
         "A": 21997,
-        "C": 551200,
         "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
         "verified": false
       },
       {
-        "pr": 849,
+        "pr": 854,
         "S": 2756,
-        "A": 22006,
-        "C": 551200,
-        "source": "c461c7842b2a3df4f4e4c645a04b6a9bab7fa7dc",
-        "verified": false
-      },
-      {
-        "pr": 850,
-        "S": 2756,
-        "A": 40912,
-        "C": 551200,
-        "source": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+        "A": 23814,
+        "source": "b87e961836f3518d712ef5062c0f3e60fd2c0069",
         "verified": false
       },
       {
         "pr": 852,
         "S": 2757,
         "A": 17082,
-        "C": 551400,
         "source": "d7a885694aedd508aded7872a252a825b18e17f0",
         "verified": false
       }
     ],
-    "verified_source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+    "verified_source": "4d7204e642e52ab207ec1601e44939835233e217",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -358,8 +353,8 @@
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
       "run_id": 48821545734,
       "job_id": 150111459585,
-      "delta_to_live_score": 67111070,
-      "delta_to_live_signature": 1
+      "delta_to_live_score": 134196116,
+      "delta_to_live_signature": 2
     },
     "verified_before_r72": {
       "pr": 818,
@@ -874,6 +869,77 @@
       ],
       "rules_read": true,
       "scope": "Complete returned open PR list and direct comments read."
+    },
+    "previous_verified_before_r98": {
+      "pr": 845,
+      "S": 2757,
+      "A": 17094,
+      "C": 551400,
+      "score": 185019155142,
+      "contract_commit": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "source": "75c8af8a08f87afa855426d84787887c2bb36e20",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/845#issuecomment-7661035488",
+      "promotion_status": "officially_verified_and_promoted"
+    },
+    "latest_open_entry_scan_r98": {
+      "verified": {
+        "pr": 850,
+        "S": 2756,
+        "A": 40912,
+        "C": 551200,
+        "score": 184952070096,
+        "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+        "source": "4d7204e642e52ab207ec1601e44939835233e217",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 855,
+          "S": 2756,
+          "A": 21793,
+          "source": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5",
+          "verified": false
+        },
+        {
+          "pr": 853,
+          "S": 2756,
+          "A": 21797,
+          "source": "8f29810eef999fcec7cf40d0af9b32cdd6d3d12f",
+          "verified": false
+        },
+        {
+          "pr": 851,
+          "S": 2756,
+          "A": 21997,
+          "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
+          "verified": false
+        },
+        {
+          "pr": 854,
+          "S": 2756,
+          "A": 23814,
+          "source": "b87e961836f3518d712ef5062c0f3e60fd2c0069",
+          "verified": false
+        },
+        {
+          "pr": 852,
+          "S": 2757,
+          "A": 17082,
+          "source": "d7a885694aedd508aded7872a252a825b18e17f0",
+          "verified": false
+        }
+      ],
+      "failed": [
+        849
+      ],
+      "other_scored_open": [
+        {
+          "pr": 51,
+          "score": 387620805676
+        }
+      ],
+      "scope": "initial all open PRs/comments plus final master claim"
     }
   },
   "artifacts": {
@@ -8067,5 +8133,16 @@
     "next": "Joint adjacent-layer occupancy and target-conditioned closure bound; inherited XOR and local shift proof fails for nonpower widths. Consider alternative topology, not marginal tuning.",
     "qualified": false,
     "submitted": false
+  },
+  "r98": {
+    "report": "research/yukon-stateless/runs/20261213T0159Z-r98-joint-fire-6c21/REPORT.md",
+    "source_term_ratio": 0.06218139083004415,
+    "checks": 204,
+    "geometry_tuples": 216920,
+    "mixing_checks": 128,
+    "mixing_transition_slots": 306214912,
+    "qualified": false,
+    "submitted": false,
+    "next": "Rebuild one local firewall transition with actual target-conditioned path law; verify recurrence and 85-chain carry/verification cost."
   }
 }

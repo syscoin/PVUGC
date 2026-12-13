@@ -1,14 +1,23 @@
 {
   "run_id": "20261213T0159Z-r98-joint-fire-6c21",
+  "phase": "complete_unqualified",
   "source_head": "ae5f7c7eecb4c3f15e7a66cacf57289818b669d1",
   "contract": "4d7204e642e52ab207ec1601e44939835233e217",
-  "phase": "active",
   "verified": {
     "pr": 850,
     "S": 2756,
     "A": 40912,
-    "score": 184952070096
+    "C": 551200,
+    "score": 184952070096,
+    "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+    "source": "4d7204e642e52ab207ec1601e44939835233e217",
+    "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+    "promotion_status": "officially_verified_and_promoted"
   },
-  "plan": "Tighten last-full-round F4 witness by counting exact parent incidence of selected next groups; compare inherited coefficient bill; inspect alternative grouping topology, no upload without certificate.",
-  "next": "Compute grouped incidence generating polynomial and exact small cross-checks."
+  "experiments": [
+    "incidence.js",
+    "mixing.js"
+  ],
+  "remote_replay": true,
+  "next": "Rebuild one local firewall transition with actual target-conditioned path law; verify recurrence and 85-chain carry/verification cost."
 }
