@@ -1,0 +1,20 @@
+{
+  "run": "r112-sparse-witness-cc72",
+  "phase": "active",
+  "observed_head": "3c2ca44cf88515c3f497ec565c27e6eae372f02d",
+  "contract": "c6643eccb6ca371cfa524d4fd5a3b0847ce7c598",
+  "baseline": {
+    "pr": 859,
+    "S": 2756,
+    "A": 20045,
+    "C": 551200,
+    "score": 184952049229
+  },
+  "candidate": "R95 width368 / target S2741, unqualified",
+  "planned": [
+    "Construct explicit specified one/two-hop block witness query cones, keeping direct path predicates, and quantify exact quotient size across layers.",
+    "Check Boolean witness expansion against closure on tiny exhaustive and actual seeded paths; assess union bound or canonical partition without falsely conditioning on iid after selection.",
+    "If time, improve direct-only transfer by grouping exchangeable digit assignments; no new expensive qualification or upload without full proof."
+  ],
+  "next": "Implement deterministic witness DNF and cone profiling; use independent enumeration checks."
+}
