@@ -1,5 +1,9 @@
 # Current research status
 
+## R112 — sparse witness and exact necessary whole-route windows (completed, unqualified)
+
+#859 verified/promoted S2756/A20045/C551200 score184952049229; #870 A19673 dispatch-only, #868 A20017 dispatch-only. 576 specified-witness quotient profiles, 6,617,088 checks: max classes40→41 at368,19→21 at512. Deterministic R108 no-three-full-layers gives necessary direct-target hit in every sliding triple; exact iid joint specified missing-owner witness and 12 windows via272 signed union masks, 111,797,760 edge operations,3,960,852 coefficient terms,24 exact anchors; four q15 cases zero, nonzero sampled marginal reduction861–493014x. Both scripts remotely replayed. Not uniform/adaptive/full proof, no new bytes/images/Lean/upload. Next add leaf/word gates and charge witness union, q>=20, first/terminal/WOTS/carry. [Report](runs/20261213T1601Z-r112-sparse-witness-cc72/REPORT.md).
+
 ## R111 — exact target-relevance quotient and direct-only transfer (completed, unqualified)
 
 #855 verified/promoted S2756/A21793/C551200 score184952050977; #868 A20017 dispatch-only, new #869 A21789 dispatch-only (bounded receipt scan). Exact finite-depth relevance projection: 288 geometries, 1,654,272 class membership checks; U64 interior width368 direct <=32 classes, one-hop typically95, two-hop saturates368, so reject universal cone for q15..19. Exact sorted class-vector direct-only transfer:36 tiny equivalence checks,8 actual middle-book profiles,10,874 states/5,189,824 transitions, q3 max528 states at368 vs66 at512. Remote V8 replay exact. No new wire bytes, full terminal/adaptive proof, Lean/images/upload. Next sparse specified inferred-block witness cones with explicit union or canonical partition; full first/terminal, WOTS/carry gates. [Report](runs/20261213T1500Z-r111-quotient-9d2e/REPORT.md).
