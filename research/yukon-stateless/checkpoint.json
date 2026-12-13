@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T07:08:19Z",
-  "run_id": "20261213T0704Z-r103-onehop-9f2c",
+  "updated_at": "2026-12-13",
+  "run_id": "20261213T0755Z-r104-coupon-bridge-4d9c",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "a64f75e2aff88c91c0f03eae7c1a34787f50c7be",
+  "source_base_commit": "3cbd5894c97689168175fab5e2e39d70f379b0fa",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -22,32 +22,20 @@
   },
   "upstream": {
     "repository": "Layr-Labs/shrincs.golf",
-    "contract_commit": "4d7204e642e52ab207ec1601e44939835233e217",
-    "promoted_source": "4d7204e642e52ab207ec1601e44939835233e217",
+    "contract_commit": "4992f79965d3971acf50849d86e855a100b1c84d",
+    "promoted_source": "4992f79965d3971acf50849d86e855a100b1c84d",
     "verified": {
-      "pr": 850,
+      "pr": 855,
       "S": 2756,
-      "A": 40912,
+      "A": 21793,
       "C": 551200,
-      "score": 184952070096,
-      "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
-      "source": "4d7204e642e52ab207ec1601e44939835233e217",
-      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+      "score": 184952050977,
+      "contract_commit": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5",
+      "source": "4992f79965d3971acf50849d86e855a100b1c84d",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/855#issuecomment-7668444342",
       "promotion_status": "officially_verified_and_promoted"
     },
     "pending": [
-      {
-        "pr": 855,
-        "S": 2756,
-        "A": 21793,
-        "verified": false
-      },
-      {
-        "pr": 853,
-        "S": 2756,
-        "A": 21797,
-        "verified": false
-      },
       {
         "pr": 857,
         "S": 2756,
@@ -55,25 +43,13 @@
         "verified": false
       },
       {
-        "pr": 856,
-        "S": 2756,
-        "A": 23378,
-        "verified": false
-      },
-      {
         "pr": 858,
         "S": 2756,
         "A": 36688,
         "verified": false
-      },
-      {
-        "pr": 852,
-        "S": 2757,
-        "A": 17082,
-        "verified": false
       }
     ],
-    "verified_source": "4d7204e642e52ab207ec1601e44939835233e217",
+    "verified_source": "4992f79965d3971acf50849d86e855a100b1c84d",
     "pinned_local_trusted_checkout": "4ec66126dec5d108f3a2cd3862802d3bc6b7131d",
     "peer811_failure": {
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/811#issuecomment-7612185272",
@@ -87,30 +63,27 @@
     "trusted_equivalence_receipt_sha256": "a54e7d2609b40b4af619bd93a111d975c42e4b97b3b851de209b8703ed914d97",
     "live_rules_sha256": "f8dd0d211a24b7d78c054f8b78db6b48179e19155557ebf7a19c48be25cfe89c",
     "latest_open_entry_scan": {
-      "observed_utc": "2026-12-13T07:08:19Z",
-      "master": "4d7204e642e52ab207ec1601e44939835233e217",
+      "observed_utc": "2026-12-13",
+      "master": "4992f79965d3971acf50849d86e855a100b1c84d",
       "promoted_claim": {
         "S": 2756,
-        "A": 40912,
+        "A": 21793,
         "C": 551200
       },
       "verified": {
-        "pr": 850,
+        "pr": 855,
         "S": 2756,
-        "A": 40912,
+        "A": 21793,
         "C": 551200,
-        "score": 184952070096,
-        "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
-        "source": "4d7204e642e52ab207ec1601e44939835233e217",
-        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+        "score": 184952050977,
+        "contract_commit": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5",
+        "source": "4992f79965d3971acf50849d86e855a100b1c84d",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/855#issuecomment-7668444342",
         "promotion_status": "officially_verified_and_promoted"
       },
       "open_entry_numbers": [
         858,
         857,
-        856,
-        855,
-        853,
         756,
         51
       ],
@@ -120,27 +93,9 @@
       ],
       "pending_forecasts": [
         {
-          "pr": 855,
-          "S": 2756,
-          "A": 21793,
-          "verified": false
-        },
-        {
-          "pr": 853,
-          "S": 2756,
-          "A": 21797,
-          "verified": false
-        },
-        {
           "pr": 857,
           "S": 2756,
           "A": 22002,
-          "verified": false
-        },
-        {
-          "pr": 856,
-          "S": 2756,
-          "A": 23378,
           "verified": false
         },
         {
@@ -283,11 +238,11 @@
       "verified": true,
       "promoted": false,
       "closed": true,
-      "delta_to_live": 2206,
+      "delta_to_live": -2493,
       "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/820#issuecomment-7637952599",
       "run_id": 48821545734,
       "job_id": 150111459585,
-      "delta_to_live_score": 134196116,
+      "delta_to_live_score": 134215235,
       "delta_to_live_signature": 2
     },
     "verified_before_r72": {
@@ -950,6 +905,17 @@
         854
       ],
       "scope": "Master/claim/rules and direct known PR receipts plus 856/858/756/51; search returned unrelated issue, bounded direct enumeration through 860 (859/860 returned 404), not a guaranteed exhaustive listing."
+    },
+    "previous_verified_before_r104": {
+      "pr": 850,
+      "S": 2756,
+      "A": 40912,
+      "C": 551200,
+      "score": 184952070096,
+      "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+      "source": "4d7204e642e52ab207ec1601e44939835233e217",
+      "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+      "promotion_status": "officially_verified_and_promoted"
     }
   },
   "artifacts": {
@@ -8234,5 +8200,25 @@
       "lean_checked": false
     },
     "next": "Compute q8..14 joint target-conditioned direct and one-hop closure witness transfer. Full adaptive and WOTS/carry obligations remain."
+  },
+  "latest_r104": {
+    "report": "runs/20261213T0755Z-r104-coupon-bridge-4d9c/REPORT.md",
+    "experiment_commit": "62905b4f39267fc28b48a6d2e4b84f835832669a",
+    "profiles": 168,
+    "spacing_checks": 419100,
+    "tiny": 35,
+    "coefficient_terms": 6182176,
+    "local_comparisons": 96,
+    "per_owner_comparisons": 768,
+    "retained": [
+      0.5076954129805884,
+      0.5241906064751665
+    ],
+    "target_leaf_fraction": [
+      0.996079621,
+      0.998216693
+    ],
+    "qualified": false,
+    "next": "Extend inferred-target-leaf v=x (99.60796–99.82167% of surviving sampled two-layer correction) to round r+2 by keeping the labelled coupon matching the actual target next leaf. For q<=13 no full block at r+3 by gap-two exclusion; at q14 modular width368 need account for the possible second full block. Separate repeated target-coupon suppliers from the q-8 spare paths; bound the resulting direct target word/leaf event jointly, not via unconditional factors. Then propagate full path and adaptive charges; 85-chain WOTS/carry and verifier-cost gates still open."
   }
 }

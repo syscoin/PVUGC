@@ -1,5 +1,9 @@
 # Current research status
 
+## R104 — exact adjacent-layer correction and full-block spacing (completed, unqualified)
+
+#855 now verified/promoted S2756/A21793/C551200 score184952050977, 19119 upstream program bytes below #850. Exact deterministic full-block spacing: adjacent requires>=15 paths both widths, gap2 requires15 at512 or14 at368;419100 group checks. New factorized joint two-layer transfer:168 profiles,35 tiny checks,6182176 exact terms,96 R103 total and768 per-v comparisons match; joint/local ratio .507695..524191;99.60796–99.82167% surviving mass from inferred target leaf v=x. V8 remote replay identical. No new images, Lean, verified size reduction or upload. Next track target coupon at r+2, using gap2 exclusion for q<=13. [Report](runs/20261213T0755Z-r104-coupon-bridge-4d9c/REPORT.md).
+
 ## R103 — exact local one-hop occupancy correction (completed, unqualified)
 
 #850 remains verified/promoted S2756/A40912/C551200; #855 A21793 dispatch-only. New exact joint masked coupon transfer, 16 literal checks, 48 actual profiles, 384 inversions. q8 local correction zero; sampled max additional/direct ~1.032e-12, not a full-path ratio. Uniform local correction envelope 273280 owner/child checks, 192 literal checks; U64 modular q9/q14 log2 upper -56.322/-45.450. Heterogeneous coupon product identity 40 literal checks. Both scripts remotely replayed. No new images, Lean, wire saving or upload. Next labelled joint-state path transfer; cannot multiply unconditional local bounds. [Report](runs/20261213T0704Z-r103-onehop-9f2c/REPORT.md).
