@@ -1,5 +1,9 @@
 # Current research status
 
+## R106 — uniform third-layer conditional bound (completed, unqualified)
+
+#855 remains verified/promoted S2756/A21793/C551200 score184952050977. #863 A20041, #859 A20045, #862 A21769, #860 A21785 dispatch-only. New uniform bound over all 376 target digit/word profiles: given local target-leaf correction and full adjacent block, remaining noneligible paths have independent third group-hit chances <=1/8 under iid path model. Forced sibling leaf cannot hit third group (H=J=46 or64); refined q9..14 direct-success envelope 0.004412/0.017841/0.032659/0.047723/0.062920/0.078168. Exact closure r2..10 q<=13, or q14 at512; no full adaptive bound. Two experiments 32,173,568 coefficient terms,240 independent OR comparisons,141376 mask and56320 geometry checks,480 R105 comparisons. Both remotely replayed. No images/Lean/upload. Next integrate this bound into complete fixed-target transfer including v!=x and later-layer exceptions; do not multiply unconditional local probabilities. [Report](runs/20261213T1004Z-r106-uniform-third-5e21/REPORT.md).
+
 ## R105 — target-coupon third-layer transfer (completed, unqualified)
 
 #855 remains verified/promoted S2756/A21793/C551200 score184952050977; #859 A20045, #860 A21785, #857 A22002 dispatch-only. Exact target-coupon multiplicity through third layer:336 profiles,208 in exact-closure scope,60 tiny independent DP checks,4538688 coefficient terms,224 R104 numerator/denominator anchors. Nonzero exact profiles retain0.196078–0.342724% of local target-leaf correction (292–510x suppression), not uniform/full-path/adaptive. Terminal successor and q14 width368 direct-only. Remote V8 replay identical, no images/Lean/upload. Next uniform weighted full-path continuation, v!=x and exceptions, WOTS/carry. [Report](runs/20261213T0859Z-r105-third-layer-73cf/REPORT.md).
