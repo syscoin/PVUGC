@@ -1,0 +1,14 @@
+{
+  "run": "runs/20261213T0755Z-r104-coupon-bridge-4d9c/",
+  "phase": "active",
+  "parent": "3cbd5894c97689168175fab5e2e39d70f379b0fa",
+  "contract": "4992f79965d3971acf50849d86e855a100b1c84d",
+  "verified": {
+    "pr": 855,
+    "S": 2756,
+    "A": 21793,
+    "C": 551200,
+    "score": 184952050977
+  },
+  "plan": "Derive and test exact labelled coupon transition with outgoing residues, optimize subset product using matching DP; assess state explosion and full-path certificate integration. No upstream submission without qualification."
+}
