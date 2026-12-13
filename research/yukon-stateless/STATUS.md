@@ -1,5 +1,9 @@
 # Current research status
 
+## R111 — exact target-relevance quotient and direct-only transfer (completed, unqualified)
+
+#855 verified/promoted S2756/A21793/C551200 score184952050977; #868 A20017 dispatch-only, new #869 A21789 dispatch-only (bounded receipt scan). Exact finite-depth relevance projection: 288 geometries, 1,654,272 class membership checks; U64 interior width368 direct <=32 classes, one-hop typically95, two-hop saturates368, so reject universal cone for q15..19. Exact sorted class-vector direct-only transfer:36 tiny equivalence checks,8 actual middle-book profiles,10,874 states/5,189,824 transitions, q3 max528 states at368 vs66 at512. Remote V8 replay exact. No new wire bytes, full terminal/adaptive proof, Lean/images/upload. Next sparse specified inferred-block witness cones with explicit union or canonical partition; full first/terminal, WOTS/carry gates. [Report](runs/20261213T1500Z-r111-quotient-9d2e/REPORT.md).
+
 ## R110 — endpoint-conditioned coverage and suffix-state histogram recurrence (completed, unqualified)
 
 #855 remains verified/promoted S2756/A21793/C551200, #868 A20017 dispatch-only. Exact two-transition endpoint inversion: 2,243,584 geometry and31,824 invalid checks; 18,688 tiny word-mask comparisons. Four q15 forced examples have conditional two-stage coverage 1 despite no directly opened target owner or leaf; marginal corrections cannot be used after endpoint conditioning. New exact tiny suffix-known histogram recurrence 48 profiles,305536 literal paths,6560 allocations,1904 memo states; full geometry infeasible without quotient. Both scripts remotely replayed. No new bytes, images, Lean or upload. Next target-relative occupancy quotient, terminal and adaptive/WOTS/carry. [Report](runs/20261213T1357Z-r110-endpoint-bridge-4e71/REPORT.md).
