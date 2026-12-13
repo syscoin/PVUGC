@@ -1,5 +1,5 @@
 {
-  "phase": "active",
+  "phase": "complete_unqualified",
   "base": "cf006335aa7a65d7e2d472707ae910372cc6dade",
   "contract": "5f23c58ff041b1119895718ca5c57ba9f779e74a",
   "baseline": {
@@ -8,5 +8,11 @@
     "C": 551200,
     "pr": 863
   },
-  "plan": "Use R108 support inequalities to show an adjacent two-hop witness forces exactly one full group in each layer and zero in adjacent outer layers. Derive mandatory direct target gates from the exact known owner sets and quantify with R112 inclusion-exclusion; test finite counts and tiny OR checks. No upload without complete qualification."
+  "plan": "Use R108 support inequalities to show an adjacent two-hop witness forces exactly one full group in each layer and zero in adjacent outer layers. Derive mandatory direct target gates from the exact known owner sets and quantify with R112 inclusion-exclusion; test finite counts and tiny OR checks. No upload without complete qualification.",
+  "report": "REPORT.md",
+  "source_commit": "8aeca1c735abf3643a62a9972d27299a6a729348",
+  "result_commit": "a7b9a49936561f707e461336946bf83565d61c58",
+  "validation_commit": "c24285f36ba4884fa685bd99444bede77cbf7b58",
+  "checkpoint_commit": "6feca42f260a1fadabb00bca3e5e439864c61010",
+  "next": "All three word-coordinate joint gates; no new verified signature saving or submission"
 }
