@@ -1,7 +1,65 @@
 {
-  "status": "active",
-  "base": "f759f0d862efc229336c9773917fb6193a9511ce",
+  "status": "complete_unqualified",
+  "source_base": "f759f0d862efc229336c9773917fb6193a9511ce",
   "contract": "4992f79965d3971acf50849d86e855a100b1c84d",
-  "candidate": "R95 modular width 368, nominal S2741",
-  "plan": "For dominant inferred target leaf v=x, condition on target coupon multiplicity among eligible paths. Split remaining paths into current-only/third-only/both/neither and use exact weighted OR convolutions to count third direct predicate. q<=13 (q14 width512 only) by R104 spacing. Check tiny enumeration and R104 local numerators. No qualification unless full certificate."
+  "evidence_commit": "47b69f10f96c363b7b6c871b5e175f0cbc8a1a2e",
+  "summary": {
+    "tiny": 60,
+    "terms": 4538688,
+    "profiles": 336,
+    "anchors": 224,
+    "exactProfiles": 208,
+    "nonzeroExact": 176,
+    "range": [
+      0.0019607843137254507,
+      0.0034272421326569913
+    ],
+    "byq": [
+      [
+        9,
+        0.0019607843137254507,
+        0.001960784313725529
+      ],
+      [
+        10,
+        0.002088657234517501,
+        0.002322688453579455
+      ],
+      [
+        11,
+        0.002217918135391534,
+        0.0026877402915270487
+      ],
+      [
+        12,
+        0.0023485652240889873,
+        0.003055928500759467
+      ],
+      [
+        13,
+        0.002480596836508236,
+        0.0034272421326569913
+      ],
+      [
+        14,
+        0.0026140114323338795,
+        0.0032763211935810804
+      ]
+    ],
+    "bywidth": [
+      [
+        512,
+        0.0019607843137254507,
+        0.0032763211935810804
+      ],
+      [
+        368,
+        0.0019607843137254507,
+        0.0034272421326569913
+      ]
+    ]
+  },
+  "next": "Uniform or weighted target-coupon extension to full path; v!=x and terminal/gap-two exceptions; WOTS/carry gate.",
+  "qualification": false,
+  "submission": false
 }

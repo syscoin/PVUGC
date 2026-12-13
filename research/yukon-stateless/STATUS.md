@@ -1,5 +1,9 @@
 # Current research status
 
+## R105 — target-coupon third-layer transfer (completed, unqualified)
+
+#855 remains verified/promoted S2756/A21793/C551200 score184952050977; #859 A20045, #860 A21785, #857 A22002 dispatch-only. Exact target-coupon multiplicity through third layer:336 profiles,208 in exact-closure scope,60 tiny independent DP checks,4538688 coefficient terms,224 R104 numerator/denominator anchors. Nonzero exact profiles retain0.196078–0.342724% of local target-leaf correction (292–510x suppression), not uniform/full-path/adaptive. Terminal successor and q14 width368 direct-only. Remote V8 replay identical, no images/Lean/upload. Next uniform weighted full-path continuation, v!=x and exceptions, WOTS/carry. [Report](runs/20261213T0859Z-r105-third-layer-73cf/REPORT.md).
+
 ## R104 — exact adjacent-layer correction and full-block spacing (completed, unqualified)
 
 #855 now verified/promoted S2756/A21793/C551200 score184952050977, 19119 upstream program bytes below #850. Exact deterministic full-block spacing: adjacent requires>=15 paths both widths, gap2 requires15 at512 or14 at368;419100 group checks. New factorized joint two-layer transfer:168 profiles,35 tiny checks,6182176 exact terms,96 R103 total and768 per-v comparisons match; joint/local ratio .507695..524191;99.60796–99.82167% surviving mass from inferred target leaf v=x. V8 remote replay identical. No new images, Lean, verified size reduction or upload. Next track target coupon at r+2, using gap2 exclusion for q<=13. [Report](runs/20261213T0755Z-r104-coupon-bridge-4d9c/REPORT.md).
