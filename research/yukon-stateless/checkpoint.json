@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T03:00:00Z",
-  "run_id": "20261213T0259Z-r99-conditioned-path-7bc2",
+  "updated_at": "2026-12-13T04:00:00Z",
+  "run_id": "20261213T0359Z-r100-reset-partitions-b61f",
   "repository": "syscoin/PVUGC",
   "branch": "research/yukon-stateless-20261209",
   "research_root": "research/yukon-stateless",
-  "source_base_commit": "ccedeb9075d2de48860ca02c749e3a5aacf27810",
+  "source_base_commit": "024a7e33b14d392827d0c12c21aae591bce6285d",
   "phase": "research_complete_unqualified",
   "active_research_run": null,
   "target": {
@@ -40,35 +40,36 @@
         "pr": 855,
         "S": 2756,
         "A": 21793,
-        "source": "a2f93a8698a0b45a3f3e43df91e2686715fb98e5",
         "verified": false
       },
       {
         "pr": 853,
         "S": 2756,
         "A": 21797,
-        "source": "8f29810eef999fcec7cf40d0af9b32cdd6d3d12f",
         "verified": false
       },
       {
-        "pr": 851,
+        "pr": 857,
         "S": 2756,
-        "A": 21997,
-        "source": "1260dcec8df9cb26fc03c104839a68701524bfb9",
+        "A": 22002,
         "verified": false
       },
       {
-        "pr": 854,
+        "pr": 856,
         "S": 2756,
-        "A": 23814,
-        "source": "b87e961836f3518d712ef5062c0f3e60fd2c0069",
+        "A": 23378,
+        "verified": false
+      },
+      {
+        "pr": 858,
+        "S": 2756,
+        "A": 36688,
         "verified": false
       },
       {
         "pr": 852,
         "S": 2757,
         "A": 17082,
-        "source": "d7a885694aedd508aded7872a252a825b18e17f0",
         "verified": false
       }
     ],
@@ -958,6 +959,64 @@
       "lowest_pending": 855,
       "verified_pr": 850,
       "scope": "all open solver discussions checked; #51 worse, #756 no score"
+    },
+    "latest_open_entry_scan_r100": {
+      "verified": {
+        "pr": 850,
+        "S": 2756,
+        "A": 40912,
+        "C": 551200,
+        "score": 184952070096,
+        "contract_commit": "68b03dc2b1f9f9be1cae92e217a66d0473cd8d18",
+        "source": "4d7204e642e52ab207ec1601e44939835233e217",
+        "receipt": "https://github.com/Layr-Labs/shrincs.golf/pull/850#issuecomment-7663908346",
+        "promotion_status": "officially_verified_and_promoted"
+      },
+      "pending": [
+        {
+          "pr": 855,
+          "S": 2756,
+          "A": 21793,
+          "verified": false
+        },
+        {
+          "pr": 853,
+          "S": 2756,
+          "A": 21797,
+          "verified": false
+        },
+        {
+          "pr": 857,
+          "S": 2756,
+          "A": 22002,
+          "verified": false
+        },
+        {
+          "pr": 856,
+          "S": 2756,
+          "A": 23378,
+          "verified": false
+        },
+        {
+          "pr": 858,
+          "S": 2756,
+          "A": 36688,
+          "verified": false
+        },
+        {
+          "pr": 852,
+          "S": 2757,
+          "A": 17082,
+          "verified": false
+        }
+      ],
+      "failed": [
+        851
+      ],
+      "cancelled": [
+        854
+      ],
+      "scope": "Master/claim/rules and direct known PR receipts plus 856/858/756/51; search returned unrelated issue, bounded direct enumeration through 860 (859/860 returned 404), not a guaranteed exhaustive listing."
     }
   },
   "artifacts": {
@@ -1152,7 +1211,7 @@
     "Obtain official isolated verification through the normal hosted submission workflow; no local full comparator is added as a pre-upload gate",
     "Reconnect and preserve the original half-top Python source/results/logs; the new independent U8 control BigInt floor is now public, while changed-book, cost, digest and full-game proofs remain open"
   ],
-  "next_step": "Joint adjacent-layer occupancy and target-conditioned closure bound; inherited XOR and local shift proof fails for nonpower widths. Consider alternative topology, not marginal tuning.",
+  "next_step": "Return to target-conditioned full recurrence on R95 modular geometry or screen heterogeneous nested P2 partitions across digits/layers with actual weighted incidence before proof. New four-step exact-reset topology fails inherited source allocation; no complete certificate. Keep 85-chain WOTS/carry and actual verification cost as separate gates.",
   "reproduction": {
     "toolchain_reported": "Lean 4.33.1, Python 3 and C++20 with unsigned __int128",
     "working_directory": "research/yukon-stateless/baselines/2490-structural-preflight",
@@ -8171,5 +8230,24 @@
     "proof": false,
     "report": "research/yukon-stateless/runs/20261213T0259Z-r99-conditioned-path-7bc2/REPORT.md",
     "next": "balanced four-digit reset or target-conditioned recurrence on R95 modulo"
+  },
+  "r100": {
+    "run_id": "20261213T0359Z-r100-reset-partitions-b61f",
+    "phase": "research_complete_unqualified",
+    "evidence_commit": "537e9ff6c345507c1bc758769484d7cc97b32529",
+    "report": "runs/20261213T0359Z-r100-reset-partitions-b61f/REPORT.md",
+    "profiles": 231,
+    "occupancy_checks": 116,
+    "reset_checks": 1507328,
+    "congruence_checks": 4096,
+    "dp_terms": 23316480,
+    "q2_ratio": 1.57201112571,
+    "q8_ratio_vs_R95": 1.580411342591,
+    "conditional_fire_fraction": 4.0401662509340746,
+    "incidence_checks": 68,
+    "exact_images": false,
+    "lean": false,
+    "submitted": false,
+    "next": "Return to target-conditioned full recurrence on R95 modular geometry or screen heterogeneous nested P2 partitions across digits/layers with actual weighted incidence before proof. New four-step exact-reset topology fails inherited source allocation; no complete certificate. Keep 85-chain WOTS/carry and actual verification cost as separate gates."
   }
 }

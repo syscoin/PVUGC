@@ -1,5 +1,9 @@
 # Current research status
 
+## R100 — nested four-digit reset partition (completed, unqualified)
+
+#850 remains verified/promoted S2756/A40912; #851 failed, #854 cancelled; #858 A36688 dispatch-only. Exact 231 occupancy profiles,116 tiny checks; best G46 P2=[3,5], 1.54198x ideal occupancy. Constructed actual group map: 1507328 reset and4096 congruence checks; q2 at U64=1.572011x old, q8=1.580411x R95 (R99 7.114243x). Arbitrary weighted incidence via Newton identities:68 brute checks, six unique geometries, conditional source 4.040166x allowance vs R99 379.3766x and R95 0.0621814x. Better reset geometry but still fails inherited allocation; no images/Lean/upload. All three scripts remotely replayed identically. Next R95 conditioned recurrence or heterogeneous nested partitions. [Report](runs/20261213T0359Z-r100-reset-partitions-b61f/REPORT.md).
+
 ## R99 — exact-reset suffix quotient (completed, unqualified)
 
 #850 remains verified/promoted S2756/A40912 score184952070096; #855 S2756/A21793 dispatch-only, new #857 S2756/A22002 claimed. New suffix quotient restores exact 3-step forgetting (5652480 checks), but best far-pair q2=1.452837 vs R95 1.325807 at U64; q8 union 7.11424x R95. Exact 35819520 DP terms, 48 local checks. Weighted adjacent incidence (68 brute checks,60007 unique geometry tuples) consumes379.3766x inherited firewall allowance vs modulo0.06218x. Reject scoped quotient; no full-game proof, images or upload. Next balanced four-digit reset or original modulo target-conditioned recurrence. [Report](runs/20261213T0259Z-r99-conditioned-path-7bc2/REPORT.md).
