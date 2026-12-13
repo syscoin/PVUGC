@@ -1,0 +1,387 @@
+{
+  "checks": 128,
+  "transitions": 306214912,
+  "rows": [
+    {
+      "name": "old",
+      "env": [
+        {
+          "t": 1,
+          "ratio": 64,
+          "minRatio": 0,
+          "uniformRatio": 64,
+          "witness": {
+            "s": 2,
+            "o": 0,
+            "y": 0,
+            "conditionalCount": 1,
+            "conditionalDen": 8,
+            "unconditionalCount": 256,
+            "unconditionalDen": 131072
+          }
+        },
+        {
+          "t": 2,
+          "ratio": 8,
+          "minRatio": 0,
+          "uniformRatio": 8,
+          "witness": {
+            "s": 2,
+            "o": 0,
+            "y": 0,
+            "conditionalCount": 1,
+            "conditionalDen": 64,
+            "unconditionalCount": 2048,
+            "unconditionalDen": 1048576
+          }
+        },
+        {
+          "t": 3,
+          "ratio": 1,
+          "minRatio": 1,
+          "uniformRatio": 1,
+          "witness": {
+            "s": 2,
+            "o": 0,
+            "y": 0,
+            "conditionalCount": 1,
+            "conditionalDen": 512,
+            "unconditionalCount": 16384,
+            "unconditionalDen": 8388608
+          }
+        },
+        {
+          "t": 4,
+          "ratio": 1,
+          "minRatio": 1,
+          "uniformRatio": 1,
+          "witness": {
+            "s": 2,
+            "o": 0,
+            "y": 0,
+            "conditionalCount": 8,
+            "conditionalDen": 4096,
+            "unconditionalCount": 131072,
+            "unconditionalDen": 67108864
+          }
+        },
+        {
+          "t": 5,
+          "ratio": 1,
+          "minRatio": 1,
+          "uniformRatio": 1,
+          "witness": {
+            "s": 2,
+            "o": 0,
+            "y": 0,
+            "conditionalCount": 64,
+            "conditionalDen": 32768,
+            "unconditionalCount": 1048576,
+            "unconditionalDen": 536870912
+          }
+        },
+        {
+          "t": 6,
+          "ratio": 1,
+          "minRatio": 1,
+          "uniformRatio": 1,
+          "witness": {
+            "s": 2,
+            "o": 0,
+            "y": 0,
+            "conditionalCount": 512,
+            "conditionalDen": 262144,
+            "unconditionalCount": 8388608,
+            "unconditionalDen": 4294967296
+          }
+        }
+      ]
+    },
+    {
+      "name": "R95",
+      "env": [
+        {
+          "t": 1,
+          "ratio": 73.60000000002343,
+          "minRatio": 0,
+          "uniformRatio": 64,
+          "witness": {
+            "s": 13,
+            "o": 48,
+            "y": 384,
+            "conditionalCount": 1,
+            "conditionalDen": 8,
+            "unconditionalCount": 1912194135262,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 2,
+          "ratio": 9.200000000002929,
+          "minRatio": 0,
+          "uniformRatio": 8,
+          "witness": {
+            "s": 12,
+            "o": 6,
+            "y": 384,
+            "conditionalCount": 1,
+            "conditionalDen": 64,
+            "unconditionalCount": 1912194135262,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 3,
+          "ratio": 1.9166666666676109,
+          "minRatio": 0,
+          "uniformRatio": 2,
+          "witness": {
+            "s": 11,
+            "o": 17,
+            "y": 256,
+            "conditionalCount": 2,
+            "conditionalDen": 512,
+            "unconditionalCount": 2294632962314,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 4,
+          "ratio": 1.150000000000366,
+          "minRatio": 0.8625000000002746,
+          "uniformRatio": 1.125,
+          "witness": {
+            "s": 10,
+            "o": 8,
+            "y": 384,
+            "conditionalCount": 8,
+            "conditionalDen": 4096,
+            "unconditionalCount": 1912194135262,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 5,
+          "ratio": 1.0107424284797737,
+          "minRatio": 0.9882812499996255,
+          "uniformRatio": 1.046875,
+          "witness": {
+            "s": 2,
+            "o": 4,
+            "y": 64,
+            "conditionalCount": 90,
+            "conditionalDen": 32768,
+            "unconditionalCount": 1458888,
+            "unconditionalDen": 536870912
+          }
+        },
+        {
+          "t": 6,
+          "ratio": 1.0017578125003188,
+          "minRatio": 0.9995116144928142,
+          "uniformRatio": 1.044921875,
+          "witness": {
+            "s": 8,
+            "o": 3,
+            "y": 384,
+            "conditionalCount": 446,
+            "conditionalDen": 262144,
+            "unconditionalCount": 1912194135262,
+            "unconditionalDen": 1125899906842624
+          }
+        }
+      ]
+    },
+    {
+      "name": "R97-256",
+      "env": [
+        {
+          "t": 1,
+          "ratio": 75.20000018504682,
+          "minRatio": 0,
+          "uniformRatio": 64,
+          "witness": {
+            "s": 13,
+            "o": 56,
+            "y": 448,
+            "conditionalCount": 1,
+            "conditionalDen": 8,
+            "unconditionalCount": 1871509149056,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 2,
+          "ratio": 9.400000023130852,
+          "minRatio": 0,
+          "uniformRatio": 8,
+          "witness": {
+            "s": 12,
+            "o": 7,
+            "y": 448,
+            "conditionalCount": 1,
+            "conditionalDen": 64,
+            "unconditionalCount": 1871509149056,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 3,
+          "ratio": 1.9583333381969068,
+          "minRatio": 0,
+          "uniformRatio": 2,
+          "witness": {
+            "s": 11,
+            "o": 17,
+            "y": 128,
+            "conditionalCount": 2,
+            "conditionalDen": 512,
+            "unconditionalCount": 2245810978816,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 4,
+          "ratio": 1.1750000028913565,
+          "minRatio": 0.8812500021685173,
+          "uniformRatio": 1.125,
+          "witness": {
+            "s": 10,
+            "o": 17,
+            "y": 448,
+            "conditionalCount": 8,
+            "conditionalDen": 4096,
+            "unconditionalCount": 1871509149056,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 5,
+          "ratio": 1.0098018135631326,
+          "minRatio": 0.991406252439582,
+          "uniformRatio": 1.03125,
+          "witness": {
+            "s": 4,
+            "o": 2,
+            "y": 144,
+            "conditionalCount": 88,
+            "conditionalDen": 32768,
+            "unconditionalCount": 91379008,
+            "unconditionalDen": 34359738368
+          }
+        },
+        {
+          "t": 6,
+          "ratio": 1.0011955481066286,
+          "minRatio": 0.9982910084032421,
+          "uniformRatio": 1.021484375,
+          "witness": {
+            "s": 3,
+            "o": 2,
+            "y": 144,
+            "conditionalCount": 698,
+            "conditionalDen": 262144,
+            "unconditionalCount": 91379008,
+            "unconditionalDen": 34359738368
+          }
+        }
+      ]
+    },
+    {
+      "name": "R97-320",
+      "env": [
+        {
+          "t": 1,
+          "ratio": 73.59988530540086,
+          "minRatio": 0,
+          "uniformRatio": 64,
+          "witness": {
+            "s": 13,
+            "o": 48,
+            "y": 384,
+            "conditionalCount": 1,
+            "conditionalDen": 8,
+            "unconditionalCount": 1912197115136,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 2,
+          "ratio": 9.199985663175108,
+          "minRatio": 0,
+          "uniformRatio": 8,
+          "witness": {
+            "s": 12,
+            "o": 6,
+            "y": 384,
+            "conditionalCount": 1,
+            "conditionalDen": 64,
+            "unconditionalCount": 1912197115136,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 3,
+          "ratio": 1.9583328429231337,
+          "minRatio": 0,
+          "uniformRatio": 2.15625,
+          "witness": {
+            "s": 6,
+            "o": 5,
+            "y": 0,
+            "conditionalCount": 3,
+            "conditionalDen": 512,
+            "unconditionalCount": 102805094,
+            "unconditionalDen": 34359738368
+          }
+        },
+        {
+          "t": 4,
+          "ratio": 1.1499982078968884,
+          "minRatio": 0.8624986559226663,
+          "uniformRatio": 1.16796875,
+          "witness": {
+            "s": 10,
+            "o": 8,
+            "y": 384,
+            "conditionalCount": 8,
+            "conditionalDen": 4096,
+            "unconditionalCount": 1912197115136,
+            "unconditionalDen": 1125899906842624
+          }
+        },
+        {
+          "t": 5,
+          "ratio": 1.012547367116405,
+          "minRatio": 0.9882797099113885,
+          "uniformRatio": 1.11181640625,
+          "witness": {
+            "s": 5,
+            "o": 2,
+            "y": 112,
+            "conditionalCount": 91,
+            "conditionalDen": 32768,
+            "unconditionalCount": 753903820,
+            "unconditionalDen": 274877906944
+          }
+        },
+        {
+          "t": 6,
+          "ratio": 1.0021156344645723,
+          "minRatio": 0.998638680555815,
+          "uniformRatio": 1.1033935546875,
+          "witness": {
+            "s": 3,
+            "o": 20,
+            "y": 0,
+            "conditionalCount": 786,
+            "conditionalDen": 262144,
+            "unconditionalCount": 102805094,
+            "unconditionalDen": 34359738368
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Counts exact safe integers (largest unconditional total 64*256*8^12=2^50); ratios displayed as floats, witnesses retain integers; no coverage-conditioned independence or security claim."
+}
