@@ -1,0 +1,8 @@
+{
+  "status": "active",
+  "source_base": "1415d83dfad843fdf8570c284885391d3e2ac08c",
+  "upstream": "4992f79965d3971acf50849d86e855a100b1c84d",
+  "phase": "geometry-independent third-layer conditional upper bound",
+  "plan": "Use exact word book and monotone domination for noneligible third-layer group hits (at most one of eight fresh digits). Average target-coupon multiplicity over onto assignments; maximize over k and target word/digit. Compare looser all-hit envelope and R105 exact sampled ratios. Preserve scope q<=13 or width512 q14, nonterminal; no claim of adaptive security.",
+  "next": "Compute exact integer OR tables for 376 target word/digit profiles with all m<=6,h<=7; check against small enumerations and R105 outputs."
+}
