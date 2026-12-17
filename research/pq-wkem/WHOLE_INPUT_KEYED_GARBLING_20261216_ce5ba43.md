@@ -1,0 +1,54 @@
+# Whole-input-keyed garbling with delegated row functions — 2026-12-16
+
+NONQUALIFYING construction/repair attempt. Start syscoin/PVUGC PR #1 (open/draft/unmerged), actual repository syscoin/PVUGC, branch research/pq-wkem-validation-20260918, head ce5ba43de45ad8a31364663c8cb1ec242e8dde69. Read exact ANONYMOUS_CONSTRAINT_RELEASE_20261216_6a2f773.md (blob 836f48ebb5714fa60f861a801c7474c086aaf4de), SEMANTIC_QUOTIENT_RELEASE_20261216_7ec4872.md, REVERSIBLE_REWRITE_SAMPLER_20261216_a7b1f0d.md, RECEIVER_FIRST_CORRELATION_RELEASE_20261215_a7c2145.md at this head and substantive discussion through R225. Single-head commit metadata read; connector omits tree and parents in normalized commit. Rechecked unchanged head and absence of this path (404). No external web/literature or new Core source claim.
+
+## Selection: change the input-label availability, not merely tweak the same public labels
+
+Missing operation: publicly serialize the secret-bearing evaluator for the complete bounded original checker R_x(w) before any future certificate w is known, so every qualifying w recovers the same fixed pad K for the native cancellation bytes S. Preserve the three independent OR grounds, actual authentication, work, relevance, anchor, maturity, window, endpoint and native message/VK. R_x is the unchanged abstract compiler input, not a fresh implementation of BTC/SYS source checking.
+
+R289's splice is possible when independently usable local labels from incompatible evidence can be combined. Public invertible frame tweaks do not repair it: a caller can normalize the labels and retweak at will. Nor does publishing both bit-label seeds and adding a full-input hash to their derivations prevent the caller from deriving both labels at the SAME hash. Reject both variants at selection without testing.
+
+The concrete change tested analytically here is **asymmetric whole-input keying of input labels**. Each raw-input wire i has one public seed p_i and one independently sampled hidden seed t_i. The complete canonical input w, not a caller-supplied bit or caller-supplied digest, is part of the domain of every wire label. Use d=canonical(context,w,r) with a fresh uniform lambda-bit local receiver salt r. For semantic b in {0,1} define:
+
+    L_i,b(d) = H_wire(p_i,i,d) if b=w_i
+               H_wire(t_i,i,d) otherwise.
+
+The public input-label evaluator is just H_wire(p_i,i,d); it has no branch selector. For every internal wire j and b choose hidden seed s_j,b and set L_j,b(d)=H_wire(s_j,b,j,d). Use disjoint domains, fixed-width seeds/labels, unambiguous framed d and wire indices. A final dedicated two-input gate (e.g. the checker result AND a fixed public true input) has output labels L_out,1(d)=K and L_out,0(d)=0^lambda, with K uniform nonzero, independent of source and native data. Build knows the seeds, but honest Open gets no hidden seed. In a classical random-oracle idealization the public input seed only supplies the correct label for a given d, and changing any raw input bit changes the entire d. This removes the earlier immediate both-input-seeds attack; it does NOT prove security against arbitrary public program inspection or a quantum adversary. In particular there is no assumption that an external challenger supplies a label trace.
+
+## Actual proposed serialized row representation
+
+For each gate g on u,v with output j and truth table f_g, and each a,b in {0,1}, the exact required row function is
+
+    T_g,a,b(d) = H_pad(context,g,a,b,d,L_u,a(d),L_v,b(d))
+                 XOR L_j,f_g(a,b)(d).
+
+The ideal full table is not serialized. Instead try a hash-only delegated row generator: for each row publish one lambda-bit seed c_g,a,b and let the public row evaluator be
+
+    G_g,a,b(d) = H_corr(c_g,a,b,g,a,b,d).
+
+All hash domains are disjoint. This is an actual short classical algorithm, not a stipulated hidden SourceOpen. Build chooses all wire seeds and K, samples (or selects after at most polynomially many classical hash queries) the row seeds, and publishes the original circuit, p_i, row seeds, context, B=S XOR Expand(K,context), and native/public checking information. Open obtains the input labels on d as above and evaluates gates in topological order. It may compute the ordinary semantic bits of the trace from w to select the row; this is only row selection and not assumed to be a cryptographic access restriction. For each gate it XORs G with H_pad on its received labels and row identifiers. Its final computed label is used to unmask B. The intended honest invariant is that each received label equals the specified L for its semantic bit. This is polynomial-size and offline as an explicit proposal, but correctness is an obligation, not a property obtained from merely choosing seeds.
+
+The proposed FALSE simulator would sample the same public input and row-seed distributions, replacing the hidden accepted-output key by an independent dummy and B by uniform bytes. For uniformly chosen independent seeds, only B actually depends on K, and in the classical idealization a fresh independent pad would hide S (with appropriate domain separation and no K-correlated auxiliary). That does not establish the simulator for the required exact row functions, and the actual candidate with independent seeds loses correctness as follows.
+
+## Fresh-domain correctness calculation for this exact generator
+
+Fix one qualifying canonical original w independent of Build's coins and the fresh receiver salt. This requires existence of only one qualifying w for this calculation; no claim is made that a real bridge witness distribution is hard or that all possible w are sampled uniformly. Assume for this repair that Build is classical and makes at most Q polynomially many queries over the three domains, including any adaptive seed searches. It may even know w. It can have mentioned at most Q salts in queries containing this fixed complete w and context. The probability that r is among them is at most Q/2^lambda. Conditional on the full Build transcript and on r avoiding those salts, every queried oracle input with this d in the three domains is fresh. Arbitrary queries not containing the canonical d do not alias because the encoding is injective and domains are separate.
+
+For the final gate on a qualifying w, both semantic inputs are true and its required output label is K. Condition on the entire prior evaluation trace, including arbitrary incorrect labels produced by earlier gates. The dedicated final row's H_corr input is distinct from all earlier row queries by gate identifier/domain; its H_pad input is distinct from H_corr and all earlier pads. In the prescribed Open order (evaluate one selected row only), their fresh outputs are independent uniform lambda-bit strings, conditional on the trace, public seeds and K. Therefore the actual final label is uniform and equals K with probability exactly 2^(-lambda). This does not require independent labels at earlier gates or assume their correctness. Even if earlier gates were made perfectly correct by some separate repair, the same result holds if that repair has not queried the fresh final-row oracle inputs. The probability of honest recovery of the designated pad is at most Q/2^lambda + 2^(-lambda). Polynomially many fresh-salt retries only multiply this bound by the number of trials. If a repair instead gives Open an algorithm which deliberately searches over row output choices using the public native verifier, then it is a different interface and cannot be justified by this calculation.
+
+This is a classical random-oracle correctness failure of the specified independent-domain seed delegation, not a QPT secrecy theorem, not a general lower bound for hash-only WE, and not a concrete SHA statement. The mathematical failure is that T is a correlated XOR of hash functions with a secret-bearing output, whereas the proposed G is an independently domain-separated hash even after adaptive bounded setup. A random seed does not encode the required functional equation. This is not an exact-index response bank: Open can evaluate G at every new d, but its values are wrong. No larger lookup or fresh-salt parameter sweep is justified.
+
+## Repair and next equation
+
+The tempting exact implementation of G is a public circuit containing all relevant input/output master seeds and directly computing T. Reject it: given the final accepting row and its master seeds, an arbitrary caller computes its pad and row value for any d and XORs them to recover K; it need not produce a qualifying certificate. Input label availability does not protect a public program containing its own hidden keys. Giving the program a private seed oracle or assuming it reveals only correct rows grants the missing operation. Publishing just the final row as a reversible rekey of a static table reintroduces the earlier reversible frame / mixed-label attack and is also rejected without implementation.
+
+A different, joint generation approach must choose the wire labels AND row representation so that the equation
+
+    EvalRow(P_g,a,b,d) XOR H_pad(context,g,a,b,d,L_u,a(d),L_v,b(d))
+      = L_j,f_g(a,b)(d)
+
+holds over the complete required domain, with no publicly accessible master secrets and with the accepted final label independent of d. It must also maintain the asymmetric input-label availability above (or replace it with a stronger actual original-source mechanism); ordinary independent per-row PRFs do not give such correlated generation. Dropping the salt would change this freshness argument but does not construct that joint equation for unknown future original w, and is not evidence of a repair. Correlated/identical hash domain inputs or label seeds chosen using a genuine correlated-generation algorithm change the independence premise; no impossibility claim is made for those alternatives. However a proposed correlation that exposes both labels at the same full d, or makes the final row pad publicly computable independently of an original certificate, is immediately disqualified by the existing regressions.
+
+A correct joint generator would still require a full-public simulator and arbitrary hard-TRUE recovery/accepted native forgery reduction; a proof that a caller cannot splice labels between two honest evaluations is insufficient. Native VK/message, auxiliary and related capsules, malicious source-coin retention and same-message native forgery remain in scope. No argument here invokes quantum rewinding, query-log extraction, or an assumption that an adversary volunteers its representation. No malicious setup, endpoint binding advance, or new source implementation. R316 stale-reference correction and R225 slot scope unchanged.
+
+No code, checker, benchmark or agent invoked: evaluated the concrete serialized Build/Open candidate and exact seed-generator repair analytically before coding. No qualifying original release operation or security advance, no ordinary PR comment.

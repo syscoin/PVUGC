@@ -1,0 +1,57 @@
+# Noncommuting source-verifier product with occurrence consistency — 2026-12-08
+
+NONQUALIFYING construction/repair preflight. No original-source WKEM, native signature, practical source compiler, or full-public QPT theorem.
+
+## Selection / provenance
+
+Actual syscoin/PVUGC PR #1 open/draft/unmerged, head repository syscoin/PVUGC, branch research/pq-wkem-validation-20260918, start and rechecked head 4d8b313107eb82e476f559a3125aaad801d09c77. Read exact SOURCE_HIDDEN_HERDING_PREFLIGHT_20261208_b3daa8e.md (blob a5d02ac292a51c9574267135577e5b62319842e2), SOURCE_COMMUTING_ACTION_PREFLIGHT_20261208_b40fc28.md and substantive PR discussion through R225. Narrow commit-message searches for Barrington, branching program, permutation, oblivious, oblivious transfer, randomized encoding, point function returned no hits; not proof of branch-wide novelty. Exact new path lookup at unchanged rechecked head returned NOT_FOUND / HTTP 404. No whole PR diff, external web/literature, new Core assertions, agents or executed source tests.
+
+Missing operation: witness-free classical-PPT serialized Build_inc(x,S), public Open_inc(C,w)=S for EVERY qualified ORIGINAL certificate, plus joint full-public FALSE/hard-TRUE recovery and accepted native forgery security. S is the fixed safe native capability. Closest attacks: R289 independent occurrence-label mixing; the commuting-action note's public normal form. Mathematical change: try a *single noncommuting ordered product* rather than independent wire-label selection, with a simultaneous exact consistency accumulator to enforce equality of all repeated original input occurrences. No common source preimage, source puzzle or retained source secret. This is ordinary finite permutations and additive consistency bookkeeping, NOT a group-hardness/DL fallback. Preflight whether the actual publicly serialized operations enforce the ordered path, before a source compiler or experiments.
+
+## 1. Concrete conditional serialized product capsule
+
+Let R_x be the entire bounded original verifier (three OR grounds and all authentication, relevance, depth, and claim/window checks). Give this approach the favorable assumption of a publicly specified polynomial-length permutation branching program for R_x; no such compiler for the actual source verifier is supplied here. In particular, the standard narrow permutation-program model is not automatically polynomial for arbitrary polynomial-time verification. Let A_i^b be its group element for occurrence i with input bit b; on a globally consistent qualified w the ordered product equals a fixed g, on a rejected w it equals identity. Use a finite group G of explicit permutations. For each input bit with multiple occurrences, choose a reference occurrence r and create one coordinate for each other occurrence j. The additive consistency vector c_i^b contributes +b to that coordinate when i=r, -b when i=j, and 0 elsewhere. Modulo 2 is sufficient since bits are binary. Thus sum_i c_i^{b_i}=0 iff each occurrence agrees with its reference. Write F_i^b=(A_i^b,c_i^b) in the direct product G x F_2^k. For any consistent qualified input, the product is t=(g,0). For a consistent rejected input it is (1,0). Individual inconsistent paths may reach g but must fail at least one consistency check.
+
+Build samples independent masks R_0,...,R_m uniformly from this direct product, serializes BOTH public elements M_i^b=R_{i-1}^{-1} F_i^b R_i for each i, and sets
+
+    K = enc(R_0^{-1} t R_m)
+    D = S XOR XOF(ctx,K,len(S)).
+
+Publish all M_i^b, D, statement, context, native VK/message and the occurrence map. Open computes the ordered product of the selected M_i^{w_j}, and uses its canonical encoding as XOF input. Exact telescoping gives K for all qualified w, with one fixed capability regardless of witness. Actual classical polynomial operations and bytes in this conditional model, no secret evaluator or per-witness table. Security is not claimed: in particular no simulator has been constructed. A verifier guard in Open cannot enforce correct use of public M_i^b. Even granting the polynomial source compiler, examine arbitrary public operations on the ciphertext, not merely ordered paths.
+
+## 2. Exact full-public attack on the consistency repair
+
+For all-zero consistent input define the known baseline product P=M_1^0 ... M_m^0. Let Q_i=M_1^0 ... M_{i-1}^0 (empty identity), and define the public loop
+
+    L_i = Q_i M_i^1 (M_i^0)^(-1) Q_i^(-1)
+        = R_0^(-1) (U_i F_i^1 (F_i^0)^(-1) U_i^(-1)) R_0
+
+where U_i=F_1^0 ... F_{i-1}^0 is also public. This is obtained directly by multiplication and cancellation, no hidden-mask recovery. Each loop has group component conjugate to a known unmasked delta a_i, and additive consistency component c_i^1-c_i^0. For any loop words L,L', the commutator [L,L']=L L' L^(-1) L'^(-1) has ZERO additive consistency component, irrespective of their underlying occurrence mismatches. Arbitrary products of these commutators likewise have zero consistency component. An attacker may evaluate all these expressions on serialized public permutations and vectors. A hash of the final product, native checking key, or rejection of inconsistent forward paths does not prevent this.
+
+Explicit false-instance negative control: predicate x AND NOT x, with four occurrences of the same bit. Let a=(1 2 3), b=(3 4 5) in S_5, g=[a,b] nonidentity (a,b do not commute). The ordered unmasked permutation program is
+
+    a^(x1) b^(1-x2) a^(-x3) b^(-(1-x4)).
+
+When all four bits are equal its product is identity (for x=0 the b factors cancel; for x=1 the a factors cancel). With independent occurrences the product may be g, but the consistency vector enforces x1=x2=x3=x4 on ordered paths. The all-zero baseline is identity with zero consistency, so P=R_0^(-1) R_m. The first loop has unmasked permutation a; the second has unmasked permutation b^(-1), since its baseline prefix has identity permutation. Then
+
+    [L_1,L_2^(-1)] P
+      = R_0^(-1) ([a,b],0) R_0 R_0^(-1) R_m
+      = R_0^(-1) (g,0) R_m.
+
+This is precisely the target encoded in K. Evaluate XOF and recover S for EVERY setup draw on the false instance. No forged witness, source hash inversion, native attack, quantum queries, adversary representation, or simulator interaction. This is not an example of a real false source certificate: it is a compiler-level counterexample to inferring security from exact path consistency. The distinction matters. The same gadget can be prepended as a logically inert consistent-input subprogram to a verifier product with accepting target g; its loops give the same recovery whenever the all-zero baseline rejects. Therefore source-specific correctness alone cannot rule out this attack.
+
+## 3. Conditional diagnostic for an actual constant-size group compiler
+
+The obstruction is more general than that gadget. Suppose the all-zero consistent input is rejected (permutation baseline identity). Let H be the subgroup generated by the public unmasked permutation deltas a_i. If the accepting target g lies in the derived subgroup [H,H], an attacker can find a word for g as a product of commutators and recover the target using masked loops, with zero consistency vector. For a fixed finite group, a concrete procedure is BFS enumerating H with generators a_i and inverses, keeping a representative word for each discovered element. For every h,h' in H form their commutator and retain the two representative words. BFS the subgroup generated by these commutators to find g and record an expression. Evaluate each representative word using L_i, each commutator in the public masked group, then multiply the resulting product by P. Both BFS searches have at most |G| vertices; polynomial work in m for fixed |G|. No group hardness is used. If g is outside [H,H], this particular sufficient attack test is inconclusive, NOT a security proof. No assertion that the actual Syscoin verifier has a specific delta subgroup. No checker or source fixture executed.
+
+## 4. Attempt at a genuinely nonabelian consistency coordinate
+
+To avoid the obvious cancellation of additive flags, replace each pairwise equality coordinate by an arbitrary finite nonabelian group with two independently selected symbols h_0,h_1. At the reference occurrence multiply by h_b and at the later occurrence by h_b^(-1), all other positions identity in that coordinate. Forward equality is now the exact group product h_b h_b'^(-1)=1 iff b=b', assuming distinct h_0,h_1. Nevertheless, in the transported delta loops for that coordinate, the first occurrence contributes h_1 h_0^(-1), the second contributes h_0 h_1^(-1), and all others identity. (Use the earlier occurrence as reference.) They are inverses and generate one cyclic subgroup. Every commutator in the loop words has identity in that coordinate. Even with arbitrarily large nonabelian groups in the independent pairwise coordinates, the simultaneous consistency check is neutralized by the same attack. Random masks and independent secret choices of symbols do not help: the public loop evaluation never needs those choices. The argument is exact and does not depend on size or a hardness conjecture.
+
+A coupled nonabelian consistency state might avoid that direct-product commutator cancellation, but then the compiler must supply a single polynomially represented public transition system whose target has no unintended algebraic paths or evaluations, and prove arbitrary recovery security. Merely concatenating extra consistency-verifier subprograms supplies no such proof; the logically inert gadget demonstrates why correctness is insufficient. An irreversible hash transition instead of an explicit permutation removes the displayed inverse operation, but removes the actual telescoping masked transition serialization as well: publishing a keyed conjugation evaluator exposes its key, while keeping it hidden is the missing public evaluator. No substitute constructed. Do not extend this by varying group size, adding independent equality coordinates, choosing different permutations or testing larger source fixtures.
+
+Next useful selection: a non-invertible public source-dependent encoding with actual polynomial transition serialization and a jointly simulatable common-value release, where neither the public algebra nor independent local checks expose the target. Do not assume that interface or use a secret evaluator. The above attack is restricted to the displayed construction; not a general impossibility of hash-only source-specific WE.
+
+## 5. Preserved scope
+
+All three grounds independently sufficient: relevant same-anchor strictly greater exact BTC cumulative work, finite authenticated missing/invalid burn authorization, qualified Syscoin inconsistency/tag fault at actual required LC depth. No greater SYS work, extra notary, invented source labels, unrelated puzzle, online issuer, lattice/DL fallback, new opcode or on-chain verifier. R316 remains stale-reference/coverage only; R225 slot-global veto vs activation-bound native message unresolved. Preserve complete carrier authentication/tag typing, claim/replay/graph binding, retained source coins, native VK/context correlations, related capsules, selective openings, auxiliary inputs, exact recovery vs same-message forgery, all-contribution opening, erased one-honest N-of-N setup, pre-funding correctness and abort handling, DA/network assumptions. No native signature, deployment claim, full-public simulator, qualifying notification or ordinary PR comment.
