@@ -1,0 +1,43 @@
+# Merging-route release preflight — 2026-12-09
+
+NONQUALIFYING research preflight. No ordinary PR comment. Reject the specific proposed repair before fixture implementation; this is not an original WKEM.
+
+## Selection
+
+Actual syscoin/PVUGC PR #1 open/draft/unmerged, same-repo branch research/pq-wkem-validation-20260918, start f163f56ec800261b413136b533b4b7229282eaa8. Read PR metadata and recent substantive discussion through R225, exact head SOURCE_NATIVE_CHAIN_TRANSPLANT_PREFLIGHT_20261209_165ce3d.md (blob e15f712a207b80fc7a54ee37f158cacf7b3da799) and predecessor SOURCE_FIXED_TRANSCRIPT_WITNESS_SWITCH_20261209_923a490.md at 165ce3d6553df869abf3da9ebf917fff8909aea8. Narrow commit-message searches for distinguished point, Hellman, random walk and state routing returned no entries (not a claim of historical novelty). Re-read PR head and confirmed exact new path absent (NOT_FOUND/404).
+
+Missing original operation: make the same precommitted native cancel capability accessible to every qualified ORIGINAL certificate despite their different future source values, without publishing a raw decoder. Change from the preceding exact-target hash-chain transplant: use **merging forward routes** with multiple secret preimages entering the same accepting basin, rather than insist a future certificate already exposes one predetermined hash predecessor. Build need not know the original witness to choose the route table. This could avoid the exact-target equality coverage problem, but must be checked for public state-entry injection (reversible-frame/raw-decoder regression) *before* implementation. No coefficient/basis, source-pad parameter sweep, or verifier fixtures.
+
+## Candidate and repair
+
+Let K be an independently sampled key used to mask the exact fixed native cancellation contribution sigma, and let ctx bind the capsule and native message. The public route is a hash-derived deterministic transition T on a finite state set Z. Setup selects secret start states, iterates T, and records q distinct route states z_i (not necessarily endpoints). Publish table rows
+
+    a_i = H("route-id",ctx,z_i)
+    b_i = K xor H("route-mask",ctx,z_i)
+
+and the masked sigma. Optionally publish a separate key check H("key-check",ctx,K). Domain separation and unambiguous state encodings are required. Open takes original w, uses z_0=G(ctx,w), computes z_j=T^j(z_0) for j<=L, and looks up H("route-id",ctx,z_j). If a row matches, recover K from its b_i and the route mask, then unmask sigma. Ignore accidental hash collisions in this functional description; key-check can reject wrong matches, not fix unauthorized exact matches. Build and this Open are polynomial for polynomial q,L. This is a real common-key algebraic decoder for every route that reaches any z_i. Paths may merge and do not need the same initial state or preimage. But there is no demonstration every original qualifying witness reaches a recorded state.
+
+The obvious completeness repair is to increase the basins of the table using many-to-one T. The security issue is independent of basin geometry. A route starting in an arbitrary public state is evaluated with exactly the same code and table; no original source certificate is needed once it reaches a recorded state. Moving a normal source acceptance check before G does not bind the key path. Making G depend on the entire certificate avoids independent bit-label splicing but not simulation of the public route from another starting value.
+
+Consider also the stronger repair G(ctx,w,y), where y is an actual original hash output, and only y in the admissible range may enter the route. This seems to put the source hash into the initial state. The correct preflight is to test if the attacker can substitute a fabricated admissible output rather than possess an original source preimage. The repair is not a new authentication mechanism. The following exact marginal argument is for this *restricted* source-work abstraction, not actual Bitcoin or any claimed general impossibility.
+
+## Fresh-output substitution calculation
+
+Take an ideal random function F:W->[M] and fixed nonempty admissible output set A with p=|A|/M. Define source validity F(w) in A. This models only a single hash inequality, omitting header context, chain work and history admission. Other routing/hash domains are independent random functions. Let arbitrary classical Build query F at no more than Q distinct points, possibly adaptively, and publish its whole table/context and auxiliary data generated from those setup queries and independent randomness. It does not receive extra advice containing the unqueried F values. Draw w uniformly from W after Build; E denotes w not among its F queries. Condition on the full classical setup transcript, not merely the public table. On E, F(w) is fresh uniform, independent of that transcript and other random functions. Consequently
+
+    Pr(E and F(w) in A) = p Pr(E)
+    Pr(E^c | F(w) in A) = Pr(E^c) <= Q/|W|.
+
+For the candidate family, after reading y=F(w) once, routing and key recovery are a public deterministic function D(C,w,y) of the table C, w, y and independent routing/hash domains. In particular D has no further dependence on the *actual* F(w); repeating the read and comparing to y inside public code is bypassable. Assume completeness in the experiment conditioned on F(w) in A is at least 1-epsilon. This is a weaker average requirement than every-witness completeness. If it is not met, the candidate fails correctness already.
+
+Attacker: draw w uniformly, independently draw y uniformly in A, evaluate D(C,w,y) directly, bypassing the source predicate. (An interval A has efficient uniform sampling, as assumed here.) The joint distribution of the transcript, w, injected y, routing functions and C, restricted to E, is exactly the distribution of the honest experiment conditioned on F(w) in A and restricted to E. This includes any dependence of C on the observed F-query transcript. Therefore
+
+    Pr[attacker recovers K] >= 1 - epsilon - Q/|W|.
+
+The proof uses the stronger conditioning on the private setup transcript only for analysis; the attacker does not receive it. The attacker needs no oracle reprogramming, rewinding, extraction, source query transcript, or representation from a QPT adversary. It is classical, so a QPT full-public claim for this particular ideal model cannot escape it. If y is omitted altogether, the same argument holds with an ignored y. Its sampled w independently qualifies with unconditional probability p; if p is negligible, merely recovering K in this attack does not exhibit a qualifying w. One cannot claim it is a native EUF break under a native key honestly generated independently of F: the actual masked capability was recovered. These are averaged ideal-model statements, not a theorem conditioned on an all-false F, not a QROM security proof, and not a concrete SHA attack. Arbitrary auxiliary data carrying fresh source correlations or extra actual F queries during D is outside the calculation.
+
+## Repair decision
+
+A different approach would carry original authenticated source bytes through each routing hop and make the table lookup depend on those bytes and their actual oracle constraints, rather than only on a freely enterable routing state. This needs an explicit Build-computable row mask that also covers unknown, distinct future original certificates. If the row ID/mask is simply extended by a hash of the full w, the exact table coverage problem returns; if that hash is dropped after route merging, raw state-entry returns. Local public checks of repeated F evaluations in an otherwise unchanged decoder do not supply a cryptographic binding. A more general joint correlation which evaluates further source-dependent queries and is not reducible to D(C,w,y) is not ruled out by this calculation, but no such sampler/evaluator and simulator are constructed here. Do not enlarge the table, tune basin size, repeat the random-output test, or implement this as an original-source prototype. The next useful attempt must change the actual mask-generation mechanism and avoid both state-entry and fresh-output substitution, not merely conceal the table indices or make the walk longer.
+
+All three original OR grounds remain independently necessary; none is replaced by the single-hash model. R316 is a stale-reference/coverage regression only; R225 native slot-global versus truly activation-bound scope remains. No Core reads or new consensus claims, no source-rule change, no native signature, no practical Build/Open for the original relation, no joint simulator or full-public QPT theorem, no code/tests/agents/external web. Static algebra and exact distribution reasoning only. No notification.

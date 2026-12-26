@@ -1,0 +1,60 @@
+# Planted XOR-claw common-key carrier and source-claw lift preflight — 2026-12-01
+
+Nonqualifying construction/repair iteration. No completed WKEM, no ordinary PR progress comment, no qualifying notification.
+
+## Selection and provenance
+
+Actual start: syscoin/PVUGC PR #1, open/draft/unmerged, branch research/pq-wkem-validation-20260918, head f2e36e91f4ab621ea02b5dc9f97ebf292ee3c3f0. Read metadata, recent substantive comments (including R225), exact head commit filename and SOURCE_MPC_TWO_VIEW_COMPLETION_PREFLIGHT_20261201.md (blob 895abb42c644f1321e6cdc488d2f91b6aa62f3d2), plus SOURCE_ATOMIC_HASH_QUERY_COVER_PREFLIGHT_20261201.md. Narrow commit searches for "local mixing", "tensor", and "lossy" returned no hits; no archive-wide novelty claim. Rechecked unchanged head and absent destination (404 NOT_FOUND). No web, other repo access, executable checker, subagents or duration claim.
+
+Missing operation: actual classical-PPT Build_inc(x_W,sigma_cancel) before future certificates and public Open_inc(C,w) returning the same safe fixed native capability for EVERY qualifying original certificate, with arbitrary QPT full-public FALSE/hard-TRUE recovery and accepted native forgery reduction. V_x denotes the complete original three-ground verifier, not a toy substitute.
+
+Mathematical change: replace the previous precomputed atomic address cover and two-view hidden tape by a planted *unordered pair* of hash seeds; public relation accepts a collision of differences, not a chosen address or a local gate label. If all witness-generated claws can be lifted to this dealer-selected target, uniqueness of the unordered pair gives a common key without forcing a canonical original witness. The original witness supplies a genuine source-dependent collision in a public map, which is the starting point for the lift. No transferable intermediate wire labels or accumulation of partial capability shares. The closest earlier attack (arbitrary known public anchor address/independent local labels) does not directly apply to the planted hidden seeds. Test the lift equations first, rather than building a larger fixture.
+
+## 1. An explicit common-key carrier
+
+For this diagnostic use independent random functions Q:{0,1}^lambda -> {0,1}^m, m=4lambda, and K with L-bit output (L is the exact native capability length). They are separate ideal domains from all source verification hashes, and from each other. This is an ideal classical honest-coverage experiment, not an assertion about concrete SHA or a QROM security proof. Context ctx includes the original claim and native VK/message/capsule scope.
+
+Build samples distinct uniform seeds a,b, orders them lexicographically as P={a,b}, and publishes
+    D = Q(a) XOR Q(b),
+    E = sigma_cancel XOR K(ctx, Encode(P)).
+It erases/protects the seeds after setup. A candidate Open which obtains *any* unordered distinct pair {u,v} with Q(u) XOR Q(v)=D uses K(ctx,Encode({u,v})) to decrypt E. This is an explicit polynomial capsule sampler and pair decoder. It is NOT yet an original-witness Open.
+
+Uniqueness: for any different unordered pair P', the equality of the two XORs is a nonempty XOR of independent uniform Q outputs, indexed by the symmetric difference P triangle P'. Its probability is exactly 2^-m, including pairs sharing one seed. A union bound over fewer than 2^(2lambda) other pairs gives probability at most 2^(2lambda-m)=2^-2lambda of any other pair. No Q oracle query budget is needed for this statement over the entire finite domain. Consequently with overwhelming probability any pair decoder that finds a genuine distinct-seed solution returns the dealer's fixed native capability, even if different source witnesses take different computational paths to that pair. The carrier does not require the source evidence itself to have a common preimage.
+
+The proof only establishes pair uniqueness, not the availability or hardness of a source lift. In particular do not use this as an independently justified encryption claim for the original relation.
+
+## 2. Actual source-induced collision, and the missing target lift
+
+For a canonical bounded witness w of the full V_x define the injective encodings
+    F_x(w,i) = Encode(ctx,w,i*(1-V_x(w)))     for i in {0,1}.
+A cross-branch equality F_x(w,0)=F_x(w',1) implies w=w' and V_x(w)=1. Conversely every qualifying ORIGINAL w gives such a collision. One may hash the encoding; that adds ordinary hash collisions as an additional cause of equality, so the raw encoding is preferable for this logical step. This is an actual public polynomial construction of a source-induced claw, and its collision extraction is immediate from the two supplied inputs. The important limitation is that arbitrary native recovery is not obliged to give us these inputs.
+
+The claw image Encode(ctx,w,0) is witness-dependent and not planted. In particular neither of the two inputs is one of the dealer's independent secret seeds a,b. The required public lift is:
+    Lift(ctx,D,E,w) -> {u,v},  u != v,
+    Q(u) XOR Q(v) = D
+for every w with V_x(w)=1, without revealing the planted pair to a caller that lacks a qualifying original certificate. Pair uniqueness means a successful lift must recover P (except negligible setup probability).
+
+Consider the following actual repair by hash translation. Compute p_i=J(ctx,w,i) for an independent lambda-bit hash J; on p_0=p_1 use a deterministic distinct-address replacement. Compute the local difference D_w=Q(p_0) XOR Q(p_1), and try to align the local claw to the planted target with correction delta=D XOR D_w. If the verifier permits translated second outputs Q(p_1) XOR delta, the equality to D holds for *any* distinct p_0,p_1 by choosing delta; an acceptance condition on w imposed outside that equality does not change the underlying pair. The translated result is not a pair of genuine Q outputs whose difference is D. K(ctx,Encode({p_0,p_1})) generally gives a different pad. If K instead takes the corrected difference D, the pad is public and the attacker decrypts the exact fixed sigma without any source evidence. Thus target translation repairs the syntactic equality only, not common-value decoding. Reject without fixture scaling.
+
+An exact bound shows why this is not just a poor choice of J. Fix any qualifying original witness w independently of the plant pair and independent capsule ideal domains (completeness must cover this timing). For honest classical Open in the above independent-function experiment, even give sigma as auxiliary input; then E exposes the single K value at the hidden pair. The planted difference D is itself uniform and independent of the identity of the unordered plant pair. Conditional on D, the two plant Q outputs are correlated with each other, but all other Q outputs remain independent uniform. Likewise the designated K value is independent uniform, with all other K outputs independent of it.
+
+Until a Q query touches a planted seed or a K query addresses the planted pair, the transcript can be generated by a deferred-decisions sampler independent of the identities of the plant seeds, except excluding the already touched candidate addresses. For an upper bound, pessimistically mark both decoded candidate seeds of every well-formed K query as touched, even if they are not the pair, and mark the candidate output addresses as touched too. Source-domain queries and malformed K inputs do not mark plant addresses. If at most q distinct seed addresses can be marked over the run (including both output addresses), conditional on no touch the plant remains a uniform unordered pair from the unmarked set. The next chosen address touches it with conditional probability 2/(2^lambda-t) when t addresses have been marked. Hence for q<2^lambda,
+    Pr[any plant touch] <= 2q/(2^lambda-q).
+This loose bound includes all classical adaptive queries, ordinary independent auxiliary data, and the known plaintext test. By the uniqueness bound, outputting a valid pair without touching a plant seed has probability <=2^-2lambda unconditionally. The probability of a successful lift is therefore <=2q/(2^lambda-q)+2^-2lambda, negligible for polynomial q. This is a failure of honest completeness in this independent-plant model even for a holder of a fixed qualifying original certificate. It is not a quantum lower bound, a concrete SHA theorem, or an impossibility for correlated source-dependent capsules. A maliciously correlated source witness or auxiliary input containing the plant seeds would invalidate the independence premise; requiring such a witness would itself change the original every-witness obligation.
+
+## 3. Repair by changing the hash domain to the source relation
+
+Instead of independent planted Q, try forcing a claw for every accepted w by defining actual public branch functions on a seed z:
+    T_x(z,w,0)=Q(z),
+    T_x(z,w,1)=Q(z) XOR (D if V_x(w)=1 else 0).
+Every qualifying w and every z gives two branch outputs with XOR D. The original acceptance computation is genuinely in T_x. But for a fixed public z the two required values for the accepting branch are simply Q(z) and Q(z) XOR D; arbitrary callers can calculate them directly. Taking a KDF of these values or of D yields a public key for any public z. Taking a KDF of the full distinct branch inputs includes w and z, which differ across qualifying certificates, and no longer equals a dealer-selected fixed pad. Hiding z at setup removes public Open unless a new explicit source-dependent seed recovery is supplied. A public predicate check cannot prevent calculation of the accepted branch's values from the published expression. The independence/uniqueness lemma in section 1 also no longer applies to the two branch functions: many genuine accepting branch pairs are now guaranteed by design. Replacing the branch calculation by an ideal conditional function with concealed offset would name the missing obfuscation rather than construct it.
+
+This repair has no joint simulator or correct cryptographic source-to-fixed-key operation. In particular do not infer that a source-dependent claw construction, a collision extractor on supplied inputs, and an independent planted carrier compose merely because their target differences can be made equal by translation. The *untranslated* genuine pair is the input to the fixed decoder; the two models have incompatible premises.
+
+## 4. Precise handoff
+
+Abandon independent planted differences as a source lift; the honest bound applies before arbitrary QPT security is even reached. Do not repeat with a larger output length, different XOR code, target-prefix bins or an independently generated puzzle. The potentially useful abstraction is an actual source-conditioned *target-liftable* collision pair with a jointly simulated common-value decoder, not just arbitrary collision extraction. A next candidate must provide a real source-correlated sampler and public lift that make their target equations hold without changing the source relation, without exposing an accepting branch's decoder directly, and without assuming an attacker supplies a claw/trace. The above independently sampled seeds cannot do that. No source-correlated sampler has been constructed here.
+
+Full-public security would still need context/native checking key and exact message correlations, related capsules/selective openings, malicious source-coin retention, auxiliary dependence, arbitrary coherent QPT recovery and accepted same-message alternative forgery, and one honest setup participant's graph/capsule correctness and pre-funding DA. None follows from the collision identity or pair uniqueness. No independent QPT primitive assumption offering the desired lift is proposed.
+
+Original greater-exact-BTC-work, finite authenticated burn refutation, and qualified Syscoin history inconsistency/tag-fault grounds are unchanged; actual claim relevance/LC maturity, R316 coverage correction, R225 slot-global vs activation-bound endpoint, N-of-N preauthorization/erasure, no onchain source verifier or online release party remain required. No new Core source/deployment claim or generic impossibility claim.
