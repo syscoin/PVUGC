@@ -1,0 +1,44 @@
+# Root-adaptive local-proof release — pre-implementation construction attempt
+
+2026-12-27 UTC. Starting actual PVUGC PR #1 head 5a4a3d46cc34a95c28cda4d97d2e013057647403, open/draft/unmerged, branch research/pq-wkem-validation-20260918 in syscoin/PVUGC. Read PR metadata, returned substantive discussion R153/R176/R177/R225, head commit changed filename, exact FULL_INDEX_CONSTRAINED_SHARE_PREFLIGHT_20261227_c0507fc.md (f939f60191fa81278f8965d19327d139331205dd), and the conditional-resolution and posterior-seed preflights referenced there. No web/literature, agents or new Core source claims. New path checked absent at start (404 NOT_FOUND); head rechecked unchanged immediately before create-only write. No executed cryptographic tests: candidate rejected during mathematical preflight.
+
+## Selection and new operation
+
+The missing operation is a witness-independent serialized correlation yielding one hidden native capability for every qualifying complete original certificate. Attempt a different approach from a full-index constrained-share tree: compress the source-dependent interface using a binding proof commitment and a root-adaptive random local test. Rather than independently accessible intermediate labels, the honest evaluator commits to one entire proof before determining which local answers can contribute to release. This changes the intended consistency mechanism to commitment binding and challenge unpredictability. Need to implement the actual root-adaptive cryptographic gate, not merely use proof verification as an honest-code check. Do not assume a local proof of knowledge implies a release.
+
+Grant, analytically, an off-chain complete local-proof verifier for the bounded original three-ground OR predicate R_x. For each original certificate w, let P(w) be a binary proof of length N polynomial in the bounded verifier size. Let test j in a polynomial-size set J specify q constant queried positions and an acceptance predicate V_x(j,a) on q bits a. Grant perfect completeness and whatever soundness/extraction is required for the underlying proof; neither is established here. This deliberately favorable analytical abstraction does not change the original Bitcoin work, burn, or qualified Syscoin conflict/fault grounds. Use a Merkle commitment r to P with typed leaves including position, context and capsule identifier. Challenge j(r) = Sample(H(enc("challenge",ctx,r))) is determined after the commitment. A repeated challenge would use independent domain-separated indices. Open can produce a canonical path tuple pi for each requested bit. Verification of all paths plus V_x is public. This is NOT a new source verifier, nor an assertion that a particular local-proof compiler is suitable for QPT extraction.
+
+## Explicit trial Build and Open
+
+Build samples a uniform lambda-bit K and publishes D = sigma_cancel XOR Expand(H(enc("pad",ctx,K))) with context and native checking data. For every j and each accepting local answer tuple a, create a row intended to allow recovery of K only given the authenticated path tuple for that answer, in the root selected by the full proof. Since q is constant, there are at most |J| 2^q rows. This count is not a bandwidth optimization: it is the reason to investigate whether local testing avoids the exponential complete-index table.
+
+An immediate row key H(enc("local",ctx,j,a)) gives a concrete polynomial setup, but every accepting row is independently decryptable from public data. This is the previous acceptance-only bypass and is rejected before testing. Repetition of independently public rows cannot repair it. Unlike the earlier split-mask construction, the intended repaired row is bound to the commitment and its actual authenticated opening rather than to a local label.
+
+For a canonical opening pi and actual challenge j(r), define the candidate source-derived row pad
+
+    B(r,j,a,pi) = H(enc("path-pad",ctx,r,j,a,pi)).
+
+The required row ciphertext for that opening is
+
+    E(r,j,a,pi) = K XOR B(r,j,a,pi).
+
+If the ciphertext were given for each valid opening (with a suitably hidden lookup index), correctness for each complete proof and the common K would follow algebraically. Build does not know future proof roots or path tuples. Merkle binding only constrains which tuples can verify for a fixed root; it supplies neither their preimages nor an algorithm to compute a correction for each root and opening before they exist.
+
+Try making the correction root-adaptive without expanding the table. Choose a reference r0,pi0 per local row, publish E0 = K XOR B(r0,j,a,pi0), then let Open calculate
+
+    E(r,j,a,pi) = E0 XOR T(r,j,a,pi)
+    T(r,j,a,pi) = B(r0,j,a,pi0) XOR B(r,j,a,pi).
+
+Here a *public* reference opening trivially reveals K from E0. A secret reference opening would instead require a public T implementation. For the XOR correction, any party that can obtain T on an input with a computable B immediately obtains B(r0,j,a,pi0). That may be allowed on a genuine original witness, but a party using arbitrary local openings must not get it. The mathematical change needed is therefore to make T evaluate only on *globally qualifying* rooted proofs, not just local Merkle paths. Giving T as an ideal path-conditioned function restates the release problem.
+
+Even granting a perfect gate for local path authentication, a path is not an original certificate. Construct a Merkle tree for any chosen proof string; its owner can produce authentic openings of that tree without having any qualifying certificate. If the gate only checks (j,a,pi,r) with j chosen by H(r) and V_x(j,a)=1, its security would need the probability of finding such a commitment with locally accepting answers to be negligible or an extraction from it. Ordinary local-proof soundness does not provide that for a single test: it only bounds the accepting fraction of tests for a fixed invalid proof. Repeating independent tests and requiring every opening under one root can in principle strengthen soundness. For a proof fixed before independent challenges, accepting fraction at most s gives probability at most s^t. That statement is not by itself an adaptive QROM extraction theorem. More importantly, the intended repeated gate requires one secret-bearing correction jointly keyed to the complete repeated transcript. Publishing separately reusable key-bearing rows lets an adversary ignore the repeated gate. Splitting K into independent test shares must bind them cryptographically to a common root and challenge vector, which returns to the missing cross-index correlation, not to a completed gate.
+
+## Joint simulation requirement
+
+The proposed reference-row mask introduces the same secret into every root-specialized correction. A simulator that samples independent random corrections on invalid root/opening tuples is not justified: the actual T values have a shared reference pad, and the public E0 contains that pad XOR K. If T is public code, security must hold for the actual serialized representation, not a constrained black-box version. Public Merkle verification and Fiat-Shamir domain separation do not provide an independent simulator for that representation. The required simulator must additionally reproduce native VK/message, D, all checking material, malicious source coin retention and sibling/selective-opening correlations. A proof-of-knowledge reduction for a proof accepted by the honest verifier would not extract a certificate from an arbitrary algorithm recovering the key or producing a native cancellation signature.
+
+Consequently do not instantiate the public-reference row, independent test shares or a synthetic Merkle-opening fixture: their missing cryptographic gate is already visible in the necessary equation. The concrete next operation for this route would be a serialized root-adaptive secret-bearing correction, simultaneously with a simulator, accepting only a full original-certificate-bound repeated transcript, with no secret evaluator, no prior knowledge of proof roots, and no freely accessible intermediate shares. No such hash-only operation was constructed. Do not count the local-proof abstraction, row count or standard repetition bound as progress. This is not a general impossibility theorem or a novelty claim against the entire archive.
+
+All original source scope and endpoint obligations remain unchanged: R316 ancestry/maturity correction, three independent OR grounds, R225 native-message scope, one-honest preauthorization and malicious capsule correctness/DA, arbitrary-QPT FALSE/hard-TRUE recovery and native accepted-forgery, auxiliary/sibling composition and network limits. No new consensus/deployment claim. No ordinary PR comment, user notification or task disablement.
+
+Preservation: create-only research path; Contents API lacks expected-head CAS. Verify returned commit and exact file content/blob by readback. Do not infer unavailable parent metadata.
