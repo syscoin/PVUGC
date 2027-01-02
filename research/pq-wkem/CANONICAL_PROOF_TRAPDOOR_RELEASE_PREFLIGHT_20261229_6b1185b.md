@@ -1,0 +1,40 @@
+# Canonical proof trapdoor release: construction preflight
+
+2026-12-29. Actual syscoin/PVUGC PR #1 start 6b1185b5d1d405e260d07dcd5d7758153273caf0, research/pq-wkem-validation-20260918, open/draft/unmerged. Read PR metadata and recent substantive comments R122A/R153/R176/R177/R225, head changed filename, exact head SOURCE_CORRELATED_MPC_PREPROCESSING_PREFLIGHT_20261229_1bc27b5.md (blob 17e2f45d051eedec920cd4e923be81348006cd46), and DUAL_KEY_PREFIX_FSS_RELEASE_PREFLIGHT_20261229_f7ef98e.md. Rechecked unchanged head; proposed new path returned NOT_FOUND 404. Offline symbolic construction/repair selection only; no web, literature, new Core facts, agents, or executed fixtures. No archive-wide novelty claim.
+
+## Different candidate: canonical proof object, not reusable gate labels
+
+Missing operation: Build must compute an object before future original witnesses exist, and every original witness must compute a matching decryption value without access to Build's trapdoor. Try a proof-generation trapdoor and a canonical proof output, rather than a public correction evaluator or a set of freely transferable wire labels. A hypothetical unique-proof system would avoid the specific R289 occurrence-splicing interface and R327 additive evaluator; no assumption of such a hash-only system is made.
+
+Let V_x be the unchanged bounded verifier of all three ORIGINAL grounds, including the full context and actual source authentication. Try to use a simulated noninteractive proof transcript as the secret seed. For unambiguous encoding E and a domain-separated hash H:
+
+    (crs, tau) <- SimSetup()
+    p* <- SimProve(tau, x)
+    K = H("release", ctx, E(p*))
+    C = (crs, sigma_cancel XOR Expand(K, ctx))
+
+    p <- Prove(crs, x, w; rho)
+    Open(C,w) = masked_sigma XOR Expand(H("release",ctx,E(p)),ctx)
+
+Use a key-length K and an appropriately sized hash expansion; the XOR form is for testing correctness, not a proposed authenticated encryption theorem. If proof production and simulation were publicly verifiable, canonical (same object for all qualifying w), and hard to compute without an original witness or trapdoor, this would be a different candidate for the missing correlation. Ordinary NIZK indistinguishability is NOT that property. The extractor must cover arbitrary recovery from the joint capsule and cannot assume the attacker outputs a proof. Simulated CRS indistinguishability also does not by itself survive publication of a ciphertext keyed by the simulated proof. These are distinct obligations. Do not grant a canonical simulation-extractable proof primitive as an independent assumption.
+
+## Try direct canonicalization of a hash-based proof
+
+For two honest witnesses, honest proofs generally include different views, commitments, and openings. Even for a single witness, independent proving randomness yields many transcripts. Equality in distribution between simulated and real proofs does not couple their actual bytes. For independent uniform strings of length L, identical distributions give equality probability 2^-L; this simple identity is not a claim about the entropy of any actual proof.
+
+First repair: make proving randomness a deterministic public hash of ctx and x, with a fixed noninteractive challenge schedule. Consider the precise commit-and-open test in which a graph-coloring reduction of V_x is checked by opening the endpoints of one challenged edge per repetition. This is only an internal proof encoding, not a change to the original witness relation. For fixed public edge (u,v), an arbitrary graph (even a non-3-colorable graph) admits an accepting local transcript: choose colors 0,1 at u,v, arbitrary colors at other vertices; hash commitments to these values with independently chosen salts, open u,v. Independent commitments per repetition allow this for every fixed challenge in a polynomial schedule. No hash inversion or collision is needed. Thus moving the challenge before commitments makes accepting transcripts easy without original evidence; it cannot establish the needed proof-hardness condition. Checking the transcript before recovering K would not fix the mismatch with p*. This is a failed concrete proof-generation repair, not an attack on normal Fiat-Shamir or on the bridge verifier.
+
+Second repair: keep commitments bound to the challenge and make the proof seed a hash of a canonical encoding of the full transcript. Correctness of the proposed K equation now requires
+
+    H("release",ctx,E(Prove(crs,x,w;rho))) =
+    H("release",ctx,E(p*))
+
+for each w and every permitted rho. For two distinct transcripts satisfying this equality, the transcripts themselves supply a collision. In a collision-resistant hash implementation, this does not give a viable mechanism for intentionally coalescing efficiently generated distinct transcripts. Fixing rho alone does not fix the witness-dependent views. In the commit-and-open instance, if the full common transcript includes all binding vertex commitments, different color vectors must agree on those commitments; two distinct openings of the same salted hash commitment would exhibit a collision. This conditional argument applies only when the different vectors are in fact generated and committed; it does not prove canonical witness computation is impossible. A full transcript might instead be a common proof of a canonical coloring obtained from every witness, but no such efficient witness-to-common-proof procedure is available here. In particular a deterministic simulator with tau need not produce the same transcript as even a single honest prover.
+
+Third repair: project each transcript to a public canonical seed instead of hashing the complete transcript. If the projection retains only statement, publicly fixed schedule, CRS or acceptance bit, the seed is directly computable without evidence. If it retains binding commitments/openings, their dependence on witness and salts returns. A more elaborate nonlinear projection is not excluded by these two observations, but the new mathematical task is to construct it so that it is equal on every honest proof and on the trapdoor-generated proof, while remaining unpredictable from the complete public view. It is not supplied by zero knowledge, extractability, standard simulation soundness, or proof verification alone. Do not enumerate more proof randomness, hash placements or challenge schedules.
+
+An apparent alternative is to let the simulator program the Fiat-Shamir hash at the simulated commitments. That changes the oracle; it is not an implementation of classical Build for fixed SHA. Even a programmed QROM simulation does not make all honestly produced proofs equal to the simulated proof. Explicitly serializing the programmed points needed to produce the canonical proof would need a joint distribution proof and a witness-dependent generation algorithm, not an oracle-programming argument alone.
+
+## Handoff
+
+This iteration rejected a specific attempt to transform proof simulation into canonical secret recovery, before implementing fixtures. No practical original Build/Open, full-public QPT simulator, arbitrary hard-TRUE recovery-to-original-certificate/native forgery theorem, or malicious setup result. Do not treat the hypothetical proof object as an available primitive or propose a generic verifier-only optimization. A genuinely different proof-based repair would need to specify its canonicalization and trapdoor algorithm together, without relying on a public fixed challenge or an unconstructed source-dependent equality. It would need to show both honest and simulated output agreement and security in the real joint capsule, including related capsules and native checking-key correlations, under independently justified hash assumptions. Preserve all three original grounds, full source/claim/endpoint binding, R316 and R225 scope, every-witness same fixed capability, malicious source-coin retention, siblings/selective openings, all fixed contributions, no online issuer, off-chain verification, and unchanged network assumptions. No ordinary PR comment, production/deployment changes, or qualifying user notification.

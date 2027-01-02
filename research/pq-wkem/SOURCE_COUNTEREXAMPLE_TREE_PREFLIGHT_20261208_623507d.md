@@ -1,0 +1,74 @@
+# Counterexample-indexed evaluation-tree release preflight — 2026-12-08
+
+NONQUALIFYING static construction/repair iteration. No original-source WKEM or full-public QPT proof.
+
+## Selection and provenance
+
+Actual syscoin/PVUGC PR #1 is open, draft, unmerged, same head repository, branch research/pq-wkem-validation-20260918. Start and prewrite rechecked head 623507d215a3c0857e47e6c4dc3c0e41de3728f8. Read actual PR metadata, recent substantive discussion through R225, exact-head SOURCE_CONFLUENT_FAST_FORWARD_PREFLIGHT_20261208_969d479.md (blob f64f01db85b8827c3bc1b3650b9883c0f2166bcf), and SOURCE_MISSING_MPC_VIEW_PREFLIGHT_20261208_b863bca.md. Narrow commit searches for "refutation trapdoor", "Merkle truth table", "counterexample release", "evaluation tree", and "refutation capsule" returned no matches; this is not a branch-wide novelty claim. New path absent at rechecked head (NOT_FOUND HTTP 404). No whole PR diff, external literature/web, new Core claim, agents or executable mathematical/source fixtures. Static derivation only.
+
+Missing original operation: witness-free serialized classical-PPT Build_inc(x,S), public Open_inc(C,w)=S for EVERY qualifying ORIGINAL certificate, same frozen safe native capability S, arbitrary full-public QPT FALSE/hard-TRUE recovery and accepted-native-forgery security. In this preflight R_x(w) denotes the full bounded canonical ORIGINAL verifier, not a newly implemented source verifier. All three sufficient grounds remain in R.
+
+Mathematical change: treat the original witness as a counterexample to the universally quantified assertion that no eligible challenge exists. Instead of committing to a single MPC input or supplying individually selectable garbled occurrence labels, commit to a *global evaluation function* on all possible complete certificates. A qualifying counterexample should obtain the value at its own evaluation leaf, not an opening of a different witness's committed input. This removes the fixed-MPC-input mismatch at the level of mathematical correctness and makes every valid leaf yield the same key. It does not require an independently hidden low-degree evaluator or a fast-forward computation with two secret shortcut paths. Preflight whether canonical hash-tree compression and a source-derived counterexample actually give a serialized polynomial builder and opener. An ordinary fraud proof which just establishes R_x(w)=1 is not a release.
+
+## 1. Complete evaluation tree as the reference semantics
+
+Let n be the canonical padded certificate length, lambda the wrap-key length. Pick uniform K in {0,1}^lambda. Define
+
+    V(w) = K if R_x(w)=1, else 0^lambda.
+    L(w) = H_leaf(ctx,V(w)).
+    P(a,b) = H_node(ctx,a,b).
+    D = S XOR XOF_wrap(ctx,K,len(S)).
+
+Use independent domains and injective input encodings. Consider the complete ordered binary Merkle tree with leaf indices w in {0,1}^n, L(w) at the leaf, and P at each internal node. Let M be its root. For purposes of this attempted construction, a correct EvalOpen(Q,w) must output V(w) and a Merkle path against M, where Q is the serialized capsule data. One can define an exponential reference Build by evaluating every leaf, recording openings in a table and publishing that table together with M,D. On an actual valid w its value is exactly K. Different w need not have the same path or source state. There is no mixing of partial witness wire labels in this reference semantics.
+
+The reference algorithm is NOT a candidate practical Build: it performs 2^n verifier evaluations in general and publishes the accepted leaf values. Anyone scanning the published table gets K when a valid leaf exists. Merely replacing the table by M does not implement EvalOpen. The usual security of a Merkle commitment is binding, not a public opening algorithm for unknown leaf data. R_x(w) computes which value to select, not the value K.
+
+The first repair is to exploit repeated leaves via a canonical DAG of identical subtrees or residual verifier functions. This is a compression of the foundational release computation itself, not an optimization of an assumed secure capsule. It aims to construct M and all openings in PPT without enumerating individual future witnesses. The key question is whether that compression has any hidden cryptographic information source.
+
+## 2. Default-root equality diagnostic
+
+Since reject leaves are constant and position-independent, a public all-reject reference root is computable with n+1 hash calls:
+
+    Z_0 = H_leaf(ctx,0^lambda).
+    Z_(j+1) = P(Z_j,Z_j).
+    M_0 = Z_n.
+
+For any FALSE instance, correct reference Build produces M=M_0 identically. For a TRUE instance, suppose a valid w has a correct opening of nonzero K. If M=M_0, compare its actual path with the all-reject opening at w, whose sibling hashes at level j are Z_j. The actual leaf input is distinct from the all-reject leaf input. If their leaf hashes already agree, this is a collision in H_leaf. Otherwise their paths have different hash states at the leaf and equal states at the root. At the first upward convergence, the ordered child tuples differ in at least the path-child position, but their H_node output agrees. This is a collision in H_node. The argument uses actual direction bits and does not assume that sibling hashes on the two paths are distinct.
+
+Thus if a classical-PPT Build and public EvalOpen with the stated correctness existed for this exact deterministic-root scheme, a fixed TRUE instance with a qualifying w hardwired as nonuniform advice would turn a nonnegligible M=M_0 event (except K=0) into an efficient hash collision using its actual opening, no exponential tree reconstruction. Under collision resistance and correctness, the public comparison M==M_0 therefore gives a decision test for truth of the instance (up to negligible setup failure), without the source certificate.
+
+This observation is NOT a generic impossibility or a key-recovery attack. Decision may be easy while search remains hard on a particular source distribution. The user's requirement concerns FALSE hiding and arbitrary unauthorized hard-TRUE recovery, not hiding the truth bit. No assumption about the actual source language's decision complexity is made. The diagnostic shows the special difficulty of trying to compute this exact canonical root before the source evidence exists, and rules out treating its root construction as a generic witness-free circuit compiler without checking that consequence. A root-only commitment still has no opening algorithm.
+
+## 3. Explicit residual-DAG repair
+
+Consider a reduced ordered branching DAG for the exact R_x. Each nonterminal is annotated with its certificate-bit index, each edge with the chosen bit, and every terminal with its semantic leaf value. Require indices strictly increasing along a path, with skipped bits arbitrary. This includes a shared representation of repeated subtrees, possibly with unexpanded constant branches. If a polynomial-size such DAG could be computed, Build can sample K and evaluate terminal and internal hashes bottom-up. Skipped-bit levels are filled by repeated P(h,h); path direction and depth must remain exact. EvalOpen can traverse the DAG using w, reconstruct sibling roots from the corresponding children, and output the terminal value. This yields an explicit functional algorithm on that representation, with every accepting path returning K.
+
+But publishing that DAG and terminal values reveals K directly if an accepting terminal is reachable. Attempt to repair by publishing terminal commitments only, encrypt terminal values, and give each edge a hash-derived path token. In the explicit DAG, every reachable terminal has a representative complete assignment computable by graph reachability: follow one root-to-terminal path and assign the edge choices to the strictly increasing bit indices, with arbitrary values for skipped bits. Every such assignment has the terminal's exact semantic value, because the representation is required to compute R_x on all inputs. Even if the public representation hides terminal acceptance labels, enumerate one representative per reachable terminal, evaluate the ORIGINAL R_x on those representatives, and run public EvalOpen for the ones that qualify. This is polynomial in the public representation size and verifier time. If there exists a valid original certificate, some representative qualifies and correctness gives K and S. The algorithm does not extract a path from an arbitrary attacker or depend on native signature entropy. It finds an actual ORIGINAL certificate itself.
+
+Important limitation: this is not an unauthorized hard-TRUE recovery counterexample where no original witness is found. Instead the explicit DAG construction would itself render certificate search easy on its covered distribution. No known efficient compiler of this type is established for the original source relation, and we cannot substitute a tractable relation just to make the DAG small. If a source-specific small explicit residual DAG really exists, witness search by reachability would be a substantive separate result; it is not demonstrated here.
+
+What if the edge tokens instead come from a root seed using a public GGM-style hash tree, with T_empty chosen uniformly and T_(p||b)=H_edge(ctx,T_p,b)? At accepting leaves add corrections
+
+    E_w = K XOR H_mask(ctx,T_w).
+
+An opener derives T_w along its own certificate path, reads E_w, and recovers K. This genuinely avoids a fixed common future witness. With a public root seed and explicit corrections, however, it returns to the exponential table; listing only accepting indices enumerates certificates at setup. If the complete evaluation graph is explicitly small and the correction routine is publicly executable, the representative search above applies.
+
+Try one correction E per shared accepting terminal instead of per path. For two w,w' reaching that terminal, exact correctness requires
+
+    H_mask(ctx,T_w) = H_mask(ctx,T_w') = K XOR E.
+
+Independent path seeds in the hash tree do not give this equality. For distinct path tokens the equality is a hash collision; if tokens merge before the leaf, there is a prior collision among distinct edge inputs, unless a deliberate public canonicalization merges the paths. In an ideal independent domain random-function diagnostic, polynomially many queried distinct edge/mask inputs have negligible collision probability for lambda-bit outputs. This is a diagnostic of correctness of the proposed GGM compression, NOT a QROM theorem about concrete SHA. Deliberately canonicalizing seeds to public terminal IDs makes them computable by the same graph search, and still needs a small actual graph. No larger tree/seed fixture is warranted.
+
+## 4. Repair by symbolic circuit commitment rather than truth-table commitment
+
+Avoid explicit residual enumeration by storing the syntax of the verifier circuit in Q, with its Merkle root, and trying to derive an authenticated evaluation opening at the counterexample. This is a different object from the canonical complete truth table. A commitment to circuit syntax can indeed be computed in PPT and an actual w can supply its execution trace. A hash-based proof system can in principle authenticate the resulting public bit R_x(w). But the syntax of a plaintext circuit computing V(w) contains K (or its secret-bearing computation); inspecting that syntax is part of the full-public view. Committing to secret syntax while supplying only a verifier does not give an evaluator.
+
+More concretely, publish circuit R_x, commitment c=H_cap(ctx,K), and D. Given a valid w and the execution trace, the opener can establish R_x(w)=1 and compute any public deterministic digest of that trace. The equations in this serialization provide no derivation of K from the trace: c is an ordinary commitment to the independent wrap key. In the ideal-hash diagnostic with independent K and no auxiliary correlation other than its commitment/wrapping, knowing w does not give an extra preimage oracle. This observation does not assert native payload entropy or full security of the commitment/wrapping; it is a missing correctness operation. Programming H_cap at a point based on w in a simulator is not honest serialized Build, and prepublishing the key in the proof circuit exposes it. A proof of a claimed V=K would already require the missing value or an actual way to evaluate secret-bearing committed syntax. Do not count proof acceptance as secret recovery.
+
+The remaining mathematical change would have to be a compressed commitment/evaluation representation Q whose *value opening* is reconstructible from every complete original certificate, with no explicit accepting-leaf enumeration, exposed terminal secret, or hidden evaluator. It must simultaneously admit witness-free polynomial setup, not just a short root, and a joint simulator/reduction for the complete serialized bytes. Unlike a proof of evaluation, this would need to encode secret values at previously unknown counterexample positions without providing public access to those values by an easier route. No such representation was obtained in this iteration. Do not repeat the constant-root diagnostic, DAG size sweep or Merkle proof benchmark as a substitute.
+
+## 5. Scope and handoff
+
+No full-public simulator, actual original verifier, native signing, source fixture or QPT extraction was constructed. The equality diagnostic is conditional on actual correct paths and collision resistance, not an impossibility theorem for source-specific WKEM. The explicit residual-DAG candidate changes the source search problem and is not claimed to solve it. No unmeasured computation or generic NP conclusion. The symbolic proof repair fails to supply the key-opening operation.
+
+Preserve all three independent ORIGINAL sufficient grounds: relevant same-anchor strictly greater exact BTC cumulative work, finite authenticated missing/invalid burn authorization, qualified Syscoin history inconsistency/tag fault at actual required LC depth. No greater SYS work, extra notary, common future witness, independent puzzle, online issuer, source-secret retention, lattice/DL, new opcode or on-chain verifier. Preserve R316 coverage-only correction and R225 explicit slot-global veto versus genuinely activation-bound native message; claim/source/carrier/ancestry/maturity/replay/window/graph binding, one-honest erased N-of-N distinct from watchers, malicious setup/abort and pre-funding correctness/DA, network/censorship assumptions. All frozen contributions must open from one original challenge; auxiliary dependence, malicious source coins, related capsules, selective openings, arbitrary QPT recovery and same-message accepted-native forgery remain unresolved. No ordinary PR comment, qualifying notification, deployment claim or production change.

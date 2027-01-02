@@ -1,0 +1,54 @@
+# Source path-trace order release preflight — 2026-12-09
+
+NONQUALIFYING. Static construction/repair iteration, not a source-dependent release or a security theorem. No ordinary PR comment.
+
+## Selection / provenance
+
+PR #1 syscoin/PVUGC open, draft, unmerged, same-repository research/pq-wkem-validation-20260918 at 245bb5685501c74ea9f53a1d60b4915c2e32f47e. Read actual metadata, recent substantive comments through R225, latest exact note SOURCE_PROOF_TRANSCRIPT_EXTRACTION_PREFLIGHT_20261209_5db014e.md blob cb50d3d8554273b88c3a583904eaa3bea97edd24. A filename-only list reached the 3000 cap; do not treat as complete. A narrow commit search for Hamiltonian returned no results; not a novelty guarantee. No external web, other repo, Core source assertions, agents, native tests or production changes. Rechecked head and obtained 404 for this new path before write.
+
+Missing original operation: witness-independent classical PPT Build_inc(x,S) and public Open_inc(C,w) recovering the same precommitted S for EVERY original qualifying witness, with arbitrary full-public QPT FALSE/hard-TRUE protection. R_x means the complete original verifier. Candidate mathematical change: replace reusable intermediate wire labels and additive private-coefficient evaluations by a witness-preserving **global permutation path and noncommutative ordered hash trace**. The path uses each vertex exactly once; no algebraic combination of separate gate labels is used. Thus R289's split-mask operation and R327's invalid-trace interpolation do not apply unchanged. Instead test the exact Build/Open and their simulator together. The repairs below fail pre-implementation, not by a parameter or fixture issue.
+
+## 1. Reference-path construction
+
+Let G_x be a polynomial-size directed Hamiltonian path graph obtained by witness-preserving reductions (bounded verifier circuit -> SAT -> directed Hamiltonian path). Require public deterministic polynomial-time Lift(x,w) producing an s-to-t Hamiltonian path from each valid ORIGINAL w and Decode(x,P) producing an original witness from such a path. This is a mathematical interface to standard reductions, not an implemented compiler or an assertion about Core. It must preserve all claim/source binding, including all OR grounds. A path is a permutation of the N labeled vertices, constrained by actual edges. Unlike a walk in an explicit polynomial-size state graph, Hamiltonian path reachability is not enough to find a valid route.
+
+Build chooses independent uniform lambda-bit vertex labels a_v (resample collisions), public domain-separated context and salt rho, and a reference permutation P0 from a publicly known syntactic layout of G_x. It need not be an admitted path. Define the ordered accumulator
+
+  z_0 = H("init",ctx,rho)
+  z_i = H("step",ctx,rho,i,z_(i-1),a_(P[i]))
+  K(P) = H("key",ctx,rho,z_N)
+
+with injective serialization, distinct hash domains and an XOF/KDF for |S| bits. Build publishes G_x, labels, rho and E = S xor KDF(K(P0)). Open computes P=Lift(x,w), checks path and original relation, and attempts E xor KDF(K(P)). This is an explicit serialized algorithm, but not a correct release. All evidence remains off-chain.
+
+For a fixed pair of distinct permutations P and P0 chosen independently of the accumulator oracle, the ordered label sequences differ. In the classical random-function model, absent a collision among fresh step outputs, the states first separate at the first distinct input and cannot coincide later: equal inputs require equal previous states, same index and same token. With at most 2N step queries and two key queries, the probability of an accidental common final key is bounded by (2N+2 choose 2)/2^lambda (plus the KDF output collision bound if shorter). Shared prefix inputs are counted only once. This is a fixed-pair estimate, not a bound for an adaptively searched path, a QROM theorem, or a concrete SHA claim. Even one legitimate w whose lifted permutation differs from P0 gives a completeness problem. Keeping P0 secret doesn't fix this. Publishing P0 or making it a known layout makes recovery trivial even before considering path constraints.
+
+The appealing part of the Hamiltonian lift is that every witness uses the same vertex set, but that supplies a public set invariant, not a secret ordered invariant. Replacing the ordered chain by a commutative accumulator of all vertices gives a public key obtainable without finding any path. Do not repeat such a repair with larger graphs or other set hash functions.
+
+## 2. Concrete trace-class normalization repair
+
+To accommodate different witnesses without making the accumulator completely commutative, choose a public set I of independent unordered pairs of distinct vertices. Permit swapping adjacent vertices precisely when their pair lies in I. Let D be the complement (dependent pairs). For each permutation P define theta_D(P) as the bit vector indexed by D in public sorted order, giving the relative order of each pair. All labels are distinct.
+
+Exact combinatorial fact: P and Q are connected by independent adjacent swaps iff theta_D(P)=theta_D(Q). Forward is immediate (swapping adjacent vertices changes only their relative order). For reverse, direct every dependent pair in the common orientation, obtaining an acyclic partial order after transitive closure; P and Q are linear extensions. Move Q's first element to the front of P by swapping it with preceding incomparable elements, then induct. A preceding comparable element would contradict Q's order. All those swaps are independent because every dependent pair is directly comparable. Thus theta is a canonical trace-class representation without any hash assumption.
+
+Repair Build computes theta0=theta_D(P0) and E=S xor KDF(H("trace",ctx,rho,D,theta0)); Open uses theta_D(Lift(x,w)). This is polynomial, noncommutative in the dependent pairs, and perfectly correct whenever every qualifying lifted path is in P0's trace class. It needs no path-indexed table. Its every-witness condition is now explicit.
+
+A natural way to enforce correctness without a source witness is to take D from a syntactically forced backbone/layer precedence of the public graph reduction, including only pairs whose orientations are known from the public graph construction. For instance, if all valid paths traverse stages in order, use only cross-stage pairs with known orientation. Then the full theta0 is computable from the public instance and D. An adversary computes the exact same K and XORs E, without a Hamiltonian path or original witness. This is a straight-line classical attack on hard-TRUE and also on false instances if the same public construction is used there. No verifier guard changes the raw computation. A full-view simulator that hides S cannot exist for this implementation: the recovered exact S passes its frozen native checking predicate in the real distribution. No native forgery assumption is needed for the attack. The attack applies to all sibling capsules independently with their published context and salt.
+
+This is not a rank, degree, interpolation, or label splice claim. It defeats this particular noncommutative repair because the information that makes setup independent of w also makes its canonical trace computable.
+
+## 3. Remaining alternative: private forced-order sampler
+
+The trace repair identifies a sharper possible operation, not yet constructed:
+
+  Samp(x;r) -> (public D, secret theta)
+  for every valid w: theta_D(Lift(x,w)) = theta.
+
+Unlike the public-backbone implementation, theta must be hard to recover from (x,D,ctx,E,native VK/message,source commitments,auxiliary information,related capsules). Build knows theta from r, not from a witness; Open knows theta from the actual witness. For FALSE, Samp must still generate a jointly hiding capsule. For hard-TRUE, arbitrary unauthorized recovery or native forgery must reduce to an original qualifying certificate or independent justified QPT hash/native break. A private forced-order sampler with these security properties would itself embody most of the missing release operation; do not assume it as a primitive or call it a solution.
+
+Concrete attempt to implement Samp without computing a witness: choose hidden orientation bits theta; insert a pair of vertices for each bit in a source-to-path reduction, such that Lift can traverse the pair in the chosen order exactly when the corresponding source constraint is satisfied. One would publish a permuted graph while hiding which orientation is the satisfying one. With an explicit witness-lift map from the ordinary source reduction to the permuted graph, the local orientation of these inserted pairs is public (the map tells which endpoint is first on the satisfying route), so the attack from Section 2 returns. Removing that map and relying on the original witness to recover it changes the implementation obligation: public Lift must recover a valid path through the *same* permuted graph without the private permutation, while an attacker cannot extract the forced-order vector. Merely hashing the names of vertices does not implement this. If names are hashes of public local wire-choice tuples and public salts, the attacker enumerates the tuples and reconstructs the mapping; if names depend on the entire unknown original witness, Build cannot compute them for every path from x alone. This is a rejection of those concrete naming/lifting strategies, not of all possible non-black-box compilers. A source-dependent private mapping generator plus its simulator is absent.
+
+The exact missing equation is now an independently constructed polynomial-time private forced-order sampler / public witness lift with joint full-public simulation and arbitrary recovery reduction. It must be derived from actual source authentication, not an independent puzzle, hidden source secret, or a verifier guard. Do not implement path-order fixtures or vary the canonical hash: the ordered variant fails completeness, the public-backbone variant fails secrecy, and the hidden-order variant has no sampler.
+
+## 4. Scope and handoff
+
+Static derivation only. No actual original Build/Open, native S, source witness execution, QPT proof or test counts. No claim that a particular existing Core rule is wrong or deployed. All three independently sufficient original branches unchanged; R316 coverage-only and R225 native-message scope corrections preserved. One-honest offline setup, malicious completeness/correctness before irreversible funding, all fixed contributions, activation or slot-global cancellation binding, finite authenticated evidence and timely inclusion remain necessary. Do not notify or treat preservation as progress. Future attempts should not repeat reference-path hashing, commutative vertex sets, public trace-class normalization, or hidden graph relabeling without a new explicit public witness-lift mechanism and simulator.

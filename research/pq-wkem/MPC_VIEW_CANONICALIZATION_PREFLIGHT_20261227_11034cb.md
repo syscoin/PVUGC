@@ -1,0 +1,57 @@
+# Punctured MPC-view canonicalization for source release — analytical preflight (nonqualifying)
+
+2026-12-27 UTC. PR #1 actual repository syscoin/PVUGC, open/draft/unmerged, branch research/pq-wkem-validation-20260918; start and recheck head 11034cb074cefd14cb91435c665ec18676a28aa1. Read metadata, recent substantive discussion (R153/R176/R177/R225), exact-head WHOLE_CERTIFICATE_METRIC_CAPSULE_PREFLIGHT_20261227_af5a649.md (blob 5226c92e9c22bee16ad60eee7ac1030b8b342e2e), FORWARD_ONLY_EXECUTION_LABEL_PREFLIGHT_20261227_450ebdf.md, STATEMENT_BOUND_EQUIVOCATION_PREFLIGHT_20261227_98ce236.md and OR_TRANSCRIPT_TRANSFER_PREFLIGHT_20261227_9e0336a.md. New path at the pinned head returned NOT_FOUND/404. No external literature or new Core source claims. No agents, executed empirical checks or native signature generation; this is an analytical construction preflight, not historical novelty.
+
+## Selection and missing operation
+
+Try to make an ordinary whole-source MPC-in-head proof into a common release key through **punctured seed-tree canonicalization**, rather than requiring cross-branch special-soundness transfer to a second native proof (the preceding OR-transcript attempt), a metric approximation to a planted reference, or reusable garbling wire labels. The mathematical change is to derive the mask from the *same committed pair of opened-view seeds* in all honest executions, while allowing the complete source witness to vary in the omitted share. The intended public operation is a seed-opening translation using the complete ORIGINAL witness, not merely accepting a proof or extracting an unrelated proof witness. No private coefficient evaluator or per-wire partial-label splice interface is present. Test whether a standard hash seed tree with an input-share correction can accomplish this before implementing a proof system or fixtures.
+
+Let x encode the full original claim-specific relation R_x(w), including every one of the three independently sufficient challenge grounds. Fix an injective padded encoding of its witnesses to m bits. Let G be a hash-based seed expander; let D be a binding, hiding hash commitment to an unambiguously encoded view with explicit randomness. All domains include the full ctx, native checking context, claim and capsule identifier. Work with three XOR shares, a public MPC verifier for R_x, and fixed omitted-party index 3. These are candidate interfaces for ordinary proof generation, not a claim of a constructed hash-only WKEM. One repetition is enough for this correctness analysis; no soundness parameter is inferred from it.
+
+## Candidate Build/Open
+
+Build samples a seed tree with leaves s1,s2,s3 (or three independent seeds in the simplest serialization). The input-share convention is
+
+    r1 = G1(ctx,s1), r2 = G2(ctx,s2),
+    r3 = G3(ctx,s3) xor d,
+    w = r1 xor r2 xor r3.
+
+The input correction d is a normal MPC-in-head device to encode a chosen witness. Write V_i for the complete party view, including its seed-derived randomness, input share and messages, and a_i = D(ctx,i,V_i;rho_i). A fixed challenge opens views 1,2; in a full proof the commitment to the third view is also fixed before challenge selection. Optimistically grant Build a challenge-specific source transcript simulator that produces an accepting pair of opened views without knowing w. This is not an oracle available to Open, nor an assertion that any particular MPC protocol can be simulated with this input-share convention and all consistency checks; the grant isolates the proposed release normalization.
+
+The proposed capsule commits to its simulated first message A and sealed signature
+
+    A=(a1,a2,a3,e=3), K=H0(ctx,s1,s2),
+    M=S xor H1(ctx,K), C=(ctx,A,P,M),
+
+where S is the exact native cancellation capability and P is a public helper, to be specified. Open on an actual qualifying w should reconstruct the same s1,s2, using P plus the MPC input correction and public source proof, and decrypt M. The actual opening need not match the simulated execution in the omitted view unless the ordinary proof commits to that view. This is a proposed route to the missing release gate, not ordinary proof security. Honest correctness demands it for every w, not just a source witness that the simulator happens to match.
+
+## Fixed-first-message repair
+
+For any particular seed triple, the required correction is exactly
+
+    d(w) = w xor G1(ctx,s1) xor G2(ctx,s2) xor G3(ctx,s3).
+
+If the third seed is fixed and the commitment binds the corrected input share, two distinct w,w' with the same opened seeds necessarily have distinct third input shares: r3(w) xor r3(w')=w xor w'. Thus the complete third view differs. Reproducing the same a3 for both is a binding violation if the commitment is binding to the complete view. Even varying s3 and correction cannot remove this difference while keeping r1,r2 fixed: the corrected share r3 is determined by w,r1,r2, not by the choice of its seed representation. The same issue remains when the unopened share is represented by its full committed local state rather than the seed itself.
+
+This is a completeness incompatibility for this **specific fixed-first-message normalization** on instances with two distinct qualifying padded encodings. It does not require an adversary to know two original witnesses of a hard instance. On true instances with efficiently supplied two witnesses (which any every-witness compiler must also support), run classical Open twice and extract the third opening if the proposed algorithm actually computes it; only then is there an explicit collision reduction. If Open does not compute that opening and merely reuses a3 from the simulator, we cannot claim it collides with anything; instead the fixed a3 has not been shown to commit to a compatible actual execution. Ordinary proof completeness for newly generated commitments cannot be transferred to this fixed commitment. This distinction matters: an accepting two-view transcript is not itself an opening of the third commitment or a full original certificate.
+
+## Release-key-only repair
+
+Remove the requirement of keeping a3 fixed; allow Open to create a fresh third commitment and a fresh correct execution for each original w. Keep s1,s2 fixed as the common key. This avoids the preceding commitment-binding obstruction, so test concrete public helpers rather than increasing the number of simulated views.
+
+1. A punctured seed-tree opening revealing the two required leaves is a perfectly classical PPT public helper, and every w can set the missing input share r3=w xor r1 xor r2. But the pair s1,s2 is available to any reader before source checking; they recover the same S without any source witness. Public commitments to the leaves do not change this. A real MPC proof verification conditional after this recovery is optional honest code.
+2. Puncture the tree at one or both of those leaves and reveal only the other seeds/subtrees. Suppose, as a concrete repair, that the omitted input correction and all seed-derived shares except the protected seed(s) are public. In the one-protected-leaf case, w and the public values allow computing its *expansion* r_i by the XOR relation. They do not provide the seed s_i. If G_i is preimage-hard on its random image, this is an independent missing inversion, not a source-authentication operation. More precisely, in the isolated independent-seed variant with r_i=G_i(s_i), a fixed w independent of s_i and all other shares sampled independently, publishing d(w) requires only r_i. An inverter given a random image y can set the correction using y and those independent values, preserving the joint distribution of these public data. If a proposed classical honest seed-recovery routine from them returns any valid preimage, it inverts y. If P additionally contains a commitment to the hidden seed or the sealed signature M, this simple reduction need not simulate P; those extra correlations would require their own construction and reduction. We do not assert a general inversion bound in the full capsule. More decisively, Build cannot publish d(w) for an unknown future w under the original setup ordering. Treating this correction as publicly available at setup silently changes the premise. If Open produces d after obtaining w, it needs the hidden expansion (or a separate helper) first.
+3. To avoid seed inversion, change the release key to H0(ctx,r1,r2). In the optimistic one-protected-expansion variant, assume the builder can actually provide a fixed correction d and the other two shares. Then any candidate w' gives a candidate r_i'=w' xor (other shares) xor d. For the prescribed r_i to be recovered on *every* w using that same d and other shares requires all w identical. If a runtime correction d(w) is supplied publicly by a new algorithm that makes r_i' equal r_i on all w, then the needed operation is exactly the witness-dependent hidden-share translation; ordinary seed-tree expansion and the verifier do not implement it. Publishing r_i directly gives a witness-independent key. Thus the repair moves the missing step from seed recovery to common-share recovery; it has not removed it.
+
+These are preflight variants, not a proof that all proof-based release is impossible. The ordinary proof's opened-view privacy is not the relevant full-public security notion. An HVZK simulator for isolated views may sample the distribution of K-bearing values, but the capsule contains a specific commitment and mask correlated with its chosen K. Sampling a fresh independent simulated view does not recover that K; replacing the original one in the public view requires a new joint simulation. Conversely making the actual K-bearing views public as a simulator aid trivially breaks recovery security. No rewinding, quantum transcript extraction or programmed-hash theorem is asserted.
+
+## Next equation and disposition
+
+The only useful continuation of this family would be an explicit classical-PPT public helper P generated before future witnesses exist such that
+
+    (s1,s2,P) <- BuildSeeds(x,ctx;coins),
+    OpenSeeds(x,ctx,P,w) = (s1,s2) for EVERY qualifying original w,
+
+or a genuinely different common mask map on nonidentical seed pairs, with a construction that is not itself assuming source-dependent release. It would need independent joint simulation of P, commitments, the sealed signature, native VK/message, source commitments and retained malicious coins, auxiliary information, siblings and selective openings, and a reduction from arbitrary QPT recovery or accepted native forgery, not transcript representations. Seed-tree puncturing alone exposes the needed values or leaves their reconstruction undefined, and ordinary MPC proof soundness does not imply secrecy of a native cancellation capability. Do not repeat using more MPC parties, different seed-tree sizes, proof repetition or a changed correction basis. A unique-proof/normalization interface without concrete public algorithms and a reduction is not a solution.
+
+Preserve the complete three OR grounds and source/claim binding, real carrier authentication and relevance/maturity/depth, R316 coverage-only correction, R225 explicit endpoint scope, useful malicious-capsule correctness, one-honest N-of-N setup distinct from challenge authority, same safe native capability and arbitrary QPT FALSE/hard-TRUE recovery/forgery. No qualifying advance, no ordinary PR comment, no automation change.

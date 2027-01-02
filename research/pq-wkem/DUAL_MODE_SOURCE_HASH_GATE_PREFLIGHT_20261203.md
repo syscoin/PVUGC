@@ -1,0 +1,59 @@
+# Dual-mode source-hash gate for hard-TRUE release — preflight, 2026-12-03
+
+NONQUALIFYING. No actual hash-only original-source WKEM or accepted native-forgery reduction. No ordinary PR comment.
+
+## Provenance and selection before implementation
+
+Actual syscoin/PVUGC PR #1 head 10c441f705a69b44038e0318db71499f616b20eb, open/draft/unmerged, branch research/pq-wkem-validation-20260918. Read metadata, discussion (recent substantive corrections R176/R177/R225), head commit metadata and exact CONDITIONAL_TRANSCRIPT_SAMPLING_RELEASE_PREFLIGHT_20261203.md, blob 9ebd256118218959051c19660e7571a00502216c. Scoped commit searches for "equivocation commitment", "conditional disclosure", "projective hash" returned no matches; not a claim about novelty across the archive. Destination absent at rechecked head (contents 404). No web, other repository, Core source reread or new consensus claim. Static math only; no checker run.
+
+Missing operation is still classical-PPT witness-free Build(x,S) and public Open(C,w)=S for every ORIGINAL qualifying certificate, with arbitrary QPT full-public security for false and hard-true x. Try a global statement transformation instead of assigning intermediate labels or interpolating hidden coefficients. A true-mode transformed statement accepts every original witness through a deterministic lift, whereas a hidden false-mode statement is mathematically unsatisfiable. If modes were indistinguishable under the unauthorized source distribution, a false-secure encoder could hide even for hard-TRUE. This mathematical change has no local occurrence labels, no invalid-trace oracle and no source-pad interpolation; R289/R327 attacks do not apply directly. The actual attempt below is a whole-certificate hash gate, not a proposal to replace original evidence with a hash puzzle. It is a preflight of a possible joint compiler and simulator, not an independent primitive assumed secure.
+
+## Candidate algorithms and joint proof obligation
+
+Retain the entire R_x(w), including all three independently sufficient OR grounds, the actual source authentication, complete certificate typing and relevance/LC/window predicates. Fix canonical whole-certificate encoding enc(w); include all original contexts (chain/protocol/claim/outpoint/burn/amount/recipient/reserve/authorization/replay/anchors/deadline/reset/native VK and message/capsule ID) in x or ctx. No additional secret from miners or notary. Setup must not know future w.
+
+For diagnostic purposes grant a witness encryption algorithm E(y,S), D(E(y,S),v), secure on mathematically false statements even for correlated auxiliary input as specified below. This primitive is NOT constructed and not assumed as an acceptable solution. It isolates whether the proposed transformation could address the stronger hard-TRUE obligation even if false-only were solved.
+
+Try:
+    Build(x,S):
+        z=(salt,A) <- Mode_real(x,ctx)
+        y := (x,ctx,z)
+        C0 := E(y,S) for relation R'_y
+        return (y,C0)
+    Open((y,C0),w):
+        return D(C0,enc(w))
+    R'_y(v):
+        parse canonical original certificate w from v
+        return R_x(w) AND A(H_cap(ctx,salt,enc(w)))
+
+A is a serialized, deterministic, publicly evaluable Boolean predicate of one lambda-bit digest, selected by Mode_real without future evidence. H_cap is a separate domain of an ideal random oracle for this diagnostic. The real mode must pass EVERY qualifying original w, not just a sampled certificate, and cannot require new source work. The proposed simulator samples z from Mode_false(x,ctx) instead, making y mathematically false except negligible probability. It then invokes the false-instance security game to replace S by independent dummy bytes. The real/fake mode distributions must be indistinguishable under the same fixed original x and all unauthorized auxiliary information, before E is invoked; a proof that changes x to a different public history is insufficient. Efficient postprocessing by E preserves indistinguishability when the reduction can generate the same correlated S and native public view. Merely hiding a CRS bit under a commitment without making the transformed relation mathematically false does not suffice.
+
+If this worked with an actual encoder, the simulator must also construct the joint setup/correctness transcript and sibling/selection views, not just one capsule. For the native accepted-forgery endpoint, in a dummy-capsule hybrid no protected native signature may be handed to the attacker, directly or through any correlated auxiliary view. A native signing reduction must be able to generate other permitted signatures without requesting the protected message; if it must reveal that message's signature, ordinary EUF does not cover a different accepted same-message signature. No such joint endpoint proof is established by the transformation. This conditional route would not prove original evidence extraction from an adversary's internal representation; it would require a reduction stated against the unauthorized experiment (or a separate actual extractor). A promise that the modes are hidden whenever the adversary lacks w is not an independent hash assumption.
+
+## Attempted actual mode design: public hash-output filter
+
+Try making the real A accept the unknown actual original certificates and the false A exclude them by adjusting the filter at setup, e.g. by commitments to a random subset of hash outputs. A may be any PPT predicate represented as an explicit deterministic circuit with no additional access to H_cap; arbitrary other fixed independent public operations are allowed. It can be chosen adaptively after any polynomial number of classical H_cap queries, and salt can be chosen adaptively. It need not be an interval, affine condition or bit mask. The real and false algorithms need not sample the same salt distribution.
+
+Fix a hard-TRUE original source x with at least one qualifying w*, chosen mathematically (e.g. lexicographically first within the finite original witness bound), without requiring the setup to find it. For this diagnostic the source oracle and original x,w* are sampled independently of the separate H_cap domain. Allow arbitrary auxiliary information independent of that domain, including correlated source/native material that does not provide the original certificate. Assume both classical mode samplers have negligible probability eta_b of querying H_cap(ctx,salt_final,enc(w*)) at the final chosen salt in mode b. This follows if finding a qualifying original witness is hard for the classical samplers even with the permitted auxiliary view and access to the separate oracle: one can execute the sampler and inspect its own classical queries, parse each candidate, run the actual original verifier, and output a qualifying certificate on success. This is not inspecting an external adversary's private query log. If the sampler already knows qualifying w or the auxiliary/source domain is correlated with H_cap so deferred sampling is invalid, the premise must be reexamined. No general claim about concrete SHA is made.
+
+Define the PUBLIC density p(z)=Pr_{U uniform lambda bits}[A(U)=1]. For each mode b, condition on its complete classical query transcript, source data and its coins. On the event that the final (ctx,salt,enc(w*)) input was not queried, its H_cap output remains uniform by deferred decisions. The fact that salt and A were chosen adaptively does not change this for a fresh query input. Thus
+
+    | Pr_b[A(H_cap(ctx,salt,enc(w*)))=1] - E_b[p(z)] | <= eta_b.
+
+Real-mode completeness gives the probability on the left before subtraction at least 1-epsilon. Fake-mode mathematical unsatisfiability with probability at least 1-delta gives its corresponding probability at most delta, since R_x(w*) holds and w* itself is a valid candidate lift. Therefore
+
+    E_real[p(z)] - E_false[p(z)] >= 1-epsilon-delta-eta_real-eta_false.
+
+An explicit classical PPT distinguisher on the serialized public statement y samples one independent uniform U, evaluates the PUBLIC A(U), and guesses real when the result is one. Its difference of output-one probabilities is at least the displayed bound; equal-prior success probability is at least 1-(epsilon+delta+eta_real+eta_false)/2. It does not find original evidence, query the source oracle, evaluate E, know a hidden coefficient or require any auxiliary native signature. It also works against the joint view by ignoring the other fields. This is already a classical failure of the proposed mode switch, hence cannot furnish the desired arbitrary-QPT proof.
+
+Neither a larger hash, a different acceptance-set representation, nor computationally hiding the description while keeping unrestricted public evaluation A(U) fixes this distinguisher. If evaluating A at arbitrary uniform U is NOT public and instead requires authentic source evidence, the proposed mode mechanism is absent; an actual source-dependent evaluation algorithm would have to replace it, not an inaccessible ideal evaluator. Likewise, programming H_cap at the unknown valid certificates only inside a proof does not instantiate real Build; the deferred-decision result explicitly excludes such programming. False mode need not hide a public density if it can operate on witness-dependent structure that is not just a uniform hash image, but this candidate has no such operation.
+
+## Source-specific repair check
+
+Could instead use a source-common input to the gate to permit targeted queries? A public baseline/claim/anchor commitment is known to both modes and to the attacker; if every certificate uses only that input, the mode's pass/fail test is public without any certificate. This does not authenticate future evidence. A nonpublic common preimage would avoid the simple public density argument if the real/fake samplers could use it, but it is not supplied by the ORIGINAL relation: the three OR grounds can have unrelated actual source witnesses, and setup cannot be required to know or create an additional common preimage. Do not silently introduce a common future credential or narrow the original evidence. A source-dependent gate using the actual structured witness (not just its independently hashed image) would need new algorithms and proof, not another parameter variant of this gate.
+
+## Disposition
+
+Reject the public hash-output-filter dual-mode architecture before implementation. The closest old attacks on local splice or additive evaluation are not used here; this proposed global coupling instead fails at the indistinguishable statement-sampling step. This is a candidate-specific countercheck, not an impossibility of all source-specific computational hash release. Do not repeat with more filters/hash placements or larger fixtures. No false-only encoder, mode-switch sampler, original-source release, native signature generation, or QPT extraction was implemented. No synthetic test counts. The remaining operation is still the actual serialized Build/Open with a joint simulator or reduction based on independent hash/native assumptions; if revisiting mode switching, first give a non-digest witness-structure transformation that makes false mode genuinely unsatisfiable while retaining every original witness in real mode and hiding the mode under the unchanged public x.
+
+Original scope remains unchanged: one initiating notary, any qualified challenger, independent three OR grounds, separate N-of-N honest-erasure setup, complete authenticated claim/source typing and required LC depth, finite admissible evidence and inclusion, and pre-funding capsule correctness/DA. R316 is a stale-reference coverage regression only; R225 requires slot-global veto or truly activation-bound native message. No lattice/group fallback, new opcode, source secret, online issuer, fake source work, or deployment assertion. Publication is preservation only; no qualifying notification.

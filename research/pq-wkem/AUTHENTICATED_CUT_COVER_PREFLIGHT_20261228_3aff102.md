@@ -1,0 +1,50 @@
+# Authenticated cut-cover preflight — whole-source keys rather than transcript routing
+
+2026-12-28 UTC. Starting PR #1 head 3aff102afef8482495517425fee871694c432f81, syscoin/PVUGC, open/draft/unmerged, branch research/pq-wkem-validation-20260918 in same repository. Read PR metadata, returned discussion (including R153/R176/R177/R225), start commit changed filename, exact note SPECIAL_SOUNDNESS_CHALLENGE_ROUTING_PREFLIGHT_20261228_9f292a4.md (blob b981316dede0d1253ad99d1812485c1a04004806). New unique path returned NOT_FOUND (HTTP 404) at start; metadata rechecked same head. No external search, no new Core code claims. Symbolic preflight only; no code tests or agents invoked.
+
+## Selection before implementation
+
+Missing operation: a witness-independent builder must manufacture the pad for every possible original challenge, despite not knowing the future histories. Replace transcript challenge allocation and individually switchable wire labels with a finite *cover by complete authenticated source objects*: each object key is computed from one canonical joint piece of ORIGINAL evidence, not from an isolated differing tag bit (R176) or an independent invented commitment. Different witnesses are allowed to select different cover entries. The mathematical change is a disjunction of independently encrypted copies of the frozen capability, rather than an affine combination or a collection of partial openings. In particular, no combining partial decryptions from different source contexts is needed. Test whether actual source evidence provides a polynomial cover and whether its keys retain the necessary entropy in the complete public view, before implementing anything.
+
+Let x contain the unchanged ORIGINAL relation and all necessary claim/activation bindings. V_x(w) denotes its bounded deterministic predicate, not a replacement for actual consensus verification. Let ctx include native VK/message and capsule binding. Let Cut(x,w) be a polynomial-time list of canonical byte strings constructed from authenticated source objects in w. The strongest proposed Cut includes the full canonical original certificate; the repair below attempts to reduce this list to a smaller source-native separator. The builder is allowed its legitimate setup inputs and sigma, but not future witnesses, an online issuer, or retained malicious source signing secrets.
+
+## Candidate equations and exact completeness condition
+
+Suppose Build can choose a polynomial-sized list of byte strings u_i from its legitimate input before future witnesses arrive. For distinct typed index i, use domain-separated functions
+
+    k_i = H_key(enc(ctx,x,u_i))
+    t_i = H_tag(enc(ctx,i,k_i))
+    c_i = sigma XOR H_pad^L(enc(ctx,i,k_i)).
+
+H_pad^L is an L-bit mask (domain-separated expansion if needed). Publish x,ctx and all (t_i,c_i), with the ordinary native checking data. Open computes k from each u in Cut(x,w) and compares H_tag(enc(ctx,i,k)) with t_i. A match gives c_i XOR H_pad^L(enc(ctx,i,k)). An honest V check can reject malformed witnesses but cannot secure the capsule by itself. With exact matching, ignoring hash collisions, each opening returns the identical sigma. A collision is not intended as a valid opening. No native forgery reduction is asserted.
+
+The indispensable condition is
+
+    for every w with V_x(w)=1:
+        Cut(x,w) intersects {u_1,...,u_m}.
+
+Security also requires that the complete view does not let an unauthorized party recover any matching u_i/k_i, or recover sigma by another route. Publishing u_i makes direct recovery trivial. A source validity test in Open does not prevent direct recovery. A builder-provided secret independent of the original source cannot be inserted into Cut unless an actual public witness-dependent recovery operation exists.
+
+For clarity, in a *restricted* QROM proof attempt one could replace all c_i by uniform masks and t_i by independent uniform tags and program the two independent oracle domains at their hidden addresses. A hybrid can only be justified if total query amplitude on those addresses in the dummy experiment is negligible (or if a hit can be reduced to an original certificate/break). This is a joint condition on the source-dependent k_i, auxiliary inputs, related capsules and native view, not a consequence of domain separation. In particular, programming hidden independent random labels as in R303 would not establish it for these source keys. Even a successful tag/key recovery extractor would not by itself cover all accepted native signatures.
+
+## Attempted source-native separator: authenticated fork-junction cuts
+
+For the two-later-observations branch of the unchanged LC policy, consider a cut comprising the actual canonical common ancestor material and the two incompatible authenticated child paths from it, including the qualification/coverage data for the relevant segment. Normalize the ordering of the two paths to make a single canonical joint object. Unlike R176, the cut contains source preimages, not a claimed bit of an unauthenticated semantic hash. No greater Syscoin work or selected winning Syscoin fork is imposed.
+
+Attempt A: precompute cut keys for all possible divergence heights using the setup-known anchor or baseline ancestry. The number of heights can be bounded by a finite source window. But a height is not a pair of authenticated paths. If u_i contains just the known ancestor/path prefix and height, those bytes can be supplied from the baseline alone, without either qualifying competing observation. Its key can be computed independently of V_x. This is exactly why counting possible heights is not counting possible complete source cuts.
+
+Attempt B: let u include the actual two divergent child/header authentication objects and the necessary qualification suffixes. This removes the particular fabricated-bit opening route: a pad keyed by an actual complete object is not directly computed from a proposed tag bit. It also removes the setup's proposed polynomial enumeration: the future child/path bytes are not determined by the height or the common anchor. There is no builder equation for their k_i. Formally, any family of m+1 qualifying ORIGINAL certificates whose Cut sets are pairwise disjoint defeats completeness for an m-entry fixed cover. This is a conditional set argument, not a claim that a specific fixed real claim has that many qualified forks, nor a new impossibility theorem. The protocol has supplied no polynomial cover of actual complete future paths, and the existence of a finite window alone does not give one.
+
+Attempt C: keep the complete joint object but exploit a Merkle multiproof intersection at the fork junction. A fixed commitment to a shared prefix can authenticate that prefix; it does not commit to the future divergent suffixes. Two branches having different authenticated roots does not give two different openings of the same fixed source commitment. If both paths are shortened to their shared committed prefix, the resulting preimage can be reproduced by baseline data and ceases to certify incompatibility. If suffix data is retained, the builder again cannot compute the prospective joint key. Requiring a collision in the full source commitment to make the two paths share a pad would require honest qualifying witnesses to supply a hash break, which is not a premise of the LC. An artificial common root for future branches would change the original source. No multiproof compression fixes the missing correlation.
+
+Attempt D: allow an entry to be extended by the actual later source bytes instead of pre-enumerating suffixes. If the parent mask is c_p=sigma XOR H_pad(k_p) and the child mask should be c_v=sigma XOR H_pad(k_v), the required update is
+
+    c_v = c_p XOR H_pad(k_p) XOR H_pad(k_v).
+
+Publishing or deriving k_p from the common prefix immediately opens c_p without the later evidence. Keeping k_p secret requires a public update computing the difference of masks from the complete new original evidence without disclosing the previous mask. This update is precisely an unconstructed source-conditioned release correlation; merely checking ancestry before applying a public update is not an implementation. Reject this variant before testing alternative hash placements.
+
+## Other grounds, proof obligations, next filter
+
+The cut cover must work for each of the three independent OR grounds, not only the fixed-prefix fork policy. For greater Bitcoin work, an anchor is not the qualifying future history; a key from the anchor alone does not authenticate its cumulative-work comparison. For finite authenticated burn refutation, a setup-known claimed commitment is not itself a refutation, and knowledge of its opening is not necessarily evidence of an invalid burn. A complete future refutation can be a key only if Build can correlate with it in advance without requiring that exact refutation or its source data to be predetermined. No deployed sparse registry or source change is assumed. These are relation-level observations only, not a new source-code interpretation.
+
+Do not continue with additional cut encodings, smaller hashes, more heights, proof counts, or more capsule entries unless a real polynomially represented cover with a witness-independent Build and a jointly simulatable access rule is supplied. The next missing equation is a public extension/correlation operation for a complete future original certificate which preserves the fixed pad while preventing access from an ordinary prefix; its construction must not publish the predecessor pad, assume a hidden evaluator, or require future source data at setup. This preflight provides no such equation. It does not resolve the existing public source-dependent encoding, FALSE/hard-TRUE, native forgery, malicious setup, multi-capsule, R225 endpoint or network/DA obligations. No new R316 claim. No ordinary PR comment or notification. Contents API create-only on the actual branch does not expose expected-head; verify commit and exact readback separately. Publication is not progress.

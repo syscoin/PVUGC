@@ -1,0 +1,58 @@
+# Noninvertible whole-witness session rekeying of a garbled row — construction/repair preflight
+
+2026-12-21. Actual start syscoin/PVUGC PR #1, open/draft/unmerged, same-repository branch research/pq-wkem-validation-20260918, head ed9a9c719389c3a5b65df6e5da406804df0e2e52. Read PR metadata, returned substantive discussion through R225, exact head filename and REVERSIBLE_FIBER_SAMPLER_PREFLIGHT_20261221_37a6a3e.md (e678430af57a3960d97d6292b29f3ae55aff4261), DUAL_MODE_COMMITMENT_RELEASE_PREFLIGHT_20261221_48f68b6.md, MPC_FIXED_TAPE_PREFLIGHT_20261221_3426e90.md and COMMUTING_SOURCE_TRANSPORT_PREFLIGHT_20261221_6f98fa7.md. Bounded commit-message searches for special soundness, Sigma protocol, transcript extraction, equivocation, witness equivocal, rerandomization, re-randomization, session rekey, garbled gate and garbling returned no matches; this is not a novelty determination. Target path absent (404), PR head rechecked identical. No external research, new Core source claims or production changes.
+
+## Selection before implementation
+
+Keep R_x as the complete typed ORIGINAL three-ground challenge relation, with all LC admission/depth and native endpoint context. The missing operation is public evaluation of a secret-bearing gate row on a session bound to an arbitrary entire ORIGINAL witness, when its Build-time secret row was generated without that witness. The intended result is the SAME frozen capability for every qualifying witness, with no inter-session transport of portable wire labels. Mathematical change from the R289 split-mask splice: replace reversible session shifts of shared labels by noninvertible, domain-separated hash images at a globally witness-bound session, then attempt to transform the encrypted gate rows themselves without revealing base labels. This is not a new coefficient basis, a public trace-check bit, or a private evaluator. The row transformation and the original-source input encoding are both necessary; neither is assumed implemented. Examine a single explicit row first for actual correctness, not as a replacement challenge relation.
+
+Let l_i^a, l_j^b, l_o^c be independent uniform n-bit base labels for a gate g with c=g(a,b). A standard hash garbled row is
+
+  T_ab = l_o^c XOR H0(ctx,g,l_i^a,l_j^b).
+
+The complete session identifier r would be Hs(ctx,canonical_encoding(w)), where w is the entire original certificate including relevant authenticated histories. The original-source adapter would need to issue exactly l_i^{w_i}(r) without providing freely selectable alternatives at the same r. Simply computing r and doing an honest-code bit check does not achieve this. Grant the desired input encoding only to investigate whether a public gate row can preserve it, not as a source primitive.
+
+## Repair A: invertible per-session change of coordinates (rejected before implementation)
+
+Setting l_i^a(r)=l_i^a XOR H1(ctx,i,r) gives a public translation between any two sessions r and r'. A row correction may be computed with base-label recovery, but the original split-label attack can use the same public inverse. Thus do not implement this variant, even if session identifiers are collision resistant and depend on the entire witness. A distinct session tag does not prohibit transportation of a reusable underlying label.
+
+## Repair B: noninvertible images and a public row update
+
+Instead use typed labels L_i^a(r)=HL(ctx,r,i,l_i^a), with independent label and row hash domains. To keep the gate output in the same representation, the new row must satisfy the exact identity
+
+  U_ab(r) = HL(ctx,r,o,l_o^c)
+             XOR HP(ctx,r,g,L_i^a(r),L_j^b(r)).
+
+Open can compute the second term from its actual session input labels; it then obtains precisely L_o^c(r). This is a correctness identity and not a serialized update algorithm. The proposed Build stores T_ab and polynomial auxiliary public data; it cannot store a separate U_ab(r) for each possible future witness. Try a hash rekey of T_ab, e.g. U_ab(r)=HU(ctx,r,g,T_ab), with independently typed HU. The target label term is a new independent oracle value, even conditioned on the base row, the two session input labels and the proposed update. Under the ideal independent random-function diagnostic, for distinct typed addresses, exact one-row correctness is 2^-n. The result is not about concrete SHA or the probability of a source challenge.
+
+Try a more general public updater A(C,r,g,a,b) instead of a direct hash of T_ab. Grant it the actual session input labels; this relaxes the construction goal, since public evaluation need not know both input labels for every row. The following test isolates the operation still required.
+
+Fix a fresh session r, a typed output occurrence o, base output label l, and the query address X=(ctx,r,o,l). In the independent random-function model, suppose neither Build nor the source-input adapter queried X, nor is their auxiliary output otherwise dependent on HL(X). This is an explicit condition, not an assumption about actual original evidence. The evaluator is classical PPT as required by the target; it receives all the auxiliary output and input session labels and has oracle access. If its computation never queries X, then conditional on that execution (including its no-hit query trace), HL(X) remains uniform. The proposed row correction after XORing the publicly computable row mask is some value independent of HL(X). Hence exact correctness without a hit has probability 2^-n conditional on no hit. Equivalently, for one row,
+
+  Pr[correct] <= Pr[hit X] + 2^-n Pr[no hit X].
+
+This follows by deferred decisions, with the hit event determined before the answer at X is read. The statement does not bound arbitrary QPT extraction, does not rely on a volunteered adversarial query log and is not a claim that Build can never correlate capsule data with X. It diagnoses an honest classical evaluator with the stated fresh-address condition.
+
+A public evaluator can be inspected by the party running its own classical computation: if it computes the exact query address X, that address contains the original reusable base output label l. Thus an updater that obtains correctness by querying X on an invalid-source session exposes that gate's base label on that session. From a recovered l, the evaluator can compute HL(ctx,r',o,l) at every other r'. This defeats the specific nontransportability repair for that label; it is not by itself a complete source-splice attack, which would require enough reachable labels and applicable rows. A gate reachable only after qualifying source authentication could avoid that leakage, but then that authentication has to be implemented upstream. Merely treating gate output labels as hidden from the party executing the public classical algorithm is not valid.
+
+The alternative is a true jointly source-correlated Build distribution or a different representation that does not require evaluation at X. A polynomial setup cannot just pre-query output-label addresses for all exponentially many unpredictable sessions, and polynomial witness-space coverage cannot be assumed. This is why the fresh-session repair needs a nontrivial correlation, not another hash placement on the original row.
+
+## Repair C: make the output label itself a per-execution hash
+
+Remove the need for the output base label entirely. Define a serialized public evaluator
+
+  Z_o = HP(ctx,r,g,Z_i,Z_j) XOR T_ab,
+
+where the actual input bits a,b are separately represented and the row is selected by them. Permit Z_o to depend on the entire prior execution, rather than requiring HL(ctx,r,o,l_o^c). This is an actual polynomial gate computation and does not call a private evaluator. It avoids the fresh output-label address in Repair B. However its row-selection authentication and output normalization are not implemented by the formula.
+
+For a fixed r, two distinct input-token pairs for the same row produce independently uniform outputs under ideal HP (conditioned on the fixed row correction and fresh addresses). For two different rows the same statement holds if their typed addresses are distinct and the fixed corrections do not depend on the new oracle values. This can be allowed for internal execution tokens; equality of all internal labels is not required by the original problem. The decisive issue is the final gate. The Build must produce a compact terminal decoder that maps every genuine accepting execution token to the same hidden capability while not being invocable on fabricated tokens. In particular, using the public accepting bit to select a fixed terminal correction exposes the correction, regardless of the validity of the separately supplied token. Using a KDF of the entire token as the pad instead requires the Build to correlate that pad across all possible qualifying execution histories. Independent hashing of the token makes that correlation absent rather than enforcing it.
+
+Attempt to supply the normalization by attaching a root commitment of the entire transcript, with each gate accepting only tokens in the committed execution. If Open computes the root after seeing w, the root is public and Build has not authenticated that particular execution. If Build fixes the root before w exists, binding prevents arbitrary genuine distinct executions from opening the same committed transcript unless the committed object is a witness-independent description rather than a transcript. A commitment to the public program is compatible with all executions but does not cryptographically authenticate any computed secret-bearing token. Public verification of a supplied trace can enforce consistency as a software predicate, but does not implement the terminal secret-bearing decoder. This is the precise compositional interface still needed for Repair C, not a request to enlarge a fixture.
+
+## Joint simulator requirements and handoff
+
+The session tag is computed from the original evidence, not an independent receiver nonce; a full simulator cannot assume the label-hash query addresses and public auxiliary input have the independent distributions used in the one-row diagnostic. In particular actual source/native context, retained malicious source coins, siblings and selective openings remain in the adversary's view. No QROM-to-concrete SHA step, QPT hard-TRUE extraction, accepted-native-forgery reduction or malicious setup follows from these repairs. The honest classical correctness diagnostic is sufficient to reject the simple independent-hash row update, not to rule out a different jointly correlated compiler.
+
+For a new candidate, the exact target is a compact public row correlation for nontransportable whole-witness session tokens OR a per-execution token computation with a cryptographically gated common terminal normalization. It must construct the correlation from the original source authentication and prove the full public view jointly. Do not repeat reversible rekeying, independent fresh label hash updates, or pointwise tables; do not treat a fresh transcript commitment or the ability to run a public token recurrence as an implementation of source-controlled release. The underlying original three OR grounds, R316 correction, actual LC maturity and R225 endpoint scope, and N-of-N setup trust boundaries are unchanged.
+
+No actual original-source Build/Open, native signature, test execution, full-public security theorem or qualifying constructive advance was obtained. Analytical construction/repair preflight only. No ordinary PR comment. Preservation uses a new additive contents-API path; normalized start commit metadata did not expose a base tree/parent, so verify returned commit by comparison and exact file readback, not by claiming a lease.

@@ -1,0 +1,58 @@
+# Paired-seed synchronization and common-output correction — nonqualifying construction preflight
+
+## Provenance and selection
+
+2026-12-22. Actual starting syscoin/PVUGC PR #1 head 4d0e68431e6548482edcab52cdc986a06645ce4f, open/draft/unmerged, head repository syscoin/PVUGC, branch research/pq-wkem-validation-20260918. Read PR metadata, latest substantive discussion (R153/R176/R177/R225), exact head commit metadata and OPENER_OWNED_GARBLING_TRANSFER_PREFLIGHT_20261222_017bcbc.md (blob d9e077abb12d5368409d092295d531675940f314), STATE_CONSUMPTION_ROOT_RELEASE_PREFLIGHT_20261222_8e7a02b.md and R327 blob ab7602bfc54403bf68294034557206f62d69a5dc. Destination read at starting SHA returned NOT_FOUND HTTP 404; PR metadata rechecked unchanged. No external search, entire PR diff, fresh Core assertion, native signing experiment or agents.
+
+Missing ORIGINAL operation: cause *every* accepting full source trace to reach the same secret-correlated terminal value while making rejecting executions cryptographically incapable of reaching it. Mathematical change: use two coupled hash-expanded seeds and opposite/equal control bits, with synchronization of the two states on rejection rather than independent gate labels, state-occupancy checks, additive trace masks or fresh garbler transfer. If one could keep every accepting trace live and absorb every rejecting trace into an equal-seed/equal-control state, the combined output could cancel exactly on rejection. This does not assume a hidden source oracle; the preflight checks what public correction strings would actually have to implement. Known independent-label splice is not used as the argument against the paired-seed candidate. No fixture was constructed before establishing the required correction equations.
+
+## Concrete paired-tree candidate
+
+Let V_x be the full bounded ORIGINAL verifier with all three independently sufficient grounds and context ctx. Consider its deterministic reading of a complete trace with fixed-length padded binary encoding, including consistency checks on the trace. This is a verifier/compiler premise, not a claimed implementation or restriction to a polynomial-width graph. In a candidate public capsule, Build chooses two independent lambda-bit root seeds s0,s1 and opposite root control bits t0=0,t1=1. It publishes the pair, per-depth/per-branch seed and control correction words, and terminal correction T. For party j in {0,1}, branch bit b at depth i, expand
+
+    u_j = H_seed(ctx,i,b,s_j)
+    v_j = H_bit(ctx,i,b,s_j)
+    s'_j = u_j XOR t_j * CW_seed[i,b]
+    t'_j = v_j XOR t_j * CW_bit[i,b]
+
+where H_seed has lambda-bit output, H_bit one-bit output, and the products by a bit select zero or the word. This is a classical serialized polynomial evaluator for any supplied words. Allow a separate word per branch (more permissive than a single correction shared across the two children). Equal seeds and equal control bits are absorbing for the paired transition on any later branch. A live pair has opposite control bits; require distinct seeds for nontrivial terminal masking. Honest Open would process an ORIGINAL certificate, then form combined terminal output
+
+    Y = H_fin(ctx,s0_end) XOR H_fin(ctx,s1_end)
+        XOR (t0_end XOR t1_end) * T.
+
+Hashes are injectively framed and domain separated. Use a uniform lambda-bit K as the cancellation pad seed, and D=S XOR Expand(ctx,K) for the same frozen native capability S. All valid certificates must yield Y=K; every dead pair yields Y=0 exactly. This resembles the seed synchronization mechanism of a distributed point function, but both evaluation keys would be public here, not a one-key privacy experiment. There is no assumed DPF construction for this relation.
+
+For a live parent, making a rejecting branch dead requires simultaneously
+
+    CW_seed[i,b] = H_seed(ctx,i,b,s0) XOR H_seed(ctx,i,b,s1)
+    CW_bit[i,b] = H_bit(ctx,i,b,s0) XOR H_bit(ctx,i,b,s1).
+
+Conversely, making the successor live requires the control word to be the complement of the latter equality and its corrected seed pair to remain distinct. This is the exact local correction equation for the proposed absorbing construction, not a proof about every possible hash encoding. Build knows the root pair but does not know the future full witness. A per-level correction can be computed for a known individual losing branch, as in a point function, but original source acceptance is not a single known path.
+
+## Shared correction compatibility and the terminal equation
+
+For fixed (ctx,i,b), suppose two reachable live parents with distinct unordered non-diagonal seed pairs must both reject that branch. The same public word must equal the XOR of the two H_seed values at each parent. In an ideal random-function model with q distinct seed inputs queried in this domain, the probability of such an equality for distinct unordered pairs is at most
+
+    (binom(q,2) + binom(q,4)) / 2^lambda.
+
+Indeed two pairs sharing one input give a two-output collision, and disjoint pairs give a four-output XOR zero. For adaptive classical queries, index distinct queries by their first occurrence; the last fresh answer in each index tuple is independent uniform conditional on the earlier answers and the chosen fresh input. Union bound over tuples proves the stated bound, even for adaptively selected pairs among the queried inputs. Scope: classical honest Build oracle evaluations in that domain; not a QPT arbitrary-adversary bound, and not a statement about concrete SHA. Diagonal pairs require separate treatment: they have zero difference, not a hidden pad. Reusing an identical unordered pair avoids this particular obstruction but does not itself authenticate the different semantic states. Control-bit compatibility imposes further constraints, not needed for the seed equation.
+
+Independently of rejection handling, every live accepted terminal pair p=(a,b) requires
+
+    T = K XOR H_fin(ctx,a) XOR H_fin(ctx,b).
+
+Consequently all accepted unordered non-diagonal terminal pairs must have equal H_fin difference. The same random-function calculation applies to queried pairs in the terminal domain. For different accepted pairs there is no generic fixed correction in this model; selecting a correction from one reference accepting path does not cover arbitrary other witnesses. This analysis does not assume all possible ORIGINAL certificates are simultaneously enumerated. It identifies compatibility requirements of the explicit polynomial-size shared-word family. It does not establish that every possible instantiation necessarily produces distinct accepted pairs or distinct rejecting parents, and it is not a generic impossibility. Making all accepted paths end in the same hidden pair is a conceivable structural repair, but must itself be implemented from actual source evidence.
+
+## Attempted repair: pair-dependent synchronization and terminal normalization
+
+Replace fixed rejection words with publicly computable pair-dependent words. For a current pair, anyone with both seeds can compute the exact two differences above. On a locally rejected branch honest code applies those words to synchronize; on a locally accepted branch it applies a public live seed correction and the complementary control word. This provides a polynomial implementation of the state-synchronization rule *as checked by honest code*, without precomputing an exponential table of rejecting prefixes. But the evaluator has both seeds and both bits. It can compute both choices of the public corrections, including the live one when a local source test rejects, and can continue without executing the source-checking branch. In particular, the raw public paired-seed evaluator has no cryptographic restriction on access to the live correction path. Soundness of an audited trace would not constrain that raw computation. This observation does not assert that the resulting arbitrary terminal pair automatically yields K: the terminal common-output equation remains an independent obligation.
+
+Try to normalize the live child pair by forcing an invariant difference delta. Because t0 XOR t1=1, setting CW_seed = u0 XOR u1 XOR delta makes s'0 XOR s'1 = delta exactly for any raw children. Thus arbitrary witnesses can have different seeds while maintaining a common difference. But if delta is public and used as the terminal pad (or hashed into it), anyone computes that pad with no source evidence; and if delta is hidden then this formula does not furnish a public evaluator for the correction. Moreover, for ordinary H_fin on each seed individually, equality of seed XOR differences does NOT imply equality of H_fin XOR differences. Switching terminal conversion to a hash of the difference restores correctness only by making the common invariant the key-recovery target. Choosing a distinct fixed secret pair rather than a difference requires a compact source-dependent transition into that pair without disclosing it. No such transition is furnished by seed expansion, public synchronization, or the difference invariant. Publishing a reference terminal pair to permit normalization exposes K directly from T. Supplying secret-correlated per-state corrections instead requires Build to enumerate states or instantiate a compact public transformer evaluated on future source states. Neither is specified by this repair.
+
+The exact equation for a further iteration is a *serialized* source-authenticated pair transition with a common terminal pad correction, jointly: from public C and actual relevant source witness steps, obtain live successor pairs that cannot be obtained by bypassing source admission, and arrange H_fin(ctx,a) XOR H_fin(ctx,b)=K XOR T for every accepted terminal pair, with no exposed independent reference pair. Equal-state absorption alone is not this operation. A public function that checks the original relation and then returns a hidden pair is an ideal missing operation, not a construction.
+
+## Joint simulator and boundary
+
+If every honest evaluation rejects, its combined output is zero independent of T. That is only a property of the output function: T itself, root seeds, all correction words, D, native checking key/message, source commitments, auxiliary input, and other capsules are in the public view. For example, when T is formed using a disclosed reference pair, the entire view reveals K regardless of how every honest evaluation behaves. The usual single-key DPF privacy argument cannot be applied with both evaluation keys public. Hiding T with an independently sampled inaccessible terminal pair would not establish completeness, nor its correlation with real ORIGINAL evidence. No QROM joint simulation/extraction or same-message native forgery reduction is asserted. The random-function calculation above is solely a compatibility diagnostic for the specified candidate, not an independent security assumption that promises witness-conditioned output.
+
+No checker run: the local and terminal equations reject these explicit shared-word and public-normalization repairs before repeating fixtures. No full ORIGINAL compiler, authentic source test, native signature, secure Build_inc/Open_inc, FALSE full-public simulator, hard-TRUE recovery/forgery extraction, malicious setup or sibling/auxiliary composition theorem produced. Do not repeat the paired-seed idea by merely adding more shared words, a different seed hash, or a verifier-only state proof. Preserve all three original OR grounds, actual source admission, R316 maturity/ancestry correction, R225 slot-global versus activation-specific native binding, and separate one-honest N-of-N setup. Nonqualifying research preflight; no ordinary PR comment, no user notification. Preservation is not progress.

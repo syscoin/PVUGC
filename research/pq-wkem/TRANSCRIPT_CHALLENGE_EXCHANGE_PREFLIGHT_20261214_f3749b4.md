@@ -1,0 +1,46 @@
+# Transcript challenge exchange preflight — 2026-12-14
+
+Nonqualifying research note. Start: syscoin/PVUGC PR #1, open/draft/unmerged, actual head f3749b459bc831370f2ebc568b67dede9b2a9524 on research/pq-wkem-validation-20260918. Read metadata and recent substantive comments R176/R177/R225 (latest displayed substantive discussion), exact latest head note ROOT_INDEXED_ROW_TRANSPORT_PREFLIGHT_20261214_658b8cc.md (blob 0c859361dde67dea417e0390d30401b5c042d71b). R289/R303/R327 and corrected R316 are taken from supplied handoff, not newly verified source. No external research, Core claims or consensus changes. No claim that this is new to the whole archive.
+
+## Selection before implementation
+
+Try transferring a source witness into a second response to an already frozen proof commitment, rather than transporting garbled labels or evaluating private coefficients. The exact missing operation is a public, serialized cross-relation challenge exchange: Build knows the fixed cancellation capability s, but not future original evidence w. Open on any qualifying ORIGINAL w must derive a second accepting response to the same setup commitment, in a proof of knowledge of s, at a distinct challenge. Straight-line special-soundness extraction from the two responses would return s. The explicit change relative to the label-splice attack is that the two responses must open one fixed binding first message, with the same native capability relation; no selectable independent intermediate gate labels are intended. This is a preflight of a proof-transcript compiler, not a new primitive assumption and not a claim of post-quantum security of a particular Sigma protocol.
+
+Let R(x,w) be the full original challenge relation (all three independently sufficient grounds, actual authenticated source and claim relevance, qualified LC maturity, BTC anchors/window, finite burn refutation, deadlines/reset, context). Let S(y,s) check a fixed safe native capability in its exact claim and graph context. For this experiment grant a three-move public-coin protocol P_s for S and P_w for R, with same lambda-bit challenge space, efficient honest prover and verifier, special soundness, and honest-verifier simulation for a prescribed challenge. These are deliberately stronger idealized component interfaces for preflight, not instantiated protocols for the bridge. For P_s, even granting deterministic straight-line extraction of the *exact* s (not merely some valid alternate native signature) does not settle the following problem.
+
+## Explicit OR challenge exchange
+
+Build produces an honest first message a_s with private prover state rho_s, samples challenge e_s, and answers z_s. It independently picks e_w and uses P_w's simulator to obtain a_w,z_w at e_w, requiring simulation to work without a witness including on a FALSE statement. Publish
+    C=(x,y,a_s,a_w,e_s,e_w,z_s,z_w)
+with total challenge E=e_s XOR e_w, and freeze both first messages. All contexts, capsule ID and the native relation are part of statements; no reliance on a proof accepting an unbound digest.
+
+Open would take an actual w and attempt to produce z_w' for a_w at e_w' != e_w. Keeping E fixed would require
+    e_s' = E XOR e_w' != e_s.
+A response z_s' at (a_s,e_s') could then be combined with (a_s,e_s,z_s) to extract s.
+
+Two distinct operations are missing, not one. Knowing w permits honest commitment and response generation with fresh prover coins, not a response for the simulated fixed a_w. Even granting this first operation for free, the total challenge equality only gives a new challenge, not a new secret-branch response. The equation defining the missing token is
+    V_s(y,a_s,E XOR e_w',Exchange(C,w,e_w')) = 1.
+A response calculated by the P_s honest prover needs s and rho_s, which Open does not possess. Conversely, if Exchange supplies this response, special soundness immediately yields the capability. If Build can serialize a public implementation of Exchange, it would therefore supply the desired release (subject to separate full-public security). Publishing an unimplemented Exchange or a proof of its correctness is not an algorithm.
+
+## Repair attempt: let only the source first message change
+
+Avoid the first operation by giving Open the original witness and allowing it to generate a fresh honest a_w',z_w' at a distinct chosen challenge e_w'. Keep a_s frozen and require the combined OR proof to use a public challenge E'=H(context,a_s,a_w') (Fiat–Shamir). This eliminates the fixed simulated source commitment obstacle and replaces it with a public challenge determined by a genuinely new source proof. In interactive notation the remaining challenge is e_s'=E' XOR e_w'. If the evaluator chooses e_w'=E' XOR e_s, then the old z_s can be reused (and no second secret challenge is obtained); this is at best ordinary OR proof construction with a known fixed branch response, not release. If it chooses e_w' so e_s' differs, the same missing Exchange equation remains. Computing the public hash does not calculate a valid z_s'. This conclusion holds even if we grant a noncircular method of selecting the source commitment/challenge pair; no claim of Fiat–Shamir QROM knowledge or simulation is used.
+
+Consider instead a shared response field Z whose intended consistency is z_s'=Z XOR z_w'. Build could publish Z for its existing pair of responses. Open calculates z_s' from Z and its new source response. Correctness would require for *every* relevant w and allowed transcript generation that
+    V_s(y,a_s,H(context,a_s,a_w') XOR e_w',Z XOR z_w')=1.
+The ordinary protocols' completeness establishes no such cross-relation identity. For a repair using additive response adjustments, if both protocols independently satisfy an affine response law over an additive field, z_s(e)=u_s+e v_s and z_w(e)=u_w+e v_w at fixed commitments, and total challenge is additive, not XOR, then
+    z_s(E-e_w')+z_w(e_w') =
+      u_s+u_w+E v_s+e_w'(v_w-v_s).
+The constant Z is correct at two distinct challenges iff v_w=v_s, assuming a field. This is a correctness constraint, not a new security argument. For conventional scalar linear special soundness the slopes are the extracted witnesses (or their encodings); equating them would require a source-dependent encoding of arbitrary original witnesses into the same hidden s before the future witnesses exist. Choosing a source prover with the slope already s presupposes the operation. Public coordinate transformations of the response do not establish this relation. Reject the constant-Z repair; no degree/basis sweep, no synthetic response counts.
+
+The remaining possible repair would need a nonconstant public challenge-dependent Z evaluated from the original source witness, binding both commitments and producing the above second secret response without exposing it to invalid source inputs. Specifying Z as z_s(e_s') XOR z_w' is merely the target function and its evaluation still requires s. Do not present it as an instantiated compiler.
+
+## Joint security and handoff
+
+Ordinary OR special soundness extracts a witness for whichever component changes challenge while retaining its commitment. If only the source component changes, extracting an original certificate does not reveal s; if the secret component changes, it is because Exchange supplied precisely the missing secret-dependent response. There is no implication that a party knowing the original source witness can generate that response. A public proof of possessing source evidence is not the original evidence and its knowledge property cannot be assumed to yield an extractor for arbitrary QPT recovery of a separate capability.
+
+Even a working Exchange must jointly simulate the published commitments, simulated source transcript, known native checking key/message, all response correlations, related capsules, coherent oracle queries and adversarial source-coin retention. The idealized honest-verifier simulator for P_w does not simulate this joint distribution. The arbitrary unauthorized recovery/accepted native forgery reduction is unproved; no rewinding or representation assumption is introduced. No alteration to original source relation, R225 slot-global/activation-specific distinction, or separate N-of-N setup boundary. No actual native proof protocol, source witness, signature, Build/Open implementation, external theorem or QPT reduction. No code/tests executed because explicit challenge-exchange and constant-response coupling fail their preflight correctness condition. No ordinary PR comment.
+
+Next selection: if a proof-transcript approach is pursued, demand an explicit source-specific cross-relation response identity that is not satisfied by independently generated responses, with serialized implementation and joint simulator. Otherwise abandon the approach rather than vary challenge hash, challenge length, response basis, or transcript repetition. Avoid treating proof verification or special soundness as a release primitive.
+
+Unique note path checked absent (404) at the pinned head, then PR metadata reread unchanged. Append-only contents API selected because the available exact head commit read did not expose a base tree SHA for a leased tree commit; no overwrite or force update. Verify exact content and parent/comparison after append.

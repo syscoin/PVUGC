@@ -1,0 +1,45 @@
+# Offline MPC response refresh for full-source conditional release — 2026-12-10
+
+Research-only symbolic construction/repair preflight. Nonqualifying; no ordinary PR comment.
+
+## Continuity and selection
+
+Actual syscoin/PVUGC PR #1 start e74b0e8236172e7aa7fbd5f999e8792ff071ee96, open/draft/unmerged, research/pq-wkem-validation-20260918. Read actual metadata, recent substantive comments through R225, exact head SOURCE_INSTANCE_TRANSPORT_PREFLIGHT_20261210_6787592.md (blob e5b447af0e85514112df08dc8ae6065eb7a18b3c), and exact preceding SOURCE_EQUIVOCAL_COMMITMENT_PREFLIGHT_20261210_c224c2c.md. Scoped commit searches for MPC, sigma, Beaver returned no matches; not a historical-novelty claim. Re-read the unchanged head; append-only path was absent (NOT_FOUND/404). No web, literature, agents, Core-source claims or tests.
+
+Missing operation: a noninteractive sender preprocessing capsule must permit a receiver holding any full ORIGINAL w to reconstruct a sender-private native seed k through a complete source computation, without furnishing the receiver access to arbitrary sender responses. Consider offline arithmetic MPC with sender-private input and transcript-indexed refresh rather than a public clause transport or source-equivocal commitment. Explicit change relative to R289: use a single global session identifier u=H(ctx,canonical(w)), and refresh the arithmetic sharing for that whole session, instead of reusable per-occurrence garbled source labels. Check the sender-first message itself for leakage before proposing the rest of the source circuit. This is a different computational interface, not a new coefficient basis or larger fixture. If a public-response interface permits bypass, reject it rather than implementing the known bypass.
+
+## A. Candidate and exact offline gate equation
+
+Let R_x be the unchanged complete bounded three-ground ORIGINAL verifier, with context including claim, source anchors, relevance, depth, maturity, deadline, replay, capsule ID and exact native capability. Embed its Boolean circuit over a characteristic-two field F of size 2^lambda (bit wires still restricted to 0,1). Build picks uniform k in F, E=sigma_cancel XOR Expand(ctx,k), and would evaluate a private multiplication k*y, where y is the constrained final output of R_x(w). This is a symbolic arithmetic-MPC gate, not an assertion that the source constraints already protect it.
+
+For an ordinary shared multiplication, independently sample a,b uniformly in F and c=a*b. Give receiver shares a_R,b_R,c_R and sender shares a_S=a-a_R,b_S=b-b_R,c_S=c-c_R, with receiver input share of k zero and sender input share of y zero. The opened differences are d=k-a and e=y-b. The output shares are
+
+    z_S(e)=c_S+d*b_S+e*a_S
+    z_R(e)=c_R+d*b_R+e*a_R+d*e.
+
+Their sum is c+d*b+e*a+d*e=(a+d)(b+e)=k*y. An actual interactive sender can supply z_S for only the one agreed opening e. To eliminate the sender, the first candidate serializes a public affine response evaluator Resp(e)=z_S(e), plus d and receiver shares; a full arithmetic circuit would use such sender-first response evaluators for each multiplication, with trace consistency handled separately. Correctness of the output gate on an honestly computed accepting trace is exact.
+
+But without ANY source witness, and without choosing a fake accepting y, the receiver can recover the private input from the offline response at two distinct e values:
+
+    a_S = (Resp(e1)-Resp(e0))/(e1-e0)
+    k   = d+a_R+a_S.
+
+This works even when a=0, b=0, either e=0, or the original statement is FALSE. For an explicitly serialized affine evaluator, just read its slope. For a public evaluation interface accepting arbitrary e, two calls suffice. It extracts the seed before any acceptance/output verification; hiding the subsequent output share or tightening the original LC does not change these equations. No label splice, supplied adversary representation, hash inversion, native forgery assumption or quantum extraction is involved. This candidate fails full-public security even before the source gate construction. Do not implement it or treat the ordinary interactive MPC privacy theorem as applying to the published sender program.
+
+## B. Whole-transcript refresh repair and joint simulation
+
+Try to eliminate cross-witness response reuse by allowing independently sampled triples for every global u. For the symbolic check, grant a public PPT serialization of the functions d(u), a_R(u), b_R(u), c_R(u) and Resp(u,e) with the above honest correctness for each u; this grants more than a concrete hash-only preprocessing algorithm presently provides. The sender's private coefficients may be independently refreshed, or derived pseudorandomly from secret seeds. The receiver computes u from the complete canonical original certificate; all circuit gates and responses must use that same u. This removes the direct reuse of coefficients across *different* u. It does not remove the ability to evaluate the public response at two e values with the *same* u. Given any admitted session u for which the listed public inputs and both responses are accessible, the same within-session difference recovers k exactly. A public hash wrapper H(ctx,u,e) XOR Resp(u,e) is removable by the public caller. A secret-keyed wrapper would require a new algorithm letting the receiver decrypt only the genuine response; the ordinary MPC identity does not provide it.
+
+More precisely, a public program may restrict its external API to Resp(w), recomputing u,e and checking R_x(w). That is not by itself a cryptographic repair: an explicit arithmetic serialization exposes its coefficients and an explicit hash-wrapper serialization exposes its public keys. We do NOT assume arbitrary public code can be evaluated on an internal e when it is cryptographically protected; the two-query equation applies only to the stated public-response interface. For the restricted API, the unresolved concrete operation is to serialize its secret-dependent coefficients without exposing them and without furnishing an evaluator on arbitrary e. No general impossibility of protected public programs follows.
+
+A candidate simulator that replaces k by an independent random value but retains real public d(u), shares and affine responses cannot hide the real seed from this attack. The whole public view determines k by the above expression; a simulator could of course sample a different k and generate a consistent view, but that would not preserve the actual ciphertext/native capability correlation. To see the distinguishing relation, take two distinct equal-length fixed messages m0,m1 (or two native seed-dependent payloads in a security game), generate E with the selected message and recover m=E XOR Expand(ctx,k). This breaks message hiding even with a single capsule. For the original task it recovers the exact native capability, not only an accepted alternative signature. No reduction for same-message native forgery is obtained.
+
+## C. Nontrivial next interface
+
+To make this direction useful, the public first message must supply a *cryptographically restricted* sender response at the actual e of one complete ORIGINAL source execution, while hiding a_S and permitting different future qualifying witnesses to obtain their own consistent response. It cannot simply supply an authenticated receiver-selected e, a signed hash of a trace, or a proof that the public evaluator ought to use e; those only check the request, and the explicit response representation is still accessible. The concrete missing algorithm would have to build a source-correlated encrypted response with public receiver decryption, without precomputing every possible u or assuming precisely that correlated release primitive. Test joint simulation on the full response representation, not just the distribution of an isolated honest transcript. Even a single-session construction needs a separate argument for adaptive related capsules, retained source coins, auxiliary input and native VK/message correlation.
+
+Do not continue by changing field size, triple distribution, or public refresh hash; the exact within-session equation is unchanged. A genuinely different repair must avoid publishing the offline sender response function (or its slope) while letting original evidence compute the response without an online party. This is not accomplished by invoking an ideal OT, ideal MPC, SourceOpen, or a private evaluator.
+
+## D. Scope and handoff
+
+No actual native signer, source verifier implementation, Build/Open meeting the original requirement, or QPT theorem was produced. All identities above are symbolic; no executed checker is claimed. The gate equation is a candidate interface and a specific failed repair, not a lower bound on hash-only source-specific witness encryption or on generic MPC. Preserve all three original OR grounds, source admission/maturity/relevance, one-honest offline setup, and the R225/R316 corrections. No new source consensus or deployment claim. No notification qualification.

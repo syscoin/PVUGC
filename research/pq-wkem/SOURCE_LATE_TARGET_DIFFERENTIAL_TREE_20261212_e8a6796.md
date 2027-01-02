@@ -1,0 +1,58 @@
+# Late-target differential hash tree: source-dependent correction programming — 2026-12-12
+
+Nonqualifying construction/repair attempt; no user notification or ordinary PR comment. PR #1 actual head e8a67966c1601596e6ec35fdbfc1c35bd94c1240, open/draft/unmerged, research/pq-wkem-validation-20260918. Read actual metadata, recent substantive discussion through R225, exact head SOURCE_TARGET_COLLISION_KEY_TRANSFER_20261212_d1ffd2d.md (blob 84115f095bcafd555bc27cde714ac53aa2bca96f). No new Core source assertion, no web, no other repository, no agents, no whole PR diff.
+
+## Selection and exact operation
+
+The previous chosen-target commitment F allows a real witness to create a second opening but not recover a builder secret. F' makes the second opening extract the secret but cannot produce that opening from a qualifying witness. Here change the carrier rather than the commitment hash: use a two-seed differential hash tree with a *late-selected entire witness path*. A target-dependent correction tape can be computed by a holder without a hidden evaluator, and algebraically forces the two evaluations to cancel everywhere except its selected path. This is an attempt to transfer a precommitted payload by deferred support programming, rather than find an alternate opening of a fixed commitment. It avoids R289-style mixing of local verifier wire labels in the honest path representation: a single n-bit string indexes the entire path, with no independently chosen circuit occurrences. It does NOT by itself show a source-dependent security property. The exact missing original operation is a public source-bound normalization of the terminal differential to a hidden builder-chosen value, after the target is selected. The closest raw-gating attack applies unchanged if the normalization can be done without the authenticated source; such variants are rejected analytically, not tested or scaled.
+
+Let R_x(w) be the full unchanged bounded three-ground ORIGINAL verifier, represented abstractly (not an implemented Core/Bitcoin source compiler). Pad canonical w to fixed n bits injectively; include all length, context, claim, fixed native message and VK bindings. No narrowing to a preselected certificate, no changing the light-client policy. Work over XOR strings; G(ctx,s) expands a lambda-bit seed into two child seeds and two control bits, e.g. domain-separated hash expansion; B(ctx,s) expands to the fixed payload length. This is syntax, not an independent QPT PRG theorem for concrete SHA. All following equalities are deterministic for any G,B. The honest path programming costs O(n) expansions.
+
+## Explicit programmable two-seed path
+
+Initial states (s_0,t_0) and (s_1,t_1) have independent random seeds and control bits 0,1. At a live node expand each s_j into (s_j^0,b_j^0,s_j^1,b_j^1). For target bit a, define one shared seed correction and two control corrections:
+  c = s_0^(1-a) XOR s_1^(1-a)
+  d_v = b_0^v XOR b_1^v XOR [v=a], v in {0,1}.
+
+For either evaluated bit v each party's next state is
+  S_j^v = s_j^v XOR t_j*c
+  T_j^v = b_j^v XOR t_j*d_v.
+Multiplication by a bit means either zero or the whole string. Corrections use the old t_j. Since t_0 XOR t_1=1, on the off-target branch both seeds and control bits become identical. On the target branch the control bits remain opposite. When two states are already identical, applying any common correction and same expansion keeps them identical. Thus a correction tape (one tuple per level) programmed along w makes every other evaluated path have identical states after its first divergence, regardless of later correction words.
+
+With terminal correction z and output shares
+  Y_j(v) = B(ctx,S_j(v)) XOR T_j(v)*z,
+the combined output is 0 on every v!=w, and on the selected w is
+  Y_0(w) XOR Y_1(w) = M(w) XOR z,
+  M(w) = B(ctx,S_0(w)) XOR B(ctx,S_1(w)).
+Here the terminal states include all n programmed corrections. This is a concrete point-function sharing identity, not a source-dependent KEM. In the ordinary early-target algorithm Build knows w and can set z=M(w) XOR sigma_cancel. That builds one point, not the original set of possible future certificates.
+
+## Deferred-target candidate and simulator attempt
+
+  Build(x,ctx,sigma_cancel):
+    choose s_0,s_1 independently; choose hidden d uniformly in payload space
+    z = sigma_cancel XOR d
+    return C=(x,ctx,s_0,s_1,z, auxiliary normalization material N)
+
+  Open(C,w):
+    parse canonical original witness; program the above tape on the entire w
+    compute M(w) from the two public initial states
+    obtain a terminal correction u from N and the complete original source evidence
+    output M(w) XOR z XOR u (on the live target).
+
+Exact correctness is equivalent to u(C,w)=M(w) XOR d for every R_x(w)=1. A simulator would ideally choose the two seeds and a uniform z and simulate N without sigma_cancel, jointly with native public inputs and related capsules. The point-sharing algebra ensures zero on nonselected inputs for a fixed tape; it does not enforce that the holder's chosen target is source-admitted. Both public states are needed for late correction generation. Standard single-share secrecy would not be the correct full-public experiment.
+
+Consider a repair that normalizes at one extra terminal step. Keep the tag difference one and add a common public word u only to the output with tag one, rather than modifying any previous seed correction. This makes both the off-target zero invariant and the desired on-target output exact for any chosen d if u=M(w) XOR d. This is a real algebraic repair of the changing terminal differential, but it does not solve how to compute u. Publishing d, or any universally usable normalization word generator with that equation on arbitrary w, immediately reveals sigma_cancel by XOR with z. No need for a source certificate, a splice, a hash collision, or a special adversary representation. Adding R_x as an honest-code conditional around such a generator is the already known public-gating attack, so no implementation or fixture test was done for that variant. Publishing H(ctx,d) instead does not compute u: given M(w), any u satisfying the equation determines the exact d. A public hash image of d independent of the witness does not supply this preimage, by the same hidden-key independence issue as the previous commitment attempt. No classical-PPT Open is supplied by that repair. A secret normalization table indexed by the full w would require generating the rows for unknown future source witnesses; a PRG or a Merkle root of such rows neither generates those rows nor gives public access to just qualifying rows. An independent random hash of the complete correction tape does not force the required constant d for different w. Do not continue with a different seed length, hash choice, output basis, or another local-label expansion.
+
+## Attempt to avoid hidden normalization through a source-compiled support tree
+
+An alternative to late correction is for Build to compile a multi-target support tree. At each prefix, prune precisely the subtrees with no accepted ORIGINAL completion by equalizing their paired states; keep the tag difference one on live subtrees. This uses the exact witness bits and does not require a canonical witness. Two independently chosen control corrections can make the prescribed child tag differences (zero or one) at a live parent. To equalize both child seeds when both are to be pruned, one shared seed correction generally cannot meet two unrelated XOR equations; separate child seed corrections are sufficient for pruning. This syntactic modification is allowed for analysis, not a security claim. The intended invariant is that an equal-state node is a permanently zero subtree, and every live node has at least one live child, with all live leaves satisfying R_x. Leaf output normalization would still require a source-dependent correction word for each live state.
+
+This repair changes support selection from a witness-chosen tape to a capsule-defined semantic prefix frontier. It runs into a distinct issue even before terminal normalization. If public capsule-defined paired-state transitions permit the honest evaluator to test the live/inactive tag difference for each candidate next bit, then the two public root states and the capsule supply a direct classical witness search algorithm under that exact invariant. From a live root choose a child with tag difference one, repeat n times, and return the resulting canonical w. Each chosen node has a live continuation by the invariant. The recovered w is an actual qualifying witness, so this is NOT an unauthorized-recovery counterexample under the requested witness-or-break game. Rather, it means this particular proposed witness-free Build would, with public paired traversal, already solve source search whenever the instance is true. It cannot be justified by ordinary point-function privacy or by a proof of mere source verification. The same issue occurs if the public frontier test exactly computes whether an arbitrary prefix has an accepted completion. A local syntax/validity test on prefixes is not that existential predicate, especially for future anchored work and conflicting histories. Building the frontier by enumerating all accepted completions is not PPT; no polynomial symbolic frontier compiler is supplied for the original source. If live nodes with no accepting continuation are permitted instead, the greedy extraction argument does not apply, and a new cryptographic terminal correction mechanism is still required. Do not claim a general impossibility result, a QROM lower bound, or that any witness extraction is itself a breach.
+
+For comparison, if both shares of a normal fixed-point tape are public, the same live-child walk extracts its selected target in n steps. If an actual source witness had been known by Build, the resulting point release would be witness-specific and would expose that witness; it would not support other witnesses or prove future-source correctness. Neither public target extraction nor ordinary private-share FSS supplies the joint simulator for this problem.
+
+## Handoff
+
+The differential tree gives an explicit public late target tape and exact same-payload normalization *if* u=M(w) XOR d is supplied. The all-source property has not been achieved: a public ungated u is a direct extraction of d; a source-gated u is the missing serialized mechanism. A source-compiled exact live frontier would need to generate semantic existence information, not just public verifier states, and still needs terminal normalization. Neither route supplies N or the simulator. The next useful departure must provide an actual source-dependent, publicly evaluable normalization with a full joint distribution, without giving a prefix existence oracle as an assumed primitive, a hidden secret evaluator, or an arbitrary target oracle. Reject further correction-word tweaks unless they change that operation mathematically. This is distinct from the previous chosen-target collision construction but not a qualifying advance.
+
+No original source compiler, native signature, QPT theorem, same-message forgery reduction, malicious setup, or multi-capsule security completed. No new material correction of a prior secure claim, no native endpoint change, R225 and R316 qualifications remain. No numerical tests run: the candidate fails its exact symbolic transfer equations and the unchanged public-gating variant was rejected before implementation. Research preservation only; publication is not progress. Unique path lookup returned NOT_FOUND/404, head re-read unchanged before write.
